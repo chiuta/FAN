@@ -163,13 +163,13 @@ function applyPrefs() {
   s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.ro);
   d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
 }
-const DEF = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'piramida' : 'metamorfoza'; // implicit: Metamorfoză (Piramida dacă se cere mișcare redusă)
-const chosen = () => { const t = LS('asfan-tema'); return THEMES.some(x => x[0] === t) ? t : DEF(); };
+const DEF = () => 'metamorfoza'; // implicit: Metamorfoză, indiferent de setările anterioare
+const chosen = () => { const t = LS('asfan-tema2'); return THEMES.some(x => x[0] === t) ? t : DEF(); };
 const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'asfan' : 'coarda';
 let MFsync = () => { };
 const setTheme = (t, save = true) => {
   const d = document.documentElement, r = resolve(t);
-  if (save) LS('asfan-tema', t);
+  if (save) LS('asfan-tema2', t);
   clearCustom(); d.dataset.lum = '';
   d.dataset.theme = r;
   if (r === 'custom') applyCustom(readCustom()); else if (r === 'hartie' || r === 'asfan' || r === 'asfanufo' || r === 'piramida' || r === 'contrast2') d.dataset.lum = 'light';
@@ -215,7 +215,7 @@ function aspect() {
   };
   dlg.onclick = e => {
     if (e.target.id === 'cr0') { LS('asfan-custom', null); dlg.querySelectorAll('[data-c]').forEach(i => i.value = DEFC[i.dataset.c]); live(); }
-    if (e.target.id === 'asp-reset') { LS('asfan-custom', null); LS('asfan-lectura', null); LS('asfan-tema', null); applyPrefs(); setTheme(DEF(), false); chrome(location.hash || '#/'); if (cvs) paletteChanged(); dlg.close(); }
+    if (e.target.id === 'asp-reset') { LS('asfan-custom', null); LS('asfan-lectura', null); LS('asfan-tema2', null); applyPrefs(); setTheme(DEF(), false); chrome(location.hash || '#/'); if (cvs) paletteChanged(); dlg.close(); }
     if (e.target === dlg) dlg.close();
   };
   dlg.onclose = () => { chrome(location.hash || '#/'); $('#tema')?.focus(); };
