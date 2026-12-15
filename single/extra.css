@@ -734,3 +734,5 @@ svg.gc{background:transparent}
 .globe-ctl select{font:inherit;padding:.45rem .6rem;border-radius:10px;border:1px solid var(--line);background:var(--glass,rgba(8,6,16,.5));color:var(--fg)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:600px){.globe-ctl{flex-wrap:wrap}.gslide{flex:1 1 100%;order:3}}
+
+.promos .cp-tab{grid-column:1/-1}
