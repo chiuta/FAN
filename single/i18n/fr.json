@@ -294,5 +294,8 @@
   "raportează o observație": "signalez une observation",
   "Aplicație gratuită, open source și fără urmărire, pentru a nota o observație (data, locul, descrierea, fotografiile) și a o trimite ASFAN-România. Funcționează offline, în browser sau pe telefon, poate elimina datele EXIF/GPS din fotografii și permite raportarea anonimă.": "Application gratuite, open source et sans suivi pour consigner une observation (date, lieu, description, photos) et l’envoyer à l’ASFAN-România. Elle fonctionne hors ligne, dans le navigateur ou sur téléphone, peut supprimer les données EXIF/GPS des photos et permet le signalement anonyme.",
   "Raportează acum": "Signaler maintenant",
-  "Cum raportezi": "Comment signaler"
+  "Cum raportezi": "Comment signaler",
+  "Se încarcă…": "Chargement…",
+  "Articolul nu a putut fi încărcat.": "L’article n’a pas pu être chargé.",
+  "Deschide versiunea statică": "Ouvrir la version statique"
 }

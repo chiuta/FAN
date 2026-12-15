@@ -103,8 +103,9 @@ for (const lang of LANGS) {
       sections: sections.map(([k, sl, nm]) => [sl, nm]), sec: Object.fromEntries(sections.map(([k, sl]) => [k, sl]))
     },
     T: I ? I.ui : {},
-    posts, pages, IM: im, OG: posts.filter(ogOk).map(p => p.s)
+    posts: SITE_DIR ? posts.map(p => ({ ...p, h: '', hx: 1 })) : posts, pages, IM: im, OG: posts.filter(ogOk).map(p => p.s)
   };
+  if (SITE_DIR) { data.cfg.dataBase = (process.env.LOCAL_BASE || '') + '/d/' + lang + '/'; for (const p of posts) await put(`d/${lang}/${p.s}.html`, p.h); } // corpurile articolelor se încarcă la cerere
   const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, '');
   const up = lang === 'ro' || !SITE_DIR ? '' : '../';
   let bgCss = '';
@@ -132,7 +133,7 @@ ${SITE_DIR && altPath !== null ? alts(altPath) + '\n' : ''}<link rel="alternate"
 <meta name="twitter:description" content="${e(desc)}">
 <meta name="twitter:image" content="${e(image)}">
 ${extra}`;
-  const indexMeta = (SITE_DIR ? `<link rel="preload" as="image" href="${up}bg/home.webp" type="image/webp">\n<link rel="preconnect" href="https://asfanufo.ro">\n` : '') + `<link rel="icon" href="${up}icon-512.png" type="image/png">\n<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
+  const indexMeta = (SITE_DIR ? `<link rel="preload" as="image" href="${up}bg/home.webp" type="image/webp">\n<link rel="preconnect" href="https://asfanufo.ro">\n` : '') + `<link rel="icon" href="${up}favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="${up}icon-192.png" sizes="192x192" type="image/png"><link rel="manifest" href="${up}manifest.webmanifest">\n<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
     title: SITE_NAME, desc, url: URL_ + base + '/', image: DEFAULT_IMG, altPath: '/',
     extra: ld({ '@context': 'https://schema.org', '@type': 'Blog', name: SITE_NAME, url: URL_ + base + '/', inLanguage: lang, description: desc, publisher: { '@type': 'Organization', name: 'ASFAN-România', url: 'https://asfanufo.ro' } })
   });
@@ -166,7 +167,7 @@ ${extra}`;
     return `<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${e(title)} · FAN</title>
-<link rel="icon" href="${root}icon-512.png" type="image/png"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png">
+<link rel="icon" href="${root}favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="${root}icon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="${root}apple-touch-icon.png"><link rel="manifest" href="${root}manifest.webmanifest">
 ${metaTags({ title, desc, url, image, type: article ? 'article' : 'website', extra, altPath: path })}
 <script>location.replace('../../#/${kind}/${slug}')</script>
 <style>${STUB_CSS}</style></head><body>
@@ -194,6 +195,9 @@ await mkdir(join(SITE_DIR, 'bg'), { recursive: true });
 for (const n of bgNames) await cp(join(ROOT, 'single/fractals', n + '.webp'), join(SITE_DIR, 'bg', n + '.webp'));
 await cp(join(ROOT, 'single/apple-touch-icon.png'), join(SITE_DIR, 'apple-touch-icon.png'));
 await cp(join(ROOT, 'single/icon-512.png'), join(SITE_DIR, 'icon-512.png'));
+for (const f of ['icon-192.png', 'favicon-32.png', 'icon-maskable-512.png']) await cp(join(ROOT, 'single/' + f), join(SITE_DIR, f));
+await put('manifest.webmanifest', JSON.stringify({ name: 'ASFAN-România', short_name: 'ASFAN', description: site.description, lang: 'ro', dir: 'ltr', start_url: '/', scope: '/', id: '/', display: 'standalone', orientation: 'any', background_color: '#05040a', theme_color: '#05040a', categories: ['education', 'news'], icons: [{ src: '/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: '/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }], shortcuts: [{ name: 'Raportări recente', url: '/#/eticheta/raportari-recente' }, { name: 'Cazuri din lume', url: '/#/eticheta/cazuri-din-lume' }, { name: 'Raportează o observație', url: 'https://raportare.asfan.online/' }] }, null, 1));
+await put('.well-known/security.txt', `Contact: mailto:${site.email}\nExpires: 2027-12-31T23:59:59.000Z\nPreferred-Languages: ro, en, fr\nCanonical: ${URL_}/.well-known/security.txt\n`);
 await cp(join(ROOT, 'single/og-default.jpg'), join(SITE_DIR, 'og-default.jpg'));
 try { await stat(join(ROOT, 'content/media')); await cp(join(ROOT, 'content/media'), join(SITE_DIR, 'media'), { recursive: true }); } catch { }
 try { await cp(join(ROOT, 'content/og'), join(SITE_DIR, 'og'), { recursive: true }); } catch { }
