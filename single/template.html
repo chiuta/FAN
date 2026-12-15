@@ -571,7 +571,7 @@ const views = {
   },
   articole() {
     return wrap(`<h1>${_('Articole')}</h1><form role="search"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
-      <p id="rez" class="muted" aria-live="polite"></p><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
+      <p id="rez" class="muted" aria-live="polite"></p>${s === (cfg.sec || {}).rufor ? `<p><a class="btn" href="#/rufor">${_('Răsfoiește numerele online')}</a></p>` : ''}<div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
   },
   etichete() {
     return wrap(`<h1>${_('Etichete')}</h1><ul class="chips big">${[...tags].sort((a, b) => a[1].n.localeCompare(b[1].n, cfg.lang || 'ro')).map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`);
@@ -613,6 +613,7 @@ const views = {
       <div class="posters">${items.map(p => `<figure><button class="pz" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}">${img(p.c, '', p.t)}</button>
       <figcaption><a href="#/articol/${p.s}">${esc(p.t)}</a><br><a class="muted" href="${esc(orig(p.c))}" rel="noopener" target="_blank" aria-label="${esc(_('Imaginea originală pentru {0} (se deschide într-o filă nouă)', p.t))}">${_('Original ↗')}</a></figcaption></figure>`).join('')}</div>`, 'wrap page wide');
   },
+  rufor(b) { return `<section class="wrap page wide"><div id="rf-root"><p class="muted">${_('Se încarcă…')}</p></div></section>`; },
   qr() {
     return wrap(`<h1>${_('Coduri QR')}</h1><div class="qr-row">${qrCard('asfan.ro', 'https://asfan.ro/default.htm')}${qrCard('curs.asfan.online', COURSE.url)}${qrCard('asfanufo.ro', cfg.blog)}${qrCard('fan.fediverse.ro', cfg.url)}</div>
       <h2 class="sect">${_('Generează alt cod')}</h2><p><label for="qu" class="sr">${_('Adresa')}</label><input id="qu" type="url" placeholder="https://…" value="${esc(cfg.url)}"></p><div id="qout"></div>`);
@@ -646,7 +647,7 @@ $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(c
   $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect');
   fxFill(); const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
 })();
-const BG = { home: 'home', articole: 'articole', etichete: 'etichete', eticheta: 'etichete', afise: 'afise', afis: 'afise', qr: 'qr', articol: 'articol' };
+const BG = { home: 'home', articole: 'articole', etichete: 'etichete', eticheta: 'etichete', afise: 'afise', afis: 'afise', rufor: 'media', qr: 'qr', articol: 'articol' };
 const BGP = { laborator: 'laborator', media: 'media', contact: 'contact' };
 function setBg(name, b) {
   const k = name === 'pagina' ? (BGP[dec(b)] || 'laborator') : (BG[name] || 'home'), el = $('#bg');
@@ -693,6 +694,14 @@ function tlInit() {
   $$('.tl-dec a').forEach(a => a.onclick = e => { e.preventDefault(); const d = +a.dataset.d; const t = li.find(x => !x.hidden && +x.dataset.y >= d); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
   if ('IntersectionObserver' in window) { const o = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); o.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' }); li.forEach(e => o.observe(e)); } else li.forEach(e => e.classList.add('in'));
 }
+function ruforLoad(b) { // cititorul RUFOR (JS+CSS separate) se încarcă doar aici, la prima vizită
+  const root = $('#rf-root'); if (!root) return;
+  const run = () => { if ($('#rf-root') === root && location.hash.indexOf('#/rufor') === 0) addStop(window.__rufor.mount(root, { _, esc, cfg, b })); };
+  if (window.__rufor) return run();
+  const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = cfg.rufor + '.css'; document.head.append(l);
+  const sc = document.createElement('script'); sc.src = cfg.rufor + '.js'; sc.onload = run;
+  sc.onerror = () => { root.innerHTML = `<p>${_('Cititorul nu a putut fi încărcat.')}</p>`; }; document.head.append(sc);
+}
 function route() {
   const h = location.hash || '#/', [, a, b] = h.match(/^#\/([^\/]*)\/?(.*)$/) || [, '', ''];
   if (a === 'pagina' && b === 'cazuri-din-lume' && (cfg.sec || {}).world) { location.replace('#/eticheta/' + cfg.sec.world); return; }
@@ -708,7 +717,7 @@ function route() {
   $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
   if (name === 'articol' && bySlug.get(dec(b))) { const p = bySlug.get(dec(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, (OGS.has(p.s) ? cfg.url + '/og/' + (cfg.ogdir || '') + p.s + '.jpg' : '')); }
   else if (name === 'pagina' && pages.find(x => x.s === dec(b))) { const p = pages.find(x => x.s === dec(b)); setMeta(p.t, p.t + ' — ASFAN-România', `/pagina/${p.s}/`); }
-  else setMeta(({ home: _('ASFAN-România'), articole: _('Articole'), etichete: _('Etichete'), afise: _('Afișe și imagini'), qr: _('Coduri QR'), eticheta: _('Etichetă'), afis: _('Afiș') })[name] || _('Pagina nu a fost găsită'), cfg.description, name === 'home' ? '/' : '/#/' + name);
+  else setMeta(({ home: _('ASFAN-România'), articole: _('Articole'), etichete: _('Etichete'), afise: _('Afișe și imagini'), qr: _('Coduri QR'), eticheta: _('Etichetă'), afis: _('Afiș'), rufor: _('Revista RUFOR — arhivă online') })[name] || _('Pagina nu a fost găsită'), cfg.description, name === 'home' ? '/' : '/#/' + name);
   scrollTo(0, 0); const hd = $('h1', app) || app; hd.setAttribute('tabindex', '-1'); hd.focus({ preventScroll: true });
   if (name === 'home') hero();
   if (name === 'articole') list();
@@ -716,6 +725,7 @@ function route() {
   if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); }
   if (name === 'eticheta') { if (dec(b) === (cfg.sec || {}).world && $('.tl')) tlInit(); else tagList(tags.get(dec(b))?.p || []); }
   if (name === 'qr') qrPage();
+  if (name === 'rufor') ruforLoad(dec(b));
   if (name === 'eticheta' && dec(b) === (cfg.sec || {}).world && $('#globe')) globeInit();
   if (name === 'home' && $('#globe')) { const w = tags.get((cfg.sec || {}).world); if (w) { const g = $('#globe'); const io = new IntersectionObserver(en => { if (en[0].isIntersecting) { io.disconnect(); globeInit(); } }, { rootMargin: '200px' }); io.observe(g); addStop(() => io.disconnect()); } }
   if (name === 'pagina' && b === 'calitate') setTimeout(qualityLive, 50);

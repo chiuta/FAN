@@ -89,6 +89,7 @@ const SUM = { posts: 0, pages: 0, im: 0 };
 const allUrls = []; // pentru sitemap: {lang, path, lastmod}
 
 for (const lang of LANGS) {
+  const up0 = lang === 'ro' || !SITE_DIR ? '' : '../';
   const I = I18N[lang], ST = I ? I.stub : STR_RO, base = BASE[lang];
   const posts = (await loadAll('content/posts', lang)).filter(p => (DRAFTS || (!p.meta.draft && new Date(p.meta.date || now) <= now)))
     .map(({ meta, body, slug, rl }) => ({
@@ -119,7 +120,7 @@ for (const lang of LANGS) {
       roOutline: JSON.parse(await readFile(join(ROOT, 'content/ro-outline.json'), 'utf8').catch(() => 'null')),
       geo: JSON.parse(await readFile(join(ROOT, 'content/cases-geo.json'), 'utf8').catch(() => 'null')), land: JSON.parse(await readFile(join(ROOT, 'content/land-mask.json'), 'utf8').catch(() => 'null')),
       quality: { ...JSON.parse(await readFile(join(ROOT, 'content/quality.json'), 'utf8').catch(() => '{}')), built: new Date().toISOString().slice(0, 10), posts: posts.length, pages: pages.length, csp: true },
-      lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag),
+      rufor: up0 + 'rufor', lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag),
       sections: sections.map(([k, sl, nm]) => [sl, nm]), sec: Object.fromEntries(sections.map(([k, sl]) => [k, sl]))
     },
     T: I ? I.ui : {},
@@ -204,6 +205,12 @@ ${fixHtml(body)}</article>
   allUrls.push({ lang, path: '/' }, ...pages.map(p => ({ lang, path: `/pagina/${p.s}/` })), ...posts.map(p => ({ lang, path: `/articol/${p.s}/`, lastmod: p.d })));
   await put(`${base.slice(1)}/rss.xml`.replace(/^\//, ''), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${e(SITE_NAME)}</title><link>${URL_}${base}/</link><description>${e(ST.rss)}</description><language>${lang}</language><atom:link href="${URL_}${base}/rss.xml" rel="self" type="application/rss+xml"/>\n${posts.slice(0, 30).map(p => `<item><title>${e(p.t)}</title><link>${URL_}${base}/articol/${p.s}/</link><guid>${URL_}${base}/articol/${p.s}/</guid><pubDate>${new Date(p.d).toUTCString()}</pubDate><description>${e(p.u)}</description>${p.g.map(t => `<category>${e(t)}</category>`).join('')}</item>`).join('\n')}\n</channel></rss>\n`);
   SUM.posts += posts.length; SUM.pages += pages.length;
+}
+{ // cititorul RUFOR: fișiere separate, încărcate doar la ruta #/rufor (același domeniu, CSP 'self')
+  const od = SITE_DIR || dirname(OUT0); let js = await readFile(join(ROOT, 'single/rufor.js'), 'utf8'), rcss = minCss(await readFile(join(ROOT, 'single/rufor.css'), 'utf8'));
+  if (ESB) js = (await ESB.transform(js, { loader: 'js', minify: true, legalComments: 'none', target: 'es2020' })).code;
+  await mkdir(od, { recursive: true }); await writeFile(join(od, 'rufor.js'), js); await writeFile(join(od, 'rufor.css'), rcss);
+  console.log(`rufor.js ${(js.length / 1024).toFixed(1)} KB, rufor.css ${(rcss.length / 1024).toFixed(1)} KB`);
 }
 if (!SITE_DIR) process.exit(0);
 
