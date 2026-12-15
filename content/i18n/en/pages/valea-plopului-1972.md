@@ -17,3 +17,5 @@ title: Valea Plopului 1972 · UAP Explorer
 The interface is available in eight languages: Romanian, English, French, Italian, Spanish, Portuguese, German and Hungarian.
 
 [Open the app — valeaplopului1972.chiuta.ro](https://valeaplopului1972.chiuta.ro/)
+
+[Technical 3D model — reconstruction from the technical sketch](https://valeaplopului1972.chiuta.ro/ValeaPlopului_Model3D_Tehnic.html)

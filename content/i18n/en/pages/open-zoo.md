@@ -15,3 +15,5 @@ The authors acknowledge that their view — that the UAP record, taken as a whol
 ## Document and contact
 
 The full text of the proposal is in English. Correspondence: [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com). About ICER: [icer.network](https://icer.network/).
+
+Initiative page: [site.asfan.online/ozi-landing/](https://site.asfan.online/ozi-landing/)

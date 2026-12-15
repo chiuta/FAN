@@ -15,3 +15,5 @@ Les auteurs reconnaissent que leur point de vue — selon lequel l’ensemble du
 ## Document et contact
 
 Le texte intégral de la proposition est en anglais. Correspondance : [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com). À propos de l’ICER : [icer.network](https://icer.network/).
+
+Page de l’initiative : [site.asfan.online/ozi-landing/](https://site.asfan.online/ozi-landing/)

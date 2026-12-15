@@ -1,5 +1,5 @@
 ---
-title: 130526 Bucuresti
+title: 130526 București
 date: 2013-05-26
 tags: Raportări recente
 summary: 130525 Preciziei
@@ -10,6 +10,6 @@ draft: false
 
 ![130525 Preciziei](/media/130525-preciziei.jpg)
 
-Duminica, 26 mai, la ora 00.15, Lucia Rudaci, studenta la Facultatea de Jurnalism si Stiintele Comunicarii, a facut o fotografie nocturna, cu optiunea „fotografie de noapte”, de pe balconul deschis al unui bloc de pe str.Preciziei din Bucuresti. Nu era nicio lumina in jur, doar Luna plina, aflata spre sud. La descarcarea pozei, pe imagine a aparut, in dreapta sus, o „umbrela” translucida, care nu a fost vazuta cu ochiul liber si pe care o ilustram alaturat in decupaj.
+Duminică, 26 mai, la ora 00.15, Lucia Rudaci, studentă la Facultatea de Jurnalism și Științele Comunicării, a făcut o fotografie nocturnă, cu opțiunea „fotografie de noapte”, de pe balconul deschis al unui bloc de pe str. Preciziei din București. Nu era nicio lumină în jur, doar Luna plină, aflată spre sud. La descărcarea pozei, pe imagine a apărut, în dreapta sus, o „umbrelă” translucidă, care nu a fost văzută cu ochiul liber și pe care o ilustrăm alăturat în decupaj.
 
-Aparatul era un NIKON COOLPIX P510, timpul de expunere 1/15 sec. „Obiectul” ar putea fi o reflexie in obiectiv, dar aceasta ipoteza necesita ea insasi mai multe investigatii pentru a fi acceptata.
+Aparatul era un NIKON COOLPIX P510, timpul de expunere 1/15 sec. „Obiectul” ar putea fi o reflexie în obiectiv, dar această ipoteză necesită ea însăși mai multe investigații pentru a fi acceptată.

@@ -10,4 +10,4 @@ draft: false
 
 ![Eforie Nord](/media/eforie-nord.jpg)
 
-21 august 2006, dupa ora 6 dimineata, Virginia Anghel, 60 de ani, din Bucuresti, analist programator fotografia rasaritul soarelui de pe balconul situat la etajul 7 al hotelului Europa din Eforie Nord. Cu ajutorul unui aparat digital Sony DSC-P52 a facut o multime de poze. Cand a ajuns acasa si le-a descarcat, a observat ca pe o fotografie facuta la ora 6:26 apare un obiect fusiform ciudat, care nu fusese vazut cu ochiul liber.
+21 august 2006, după ora 6 dimineața, Virginia Anghel, 60 de ani, din București, analist programator fotografia răsăritul soarelui de pe balconul situat la etajul 7 al hotelului Europa din Eforie Nord. Cu ajutorul unui aparat digital Sony DSC-P52 a făcut o mulțime de poze. Când a ajuns acasă și le-a descărcat, a observat că pe o fotografie făcută la ora 6:26 apare un obiect fusiform ciudat, care nu fusese văzut cu ochiul liber.

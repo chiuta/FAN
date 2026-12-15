@@ -1,15 +1,15 @@
 ---
-title: FAN dupa 20 de ani
+title: FAN după 20 de ani
 date: 1900-01-01
 tags: Filme
-summary: La TV Bucuresti, in februarie 2020, s-au difuzat două emisiuni despre asociația FAN —
+summary: La TV București, în februarie 2020, s-au difuzat două emisiuni despre asociația FAN —
 cover: /media/untitledw.jpg
 source: https://asfanufo.ro/index.php/filme/275-asfan-dupa-20-de-ani
 draft: false
 dated: false
 ---
 
-La TV Bucuresti, in februarie 2020, s-au difuzat două emisiuni despre asociația FAN:
+La TV București, în februarie 2020, s-au difuzat două emisiuni despre asociația FAN:
 
 [FAN după 20 de ani (1)](https://www.youtube.com/watch?v=TQL-p_Yy75g&list=PLM-e1L9UZ-6Qw9JqQfk4wiDsc8A5047uH&index=120&t=0s&fbclid=IwAR1FAV-O1yU4CvD6ikYZ5PvHFdIcoxh_ZDZzHb-D6ZMENKhYEdkoTuLQgvs)
 

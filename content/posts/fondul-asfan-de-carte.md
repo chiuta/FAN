@@ -2,13 +2,13 @@
 title: Fondul FAN de carte
 date: 2024-05-20
 tags: Evenimente
-summary: ASFAN-România ppune la dispoziția publicului un Fond de uz intern și Biblioteca publică FAN, cu peste 200 de cărți de ufologie si domenii conexe, în cadrul Bibliotecii Metropolitane București, filiala Emil Gârleanu, program — Lun
+summary: ASFAN-România pune la dispoziția publicului un Fond de uz intern și Biblioteca publică FAN, cu peste 200 de cărți de ufologie și domenii conexe, în cadrul Bibliotecii Metropolitane București, filiala Emil Gârleanu, program — Lun
 cover: 
 source: https://asfanufo.ro/index.php/evenimente/224-fonul-asfan-de-carte
 draft: false
 ---
 
-ASFAN-România ppune la dispoziția publicului un **Fond de uz intern** și **Biblioteca publică FAN**, cu peste 200 de cărți de ufologie si domenii conexe, în cadrul Bibliotecii Metropolitane București, filiala Emil Gârleanu, program: Luni 09:00-16:00; Marți - Vineri 09:00-19:00; Sâmbătă 09:00-13:00
+ASFAN-România pune la dispoziția publicului un **Fond de uz intern** și **Biblioteca publică FAN**, cu peste 200 de cărți de ufologie și domenii conexe, în cadrul Bibliotecii Metropolitane București, filiala Emil Gârleanu, program: Luni 09:00-16:00; Marți - Vineri 09:00-19:00; Sâmbătă 09:00-13:00
  Telefon:+ 4 021 539.65.22
  Adresă și mijloace de transport: București, Sectorul 3: Bd. Octavian Goga 6, Bl. M25; tramvai: 19, 23, 27 – Stația Octavian Goga; autobuz: 104, 123, 124 – Stația Bulevardul Mircea Vodă; 133 – Stația Bulevardul Octavian Goga.
 Cărțile din biblioteca publică sunt următoarele:
@@ -50,7 +50,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1997 
 -
  Berlitz Charles 
- Triunghiul Bermudelor 2 / Disparuti fara urma 
+ Triunghiul Bermudelor 2 / Dispăruți fără urmă 
  Domino 
  1996 
 -
@@ -60,13 +60,13 @@ Cărțile din biblioteca publică sunt următoarele:
  1997 
 -
  Bernard Raymond 
- O lume ascunsa 
+ O lume ascunsă 
  Savas Press 
  1994 
 -
  Boar Roger, Blundell Nigel 
  Enigme OZN 
- Ed.Z 
+ Ed. Z 
  1996 
 -
  Bourdais Gildas 
@@ -74,9 +74,9 @@ Cărțile din biblioteca publică sunt următoarele:
  Lucman 
  2001 
 -
- Bourret Jean Claude,Velasco Jean Jacques 
+ Bourret Jean Claude, Velasco Jean Jacques 
  OZN ultima sfidare 
- Ed.Z 
+ Ed. Z 
  1995 
 -
  Branton - Comander X 
@@ -95,17 +95,17 @@ Cărțile din biblioteca publică sunt următoarele:
  1999 
 -
  Bursuc Constantin 
- Construiti-va cu mijloace proprii un OZN 
+ Construiți-vă cu mijloace proprii un OZN 
  Ed. Miracol 
  1999 
 -
- Carasel Aurel, Mihailescu Dan  
+ Carasel Aurel, Mihăilescu Dan  
  OZN - Trecut, prezent, viitor 
  Karmat press 
  1995 
 -
  Carter Chris 
- Stiinta si experientele in pragul mortii 
+ Știința și experiențele în pragul morții 
  Lifestyle 
  2012 
 -
@@ -140,7 +140,7 @@ Cărțile din biblioteca publică sunt următoarele:
    
 -
  Chiricuta Lazar 
- Dumnezeu si extraterestrii 
+ Dumnezeu și extratereștrii 
  SemnE 
  2016 
 -
@@ -165,7 +165,7 @@ Cărțile din biblioteca publică sunt următoarele:
  2004 
 -
  Coarer-Kalondan E., Gwezenn-Danna 
- Celtii si extraterestrii 
+ Celții și extratereștrii 
  ATHENA 
  1995 
 -
@@ -180,7 +180,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1995 
 -
  Corut Pavel 
- Extraterestrii coboara intre oameni 
+ Extratereștrii coboară între oameni 
  Corut Pavel 
  2005 
 -
@@ -200,7 +200,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1993 
 -
  Daniken (Von) Erich 
- Amurgul zeilor 2012-Calendarul Mayas si intoarcerea zeilor 
+ Amurgul zeilor 2012-Calendarul Mayas și întoarcerea zeilor 
  LifeStyle 
  2010 
 -
@@ -215,7 +215,7 @@ Cărțile din biblioteca publică sunt următoarele:
    
 -
  Daniken (Von) Erich 
- Istoria se insala 
+ Istoria se înșală 
  Paralela 45 TOTAL 
  2010 
 -
@@ -225,7 +225,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1998 
 -
  Daniken (Von) Erich 
- Zeii nu ne-au parasit niciodata 
+ Zeii nu ne-au parasit niciodată 
  Lifestyle 
  2018 
 -
@@ -235,17 +235,17 @@ Cărțile din biblioteca publică sunt următoarele:
  1994 
 -
  Drake W. Raymond 
- Zei si astronauti in Vechiul Orient 
- Cartea Romaneasca 
+ Zei și astronauți în Vechiul Orient 
+ Cartea Românească 
  2021 
 -
  Drake W. Raymond 
- Zei si astronauti la greci si romanii antici 
- Cartea Romaneasca 
+ Zei și astronauți la greci și romanii antici 
+ Cartea Românească 
  2021 
 -
  Drake W. Raymond 
- Astralii in antichitate, Grecia si Roma 
+ Astralii în antichitate, Grecia și Roma 
  POLIROM 
  1996 
 -
@@ -264,8 +264,8 @@ Cărțile din biblioteca publică sunt următoarele:
  Teora 
    
 -
- Farcas Dan D.  
- De ce tac civilivatiile extraterestre 
+ Farcaș Dan D.  
+ De ce tac civilizațiile extraterestre 
  ALBATROS 
  1983 
 -
@@ -294,14 +294,14 @@ Cărțile din biblioteca publică sunt următoarele:
  Nemira 
  2003 
 -
- Dan D. Farcas 
- Extraterestrii si religia 
+ Dan D. Farcaș 
+ Extratereștrii și religia 
  cartea de buzunar 
  2005 
 -
  Farcaș Dan D. 
  Extraterștrii printre noi? 
- Ed.pt. Turism 
+ Ed. pt. Turism 
  1991 
 -
  Farcaș Dan D. 
@@ -361,7 +361,7 @@ Cărțile din biblioteca publică sunt următoarele:
 -
  Farcaș Dan D. 
  Supercivilizații în Cosmos 
- Ed.pt știință 
+ Ed. pt știință 
  2007 
 -
  Farcaș Dan, Emil Străinu 
@@ -375,8 +375,8 @@ Cărțile din biblioteca publică sunt următoarele:
  2014 
 -
  Filipas Titus 
- De la mitul astral la astrofizica 
- SCRISUL ROMANESC 
+ De la mitul astral la astrofizică 
+ SCRISUL ROMÂNESC 
  1984 
 -
  Flammarion Camille 
@@ -385,7 +385,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1995 
 -
  Floroiu Iuri 
- Lumea noastra sau...lumea lor ?/ OZN-uri fotografiate pe cerul Romaniei 
+ Lumea noastră sau...lumea lor ?/ OZN-uri fotografiate pe cerul României 
  Darclee 
  2019 
 -
@@ -405,7 +405,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1994 
 -
  Friedman T. Stanton 
- Stiinta si misterele OZN 
+ Știința și misterele OZN 
  Lifestyle 
  2011 
 -
@@ -420,7 +420,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1983 
 -
  Gheorghiță Florin 
- Suflete,ingeri si ce ne ascunde stiinta 
+ Suflete, îngeri și ce ne ascunde știința 
  Polirom  
  2017 
 -
@@ -431,17 +431,17 @@ Cărțile din biblioteca publică sunt următoarele:
 -
  Gheorghiță Florin 
  Revenirea Zeilor 
- Ed.Obiectiv /Craiova 
+ Ed. Obiectiv /Craiova 
  2003 
 -
  Gheorghiță Florin 
- Intamplari fantastice 
- Ed.ALFA /Iasi 
+ Întâmplări fantastice 
+ Ed. ALFA /Iași 
  2005 
 -
  Gheorghiță Florin 
  Straniile inteligente invizibile 
- Institutul European-Iasi 
+ Institutul European-Iași 
  1993 
 -
  Gheorghiță Florin 
@@ -450,18 +450,18 @@ Cărțile din biblioteca publică sunt următoarele:
  2014 
 -
  Gheorghiță Florin 
- Strania energie a gandirii 
+ Strania energie a gândirii 
  Polirom  
  2014 
 -
  Gheorghiță Florin 
- Uimitoarele fenomene din invizibil si energii benefice 
+ Uimitoarele fenomene din invizibil și energii benefice 
  Polirom  
  2015 
 -
  Gheorghiță Florin 
  Temponautii galactici 
- Ed.Moldova -Iasi 
+ Ed. Moldova - Iași 
  1993 
 -
  Gheorghiță Florin 
@@ -479,13 +479,13 @@ Cărțile din biblioteca publică sunt următoarele:
  Polirom  
  1996 
 -
- Gheorghita Florin 
- Terra, o planeta des vizitata 
+ Gheorghiță Florin 
+ Terra, o planetă des vizitată 
  POLIROM 
  2021 
 -
  Gheorghiță Florin  
- Karma si taina reincarnarii 
+ Karma și taina reîncarnării 
  Polirom  
  2004 
 -
@@ -501,7 +501,7 @@ Cărțile din biblioteca publică sunt următoarele:
 -
  Girolamo Paolo di 
  Extratereștrii au fost aici 
- Ed.Z 
+ Ed. Z 
  1997 
 -
  Good Timothy 
@@ -520,7 +520,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1995 
 -
  Greer Steven M. 
- Contact extraterestru vol.2-dovezi si consecinte 
+ Contact extraterestru vol.2-dovezi și consecințe 
  Ed. Daksha 
  2010 
 -
@@ -541,7 +541,7 @@ Cărțile din biblioteca publică sunt următoarele:
 -
  Hancock Graham 
  Misterul de pe Marte - Sfinxul 
- Ed.Elit 
+ Ed. Elit 
  1998 
 -
  Hausdorf Hartwig 
@@ -575,7 +575,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1999 
 -
  Hobana Ion 
- Misterul Roswell dupa cincizeci de ani 
+ Misterul Roswell după cincizeci de ani 
  AGNI 
  1007 
 -
@@ -584,13 +584,13 @@ Cărțile din biblioteca publică sunt următoarele:
  Abeona 
  1994 
 -
- Hobana Ion ,Weverbergh  Julien 
- OZN o sfidare pentru ratiunea umana 
- Ed. Enciclopedica Romana 
+ Hobana Ion, Weverbergh  Julien 
+ OZN o sfidare pentru rațiunea umană 
+ Ed. Enciclopedică Română 
  1971 
 -
  Hoffer Martin 
- Reteaua canadiana 
+ Rețeaua canadiană 
  Lucman 
  2001 
 -
@@ -609,8 +609,8 @@ Cărțile din biblioteca publică sunt următoarele:
  Dacia 
  1978 
 -
- Jho Zoev si Comisia de control a Misiunii 
- E.T. 101 - Manual cosmic cu instructiuni pentru evolutia planetara 
+ Jho Zoev și Comisia de control a Misiunii 
+ E.T. 101 - Manual cosmic cu instrucțiuni pentru evoluția planetară 
  Ed. For You 
  1995 
 -
@@ -620,17 +620,17 @@ Cărțile din biblioteca publică sunt următoarele:
  1995 
 -
  Kernbach Victor 
- Miturile esentiale 
- Ed. Stiintifica si Enciclopedica Romana 
+ Miturile esențiale 
+ Ed. Științifică și Enciclopedică Română 
  1978 
 -
  Kessel John 
- Vesti bune din spatiul extraterestru 
+ Vești bune din spațiul extraterestru 
  Nemira 
  1998 
 -
  Keyhoe Donald 
- Strainii veniti din spatiu 
+ Străinii veniți din spațiu 
  Lucman 
  1996 
 -
@@ -644,13 +644,13 @@ Cărțile din biblioteca publică sunt următoarele:
  Lucman 
  1997 
 -
- Lammer Helmut,Sidla Oliver 
+ Lammer Helmut, Sidla Oliver 
  OZN -O problematică ocultată 
  Bogdana 
  2001 
 -
  Larkins Lisette 
- De vorba cu extraterestrii 
+ De vorbă cu extratereștrii 
  For You 
  2005 
 -
@@ -660,7 +660,7 @@ Cărțile din biblioteca publică sunt următoarele:
  2006 
 -
  Lindemann Michael 
- OZN si prezenta extraterestra 
+ OZN și prezența extraterestră 
  Domino 
  1996 
 -
@@ -675,27 +675,27 @@ Cărțile din biblioteca publică sunt următoarele:
  2021 
 -
  Lovell Jim & Kluger Jeffrey 
- Luna pierdută/ Periculoasa calatorie a misiunii Apollo 13 
+ Luna pierdută/ Periculoasă călătorie a misiunii Apollo 13 
  Editura PRO 
  1995 
 -
- Malinova Renata ,  Malinova Jaroslan 
- Catastrofe, enigme, extraterestri 
+ Malinova Renata, Malinova Jaroslan 
+ Catastrofe, enigme, extratereștri 
  Artemis 
  1995 
 -
  Mandelker Scott 
- Veniti din alta lume 
+ Veniți din altă lume 
  Domino 
  1996 
 -
  Mandics Gyorgy 
- Enciclopedia Fiintelor Extraterestre - I.Humanoizi si Pseudohumanoizi 
+ Enciclopedia Ființelor Extraterestre - I. Humanoizi și Pseudohumanoizi 
  Ed.S.C.S.Ivan Krasko 
  1996 
 -
  Mandics Gyorgy 
- Omul si universul 
+ Omul și universul 
  Ed. Facla 
  1983 
 -
@@ -709,9 +709,9 @@ Cărțile din biblioteca publică sunt următoarele:
  Teora 
  1996 
 -
- Marinache R.,Somesan O.,Ghilea S. 
+ Marinache R., Somesan O., Ghilea S. 
  Anotimpul OZN-urilor 
- Ed.Mirador-Arad 
+ Ed. Mirador-Arad 
  1995 
 -
  Michaels Susan 
@@ -735,7 +735,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1988 
 -
  Moody Raymond 
- Viata dupa viata 
+ Viața după viață 
  ROMCART 
    
 -
@@ -745,41 +745,41 @@ Cărțile din biblioteca publică sunt următoarele:
  1994 
 -
  Murphy Joseph 
- Puterea extraordinara a subconstientului tau 
+ Puterea extraordinară a subconștientului tău 
  DECENEU 
  2010 
 -
  Musca Annie 
  Dumitru Dorin Prunariu - biografia unui cosmonaut 
- Adevarul 
+ Adevărul 
  2012 
 -
- Nagaitis Carl,Mantle Philip 
+ Nagaitis Carl, Mantle Philip 
  Răpiri în spațiu 
- Ed.Vremea 
+ Ed. Vremea 
  1996 
 -
  Negureanu Cristian 
  Sosirea zeilor 
- Ed.Miracol 
+ Ed. Miracol 
  2003 
 -
  Negureanu Cristian 
- Supranaturalul de la mit la stiinta 
- Ed.Miracol 
+ Supranaturalul de la mit la știință 
+ Ed. Miracol 
  1994 
 -
  Negureanu Cristian 
- Intraterestri si noua ordine mondială 
+ Intraterestri și noua ordine mondială 
  Miracol 
  1994 
 -
  Pătruț Adrian 
  De la normal la paranormal, vol.1 
- Ed.Dacia Cluj 
+ Ed. Dacia Cluj 
  1991 
 -
- Patrut Adrian 
+ Pătruț Adrian 
  De la normal la paranormal, vol. 2 
  DACIA  
  1993 
@@ -790,7 +790,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1994 
 -
  Petit Jean-Pierre 
- Extraterestrii sunt deja printre noi 
+ Extratereștrii sunt deja printre noi 
  Ed. Z 2000 
  1999 
 -
@@ -800,8 +800,8 @@ Cărțile din biblioteca publică sunt următoarele:
  1999 
 -
  Petratu Cornelia-Roidinger Bernard 
- Mesaje ale unei alte civilizatii - Pietrele din desertul ICA 
- Ed.Vestala 
+ Mesaje ale unei alte civilizații - Pietrele din deșertul ICA 
+ Ed. Vestala 
  1996 
 -
  Picknet Lynn & ... 
@@ -815,7 +815,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1996 
 -
  Pinotti Roberto 
- Spatiul cosmic / Secrete si inselatorii 
+ Spațiul cosmic / Secrete și înșelătorii 
  Lucman 
  2003 
 -
@@ -840,7 +840,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1996 
 -
  Randle Kevin D. 
- Impact -Cand OZN-urile cad din cer 
+ Impact -Când OZN-urile cad din cer 
  Ed. Daksha 
  2011 
 -
@@ -880,7 +880,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1994 
 -
  Roxin Daniel 
- Misterele din Padurea Baciu 
+ Misterele din Pădurea Baciu 
  Mirador 
  2010 
 -
@@ -890,7 +890,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1993 
 -
  Sanders P. William 
- Prabusirea in viitor  Accident OZN 
+ Prăbușirea în viitor  Accident OZN 
  CARTIMEX 
  1997 
 -
@@ -906,11 +906,11 @@ Cărțile din biblioteca publică sunt următoarele:
 -
  Șerban Mihai E. 
  Semenii întru rațiune 
- Ed.Dacia Cluj 
+ Ed. Dacia Cluj 
  1998 
 -
  Shi Bo 
- China si extraterestrii 
+ China și extratereștrii 
  Lucman 
  2000 
 -
@@ -920,7 +920,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1997 
 -
  Sider Jean 
- Contacte supraterestre 2/Iluzia cosmica 
+ Contacte supraterestre 2/Iluzia cosmică 
  Domino 
  1998 
 -
@@ -935,7 +935,7 @@ Cărțile din biblioteca publică sunt următoarele:
  1995 
 -
  Sitchin Zecharia  
- Razboiul zeilor cu oamenii 
+ Războiul zeilor cu oamenii 
  Aldo Press 
  1998 
 -
@@ -944,13 +944,13 @@ Cărțile din biblioteca publică sunt următoarele:
  Zona 
  1992 
 -
- Steiger Brad,Bielek Alf.,Steiger Sh.H 
- Experimentul Philadelphia si alte conspiratii OZN 
- PRO Editura si tipografie 
+ Steiger Brad, Bielek Alf., Steiger Sh.H 
+ Experimentul Philadelphia și alte conspirații OZN 
+ PRO Editura și tipografie 
  2007 
 -
  Steiner Rudolf 
- Stiinta oculta 
+ Știința ocultă 
  PRINCEPS 
  1993 
 -
@@ -959,8 +959,8 @@ Cărțile din biblioteca publică sunt următoarele:
  Enciclopedică 
  1992 
 -
- Strainu Emil 
- Enigmele bazei antarctice naziste/Cercetarile savantului A.V.Vasilicenko 
+ Străinu Emil 
+ Enigmele bazei antarctice naziste/Cercetările savantului A.V.Vasilicenko 
  Prestige  
  2019 
 -
@@ -975,37 +975,37 @@ Cărțile din biblioteca publică sunt următoarele:
  2008 
 -
  Străinu Emil 
- Razboiul informatic/Protectia computerelor impotriva virusilor 
+ Războiul informatic/Protecția computerelor împotriva virușilor 
  Ed. Z 2000 
  2000 
 -
- Strainu Emil 
- Extraterestrii au venit Cum ne aparam 
+ Străinu Emil 
+ Extratereștrii au venit Cum ne apărăm 
  DARCLEE 
  2022 
 -
- Strainu Emil  
- Paleoastronautica si razboiul cosmic / Ipotezele lui Oleg Feighin 
+ Străinu Emil  
+ Paleoastronauțica și războiul cosmic / Ipotezele lui Oleg Feighin 
  Prestige  
  2019 
 -
  Străinu Emil, Tacker Lawrence J. 
- OZN in arhivele militare secrete 
+ OZN în arhivele militare secrete 
  Ed. Majadahonda 
  1999 
 -
- Todoran I.,Taran  E. 
- In cautarea vietii pe alte planete 
+ Todoran I., Taran  E. 
+ În căutarea vieții pe alte planete 
  Dacia 
  1983 
 -
- Trandafir Simona si Claudiu 
- Shambala-Taramul divin care ne inspira 
- Ed.RAM 
+ Trandafir Simona și Claudiu 
+ Shambala-Tărâmul divin care ne inspiră 
+ Ed. RAM 
  1994 
 -
  Tugui Ion 
- Identitatea astrala a viselor 
+ Identitatea astrală a viselor 
  SIRIUS 
  1994 
 -
@@ -1014,14 +1014,14 @@ Cărțile din biblioteca publică sunt următoarele:
    
    
 -
- Turcu Calin 
- Repertoriu OZN din Romania, Ed.II 
+ Turcu Călin 
+ Repertoriu OZN din România, Ed. II 
  Editura C.I.D. 
  2020 
 -
  Turcu Călin 
  OZN Cenzura cosmică 
- Ed.Domino 
+ Ed. Domino 
  1996 
 -
  Turcu Călin 
@@ -1066,11 +1066,11 @@ Cărțile din biblioteca publică sunt următoarele:
 -
  Turcu Călin 
  Strict secret: Raportul Ummo 
- Ed. Elit comentator -Ploiesti 
+ Ed. Elit comentator -Ploiești 
  1993 
 -
- Turcu Calin  
- Enciclopedia observatiilor OZN din Romania 
+ Turcu Călin  
+ Enciclopedia observațiilor OZN din România 
  Ed. Emanuel  
  1994 
 -
@@ -1085,7 +1085,7 @@ Cărțile din biblioteca publică sunt următoarele:
  2002 
 -
  Valee Jacques 
- Confruntari 
+ Confruntări 
  CORESI S.A. 
  1994 
 -
@@ -1099,9 +1099,9 @@ Cărțile din biblioteca publică sunt următoarele:
  Zona 
  1995 
 -
- Vatuiu Andrusa R.  
- Extraterestrii, enigmele lumii venite din cer 
- "Calauza" 
+ Vătuiu Andrușa R.  
+ Extratereștrii, enigmele lumii venite din cer 
+ "Călăuza" 
  1993 
 -
  Vâzdoagă Valentin Ovidiu 
@@ -1115,32 +1115,32 @@ Cărțile din biblioteca publică sunt următoarele:
  2004 
 -
  Watts Alan 
- Vizitatorii / Pregatirea pentru secolul XXI 
+ Vizitatorii / Pregătirea pentru secolul XXI 
  Lucman 
  2000 
 -
  Watts Alan 
- Vizitatorii / In cautarea masinilor extraterestre 
+ Vizitatorii / În căutarea mașinilor extraterestre 
  Lucman 
  2000 
 -
  Zaganescu Florin 
  Cosmonautul un supraom ?... 
- Ed.Albatros 
+ Ed. Albatros 
  1985 
 -
  Zamfir Renato 
- Ipoteza paleoastronautica 
+ Ipoteza paleoastronauțica 
  Ed. Saeculum I.O. 
  2001 
 -
  Zuckmantel Frank 
- Conspiratia tacerii OZN  
+ Conspirația tăcerii OZN  
  SAMIZDAT 
    
-**Fondul FAN de carte**, creat din donatia Calin Turcu, dar si din alte surse, poate fi consultat de cei interesati.
-Conditiile de acces se pot afla printr-un mesaj la 0722859591
-Deocamdata, in aceasta biblioteca se afla cartile din lista de mai jos (peste 650), in ordinea alfabetica a autorilor. In fondul FAN exista si un mare numar de reviste, casete si dosare.
+**Fondul FAN de carte**, creat din donația Călin Turcu, dar și din alte surse, poate fi consultat de cei interesați.
+Condițiile de acces se pot afla printr-un mesaj la 0722859591
+Deocamdată, în această bibliotecă se află cărțile din lista de mai jos (peste 650), în ordinea alfabetică a autorilor. În fondul FAN există și un mare număr de reviste, casete și dosare.
 
 -
  Autor 
@@ -1449,7 +1449,7 @@ Deocamdata, in aceasta biblioteca se afla cartile din lista de mai jos (peste 65
  1992 
 -
  Boncompagni Solas 
- UFO in Italia 
+ UFO în Italia 
  Corrado Tedeschi 
  1974 
 -
@@ -1925,7 +1925,7 @@ Deocamdata, in aceasta biblioteca se afla cartile din lista de mai jos (peste 65
 -
  Daniken (von) Erich 
  Amintiri despre viitor 
- Politica 
+ Politică 
  1970 
 -
  Daniken (von) Erich 
@@ -4319,7 +4319,7 @@ Deocamdata, in aceasta biblioteca se afla cartile din lista de mai jos (peste 65
  1976 
 -
    
- Periculoasa călătorie a misiunii Apollo 13 
+ Periculoasă călătorie a misiunii Apollo 13 
  Pro 
  1995 
 -

@@ -1,5 +1,5 @@
 ---
-title: Discutie despre extraterestrii, la TVRM
+title: Discuție despre extratereștrii, la TVRM
 date: 1900-01-01
 tags: Filme
 summary: Capt 2011 TVRM
@@ -11,4 +11,4 @@ dated: false
 
 ![Capt 2011 TVRM](/media/capt-2011-tvrm.jpg)
 
-[Discutie despre extraterestrii, la TVRM (12.12.2011), cu Alexandru Mironov, Dan Farcas si Cristian Roman](http://www.youtube.com/watch?v=ib6-G6qt7_Q)
+[Discuție despre extratereștrii, la TVRM (12.12.2011), cu Alexandru Mironov, Dan Farcaș și Cristian Roman](http://www.youtube.com/watch?v=ib6-G6qt7_Q)

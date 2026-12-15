@@ -572,7 +572,7 @@ const views = {
   },
   articole() {
     return wrap(`<h1>${_('Articole')}</h1><form role="search"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
-      <p id="rez" class="muted" aria-live="polite"></p>${s === (cfg.sec || {}).rufor ? `<p><a class="btn" href="#/rufor">${_('Răsfoiește numerele online')}</a></p>` : ''}<div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
+      <p id="rez" class="muted" aria-live="polite"></p><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
   },
   cauta(q) {
     return wrap(`<h1>${_('Căutare în tot site-ul')}</h1><div id="srch-root"><form class="sp-form" role="search" action="#"><label for="sp-q" class="sr">${_('Ce cauți?')}</label><input id="sp-q" type="search" name="q" value="${esc(q)}" placeholder="${esc(_('Caută articole, pagini, cazuri, RUFOR…'))}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button class="btn" type="submit">${_('Caută')}</button></form><p class="muted" role="status">${_('Se încarcă…')}</p></div>`, 'wrap page srchpage');
@@ -583,7 +583,7 @@ const views = {
   eticheta(s) {
     const t = tags.get(s); if (!t) return notFound();
     if (s === (cfg.sec || {}).world) return timeline(t);
-    return wrap(`<p class="meta"><a href="#/etichete">${_('← Etichete')}</a></p><h1>${s === (cfg.eventTag || 'eveniment') ? _('Evenimente') : '#' + esc(t.n)}</h1><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
+    return wrap(`<p class="meta"><a href="#/etichete">${_('← Etichete')}</a></p><h1>${s === (cfg.eventTag || 'eveniment') ? _('Evenimente') : '#' + esc(t.n)}</h1>${s === (cfg.sec || {}).rufor ? `<p><a class="btn" href="#/rufor">${_('Răsfoiește numerele online')}</a></p>` : ''}<div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
   },
   articol(s) {
     const p = bySlug.get(s); if (!p) return notFound();

@@ -130,7 +130,7 @@
 
     root.innerHTML = `<p class="muted" role="status">${_('Se încarcă…')}</p>`;
     const [id, pg] = (X.b || '').split('/');
-    loadCat().then(cat => { if (dead) return; if (id) { const it = cat.byId[id]; if (it) reader(cat, it, parseInt(pg, 10)); else missing(); } else shelf(cat); })
+    loadCat().then(cat => { if (dead) return; if (id) { const it = cat.byId[id]; if (it) { if (/^t$/.test(pg || '')) textView(cat, it); else reader(cat, it, parseInt(pg, 10)); } else missing(); } else shelf(cat); })
       .catch(e => { if (e) console.error(e); if (!dead) root.innerHTML = `<p>${_('Arhiva online nu este încă disponibilă.')} <a href="${ORIG}" rel="noopener" target="_blank">${_('Pagina originală')}</a></p>`; });
     const missing = () => { root.innerHTML = `<h1>${_('Numărul nu a fost găsit')}</h1><p><a href="#/rufor">${_('← Toate numerele')}</a></p>`; };
 
@@ -159,6 +159,56 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
     }
 
     /* ---------- cititorul ---------- */
+    function initRead(lg) {
+      const T = window.FANTTS, syn = window.speechSynthesis, tb = root.querySelector('#rf-tb');
+      if (!(T && syn && typeof SpeechSynthesisUtterance !== 'undefined') || !tb) return;
+      const ps = [...tb.querySelectorAll('p[lang],h2')], bar = document.createElement('div');
+      bar.className = 'rf-rd'; bar.hidden = true;
+      bar.innerHTML = `<button type="button" class="rf-b" data-r="pp">${_('Pauză')}</button><button type="button" class="rf-b" data-r="st">${_('Oprește citirea')}</button><span class="muted">${_('Apasă pe un paragraf ca să asculți de acolo.')}</span>`;
+      tb.before(bar); tb.classList.add('rf-clk');
+      let cur = -1, tok = 0, paused = false;
+      const voice = () => { const vs = syn.getVoices(); for (const l of T.FB[lg] || [lg]) { let b = null, bs = -1; for (const v of vs) { const sc = T.score(v, l); if (sc > bs) { bs = sc; b = v; } } if (b && bs >= 0) return b; } return null; };
+      const mark = i => { ps.forEach(e => e.classList.remove('rf-now')); if (ps[i]) { ps[i].classList.add('rf-now'); ps[i].scrollIntoView({ block: 'center', behavior: reduced() ? 'auto' : 'smooth' }); } };
+      const stop = () => { tok++; cur = -1; paused = false; try { syn.cancel(); } catch { } ps.forEach(e => e.classList.remove('rf-now')); bar.hidden = true; bar.querySelector('[data-r=pp]').textContent = _('Pauză'); };
+      const speak = i => {
+        if (dead || i >= ps.length) return stop();
+        cur = i; const my = ++tok, parts = T.split(ps[i].textContent), v = voice(); let j = 0; mark(i); bar.hidden = false;
+        const nx = () => {
+          if (my !== tok || dead) return; if (j >= parts.length) return speak(i + 1);
+          const u = new SpeechSynthesisUtterance(parts[j++]); u.lang = (v && v.lang) || lg; if (v) u.voice = v;
+          u.onend = nx; u.onerror = e => { if (e.error !== 'canceled' && e.error !== 'interrupted' && my === tok) stop(); };
+          try { syn.speak(u); } catch { stop(); }
+        };
+        try { syn.cancel(); syn.resume(); } catch { } later(nx, 60);
+      };
+      on(tb, 'click', e => { if (e.target.closest('a,button')) return; const el = e.target.closest('p[lang],h2'); if (!el) return; const sel = getSelection && getSelection(); if (sel && String(sel).length) return; speak(ps.indexOf(el)); });
+      on(bar, 'click', e => { const b = e.target.closest('[data-r]'); if (!b) return; if (b.dataset.r === 'st') return stop(); try { if (paused) { syn.resume(); paused = false; b.textContent = _('Pauză'); } else { syn.pause(); paused = true; b.textContent = _('Continuă'); } } catch { } });
+      cleanups.push(() => { tok++; try { syn.cancel(); } catch { } });
+      on(window, 'pagehide', () => { tok++; try { syn.cancel(); } catch { } });
+    }
+    function textView(cat, it) {
+      const $ = q => root.querySelector(q), lang = (cfg.lang || 'ro'), title = titleOf(it), my = ++token;
+      const back = `#/rufor/${it.id}`;
+      root.innerHTML = `<article class="rf-art"><p><a class="rf-back" href="#/rufor">${_('← Toate numerele')}</a> · <a href="${back}">${_('Vezi paginile scanate')}</a>${it.pdf ? ` · <a href="${esc(it.pdf)}" target="_blank" rel="noopener">${_('Descarcă PDF')}</a>` : ''}</p><h1 tabindex="-1">${esc(title)}</h1><p class="muted" id="rf-tst">${_('Se încarcă…')}</p><div id="rf-tb"></div></article>`;
+      const get = u => fetch(u).then(r => r.ok ? r.json() : Promise.reject(new Error(r.status)));
+      const base = BASE + it.id + '/';
+      Promise.all([get(base + 'read.json'), lang === 'ro' ? null : get(base + 'read.' + lang + '.json').catch(() => null)]).then(([d, tr]) => {
+        if (dead || my !== token) return;
+        let k = 0, h = '';
+        d.pages.forEach((pg, i) => {
+          h += `<section class="rf-pg" id="rf-pg-${i + 1}"><a class="rf-pn" href="#/rufor/${it.id}/${i + 1}" aria-label="${esc(_('Pagina {0} în paginile scanate', i + 1))}">${_('pag. {0}', i + 1)}</a>`;
+          for (const x of pg) {
+            if (Array.isArray(x) && x[0] === 'i') { h += `<figure class="rf-fig"><img loading="lazy" decoding="async" src="${esc(base + 'img/' + x[1])}" width="${x[2]}" height="${x[3]}" alt=""></figure>`; continue; }
+            const hd = Array.isArray(x), raw = hd ? x[1] : x, t = (tr && tr.t && tr.t[k] != null) ? tr.t[k] : raw; k++;
+            h += hd ? `<h2>${esc(t)}</h2>` : `<p lang="${tr && tr.t ? lang : 'ro'}">${esc(t)}</p>`;
+          }
+          h += '</section>';
+        });
+        $('#rf-tb').innerHTML = h;
+        initRead(tr && tr.t ? lang : 'ro');
+        $('#rf-tst').textContent = (lang !== 'ro' && !(tr && tr.t)) ? _('Textul acestui număr nu este încă tradus; se afișează în română.') : _('Text recunoscut automat (OCR) din scanări; pot exista erori. Paginile scanate rămân varianta de referință.');
+      }).catch(() => { const e = $('#rf-tst'); if (e) e.textContent = _('Versiunea text nu este încă disponibilă pentru acest număr.'); });
+    }
     function reader(cat, it, startPage) {
       const GR = `<div class="rf-grab"><span class="rf-hd" aria-hidden="true"></span><button type="button" class="rf-b rf-x" data-a="x" aria-label="${esc(_('Închide panoul'))}">✕</button></div>`;
       const N = it.pages || 1, title = titleOf(it), ratio = (it.w && it.h) ? it.w / it.h : 0.71;
@@ -166,7 +216,7 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
       const pdf = it.pdf || ORIG;
       let page = Math.min(N, Math.max(1, startPage || 1)), si = 0, two = false, spreads = [], z = 1, px = 0, py = 0, busy = null, sw = 300, sh = 420;
       root.innerHTML = `<div class="rf" id="rf" role="region" aria-label="${esc(_('Cititor: {0}', title))}">
-<div class="rf-bar"><a class="rf-back" href="#/rufor">${_('← Toate numerele')}</a><h1 class="rf-title" tabindex="-1">${esc(title)}</h1><button type="button" class="rf-b rf-mb" data-a="lnk" aria-expanded="false" aria-controls="rf-links" aria-label="${esc(_('Legăturile numărului'))}">⋯</button><span class="rf-links" id="rf-links">${GR}${prevIt ? `<a class="rf-lk" href="#/rufor/${prevIt.id}" rel="prev">${_('‹ Numărul anterior')}</a>` : `<span class="rf-lk off" aria-disabled="true">${_('‹ Numărul anterior')}</span>`}${nextIt ? `<a class="rf-lk" href="#/rufor/${nextIt.id}" rel="next">${_('Numărul următor ›')}</a>` : `<span class="rf-lk off" aria-disabled="true">${_('Numărul următor ›')}</span>`}<a class="rf-lk" href="${esc(pdf)}" rel="noopener" target="_blank">${_('Descarcă PDF')}</a><a class="rf-lk" href="${ORIG}" rel="noopener" target="_blank">${_('Pagina originală')}</a></span></div>
+<div class="rf-bar"><a class="rf-back" href="#/rufor">${_('← Toate numerele')}</a><a class="rf-back rf-rt" href="#/rufor/${it.id}/t">${_('Versiune text')}</a><h1 class="rf-title" tabindex="-1">${esc(title)}</h1><button type="button" class="rf-b rf-mb" data-a="lnk" aria-expanded="false" aria-controls="rf-links" aria-label="${esc(_('Legăturile numărului'))}">⋯</button><span class="rf-links" id="rf-links">${GR}${prevIt ? `<a class="rf-lk" href="#/rufor/${prevIt.id}" rel="prev">${_('‹ Numărul anterior')}</a>` : `<span class="rf-lk off" aria-disabled="true">${_('‹ Numărul anterior')}</span>`}${nextIt ? `<a class="rf-lk" href="#/rufor/${nextIt.id}" rel="next">${_('Numărul următor ›')}</a>` : `<span class="rf-lk off" aria-disabled="true">${_('Numărul următor ›')}</span>`}<a class="rf-lk" href="${esc(pdf)}" rel="noopener" target="_blank">${_('Descarcă PDF')}</a><a class="rf-lk" href="${ORIG}" rel="noopener" target="_blank">${_('Pagina originală')}</a></span></div>
 <div class="rf-tools" role="toolbar" aria-label="${esc(_('Unelte cititor'))}">
 <button type="button" class="rf-b nv" data-a="prev" aria-label="${esc(_('Pagina anterioară'))}">‹</button><span class="rf-ind" aria-live="polite"></span><button type="button" class="rf-b nv" data-a="next" aria-label="${esc(_('Pagina următoare'))}">›</button>
 <span class="rf-sp"></span>
@@ -391,7 +441,7 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
         if (!sbuilt) { sbuilt = true; strip$.querySelector('.rf-sl').innerHTML = Array.from({ length: N }, (_x, i) => thumb(i + 1)).join(''); }
         const sp = spreads[si]; let first = null;
         strip$.querySelectorAll('.rf-t').forEach(b => { const on = +b.dataset.p === sp.l || +b.dataset.p === sp.r; b.toggleAttribute('aria-current', on); if (on && !first) first = b; });
-        if (first && lastStrip !== first.dataset.p) { lastStrip = first.dataset.p; if (cs()) first.scrollIntoView({ block: 'nearest' }); else strip$.scrollTo({ left: first.offsetLeft - strip$.clientWidth / 2 + first.offsetWidth, behavior: reduced() ? 'auto' : 'smooth' }); }
+        if (first && lastStrip !== first.dataset.p) { lastStrip = first.dataset.p; if (cs()) first.scrollIntoView({ block: 'nearest' }); else { const sl = strip$.querySelector('.rf-sl'), cur = [...strip$.querySelectorAll('.rf-t[aria-current]')], last = cur[cur.length - 1] || first, a = first.offsetLeft, b = last.offsetLeft + last.offsetWidth; sl.scrollTo({ left: Math.max(0, (a + b) / 2 - sl.clientWidth / 2), behavior: reduced() ? 'auto' : 'smooth' }); } }
       };
       const setStrip = on => { if (on && cs()) { rf.dataset.sheet = ''; if (UI.side) sideOpen(false); } UI.th = on; strip$.hidden = !on || !hasT(); rf.classList.toggle('th', !strip$.hidden); tbtn.setAttribute('aria-pressed', !strip$.hidden); lastStrip = ''; strip(); scrimSync(); later(layout, 30); };
       const closeOv = () => { if (ov.hidden) return; ov.hidden = true; obtn.setAttribute('aria-expanded', 'false'); obtn.focus(); };

@@ -15,3 +15,5 @@ Autorii recunosc că opinia lor — că ansamblul dosarului UAP se explică mai 
 ## Document și contact
 
 Textul integral al propunerii este în limba engleză. Pentru corespondență: [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com). Despre ICER: [icer.network](https://icer.network/).
+
+Pagina inițiativei: [site.asfan.online/ozi-landing/](https://site.asfan.online/ozi-landing/)

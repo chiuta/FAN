@@ -1,5 +1,5 @@
 ---
-title: 090720 Ziua Aviatiei
+title: 090720 Ziua Aviației
 date: 2009-07-20
 tags: Raportări recente
 summary: poza aviatori
@@ -10,8 +10,8 @@ draft: false
 
 ![poza aviatori](/media/poza-aviatori.jpg)
 
-Pe data de 20 iulie 2009 Marian Dima, operator si fotograf profesionist asista, in apropierea statuii aviatorilor din Bucuresti, la festivitatile prilejuite de Ziua Aviatiei. La ora 9:33 observa pe cer un obiect punctiform, planand incet.
+Pe data de 20 iulie 2009 Marian Dima, operator și fotograf profesionist asista, în apropierea statuii aviatorilor din București, la festivitățile prilejuite de Ziua Aviației. La ora 9:33 observa pe cer un obiect punctiform, plănând încet.
 
-Prima data a crezut, din cauza distantei foarte mari, ca este un deltaplan cu motor. Dupa ce s-a mai apropiat, datorita miscarilor pe care le facea, si-a zis ca e un parasutist care face parte din programul pregatit pentru Ziua Aviatiei.
+Prima dată a crezut, din cauza distanței foarte mari, că este un deltaplan cu motor. După ce s-a mai apropiat, datorită mișcărilor pe care le făcea, și-a zis că e un parașutist care face parte din programul pregătit pentru Ziua Aviației.
 
-Martorul s-a hotarat sa-i faca o fotografie, cu zoom maxim, adica 300mm, una singura deoarece obiectul era foarte departe si detaliile nu se observau prin ocularul aparatului foto. Se gandea ca-i va face eventual inca o poza cand „parasutistul” s-ar mai fi apropiat. Numai ca, dupa cel mult un minut, obiectul a disparut din raza sa vizuala fiind obturat de copacii aflati pe marginea bulevardului Aviatorilor. A observat ca a fost altceva si nu un parasutist abia acasa, cand a descarcat fotografiile din aparatul foto. Nu stia daca fenomenul a mai fost observat de cineva, intrucat in acele momente lumea era atenta la discursurile militarilor invitati.
+Martorul s-a hotărât să-i facă o fotografie, cu zoom maxim, adică 300mm, una singură deoarece obiectul era foarte departe și detaliile nu se observau prin ocularul aparatului foto. Se gândea că-i va face eventual încă o poză când „parașutistul” s-ar mai fi apropiat. Numai că, după cel mult un minut, obiectul a dispărut din raza sa vizuală fiind obturat de copacii aflați pe marginea bulevardului Aviatorilor. A observat că a fost altceva și nu un parașutist abia acasă, când a descărcat fotografiile din aparatul foto. Nu știa dacă fenomenul a mai fost observat de cineva, întrucât în acele momente lumea era atentă la discursurile militarilor invitați.

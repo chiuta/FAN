@@ -1,5 +1,5 @@
 ---
-title: 071014 Magura Uroiului Simeria
+title: 071014 Măgura Uroiului Simeria
 date: 2007-10-14
 tags: Raportări recente
 summary: uroi
@@ -10,14 +10,14 @@ draft: false
 
 ![uroi](/media/uroi.jpg)
 
-Duminica, in data de 14.10.2007, in jurul pranzului in rezervatia naturala Magura Uroiului de langa Simeria, Cornel Alexandru fotografia o pereche de soimi calatori. A doua zi, cand au fost descarcate fotografiile, pe un cliseu au aparut doua sfere, una alba si o alta neagra, pe care insa nimeni nu le sesizase cu ochiul liber.
+Duminică, în data de 14.10.2007, în jurul prânzului în rezervația naturală Măgura Uroiului de lângă Simeria, Cornel Alexandru fotografia o pereche de șoimi călători. A doua zi, când au fost descărcate fotografiile, pe un cliseu au apărut două sfere, una albă și o altă neagră, pe care însă nimeni nu le sesizase cu ochiul liber.
 
-In acea zi, Valean Flaviu profesor de geografie la Grupul Scolar Industrial "Horea" din Deva, 35 de ani, casatorit cu un copil, se aflau in rezervatie impreuna cu parteneri din asociatia ecologica "Abeona"  (Cornel Alexandru, Raluca Iovescu si Alin Iovescu).
+În acea zi, Valean Flaviu profesor de geografie la Grupul Școlar Industrial „Horea” din Deva, 35 de ani, căsătorit cu un copil, se aflau în rezervație împreună cu parteneri din asociația ecologică „Abeona” (Cornel Alexandru, Raluca Iovescu și Alin Iovescu).
 
-Era o zi perfect senina. Cu doar 1-2 secunde mai devreme  a fost fotografiat un soim aflat in planare; urmatoarea fotografie s-a declansat pe cerul senin intrucat soimul a "fugit" brusc spre stanga; a treia fotografie a prins din nou soimul.
+Era o zi perfect senină. Cu doar 1-2 secunde mai devreme a fost fotografiat un șoim aflat în planare; următoarea fotografie s-a declanșat pe cerul senin întrucât șoimul a „fugit” brusc spre stânga; a treia fotografie a prins din nou șoimul.
 
-Soarele se afla in acel moment undeva in spate-stanga. In primul moment cei in cauza au crezut ca sfera neagra ar fi umbra celei luminoase, dar umbra nu ar fi avut pe ce sa se proiecteze.
+Soarele se afla în acel moment undeva în spate-stânga. În primul moment cei în cauză au crezut că sfera neagră ar fi umbra celei luminoase, dar umbra nu ar fi avut pe ce să se proiecteze.
 
-Din pacate, pe imagine nu mai apar alte repere, iar rezolutia fotografiei a fost de 714K, desi aparatul avea capacitatea maxima de 12 M.
+Din păcate, pe imagine nu mai apar alte repere, iar rezoluția fotografiei a fost de 714K, deși aparatul avea capacitatea maximă de 12 M.
 
-Daca globuri luminoase sunt raportate si fotografiate adesea, cele negre sunt rare. Un caz celebru este cel din 14 aprilie 1561 de la Nurnberg cand s-au semnalat sfere negre, rosii si albastre, precum si discuri; un alt caz a fost cel din 7 august 1566 de la Basel, cand au fost vazute mai multe sfere negre si rosii.
+Dacă globuri luminoase sunt raportate și fotografiate adesea, cele negre sunt rare. Un caz celebru este cel din 14 aprilie 1561 de la Nürnberg când s-au semnalat sfere negre, roșii și albastre, precum și discuri; un alt caz a fost cel din 7 august 1566 de la Basel, când au fost văzute mai multe sfere negre și roșii.

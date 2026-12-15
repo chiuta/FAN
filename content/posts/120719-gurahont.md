@@ -1,5 +1,5 @@
 ---
-title: 120719 Gurahont
+title: 120719 Gurahonț
 date: 2020-12-07
 tags: Raportări recente
 summary: 120719 Mot Gurahont1
@@ -12,4 +12,4 @@ draft: false
 
 ![120719 Mot Gurahont2](/media/120719-mot-gurahont2.jpg)
 
-Pe 19 iulie 2012, la ora 23.00, Flavius Beniamin Mot inginer si informatician din Gurahont, judetul Arad, era impreuna cu alte patru persoane. Cu totii au vazut un obiect „cu o intensitate luminoasa foarte puternica”. Acesta a pornit cu „o viteza uluitor de mare”, din partea de jos, din spatele unor dealuri (Gurahontul e situat intr-o depresiune) si s-a ridicat pe cer tot mai mult pana a disparut. Peste cateva minute a aparut un obiect luminos identic, care a avut aceeasi traiectorie, dar o viteza mai mica, permitand ca martorul sa aduca aparatul de fotografiat din casa, facand opt fotografii. Dintre acestea obiectul apare pe doua, la modul ilustrat prin decupajele alaturate.
+Pe 19 iulie 2012, la ora 23.00, Flavius Beniamin Moț, inginer și informatician din Gurahonț, județul Arad, era împreună cu alte patru persoane. Cu toții au văzut un obiect „cu o intensitate luminoasă foarte puternică”. Acesta a pornit cu „o viteză uluitor de mare”, din partea de jos, din spatele unor dealuri (Gurahonțul e situat într-o depresiune) și s-a ridicat pe cer tot mai mult până a dispărut. Peste câteva minute a apărut un obiect luminos identic, care a avut aceeași traiectorie, dar o viteză mai mică, permițând ca martorul să aducă aparatul de fotografiat din casă, făcând opt fotografii. Dintre acestea obiectul apare pe două, la modul ilustrat prin decupajele alăturate.

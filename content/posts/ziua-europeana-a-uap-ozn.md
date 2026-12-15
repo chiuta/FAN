@@ -2,7 +2,7 @@
 title: Ziua europeană a UAP/OZN
 date: 1900-01-01
 tags: Noutăți externe
-summary: Cincisprezece asociații din zece țări UE au lansat un apel fără precedent la sfârșitul anului 2024 pentru ca Uniunea Europeană să abordeze de urgență problema UAP. Inițiatorii revin, cu ocazia zilei europene a UAP/OZN , cu artico
+summary: Cincisprezece asociații din zece țări UE au lansat un apel fără precedent la sfârșitul anului 2024 pentru ca Uniunea Europeană să abordeze de urgență problema UAP. Inițiatorii revin, cu ocazia zilei europene a UAP/OZN, cu artico
 cover: 
 source: https://asfanufo.ro/index.php/noutati-externe/289-ziua-europeana-a-uap-ozn
 draft: false
@@ -13,7 +13,7 @@ Cincisprezece asociații din zece țări UE (între care și ASFAN România) au 
 
 20 martie 2025, Ziua Europeană a UAP.
 
-**UE, autonomia strategică europeană și fenomenele aerospațiale neidentificate ?**
+**UE, autonomia strategică europeană și fenomenele aerospațiale neidentificate?**
 
 de Charles-Maxence Layet
 
@@ -46,8 +46,8 @@ Concret, la nivelul UE pot fi întreprinse imediat câteva acțiuni:
 
 Citate:
 
-„Pentru a consolida o autonomie strategică autentică, UE trebuie să se angajeze serios, transparent și proactiv în problema UAP. »
+„Pentru a consolida o autonomie strategică autentică, UE trebuie să se angajeze serios, transparent și proactiv în problema UAP.”
 
-„Uniunea Europeană are toate resursele necesare pentru a deveni un lider global într-o abordare responsabilă și științifică a UAP. »
+„Uniunea Europeană are toate resursele necesare pentru a deveni un lider global într-o abordare responsabilă și științifică a UAP.”
 
-„Într-un moment în care UE își anunță intenția de a-și extinde ambițiile în apărare și spațiu, momentul este ideal pentru a lansa o inițiativă europeană privind UAP. »
+„Într-un moment în care UE își anunță intenția de a-și extinde ambițiile în apărare și spațiu, momentul este ideal pentru a lansa o inițiativă europeană privind UAP.”

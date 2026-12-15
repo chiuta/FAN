@@ -13,7 +13,7 @@ Comunicat de presă
 
 **Apel istoric la acțiune: organizațiile societății civile îndeamnă UE să abordeze fenomenele anomale neidentificate**
 
-Olanda – 25 noiembrie 2024 – Într-o mișcare istorică și fără precedent, cincisprezece organizații ale societății civile dedicate fenomenelor anomale neidentificate (UAP) din zece state membre ale UE, Norvegia , și Regatul Unit și-au unit forțele pentru a cere Uniunii Europene să ia măsuri urgente cu privire la UAP. Aceasta este prima dată când se face un apel colectiv către instituțiile UE cu privire la această problemă presantă.
+Olanda – 25 noiembrie 2024 – Într-o mișcare istorică și fără precedent, cincisprezece organizații ale societății civile dedicate fenomenelor anomale neidentificate (UAP) din zece state membre ale UE, Norvegia și Regatul Unit și-au unit forțele pentru a cere Uniunii Europene să ia măsuri urgente cu privire la UAP. Aceasta este prima dată când se face un apel colectiv către instituțiile UE cu privire la această problemă presantă.
 Cu zeci de ani de date despre incidente UAP, cu observații de către personalul militar, piloți, oameni de știință și civili, aceste organizații evidențiază implicațiile grave pe care le prezintă UAP pentru siguranța publică, securitatea națională, societate și cercetarea și inovația științifică. UAP includ obiecte inexplicabile observate în aer, mare și spațiu, care prezintă riscuri pentru siguranța zborului și potențiale probleme de securitate națională. Organizațiile solicită UE să implemeze un proces cuprinzător pentru colectarea, analiza și publicarea datelor UAP în întreaga Europă, susțin în același timp ca UAP să fie inclus în legislația UE privind aviația, securitatea și spațiul. De asemenea, ei îndeamnă instituțiile UE să finanțeze cercetarea, în multe discipline, și să stabilească canale de schimb de informații cu alte țări, în conformitate cu eforturile legislative recente din Statele Unite.
 Acest apel la acțiune, trimis Parlamentului European, urmează unui eveniment unic desfășurat la 20 martie 2024 la Parlamentul European, în care piloți, oameni de știință și organizații UAP au prezentat concluziile membrilor Parlamentului European, creând terenul pentru angajamentul UE în continuare cu privire la acest subiect crucial.
 
@@ -21,7 +21,7 @@ Sfârșitul comunicatului de presă.
 
 Scrisoarea către comisiile pentru „afaceri externe”; privind „Industrie, cercetare și energie” și „Transport și turism” și „Subcomisia pentru securitate și apărare” a Parlamentului European, inclusiv o anexă cu detalii, sunt disponibile la [https://uapcoalitienederland.nl/en/news](https://uapcoalitienederland.nl/en/news)
 
-Mai mult informații despre evenimentul UAP al Parlamentului European desfășurat pe 24 martie 2024: [https://uapcoalitienederland.nl/en/eu-uap-event-2024/.](https://uapcoalitienederland.nl/en/eu-uap-event-2024/.) Vezi și un videoclip al evenimentului aici: [https://youtu.be/5GMet3t5eEE](https://youtu.be/5GMet3t5eEE)
+Mai multe informații despre evenimentul UAP al Parlamentului European desfășurat pe 24 martie 2024: [https://uapcoalitienederland.nl/en/eu-uap-event-2024/.](https://uapcoalitienederland.nl/en/eu-uap-event-2024/.) Vezi și un videoclip al evenimentului aici: [https://youtu.be/5GMet3t5eEE](https://youtu.be/5GMet3t5eEE)
 
 Pentru întrebări media, vă rugăm să contactați ofițerul de presă al Coaliției UAP Țările de Jos, Sam van Opbergen (e-mail Această adresă de email este protejată contra spambots. Trebuie să activați JavaScript pentru a o vedea. sau André Jol (e-mail Această adresă de email este protejată contra spambots. Trebuie să activați JavaScript pentru a o vedea.) sau o organizație colaboratoare UAP din țara dumneavoastră (a se vedea detaliile de contact din lista de mai jos)
 
@@ -67,6 +67,6 @@ Olanda / Joachim Dekkers / UAP Coalition Netherlands / președinte / Această a
 Regatul Unit / Michael Hudson / British UFO Research Association / coordonator / Această adresă de email este protejată contra spambots. Trebuie să activați JavaScript pentru a o vedea.
  [https://bufora.org.uk/](https://bufora.org.uk/)
 
-România / Dan Farcas / Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate (FAN) / președinte Această adresă de email este protejată contra spambots. Trebuie să activați JavaScript pentru a o vedea. / h[ttps://www.asfanufo.ro/index](https://www.asfanufo.ro/index)
+România / Dan Farcaș / Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate (FAN) / președinte Această adresă de email este protejată contra spambots. Trebuie să activați JavaScript pentru a o vedea. / h[ttps://www.asfanufo.ro/index](https://www.asfanufo.ro/index)
 
 Suedia / Clas Svahn / UFO-Sverige / vicepreședinte / Această adresă de email este protejată contra spambots. Trebuie să activați JavaScript pentru a o vedea. / [https://www.ufo.se/](https://www.ufo.se/)

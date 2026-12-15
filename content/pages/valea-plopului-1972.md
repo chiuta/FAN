@@ -17,3 +17,5 @@ title: Valea Plopului 1972 · UAP Explorer
 Interfața este disponibilă în opt limbi: română, engleză, franceză, italiană, spaniolă, portugheză, germană și maghiară.
 
 [Deschide aplicația — valeaplopului1972.chiuta.ro](https://valeaplopului1972.chiuta.ro/)
+
+[Model 3D tehnic — reconstituire din schița tehnică](https://valeaplopului1972.chiuta.ro/ValeaPlopului_Model3D_Tehnic.html)

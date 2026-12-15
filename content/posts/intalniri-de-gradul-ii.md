@@ -1,172 +1,172 @@
 ---
-title: Intalniri de gradul II
+title: Întâlniri de gradul II
 date: 1900-01-01
 tags: Opinii și ipoteze
-summary: Atunci cand problema existentei unor fenomene poate fi pusa la indoiala, daca nu exista dovezi concrete, palpabile, masurabile, ce nu pot fi corelate cu bagajul de cunostinte acumulate in decursul timpului de omenire, daca nu au r
+summary: Atunci când problema existenței unor fenomene poate fi pusă la îndoială, dacă nu există dovezi concrete, palpabile, măsurabile, ce nu pot fi corelate cu bagajul de cunoștințe acumulate în decursul timpului de omenire, dacă nu au r
 cover: 
 source: https://asfanufo.ro/index.php/opinii-si-ipoteze/120-intalniri-de-gradul-ii
 draft: false
 dated: false
 ---
 
-Atunci cand problema existentei unor fenomene poate fi pusa la indoiala, daca nu exista dovezi concrete, palpabile, masurabile, ce nu pot fi corelate cu bagajul de cunostinte acumulate in decursul timpului de omenire, daca nu au repetabilitate si nu sunt inregistrate, explicate ori dovedite prin metode stiintifice, de regula sunt negate. Acest lucru se petrece si cu fenomenul OZN. Pentru ca exista un fenomen OZN de care se intereseaza toata lumea - de la omul simplu la omul de stiinta sau politic – un fenomen bizar, misterios, neexplicat inca, dar care a pus si pune probleme foarte serioase, creaza conceptii, teorii, chiar si religii, este intens mediatizat si cu toate acestea - intangibil.
+Atunci când problema existenței unor fenomene poate fi pusă la îndoială, dacă nu există dovezi concrete, palpabile, măsurabile, ce nu pot fi corelate cu bagajul de cunoștințe acumulate în decursul timpului de omenire, dacă nu au repetabilitate și nu sunt înregistrate, explicate ori dovedite prin metode științifice, de regulă sunt negate. Acest lucru se petrece și cu fenomenul OZN. Pentru că există un fenomen OZN de care se interesează toată lumea - de la omul simplu la omul de știință sau politic – un fenomen bizar, misterios, neexplicat încă, dar care a pus și pune probleme foarte serioase, creează concepții, teorii, chiar și religii, este intens mediatizat și cu toate acestea - intangibil.
 
-In literatura de specialitate, fenomenele OZN sunt clasificate ca fenomene diurne sau nocturne, intalniri apropiate sau indepartate.
+În literatura de specialitate, fenomenele OZN sunt clasificate ca fenomene diurne sau nocturne, întâlniri apropiate sau îndepărtate.
 
-Intalnirile apropiate pot fi:
+Întâlnirile apropiate pot fi:
 
-- de gradul I – cand fenomene sau obiecte sunt observate la distante de pana la 150m, fara a lasa urme sau fara a afecta fiinte sau instalatii;
+- de gradul I – când fenomene sau obiecte sunt observate la distanțe de până la 150m, fără a lăsa urme sau fără a afecta ființe sau instalații;
 
-- de gradul II – observatii pana la 150m, sunt lasate urme ce pot fi examinate ulterior sau afecteaza fiinte sau instalatii;
+- de gradul II – observații până la 150m, sunt lăsate urme ce pot fi examinate ulterior sau afectează ființe sau instalații;
 
-- de gradul III – cand sunt observate fiinte, ocupanti ai OZN-urilor;
+- de gradul III – când sunt observate ființe, ocupanți ai OZN-urilor;
 
-- intalnirile de gradul IV sunt considerate intalniri directe, cu rapiri la bordul OZN-urilor, cu reveniri ale subiectilor implicati dar, de regula, fara amintiri si cu lipsa explicarii unei perioade de timp scurse;
+- întâlnirile de gradul IV sunt considerate întâlniri directe, cu răpiri la bordul OZN-urilor, cu reveniri ale subiecților implicați dar, de regulă, fără amintiri și cu lipsa explicării unei perioade de timp scurse;
 
-- intalnirile de gradul V sunt considerate rapirile fara intoarcere, adica disparitia definitiva a subiectilor.
+- întâlnirile de gradul V sunt considerate răpirile fără întoarcere, adică dispariția definitivă a subiecților.
 
-Unul dintre primele cazuri de fenomene diurne ce se cunosc in istorie si neexplicate pana acum este consemnat intr-o gravura de epoca din secolul XVI, in cronica lui Samuel Coccius, gravura ce prezinta aparitia pe cerul orasului elvetian Basel, in anul 1566, a unor ,,sfere mari, albe si negre, unele devenind rosii si infocate’’, sfere ce au tulburat locuitorii acelor timpuri.
+Unul dintre primele cazuri de fenomene diurne ce se cunosc în istorie și neexplicate până acum este consemnat într-o gravură de epocă din secolul XVI, în cronica lui Samuel Coccius, gravură ce prezintă apariția pe cerul orașului elvețian Basel, în anul 1566, a unor „sfere mari, albe și negre, unele devenind roșii și înfocate”, sfere ce au tulburat locuitorii acelor timpuri.
 
-Urmatoarea imagine reprezinta schita explicativa a unei observatii OZN din anul 1949 efectuata de astronomul Clyde Tombaugh (cel care in 1930 a descoperit planeta Pluto) si care reprezinta un grup geometric de dreptunghiuri de lumina de culoare albastra-verzuie pala.
+Următoarea imagine reprezintă schița explicativă a unei observații OZN din anul 1949 efectuată de astronomul Clyde Tombaugh (cel care în 1930 a descoperit planeta Pluto) și care reprezintă un grup geometric de dreptunghiuri de lumină de culoare albastră-verzuie pală.
 
-O imagine de referinta din 1951 prezinta ,,luminile de la Lubbock’’, imagine credibila ce reprezinta un fenomen luminos caruia niciodata nu i s-a putut da o explicatie plauzibila.
+O imagine de referință din 1951 prezintă „luminile de la Lubbock”, imagine credibilă ce reprezintă un fenomen luminos căruia niciodată nu i s-a putut da o explicație plauzibilă.
 
-In anul 1984 în localitatea Brewster, New York, Bob Pozzuoli a fotografiat acest sirag de lumini multicolore in forma de disc, cu lumina rosie stralucind in spatele lor. Luminile pareau sa se roteasca.
+În anul 1984 în localitatea Brewster, New York, Bob Pozzuoli a fotografiat acest șirag de lumini multicolore în formă de disc, cu lumina roșie strălucind în spatele lor. Luminile păreau să se rotească.
 
-La 31 octombrie 1971, în Chile, 2 martori – Hernan Cuevas Hormanecha si Eduardo Fuentes au vazut deasupra oceanului un aparat din care a iesit un fascicul de lumina, ce a inceput sa descrie cercuri ca si cum ar fi cautat ceva. Marea si stancile erau luminate iar fasciculul de lumina era curb.
+La 31 octombrie 1971, în Chile, 2 martori – Hernan Cuevas Hormanecha și Eduardo Fuentes au văzut deasupra oceanului un aparat din care a ieșit un fascicul de lumină, ce a început să descrie cercuri ca și cum ar fi căutat ceva. Marea și stâncile erau luminate iar fasciculul de lumină era curb.
 
-In 1972 la Ellezelles, Belgia, sunt observate fascicole de lumina in forma de arc de cerc cu sursa intr-un nor luminos, care atingeau pamantul in jurul martorului apoi se retrageau.
+În 1972 la Ellezelles, Belgia, sunt observate fascicole de lumină în formă de arc de cerc cu sursa într-un nor luminos, care atingeau pământul în jurul martorului apoi se retrăgeau.
 
-In 1970, în Danemarca masina ofiterului de politie Evald Hansen Maarup, aflata in patrulare este inundata de o lumina stralucitoare venind de sus. Motorul s-a oprit, luminile masinii s-au stins, radioul a ,,murit’’ iar temperatura in interiorul masinii a crescut. Dupa ce conul de lumina s-a retras in OZN, sistemul electric al masinii si radioul au revenit la normal.
+În 1970, în Danemarca mașina ofițerului de poliție Evald Hansen Maarup, aflată în patrulare este inundată de o lumină strălucitoare venind de sus. Motorul s-a oprit, luminile mașinii s-au stins, radioul a „murit” iar temperatura în interiorul mașinii a crescut. După ce conul de lumină s-a retras în OZN, sistemul electric al mașinii și radioul au revenit la normal.
 
-In 1973 acelasi ofiter de politie are o experienta asemanatoare cu cea prezentata anterior.
+În 1973 același ofițer de poliție are o experiență asemănătoare cu cea prezentată anterior.
 
-In anul 1975, de data acesta in Brazilia este observat un con de lumina oscilant cu sursa intr-un obiect discoidal ce matura spatiul pe un arc de cerc.
+În anul 1975, de data acesta în Brazilia este observat un con de lumină oscilant cu sursa într-un obiect discoidal ce matură spațiul pe un arc de cerc.
 
-1975 – cazul Travis Walton petrecut in localitatea Heber, statul Arizona. Un fascicol de lumina cu diametrul de 40-50 de cm. l-a lovit pe Travis Walton pe fata si piept dupa care a disparut din fata colegilor sai. A reaparut dupa 5 zile, fiind cautat in tot acest timp in intreaga zona, inclusiv de politie.
+1975 – cazul Travis Walton petrecut în localitatea Heber, statul Arizona. Un fascicul de lumină cu diametrul de 40-50 de cm. l-a lovit pe Travis Walton pe față și piept după care a dispărut din față colegilor săi. A reapărut după 5 zile, fiind căutat în tot acest timp în întreaga zonă, inclusiv de poliție.
 
-Imagini realizate la 2 decembrie 1987 si 12 ianuarie 1988 la Gulf Breeze, Florida de catre Edward Walters. Obiectul surprins are forma unui titirez trunchiat la baza, pe unde emite un fascicul de lumina puternica spre sol.
+Imagini realizate la 2 decembrie 1987 și 12 ianuarie 1988 la Gulf Breeze, Florida de către Edward Walters. Obiectul surprins are forma unui titirez trunchiat la baza, pe unde emite un fascicul de lumină puternică spre sol.
 
-Imagini obtinute la data de 5 noiembrie 1990 de fotograful Philipe Uggheto deasupra orasului Gennevilliers, Franta.
+Imagini obținute la data de 5 noiembrie 1990 de fotograful Philipe Uggheto deasupra orașului Gennevilliers, Franța.
 
-Imagine obtinuta la data de 6 aprilie 1990 in localitatea Petit-Rechain, Franta.
+Imagine obținută la data de 6 aprilie 1990 în localitatea Petit-Rechain, Franța.
 
-Aceasta imagine a fost gasita in anul 1974, intr-un plic plasat nu se stie de cine pe parbrizul masinii unor ozenologi francezi dupa o noapte de observatii infructoase la Draguignian, Franta. Fotografia a fost examinata la Universitatea din Louvain, Belgia si s-a constatat ca fasciculele de lumina taiate, cu capetele rotunjite, seamana leit cu cele produse in acceleratoarele de particule.
+Această imagine a fost găsită în anul 1974, într-un plic plasat nu se știe de cine pe parbrizul mașinii unor ozenologi francezi după o noapte de observații infructuoase la Draguignian, Franța. Fotografia a fost examinată la Universitatea din Louvain, Belgia și s-a constatat că fasciculele de lumină tăiate, cu capetele rotunjite, seamănă leit cu cele produse în acceleratoarele de particule.
 
-In 1976, cercetatorul Auguste Meessen, profesor de fizica nucleara spunea: ,,Noi credem ca acest fenomen al fasciculelor luminoase trunchiate poate fi explicat daca se admite ca avem de-a face cu un fascicul de particule ionizante, producand o luminiscenta a aerului traversat’’.
+În 1976, cercetătorul Auguste Meessen, profesor de fizică nucleară spunea: „Noi credem că acest fenomen al fasciculelor luminoase trunchiate poate fi explicat dacă se admite că avem de-a face cu un fascicul de particule ionizante, producând o luminiscență a aerului traversat”.
 
-Acelasi cercetator spunea in 1978: ,,pentru a intelege ca OZN-urile emit uneori fascicule luminoase curbate sau chiar fragmentate... e de ajuns sa admitem ca particulele incarcate... sunt deviate de un camp electromagnetic adecvat si ca emisia se produce ocazional intr-o maniera pulsanta’’.
+Același cercetător spunea în 1978: „pentru a înțelege că OZN-urile emit uneori fascicule luminoase curbate sau chiar fragmentate... e de ajuns să admitem că particulele încărcate... sunt deviate de un câmp electromagnetic adecvat și că emisia se produce ocazional într-o manieră pulsantă”.
 
-Din imaginile prezentate se poate observa ca luminozitatea fasciculelor de lumina este uniforma, contururile sunt clar definite, propagarea este lenta iar forma acestora poate fi cilindrica, conica, inelara sau chiar segmentata. Desi unele imagini sunt desene si nu fotografii, acestea sunt facute de desenatori cu experienta sau artisti plastici dupa descrierea martorilor.
+Din imaginile prezentate se poate observa că luminozitatea fasciculelor de lumină este uniformă, contururile sunt clar definite, propagarea este lentă iar forma acestora poate fi cilindrică, conică, inelară sau chiar segmentată. Deși unele imagini sunt desene și nu fotografii, acestea sunt făcute de desenatori cu experiență sau artisti plastici după descrierea martorilor.
 
-Se presupune ca in jurul OZN-urilor au loc ionizari foarte puternice care produc efecte fizice considerabile:
+Se presupune că în jurul OZN-urilor au loc ionizări foarte puternice care produc efecte fizice considerabile:
 
-- intreruperi de curent,
+- întreruperi de curent,
 
 - opriri de motoare,
 
 - stingerea luminilor,
 
-- incetarea functionarii aparatelor de radio,
+- încetarea funcționarii aparatelor de radio,
 
-- aparitia unor halouri luminoase,
+- apariția unor halouri luminoase,
 
-- cresterea temperaturii mediului ambiant.
+- creșterea temperaturii mediului ambiant.
 
-Cele mai cunoscute si mediatizate intreruperi de curent electric din lume sunt cele de la Roma din 3 august 1978 si de la New York din 9 noiembrie 1965, cand aproape 30 milioane de oameni au ramas fara electricitate timp de cateva ore, consecintele fiind deosebite: panica, blocari, intreruperi de activitati etc.
+Cele mai cunoscute și mediatizate întreruperi de curent electric din lume sunt cele de la Roma din 3 august 1978 și de la New York din 9 noiembrie 1965, când aproape 30 milioane de oameni au rămas fără electricitate timp de câteva ore, consecințele fiind deosebite: panică, blocări, întreruperi de activități etc.
 
-Cazuistica este foarte mare si nu ne propunem, nici nu avem timp sa intram in detalii.
+Cazuistica este foarte mare și nu ne propunem, nici nu avem timp să intram în detalii.
 
-Cazul Nanesti
+Cazul Nănești
 
-Cazul Nanesti pe care intentionam sa vi-l prezentam in continuare poate fi incadrat in categoria intalnirilor de gradul II, deoarece a afectat reteaua de distributie a energiei electrice.
+Cazul Nănești pe care intenționam să vi-l prezentăm în continuare poate fi încadrat în categoria întâlnirilor de gradul II, deoarece a afectat rețeaua de distribuție a energiei electrice.
 
-Evenimentul s-a produs in seara zilei de sambata 30 iunie 2001 in localitatea Nanesti, judetul Vrancea, situata la aproximativ 40 de km. de Focsani pe soseaua ce leaga orasul Focsani de Galati.
+Evenimentul s-a produs în seara zilei de sâmbătă 30 iunie 2001 în localitatea Nănești, județul Vrancea, situată la aproximativ 40 de km. de Focșani pe șoseaua ce leagă orașul Focșani de Galați.
 
-Cerul era acoperit, in cursul zilei a si plouat iar in partea de sud ar fi trebuit sa fie Luna in descrestere, dupa faza de luna plina.
+Cerul era acoperit, în cursul zilei a și plouat iar în partea de sud ar fi trebuit să fie Luna în descrestere, după faza de lună plină.
 
-Sesizarea catre presa a fost facuta de niste bucuresteni ce se deplasau cu masina pe soseaua ce leaga orasul Tecuci de Galati, in dreptul localitatii Liesti, la aproximativ 8 km. distanta , de unde au vazut lumini deasupra satului Nanesti.
+Sesizarea către presa a fost făcută de niște bucureșteni ce se deplasau cu mașina pe șoseaua ce leagă orașul Tecuci de Galați, în dreptul localității Liesti, la aproximativ 8 km. distanța, de unde au văzut lumini deasupra satului Nănești.
 
-Ziaristii de la Monitorul de Vrancea au facut primele investigatii a doua zi impreuna cu postul local de televiziune iar stirea a aparut in ziarele locale, fiind preluata apoi de ziarul National, de unde ne-am sesizat si noi.
+Ziariștii de la Monitorul de Vrancea au făcut primele investigații a doua zi împreună cu postul local de televiziune iar știrea a apărut în ziarele locale, fiind preluată apoi de ziarul National, de unde ne-am sesizat și noi.
 
-Martorii directi cu care am stat de vorba sunt:
+Martorii direcți cu care am stat de vorba sunt:
 
-- Tanasache Agafitei, pensionar, fost profesor de filologie in sat,
+- Tanasache Agafiței, pensionar, fost profesor de filologie în sat,
 
-- Sotia acestuia – Elena Agafitei,
+- Soția acestuia – Elena Agafiței,
 
 - Costel Stoian,
 
-- Elena Stoian, sotia acestuia,
+- Elena Stoian, soția acestuia,
 
-- Dumitru Jujau, locuitor din alta zona a satului, si,
+- Dumitru Jujau, locuitor din altă zonă a satului, și,
 
-- Stefan Stoian, tatal lui Costel Stoian.
+- Ștefan Stoian, tatăl lui Costel Stoian.
 
 Filmul evenimentelor
 
-Fiind sambata seara tarziu, majoritatea satenilor vizionau emisiunea ,,Surprize, surprize’’ transmisa pe postul national de televiziune TVR1. In jurul orei 22:30 se intrerupe alimentarea cu energie electrica si tot satul intra in bezna. Mentionam ca dupa spusele satenilor in ultima perioada intreruperile de curent au fost foarte rare si pentru durate foarte scurte de timp.
+Fiind sâmbătă seara târziu, majoritatea sătenilor vizionau emisiunea „Surprize, surprize” transmisă pe postul național de televiziune TVR1. În jurul orei 22:30 se întrerupe alimentarea cu energie electrică și tot satul intră în beznă. Menționăm că după spusele sătenilor în ultima perioadă întreruperile de curent au fost foarte rare și pentru durate foarte scurte de timp.
 
-Dupa cateva minute de asteptare, oamenii fiind impancientati, au iesit afara sa vada daca si in satele vecine se manifesta lipsa curentului electric. In jur totul era normal, numai in Nanesti nu era ,,lumina’’. Mai mentionam ca satul este alimentat cu enrgie electrica din doua directii diferite de inalta tensiune, prin intermediul a trei transformatoare: doua pe linia dinspre Vulturu, si unul pe linia dinspre Tataranu.
+După câteva minute de așteptare, oamenii fiind împăcientați, au ieșit afara să vadă dacă și în satele vecine se manifesta lipsa curentului electric. În jur totul era normal, numai în Nănești nu era „lumina”. Mai menționăm că satul este alimentat cu energie electrică din două direcții diferite de înaltă tensiune, prin intermediul a trei transformatoare: două pe linia dinspre Vulturu, și unul pe linia dinspre Tataranu.
 
-La iesirea din case martorii au observat deasupra satului manifestarea unui fenomen luminos ce consta in prezenta unei pete rosii de forma rotunda, neconturata precis, usor difuza care se deplasa lent, se oprea, incepea sa se invarteasca in jurul unei axe proprii si se transforma intr-un inel segmentat de lumina de culoare galben pal, inel care in timp ce se rotea si cobora spre sol, se marea in diametru. Dupa ce ajungea aproape de nivelul solului, avand o raza de 200-300 de metri, dupa unii chiar mai mult, inelul incepea sa urce din nou, mentinandu-si miscarea de rotatie, se micsora pana ajungea in punctul din care a pornit, transformandu-se din nou in pata sau obiectul de culoare rosie. Acesta se deplasa putin spre dreapta (sau disparea pentru unii), stationa un timp, incepea din nou miscarea de rotatie, se transforma in inel segmentat care cobora, se marea, se apropia de sol si iar urca. Acest ciclu a fost urmarit de unii martori cam de 8-9 ori in 45 de minute, de altii de aproape 20 de ori. Unii martori afirma ca obiectul avea in timpul rotatiei si o miscare de balans, ca o barca leganata de valuri.
+La ieșirea din case martorii au observat deasupra satului manifestarea unui fenomen luminos ce constă în prezența unei pete roșii de formă rotundă, neconturată precis, ușor difuză care se deplasa lent, se oprea, începea să se învârtească în jurul unei axe proprii și se transforma într-un inel segmentat de lumină de culoare galben pal, inel care în timp ce se rotea și cobora spre sol, se marea în diametru. După ce ajungea aproape de nivelul solului, având o rază de 200-300 de metri, după unii chiar mai mult, inelul începea să urce din nou, menținându-și mișcarea de rotație, se micșora până ajungea în punctul din care a pornit, transformându-se din nou în pata sau obiectul de culoare roșie. Acesta se deplasa puțin spre dreapta (sau dispărea pentru unii), staționa un timp, începea din nou mișcarea de rotație, se transforma în inel segmentat care cobora, se marea, se apropia de sol și iar urca. Acest ciclu a fost urmărit de unii martori cam de 8-9 ori în 45 de minute, de alții de aproape 20 de ori. Unii martori afirma că obiectul avea în timpul rotației și o mișcare de balans, ca o barcă legănată de valuri.
 
-Din alte puncte ale satului fenomenul s-a manifestat oarecum diferit, in sensul ca obiectul initial era ca o pata, ca un nor luminat din interior, de culoare rosu inchis ce se imprastia circular intr-o multime de patrate de lumina, ca niste ferestre, ce ajungeau pana la pamant apoi acestea se ridicau adunandu-se in punctul din care au plecat. Cand patratele de lumina ajungeau la nivelul solului, martorii aveau senzatia ca satul era invaluit intr-o lumina difuza, cetoasa, ca laptele.
+Din alte puncte ale satului fenomenul s-a manifestat oarecum diferit, în sensul că obiectul inițial era ca o pată, ca un nor luminat din interior, de culoare roșu închis ce se împrăștia circular într-o mulțime de pătrate de lumină, ca niște ferestre, ce ajungeau până la pământ apoi acestea se ridicau adunându-se în punctul din care au plecat. Când pătratele de lumină ajungeau la nivelul solului, martorii aveau senzația că satul era învăluit într-o lumină difuză, cețoasă, ca laptele.
 
-Sotii Agafitei au vazut pata circulara rosie disparand la orizont si revenind apoi la fiecare ciclu de coborare si urcare a inelului de lumina.
+Soții Agafiței au văzut pata circulară roșie dispărând la orizont și revenind apoi la fiecare ciclu de coborâre și urcare a inelului de lumină.
 
-Majoritatea martorilor, dupa un timp de obesrvare de 30-45 de minute s-au plictisit si s-au retras in case, fiind tarziu, in jurul orelor 23:00-23:30.
+Majoritatea martorilor, după un timp de observare de 30-45 de minute s-au plictisit și s-au retras în case, fiind târziu, în jurul orelor 23:00-23:30.
 
-Fenomenul s-a manifestat pana in jurul orei 24 (dupa spusele martorului Stefan Stoian, ce era paznic in tura de noapte la o intreprindere particulara din imediata vecinatate a satului), dupa care a incetat brusc.
+Fenomenul s-a manifestat până în jurul orei 24 (după spusele martorului Ștefan Stoian, ce era paznic în tură de noapte la o întreprindere particulară din imediată vecinătate a satului), după care a încetat brusc.
 
-Alimentarea cu energie electrica a revenit in jurul orei 2 noaptea fara alte incidente.
+Alimentarea cu energie electrică a revenit în jurul orei 2 noaptea fără alte incidente.
 
-In urma contactarii societatii Renel, a rezultat ca in evidentele lor oficiale nu sunt consemnate defectiuni sau interventii in zona Nanesti in noaptea respectiva desi din spusele localnicilor reiese altceva.
+În urma contactării societății Renel, a rezultat că în evidențele lor oficiale nu sunt consemnate defecțiuni sau intervenții în zona Nănești în noaptea respectivă deși din spusele localnicilor reiese altceva.
 
-In seara respectiva in cladirea Caminului cultural din localitate se desfasura nunta fiului unui gospodar al satului – Stefan Necula. Dupa ce s-a intrerupt curentul la ora 22:30, toti asteptau ca pana sa dureze putin. Dar, pe la miezul noptii cand nuntasii se pregateau sa plece acasa, nasul a hotarat sa intervina cu o gaină fripta si cu vin la centrala de la Vulturu. Dar acolo li s-a spus ca la ei totul este in regula si probabil defectiunea este la Focsani, sa mearga acolo. Intre timp curentul a revenit, nunta s-a reluat iar nuntasii nu s-au mai interesat de cauza penei de curent.
+În seara respectivă în clădirea Căminului cultural din localitate se desfășura nunta fiului unui gospodar al satului – Ștefan Necula. După ce s-a întrerupt curentul la ora 22:30, toți așteptau ca pana să dureze puțin. Dar, pe la miezul nopții când nuntașii se pregăteau să plece acasă, nașul a hotărât să intervină cu o gaină friptă și cu vin la centrala de la Vulturu. Dar acolo li s-a spus că la ei totul este în regulă și probabil defecțiunea este la Focșani, să meargă acolo. Între timp curentul a revenit, nunta s-a reluat iar nuntașii nu s-au mai interesat de cauza penei de curent.
 
-Localnicii spun ca cei de la Renel au inspectat a doua zi transformatoarele si au gasit la unul din ele o barza carbonizata, dand vina pe aceasta, dar din cate se stie berzele nu zboara noaptea iar intrebarea este de ce intreruperea a durat 3 ore si jumatate? Si de ce au cazut toate trei transformatoarele?
+Localnicii spun că cei de la Renel au inspectat a doua zi transformatoarele și au găsit la unul din ele o barză carbonizată, dând vina pe aceasta, dar din câte se știe berzele nu zboară noaptea iar întrebarea este de ce întreruperea a durat 3 ore și jumătate? Și de ce au căzut toate trei transformatoarele?
 
 Concluzii
 
-Ce s-a intamplat la Nanesti? Pentru ca in acest sat de campie din judetul Vrancea s-a intamplat totusi ceva. Ceva de care oamenii au fost impresionati si in acelasi timp afectati, chiar daca dimensiunea afectarii nu este atat de importanta. Oamenii au fost privati de urmarirea la sfarsit de saptamana a unei emisiuni la singurul post de televiziune pe care il receptioneaza in zona.
+Ce s-a întâmplat la Nănești? Pentru că în acest sat de câmpie din județul Vrancea s-a întâmplat totuși ceva. Ceva de care oamenii au fost impresionați și în același timp afectați, chiar dacă dimensiunea afectării nu este atât de importantă. Oamenii au fost privați de urmărirea la sfârșit de săptămâna a unei emisiuni la singurul post de televiziune pe care îl recepționează în zona.
 
-- Din punctul nostru de vedere s-a manifestat un fenomen aerospatial neidentificat;
+- Din punctul nostru de vedere s-a manifestat un fenomen aerospațial neidentificat;
 
-- Subliniem in mod deosebit ca acest fenomen nu are corespondenta in fenomenologia OZN si nu seamana cu nimic din ce se cunoaste in domeniu;
+- Subliniem în mod deosebit că acest fenomen nu are corespondență în fenomenologia OZN și nu seamănă cu nimic din ce se cunoaște în domeniu;
 
-- A fost afectata alimentarea cu energie electrica a intregului sat, desi acesta este alimentat din 2 linii de inalta tensiune din directii diferite;
+- A fost afectată alimentarea cu energie electrică a întregului sat, deși acesta este alimentat din 2 linii de înaltă tensiune din direcții diferite;
 
-- Pana de curent este legata de aparitia fenomenului luminos deasupra satului, fenomen care a fost observat si de la distante mari (8 km.), iar pana s-ar putea datora ionizarii puternice a aerului in toată zona.
+- Pana de curent este legată de apariția fenomenului luminos deasupra satului, fenomen care a fost observat și de la distanțe mari (8 km.), iar pana s-ar putea datora ionizării puternice a aerului în toată zona.
 
-- Pata de culoare rosie aflata deasupra satului ascundea probabil un obiect de origine necunoscuta;
+- Pata de culoare roșie aflată deasupra satului ascundea probabil un obiect de origine necunoscută;
 
-- Prezenta inelului de lumina segmentata ce cobora pana in apropierea solului si manifestarea secventiala, urmand un traseu de deplasare, ca din aproape in aproape, da impresia unei actiuni de scanare a zonei, o posibila cercetare a terenului cu un scop ramas deocamdata necunoscut;
+- Prezența inelului de lumină segmentată ce cobora până în apropierea solului și manifestarea secvențială, urmând un traseu de deplasare, ca din aproape în aproape, da impresia unei acțiuni de scanare a zonei, o posibilă cercetare a terenului cu un scop rămas deocamdată necunoscut;
 
-- Sentimentul general a fost de emotie, uimire si in acelasi timp de curiozitate, iar ulterior martorii nu au manifestat retineri in a comunica si altora, inclusiv noua, experientele traite;
+- Sentimentul general a fost de emoție, uimire și în același timp de curiozitate, iar ulterior martorii nu au manifestat rețineri în a comunica și altora, inclusiv nouă, experiențele trăite;
 
-- Nu au existat sentimente de frica sau teama, unul dintre martori incercand sa semnalizeze chiar cu lanterna spre cer;
+- Nu au existat sentimente de frică sau teamă, unul dintre martori încercând să semnalizeze chiar cu lanterna spre cer;
 
-- Nu s-au facut fotografii sau inregistrari video;
+- Nu s-au făcut fotografii sau înregistrări video;
 
-- Ulterior unii martori au incercat sa gaseasca imagini asemanatoare in literatura de specialitate, chiar pe Internet, pentru a face comparatii, corespondente sau pentru a gasi explicatii.
+- Ulterior unii martori au încercat să găsească imagini asemănătoare în literatura de specialitate, chiar pe Internet, pentru a face comparații, corespondențe sau pentru a găsi explicații.
 
-- In ultimul rand trebuie remarcat ca in acest caz nu exista un prototip al fenomenului, in sensul ca nu se pune problema unei contaminari in masa, a unei psihoze, fiecare martor sau grup de martori a vazut independent fenomenul si fiecare explica aproximativ altfel ceea ce a vazut, demonstrand astfel faptul ca nu s-au pus in prealabil de acord si in acelasi timp sunt de buna credinta.
+- În ultimul rând trebuie remarcat că în acest caz nu există un prototip al fenomenului, în sensul că nu se pune problema unei contaminări în masă, a unei psihoze, fiecare martor sau grup de martori a văzut independent fenomenul și fiecare explica aproximativ altfel ceea ce a văzut, demonstrând astfel faptul că nu s-au pus în prealabil de acord și în același timp sunt de bună credință.
 
-Din mai multe motive asociatia noastra nu considera cercetarea acestui caz incheiata:
+Din mai multe motive asociația noastră nu considera cercetarea acestui caz încheiată:
 
-- nu i-am indentificat si chestionat pe toti martorii care au urmarit fenomenul;
+- nu i-am identificat și chestionat pe toți martorii care au urmărit fenomenul;
 
-- mai sunt inca intrebari ramase fara raspuns si probleme de lamurit legate de manifestarea unor fenomene asemanatoare in zona Nanesti cu ani in urma dar necercetate inca;
+- mai sunt încă întrebări rămase fără răspuns și probleme de lămurit legate de manifestarea unor fenomene asemănătoare în zona Nănești cu ani în urmă dar necercetate încă;
 
-- nu cunoastem pozitia autoritatilor locale fata de eveiment;
+- nu cunoaștem poziția autorităților locale față de eveniment;
 
-- de asemenea ar putea sa existe o posibila legatura cu alte cazuri din zona (Certesti, zona de curbura a Carpatilor, etc.).
+- de asemenea ar putea să existe o posibilă legătură cu alte cazuri din zona (Cerțești, zona de curbură a Carpaților, etc.).
 
-Asociatia FAN isi propune sa continue investigatiile atat in acest caz neobisnuit, misterios, cat si in alte cazuri romanesti, serioase, pentru care asteptam sesizari chiar si din partea dumneavoastra.
+Asociația FAN își propune să continue investigațiile atât în acest caz neobișnuit, misterios, cât și în alte cazuri românești, serioase, pentru care așteptăm sesizări chiar și din partea dumneavoastră.
 
-Cele de mai sus reprezinta Conferinta FAN sustinuta in decembrie 2001 la Casa de Cultura a Studentilor din Bucuresti
+Cele de mai sus reprezintă Conferința FAN susținută în decembrie 2001 la Casa de Cultura a Studenților din București
 
- 
+ 
 
 Gheorghe Cohal

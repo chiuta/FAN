@@ -10,6 +10,6 @@ draft: false
 
 ![suceava](/media/suceava.jpg)
 
-Pe data de 25.10.2009 o persoana a facut mai multe fotografii dintr-o camera de hotel din Suceava. Pe fotografii se vede un disc „OZN” spectaculos, partial ascuns intre nori.
+Pe data de 25.10.2009 o persoană a făcut mai multe fotografii dintr-o cameră de hotel din Suceava. Pe fotografii se vede un disc „OZN” spectaculos, parțial ascuns între nori.
 
-Imaginile fiind suspecte, George Cohal a mers la fata locului, a identificat camera si a confirmat ceea ce se banuia de la inceput si anume ca apariía era doar reflectarea abajurului lampii de pe tavanul camerei.
+Imaginile fiind suspecte, George Cohal a mers la fața locului, a identificat camera și a confirmat ceea ce se bănuia de la început și anume că apariția era doar reflectarea abajurului lămpii de pe tavanul camerei.

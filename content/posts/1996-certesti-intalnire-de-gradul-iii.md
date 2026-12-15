@@ -1,5 +1,5 @@
 ---
-title: 1996 Certesti, intalnire de gradul III
+title: 1996 Certești, întâlnire de gradul III
 date: 1900-01-01
 tags: Filme
 summary: Capt 1996 Calin Turcu
@@ -11,6 +11,6 @@ dated: false
 
 ![Capt 1996 Calin Turcu](/media/capt-1996-calin-turcu.jpg)
 
-Cazul Certesti, unde in 1996 a avut loc o intalnire de gradul III. Filmul a fost realizat, la fata locului, de Mihai Badescu si echipa TVR, cu invitati Calin Turcu si Dan Farcas
-O versiune completa a filmului, prin grija lui Vlad-Ionut Musceleanu, se gaseste la adresa:
+Cazul Certești, unde în 1996 a avut loc o întâlnire de gradul III. Filmul a fost realizat, la fața locului, de Mihai Bădescu și echipa TVR, cu invitați Călin Turcu și Dan Farcaș.
+O versiune completă a filmului, prin grija lui Vlad-Ionuț Mușceleanu, se găsește la adresa:
 [https://terramirabilis.ro/2018/12/04/ozn-la-certesti-emisiune-tvr1/](https://terramirabilis.ro/2018/12/04/ozn-la-certesti-emisiune-tvr1/)

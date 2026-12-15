@@ -500,6 +500,16 @@
   "Reîncearcă": "Retry",
   "Niciun rezultat în revista RUFOR.": "No results in the RUFOR magazine.",
   "1 pagină într-un singur număr": "1 page in a single issue",
-  "{0} pagini într-un singur număr": "{0} pages in a single issue"
+  "{0} pagini într-un singur număr": "{0} pages in a single issue",
+  "Versiune text": "Text version",
+  "Vezi paginile scanate": "View the scanned pages",
+  "Pagina {0} în paginile scanate": "Page {0} in the scanned pages",
+  "pag. {0}": "p. {0}",
+  "Textul acestui număr nu este încă tradus; se afișează în română.": "The text of this issue has not been translated yet; it is shown in Romanian.",
+  "Text recunoscut automat (OCR) din scanări; pot exista erori. Paginile scanate rămân varianta de referință.": "Text recognised automatically (OCR) from the scans; errors are possible. The scanned pages remain the reference version.",
+  "Versiunea text nu este încă disponibilă pentru acest număr.": "The text version is not yet available for this issue.",
+  "Oprește citirea": "Stop reading",
+  "Continuă": "Resume",
+  "Apasă pe un paragraf ca să asculți de acolo.": "Click a paragraph to listen from there."
  }
 }

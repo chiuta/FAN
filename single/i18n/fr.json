@@ -500,6 +500,16 @@
   "Reîncearcă": "Réessayer",
   "Niciun rezultat în revista RUFOR.": "Aucun résultat dans la revue RUFOR.",
   "1 pagină într-un singur număr": "1 page dans un seul numéro",
-  "{0} pagini într-un singur număr": "{0} pages dans un seul numéro"
+  "{0} pagini într-un singur număr": "{0} pages dans un seul numéro",
+  "Versiune text": "Version texte",
+  "Vezi paginile scanate": "Voir les pages numérisées",
+  "Pagina {0} în paginile scanate": "Page {0} dans les pages numérisées",
+  "pag. {0}": "p. {0}",
+  "Textul acestui număr nu este încă tradus; se afișează în română.": "Le texte de ce numéro n'est pas encore traduit ; il est affiché en roumain.",
+  "Text recunoscut automat (OCR) din scanări; pot exista erori. Paginile scanate rămân varianta de referință.": "Texte reconnu automatiquement (OCR) à partir des numérisations ; des erreurs sont possibles. Les pages numérisées restent la version de référence.",
+  "Versiunea text nu este încă disponibilă pentru acest număr.": "La version texte n'est pas encore disponible pour ce numéro.",
+  "Oprește citirea": "Arrêter la lecture",
+  "Continuă": "Reprendre",
+  "Apasă pe un paragraf ca să asculți de acolo.": "Cliquez sur un paragraphe pour écouter à partir de là."
  }
 }
