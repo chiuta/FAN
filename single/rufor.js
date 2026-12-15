@@ -12,7 +12,44 @@
   const pad = p => String(p).padStart(3, '0');
   const ORIG = 'https://asfanufo.ro/index.php/revista-rufor';
   let CATP = null, IDXP = null; const IDX = new Map(), TXT = new Map(), TXP = new Map();
-  const UI = { q: '', side: false, tab: 'search' };
+  const UI = { q: '', side: false, tab: 'search', snd: false };
+  const LSG = k => { try { return localStorage.getItem(k); } catch { return null; } }, LSS = (k, v) => { try { localStorage.setItem(k, v); } catch { } };
+  try { UI.snd = LSG('asfan-rf-snd') === '1'; } catch { }
+  const lastGet = id => { try { return +(JSON.parse(LSG('asfan-rf-pg') || '{}')[id]) || 0; } catch { return 0; } };
+  const lastSet = (id, p) => { try { const o = JSON.parse(LSG('asfan-rf-pg') || '{}'); o[id] = p; LSS('asfan-rf-pg', JSON.stringify(o)); } catch { } };
+  /* ---- text pentru lectură: curățare OCR + detectarea limbii ---- */
+  const LET = /\p{L}/gu, nl = s => (s.match(LET) || []).length;
+  const WORDS = {
+    ro: 'si sau care este sunt pentru din cu mai nu ca au fost acest aceasta aceste lui ale unui dar prin cand dupa intr cel cea ce se la pe un o in de a fi am va dupa iar fara intre despre',
+    en: 'the and of to is was that with for as are this from by on it which have has been were their they not but or an at be had its there when who one into',
+    fr: 'le les des du et est une un que qui dans pour sur au aux par avec sont ete ce cette pas plus ses son il elle nous vous ont leur mais ou comme aussi tres ces'
+  };
+  const WS = {}; for (const k in WORDS) WS[k] = new Set(WORDS[k].split(' '));
+  const clean = raw => {
+    let t = String(raw || '').replace(/(\p{L})-[ \t]*\r?\n[ \t]*(\p{L})/gu, '$1$2').split(/\r?\n/).map(l => {
+      if (nl(l) < 3) return ''; // linii scurte / fără litere
+      return l.split(/\s+/).filter(w => { const a = (w.match(/[\p{L}\p{N}]/gu) || []).length; return a * 2 > w.length; }).join(' ');
+    }).filter(l => nl(l) >= 3).join('\n');
+    t = t.replace(/(\p{L})- (\p{L})/gu, '$1$2').replace(/[ \t]+/g, ' ');
+    const L = nl(t), up = (t.match(/\p{Lu}/gu) || []).length; if (L && up / L > 0.7) t = t.toLocaleLowerCase();
+    return t.trim();
+  };
+  const detect = (t, prev) => {
+    const w = t.normalize('NFD').replace(MARKS, '').toLowerCase().match(/[a-z]+/g) || []; if (w.length < 12) return prev || 'ro';
+    let best = prev || 'ro', bs = 0, sc = {}; for (const k in WS) { let c = 0; for (const x of w) if (WS[k].has(x)) c++; sc[k] = c / w.length; if (sc[k] > bs) { bs = sc[k]; best = k; } }
+    return bs < 0.06 ? (prev || 'ro') : best;
+  };
+  /* sunet de foaie sintetizat (WebAudio), dezactivat implicit */
+  let AC = null;
+  const rustle = () => {
+    try {
+      AC = AC || new (window.AudioContext || window.webkitAudioContext)(); if (AC.state === 'suspended') AC.resume();
+      const n = Math.floor(AC.sampleRate * 0.22), buf = AC.createBuffer(1, n, AC.sampleRate), d = buf.getChannelData(0);
+      for (let i = 0; i < n; i++) { const e = Math.sin(Math.PI * i / n); d[i] = (Math.random() * 2 - 1) * e * e; }
+      const src = AC.createBufferSource(); src.buffer = buf; const f = AC.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 0.7; f.frequency.setValueAtTime(1800, AC.currentTime); f.frequency.exponentialRampToValueAtTime(5200, AC.currentTime + 0.22);
+      const g = AC.createGain(); g.gain.value = 0.07; src.connect(f); f.connect(g); g.connect(AC.destination); src.start();
+    } catch { }
+  };
 
   function mount(root, X) {
     const { _, esc, cfg } = X;
@@ -85,7 +122,7 @@
     root.innerHTML = `<p class="muted" role="status">${_('Se încarcă…')}</p>`;
     const [id, pg] = (X.b || '').split('/');
     loadCat().then(cat => { if (dead) return; if (id) { const it = cat.byId[id]; if (it) reader(cat, it, parseInt(pg, 10)); else missing(); } else shelf(cat); })
-      .catch(() => { if (!dead) root.innerHTML = `<p>${_('Arhiva online nu este încă disponibilă.')} <a href="${ORIG}" rel="noopener" target="_blank">${_('Pagina originală')}</a></p>`; });
+      .catch(e => { if (e) console.error(e); if (!dead) root.innerHTML = `<p>${_('Arhiva online nu este încă disponibilă.')} <a href="${ORIG}" rel="noopener" target="_blank">${_('Pagina originală')}</a></p>`; });
     const missing = () => { root.innerHTML = `<h1>${_('Numărul nu a fost găsit')}</h1><p><a href="#/rufor">${_('← Toate numerele')}</a></p>`; };
 
     /* ---------- raftul ---------- */
@@ -106,7 +143,7 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
         if (!r.hits.length) { box.hidden = true; st.textContent = _('Niciun rezultat.'); return; }
         st.textContent = _('{0} pagini în {1} numere', r.hits.length, r.issues); box.hidden = false; showResults(cat, box, ul, r);
       };
-      ul.addEventListener('click', e => { if (e.target.closest('a[data-id]')) { UI.side = true; UI.tab = 'search'; } });
+      ul.addEventListener('click', e => { if (e.target.closest('a[data-id]')) { UI.side = true; UI.tab = 'text'; } });
       q.value = UI.q; let t = 0; q.addEventListener('input', () => { clearTimeout(t); t = setTimeout(go, 350); }); timers.push(t);
       root.querySelector('.rf-sf').addEventListener('submit', e => { e.preventDefault(); clearTimeout(t); go(); });
       if (UI.q) go();
@@ -114,33 +151,46 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
 
     /* ---------- cititorul ---------- */
     function reader(cat, it, startPage) {
+      const GR = `<div class="rf-grab"><span class="rf-hd" aria-hidden="true"></span><button type="button" class="rf-b rf-x" data-a="x" aria-label="${esc(_('Închide panoul'))}">✕</button></div>`;
       const N = it.pages || 1, title = titleOf(it), ratio = (it.w && it.h) ? it.w / it.h : 0.71;
       const ser = it.ser.issues, prevIt = ser[it.i - 1], nextIt = ser[it.i + 1];
       const pdf = it.pdf || ORIG;
       let page = Math.min(N, Math.max(1, startPage || 1)), si = 0, two = false, spreads = [], z = 1, px = 0, py = 0, busy = null, sw = 300, sh = 420;
       root.innerHTML = `<div class="rf" id="rf" role="region" aria-label="${esc(_('Cititor: {0}', title))}">
-<div class="rf-bar"><a class="rf-back" href="#/rufor">${_('← Toate numerele')}</a><h1 class="rf-title" tabindex="-1">${esc(title)}</h1><span class="rf-links">${prevIt ? `<a class="rf-lk" href="#/rufor/${prevIt.id}" rel="prev">${_('‹ Numărul anterior')}</a>` : `<span class="rf-lk off" aria-disabled="true">${_('‹ Numărul anterior')}</span>`}${nextIt ? `<a class="rf-lk" href="#/rufor/${nextIt.id}" rel="next">${_('Numărul următor ›')}</a>` : `<span class="rf-lk off" aria-disabled="true">${_('Numărul următor ›')}</span>`}<a class="rf-lk" href="${esc(pdf)}" rel="noopener" target="_blank">${_('Descarcă PDF')}</a><a class="rf-lk" href="${ORIG}" rel="noopener" target="_blank">${_('Pagina originală')}</a></span></div>
+<div class="rf-bar"><a class="rf-back" href="#/rufor">${_('← Toate numerele')}</a><h1 class="rf-title" tabindex="-1">${esc(title)}</h1><button type="button" class="rf-b rf-mb" data-a="lnk" aria-expanded="false" aria-controls="rf-links" aria-label="${esc(_('Legăturile numărului'))}">⋯</button><span class="rf-links" id="rf-links">${GR}${prevIt ? `<a class="rf-lk" href="#/rufor/${prevIt.id}" rel="prev">${_('‹ Numărul anterior')}</a>` : `<span class="rf-lk off" aria-disabled="true">${_('‹ Numărul anterior')}</span>`}${nextIt ? `<a class="rf-lk" href="#/rufor/${nextIt.id}" rel="next">${_('Numărul următor ›')}</a>` : `<span class="rf-lk off" aria-disabled="true">${_('Numărul următor ›')}</span>`}<a class="rf-lk" href="${esc(pdf)}" rel="noopener" target="_blank">${_('Descarcă PDF')}</a><a class="rf-lk" href="${ORIG}" rel="noopener" target="_blank">${_('Pagina originală')}</a></span></div>
 <div class="rf-tools" role="toolbar" aria-label="${esc(_('Unelte cititor'))}">
-<button type="button" class="rf-b" data-a="prev" aria-label="${esc(_('Pagina anterioară'))}">‹</button><span class="rf-ind" aria-live="polite"></span><button type="button" class="rf-b" data-a="next" aria-label="${esc(_('Pagina următoare'))}">›</button>
-<form class="rf-go"><label class="sr" for="rf-gi">${_('Mergi la pagina…')}</label><input id="rf-gi" type="number" min="1" max="${N}" inputmode="numeric" placeholder="${esc(_('Mergi la pagina…'))}"><button type="submit" class="rf-b">${_('Mergi')}</button></form>
+<button type="button" class="rf-b nv" data-a="prev" aria-label="${esc(_('Pagina anterioară'))}">‹</button><span class="rf-ind" aria-live="polite"></span><button type="button" class="rf-b nv" data-a="next" aria-label="${esc(_('Pagina următoare'))}">›</button>
 <span class="rf-sp"></span>
-<button type="button" class="rf-b" data-a="zout" aria-label="${esc(_('Micșorează'))}">−</button><span class="rf-zv" aria-hidden="true">100%</span><button type="button" class="rf-b" data-a="zin" aria-label="${esc(_('Mărește'))}">+</button>
-<button type="button" class="rf-b" data-a="fs" aria-pressed="false">${_('Ecran complet')}</button>
-<button type="button" class="rf-b" data-a="search" aria-expanded="false" aria-controls="rf-side">${_('Căutare')}</button>
-<button type="button" class="rf-b" data-a="text" aria-expanded="false" aria-controls="rf-side">${_('Text')}</button></div>
+<span class="rf-zg"><button type="button" class="rf-b" data-a="zout" aria-label="${esc(_('Micșorează'))}">−</button><span class="rf-zv" aria-hidden="true">100%</span><button type="button" class="rf-b" data-a="zin" aria-label="${esc(_('Mărește'))}">+</button></span><a class="rf-hint" href="${esc(pdf)}" rel="noopener" target="_blank" hidden>${_('Pentru rezoluție maximă: Descarcă PDF')}</a>
+<button type="button" class="rf-b" data-a="listen" aria-pressed="false" aria-controls="rf-tts" hidden><i class="rf-i k" aria-hidden="true">🔊</i> <span class="rf-l">${_('Ascultă')}</span></button>
+<button type="button" class="rf-b" data-a="thumbs" aria-pressed="false" aria-controls="rf-strip" hidden><i class="rf-i" aria-hidden="true">▦</i><span class="rf-l">${_('Miniaturi')}</span></button>
+<button type="button" class="rf-b" data-a="search" aria-expanded="false" aria-controls="rf-side"><i class="rf-i" aria-hidden="true">⌕</i><span class="rf-l">${_('Căutare')}</span></button>
+<button type="button" class="rf-b" data-a="text" aria-expanded="false" aria-controls="rf-side"><i class="rf-i" aria-hidden="true">Aa</i><span class="rf-l">${_('Text')}</span></button>
+<button type="button" class="rf-b rf-mb" data-a="more" aria-expanded="false" aria-controls="rf-extra"><i class="rf-i" aria-hidden="true">⋯</i><span class="rf-l">${_('Mai mult')}</span></button>
+<div class="rf-extra" id="rf-extra">${GR}<form class="rf-go"><label class="sr" for="rf-gi">${_('Mergi la pagina…')}</label><input id="rf-gi" type="number" min="1" max="${N}" inputmode="numeric" placeholder="${esc(_('Mergi la pagina…'))}"><button type="submit" class="rf-b">${_('Mergi')}</button></form>
+<button type="button" class="rf-b" data-a="ov" aria-expanded="false" aria-controls="rf-ov" hidden><i class="rf-i" aria-hidden="true">▦</i><span class="rf-l">${_('Prezentare generală')}</span></button>
+<button type="button" class="rf-b" data-a="snd" aria-pressed="false" aria-label="${esc(_('Sunet de foaie'))}" title="${esc(_('Sunet de foaie'))}"><i class="rf-i k" aria-hidden="true">♪</i><span class="rf-l mo">${_('Sunet de foaie')}</span></button>
+<button type="button" class="rf-b" data-a="fs" aria-pressed="false"><i class="rf-i" aria-hidden="true">⛶</i><span class="rf-l">${_('Ecran complet')}</span></button></div></div>
+<p class="rf-cont" hidden></p>
+<div class="tts rf-tts" id="rf-tts" role="group" aria-label="${esc(_('Lectură audio'))}" hidden><button type="button" class="tts-play" aria-pressed="false">▶ <span>${_('Ascultă')}</span></button><button type="button" class="tts-prev" aria-label="${esc(_('Pagina anterioară'))}">⏮</button><button type="button" class="tts-next" aria-label="${esc(_('Pagina următoare'))}">⏭</button><button type="button" class="tts-stop" aria-label="${esc(_('Oprește lectura'))}">⏹</button><button type="button" class="rf-tgl" aria-expanded="false" aria-label="${esc(_('Voce și viteză'))}">⚙</button><label><span class="sr">${_('Voce')}</span><select class="tts-voice"></select></label><label><span class="sr">${_('Viteză')}</span><select class="tts-rate">${[.8, .9, 1, 1.1, 1.25, 1.5].map(r => `<option value="${r}"${r === 1 ? ' selected' : ''}>${r}×</option>`).join('')}</select></label><span class="rf-tl muted" aria-live="polite"></span><p class="tts-st muted" aria-live="polite"></p>${it.ocr ? `<p class="rf-ocr muted">${esc(_('Textul provine din OCR și poate conține erori; citirea poate fi imperfectă.'))}</p>` : ''}</div>
 <div class="rf-main"><div class="rf-stage" tabindex="0" aria-label="${esc(_('Paginile revistei; săgețile stânga și dreapta întorc pagina'))}"><div class="rf-zoom"><div class="rf-persp"><div class="rf-book"><div class="rf-slot l"></div><div class="rf-slot r"></div></div></div></div>
 <button type="button" class="rf-edge l" data-a="prev" aria-label="${esc(_('Pagina anterioară'))}"><span aria-hidden="true">‹</span></button><button type="button" class="rf-edge r" data-a="next" aria-label="${esc(_('Pagina următoare'))}"><span aria-hidden="true">›</span></button></div>
-<aside class="rf-side" id="rf-side" aria-label="${esc(_('Căutare și text'))}" hidden><div class="rf-tabs" role="group"><button type="button" class="rf-b" data-t="search">${_('Căutare')}</button><button type="button" class="rf-b" data-t="text">${_('Text')}</button></div>
+<div class="rf-ov" id="rf-ov" role="dialog" aria-label="${esc(_('Prezentare generală'))}" hidden></div>
+<aside class="rf-side" id="rf-side" aria-label="${esc(_('Căutare și text'))}" hidden>${GR}<div class="rf-tabs" role="group"><button type="button" class="rf-b" data-t="search">${_('Căutare')}</button><button type="button" class="rf-b" data-t="text">${_('Text')}</button></div>
 <div class="rf-pan" data-p="search"><form class="rf-sf" role="search"><label class="sr" for="rf-q">${_('Caută în tot textul revistei')}</label><input id="rf-q" type="search" autocomplete="off" placeholder="${esc(_('Caută în tot textul revistei'))}"><button type="submit" class="rf-b">${_('Caută')}</button></form><p class="rf-st muted" role="status" aria-live="polite"></p><ol class="rf-res"></ol><p><button type="button" class="btn ghost rf-more" hidden>${_('Arată mai multe')}</button></p></div>
-<div class="rf-pan" data-p="text" hidden><p class="muted rf-tn"></p><div class="rf-txt" tabindex="0" lang="ro"></div></div></aside></div></div>`;
+<div class="rf-pan" data-p="text" hidden><p class="muted rf-tn"></p><div class="rf-txt" tabindex="0" lang="ro"></div></div></aside></div><nav class="rf-strip" id="rf-strip" aria-label="${esc(_('Miniaturi'))}" hidden>${GR}<div class="rf-sl"></div></nav><div class="rf-scrim" hidden></div></div>`;
       const $ = s => root.querySelector(s), rf = $('#rf'), stage = $('.rf-stage'), zoomEl = $('.rf-zoom'), book = $('.rf-book'), L = $('.rf-slot.l'), R = $('.rf-slot.r');
-      const ind = $('.rf-ind'), gi = $('#rf-gi'), zv = $('.rf-zv'), side = $('#rf-side');
+      const ind = $('.rf-ind'), gi = $('#rf-gi'), zv = $('.rf-zv'), side = $('#rf-side'), tools = $('.rf-tools'), bar = $('.rf-bar'), scrim = $('.rf-scrim'), hint = $('.rf-hint');
+      const cmq = matchMedia('(max-width:899px),(pointer:coarse)'), cs = () => rf.classList.contains('m'), html = document.documentElement;
+      let fw = false, vo = false; rf.classList.toggle('m', cmq.matches); if (cmq.matches) UI.side = false;
+      const conn = navigator.connection || {}, slow = !!(conn.saveData || /(^|-)2g$/.test(conn.effectiveType || ''));
       document.title = title + ' · ASFAN';
       const sizeOf = p => { const s = it.sizes; if (!s) return null; const v = Array.isArray(s) ? (s[p - 1] ?? s[p]) : (s[p] ?? s[String(p)]); if (!v) return null; return Array.isArray(v) ? v : (v.w ? [v.w, v.h] : null); };
       const alt = p => _('{0}, pagina {1}', title, p);
       const src = p => BASE + it.id + '/p' + pad(p) + '.webp';
-      const mkImg = (p, hidden) => { const im = new Image(); im.alt = hidden ? '' : alt(p); im.decoding = 'async'; im.draggable = false; im.src = src(p); const s = sizeOf(p); if (s) { im.width = s[0]; im.height = s[1]; } im.addEventListener('error', () => { im.replaceWith(Object.assign(document.createElement('span'), { className: 'rf-err', textContent: _('Pagina nu a putut fi încărcată.') })); }); return im; };
-      const fill = (el, p, hidden) => { el.textContent = ''; el.classList.toggle('empty', !p); if (p) el.append(mkImg(p, hidden)); };
+      const mkImg = (p, hidden) => { const im = new Image(); im.alt = hidden ? '' : alt(p); im.decoding = 'async'; im.draggable = false; im.dataset.p = p; im.src = src(p); const s = sizeOf(p); if (s) { im.width = s[0]; im.height = s[1]; } im.addEventListener('error', () => { im.replaceWith(Object.assign(document.createElement('span'), { className: 'rf-err', textContent: _('Pagina nu a putut fi încărcată.') })); }); return im; };
+      const drop = el => el.querySelectorAll('img').forEach(i => { if (!i.complete) i.removeAttribute('src'); });
+      const fill = (el, p, hidden) => { drop(el); el.textContent = ''; el.classList.toggle('empty', !p); if (p) el.append(mkImg(p, hidden)); };
       /* perechi de pagini: copertă singură, apoi 2-3, 4-5 …; pe mobil o pagină */
       const build = () => { spreads = []; if (two) { spreads.push({ l: null, r: 1 }); for (let p = 2; p <= N; p += 2) spreads.push({ l: p, r: p + 1 <= N ? p + 1 : null }); } else for (let p = 1; p <= N; p++) spreads.push({ l: null, r: p }); };
       const spreadOf = p => two ? (p === 1 ? 0 : Math.min(spreads.length - 1, Math.floor(p / 2))) : p - 1;
@@ -148,16 +198,35 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
       const paint = sp => { fill(L, sp.l); fill(R, sp.r); book.style.transform = `translateX(${shiftOf(sp)}px)`; book.classList.toggle('both', !!(sp.l && sp.r)); };
       const prim = sp => sp.l || sp.r;
 
+      const topPy = () => fw ? Math.max(0, (sh - stage.clientHeight) / 2) : 0;
+      const zmax = () => Math.max(1.5, Math.min(4, 2400 / sw));
       const layout = () => {
-        const nt = innerWidth >= 900, cw = stage.clientWidth, ch = stage.clientHeight, cols = nt ? 2 : 1;
-        sh = Math.max(140, Math.min(ch - 12, (cw - 12) / cols / ratio)); sw = sh * ratio;
+        const m = cmq.matches; rf.classList.toggle('m', m); html.classList.toggle('rf-lock', m);
+        const cw = stage.clientWidth, ch = stage.clientHeight; if (!cw || !ch) return;
+        let nt, f = false;
+        if (!m) { nt = innerWidth >= 900; sh = Math.max(140, Math.min(ch - 12, (cw - 12) / (nt ? 2 : 1) / ratio)); sw = sh * ratio; }
+        else {
+          const land = cw > ch, h2 = Math.min(ch, cw / 2 / ratio), h1 = Math.min(ch, cw / ratio);
+          if (land && h2 * ratio >= 300) { nt = true; sh = h2; }
+          else if (land && h1 * ratio < 300) { nt = false; f = true; sh = cw / ratio; }
+          else { nt = false; sh = h1; }
+          sw = sh * ratio;
+        }
+        rf.style.setProperty('--rf-bb', tools.offsetHeight + 'px'); rf.style.setProperty('--rf-tb', Math.max(0, Math.round(bar.getBoundingClientRect().bottom)) + 'px');
         book.style.setProperty('--sw', sw + 'px'); book.style.setProperty('--sh', sh + 'px'); book.classList.toggle('two', nt); book.classList.toggle('one', !nt);
+        const fc = f !== fw; fw = f;
         if (nt !== two || !spreads.length) { two = nt; build(); si = spreadOf(page); if (busy) busy.fin(); paint(spreads[si]); ui(); } else book.style.transform = `translateX(${shiftOf(spreads[si])}px)`;
-        clampPan(); applyZoom();
+        if (fc) { px = 0; py = topPy(); }
+        clampPan(); applyZoom(); scrimSync();
       };
-      const PRE = new Map();
-      const pre = p => { if (p < 1 || p > N || PRE.has(p)) return; const im = new Image(); im.decoding = 'async'; im.src = src(p); PRE.set(p, im); };
-      const preload = () => later(() => { for (const d of [1, -1, 2]) { const sp = spreads[si + d]; if (sp) { pre(sp.l); pre(sp.r); } } }, 350);
+      const rq = () => { cancelAnimationFrame(rq.i); rq.i = requestAnimationFrame(layout); };
+      const vvSync = () => { const v = window.visualViewport; if (v) { rf.style.setProperty('--vvh', Math.round(v.height) + 'px'); rf.style.setProperty('--vvt', Math.round(v.offsetTop) + 'px'); } };
+      const PRE = new Map(); let pt = 0;
+      const pre = p => { if (p < 1 || p > N || PRE.has(p)) return; const im = new Image(); im.decoding = 'async'; im.fetchPriority = 'low'; im.src = src(p); PRE.set(p, im); };
+      /* vecini ±2 pagini; încărcările în curs din afara ferestrei sunt anulate */
+      const preload = () => { clearTimeout(pt); pt = later(() => { const sp = spreads[si]; if (!sp) return; const W = slow ? 1 : 2, a = (sp.l || sp.r) - W, b = (sp.r || sp.l) + W, keep = new Set();
+        for (let q = a; q <= b; q++) keep.add(q); for (const [q, im] of PRE) if (!keep.has(q) && !im.complete) { im.removeAttribute('src'); PRE.delete(q); }
+        (W > 1 ? [b - 1, a + 1, b, a] : [b, a]).forEach(pre); }, 350); };
       const lang = () => { const h = location.hash; root.ownerDocument.querySelectorAll('.langs a').forEach(a => { a.href = a.getAttribute('href').replace(/#.*$/, '') + h; }); };
       const ui = () => {
         const sp = spreads[si]; page = prim(sp);
@@ -165,13 +234,16 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
         gi.value = ''; gi.placeholder = _('Mergi la pagina…');
         rf.querySelectorAll('[data-a=prev]').forEach(b => b.disabled = si <= 0); rf.querySelectorAll('[data-a=next]').forEach(b => b.disabled = si >= spreads.length - 1);
         const h = `#/rufor/${it.id}/${page}`; if (location.hash !== h) history.replaceState(null, '', h); lang();
-        preload(); refreshSide();
+        preload(); refreshSide(); if (!hold) lastSet(it.id, page); strip(); hl(); if (inSp(rd.p)) rd.nav = false; else if (rd.on && !rd.nav && rd.restart) rd.restart();
       };
+      let hold = false;
+      const inSp = p => { const sp = spreads[si]; return sp && (sp.l === p || sp.r === p); };
       /* întoarcerea paginii (CSS 3D) */
       const DUR = 600;
       function flip(target) {
         const dir = target > si ? 1 : -1, cur = spreads[si], nxt = spreads[target];
         if (busy) busy.fin();
+        if (UI.snd) rustle();
         if (reduced()) { si = target; paint(nxt); ui(); return; }
         const leaf = document.createElement('div'); leaf.className = 'rf-leaf'; const f = document.createElement('div'), b = document.createElement('div'); f.className = 'rf-face f'; b.className = 'rf-face b'; leaf.append(f, b);
         let a0, a1, o;
@@ -192,41 +264,88 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
         leaf.style.transition = `transform ${DUR}ms cubic-bezier(.45,.05,.25,1)`; leaf.style.transform = `rotateY(${a1}deg)`;
         leaf.addEventListener('transitionend', e => { if (e.target === leaf && busy) busy.fin(); });
       }
-      const goSpread = t => { t = Math.max(0, Math.min(spreads.length - 1, t)); if (t === si) return; z > 1 && (px = py = 0, applyZoom()); if (Math.abs(t - si) === 1) flip(t); else { if (busy) busy.fin(); si = t; paint(spreads[si]); ui(); } };
+      const goSpread = t => { t = Math.max(0, Math.min(spreads.length - 1, t)); if (t === si) return; hold = false; contBox.hidden = true; (z > 1 || fw) && (px = 0, py = topPy(), applyZoom()); if (Math.abs(t - si) === 1) flip(t); else { if (busy) busy.fin(); si = t; paint(spreads[si]); ui(); } };
       const step = d => goSpread(si + d);
       const goPage = p => { p = Math.max(1, Math.min(N, p | 0)); const t = spreadOf(p); if (t === si) { page = p; return; } goSpread(t); };
       /* zoom și mutare */
-      const clampPan = () => { const bw = sw * (two ? 2 : 1) * z, bh = sh * z, mx = Math.max(0, (bw - stage.clientWidth) / 2 + 30), my = Math.max(0, (bh - stage.clientHeight) / 2 + 30); px = Math.max(-mx, Math.min(mx, px)); py = Math.max(-my, Math.min(my, py)); };
-      const applyZoom = () => { zoomEl.style.transform = z === 1 && !px && !py ? '' : `translate(${px}px,${py}px) scale(${z})`; stage.classList.toggle('zoomed', z > 1.001); zv.textContent = Math.round(z * 100) + '%'; };
-      const zoomTo = (nz, cx = 0, cy = 0) => { nz = Math.max(1, Math.min(4, nz)); const k = nz / z; px = cx - (cx - px) * k; py = cy - (cy - py) * k; z = nz; if (z === 1) px = py = 0; clampPan(); applyZoom(); };
+      const clampPan = () => { const mg = cs() ? 0 : 30, bw = sw * (two ? 2 : 1) * z, bh = sh * z, mx = Math.max(0, (bw - stage.clientWidth) / 2 + mg), my = Math.max(0, (bh - stage.clientHeight) / 2 + mg); px = Math.max(-mx, Math.min(mx, px)); py = Math.max(-my, Math.min(my, py)); };
+      const vOver = () => sh * z > stage.clientHeight + 2;
+      const applyZoom = () => { zoomEl.style.transform = z === 1 && !px && !py ? '' : `translate(${px}px,${py}px) scale(${z})`; const zd = z > 1.001; stage.classList.toggle('zoomed', zd); stage.classList.toggle('pa', zd || vOver()); stage.classList.toggle('hi', z > 1.6); hint.hidden = z <= 1.6; zv.textContent = Math.round(z * 100) + '%'; };
+      const zoomTo = (nz, cx = 0, cy = 0) => { nz = Math.max(1, Math.min(zmax(), nz)); const k = nz / z; px = cx - (cx - px) * k; py = cy - (cy - py) * k; z = nz; if (z === 1) { px = 0; py = topPy(); } clampPan(); applyZoom(); };
       const rel = e => { const r = stage.getBoundingClientRect(); return [e.clientX - r.left - r.width / 2, e.clientY - r.top - r.height / 2]; };
       on(stage, 'wheel', e => { if (!e.ctrlKey) return; e.preventDefault(); const [x, y] = rel(e); zoomTo(z * Math.exp(-e.deltaY * 0.0025), x, y); }, { passive: false });
-      on(stage, 'dblclick', e => { if (e.target.closest('button')) return; const [x, y] = rel(e); z > 1 ? zoomTo(1) : zoomTo(2.5, x, y); });
-      let ptr = null;
-      on(stage, 'pointerdown', e => { if (e.target.closest('button,a,input') || (e.pointerType === 'mouse' && e.button !== 0)) return; ptr = { x: e.clientX, y: e.clientY, px, py, id: e.pointerId }; try { stage.setPointerCapture(e.pointerId); } catch { } });
-      on(stage, 'pointermove', e => { if (!ptr || e.pointerId !== ptr.id) return; if (z > 1) { px = ptr.px + e.clientX - ptr.x; py = ptr.py + e.clientY - ptr.y; clampPan(); applyZoom(); } });
-      on(stage, 'pointerup', e => { if (!ptr || e.pointerId !== ptr.id) return; const dx = e.clientX - ptr.x, dy = e.clientY - ptr.y; ptr = null; if (z === 1 && Math.abs(dx) > 45 && Math.abs(dx) > 1.3 * Math.abs(dy)) step(dx < 0 ? 1 : -1); });
-      on(stage, 'pointercancel', () => { ptr = null; });
+      let lastT = 'mouse';
+      on(stage, 'dblclick', e => { if (lastT !== 'mouse' || e.target.closest('button')) return; const [x, y] = rel(e); z > 1 ? zoomTo(1) : zoomTo(2.5, x, y); });
+      const PT = new Map(); let G = null, tapP = null, tapT = 0, fl = 0;
+      const dist = () => { const [a, b] = [...PT.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
+      const mid = () => { const [a, b] = [...PT.values()]; return rel({ clientX: (a.x + b.x) / 2, clientY: (a.y + b.y) / 2 }); };
+      const begin = (p, m) => { const t = performance.now(); G = { m, x: p.x, y: p.y, px, py, t, lx: p.x, ly: p.y, lt: t, vx: 0, vy: 0 }; };
+      const fling = (vx, vy) => { cancelAnimationFrame(fl); if (reduced()) return; let l = performance.now(); const f = t => { const d = Math.min(40, t - l); l = t; const ox = px, oy = py; px += vx * d; py += vy * d; clampPan(); applyZoom(); const k = Math.pow(0.94, d / 16); vx *= k; vy *= k; if ((Math.abs(vx) > 0.02 || Math.abs(vy) > 0.02) && (px !== ox || py !== oy)) fl = requestAnimationFrame(f); }; fl = requestAnimationFrame(f); };
+      const tap = e => {
+        const n = performance.now();
+        if (tapP && n - tapP.t < 300 && Math.hypot(e.clientX - tapP.x, e.clientY - tapP.y) < 40) { clearTimeout(tapT); tapP = null; const [x, y] = rel(e); z > 1.001 ? zoomTo(1) : zoomTo(Math.min(2.5, zmax()), x, y); return; }
+        tapP = { t: n, x: e.clientX, y: e.clientY }; clearTimeout(tapT); tapT = later(() => { tapP = null; if (cs()) { rf.classList.toggle('nc'); later(layout, 30); } }, 300);
+      };
+      on(stage, 'pointerdown', e => {
+        if (e.target.closest('button,a,input') || (e.pointerType === 'mouse' && e.button !== 0)) return; lastT = e.pointerType; cancelAnimationFrame(fl);
+        PT.set(e.pointerId, { x: e.clientX, y: e.clientY }); try { stage.setPointerCapture(e.pointerId); } catch { }
+        if (PT.size === 1) begin(PT.get(e.pointerId), ''); else if (PT.size === 2) { clearTimeout(tapT); tapP = null; const c = mid(); G = { m: 'pinch', d0: dist() || 1, z0: z, px0: px, py0: py, cx0: c[0], cy0: c[1] }; }
+      });
+      on(stage, 'pointermove', e => {
+        const p = PT.get(e.pointerId); if (!p) return; p.x = e.clientX; p.y = e.clientY; if (!G) return;
+        if (G.m === 'pinch') { if (PT.size < 2) return; const nz = Math.max(1, Math.min(zmax() * 1.15, G.z0 * dist() / G.d0)), c = mid(), k = nz / G.z0; px = c[0] - (G.cx0 - G.px0) * k; py = c[1] - (G.cy0 - G.py0) * k; z = nz; clampPan(); applyZoom(); return; }
+        const dx = e.clientX - G.x, dy = e.clientY - G.y;
+        if (!G.m && Math.hypot(dx, dy) > 8) G.m = z > 1.001 ? 'pan' : Math.abs(dx) > 1.2 * Math.abs(dy) ? 'swipe' : vOver() ? 'pan' : 'v';
+        if (G.m === 'pan') { const n = performance.now(), d = Math.max(1, n - G.lt); G.vx = 0.7 * (e.clientX - G.lx) / d + 0.3 * G.vx; G.vy = 0.7 * (e.clientY - G.ly) / d + 0.3 * G.vy; G.lx = e.clientX; G.ly = e.clientY; G.lt = n; px = G.px + dx; py = G.py + dy; clampPan(); applyZoom(); }
+      });
+      const pend = e => {
+        const p = PT.get(e.pointerId); if (!p) return; PT.delete(e.pointerId); const g = G; if (!g) return;
+        if (g.m === 'pinch') { if (PT.size < 2) { if (z < 1.03) { z = 1; px = 0; py = topPy(); applyZoom(); } const r = [...PT.values()][0]; r ? begin(r, z > 1.001 ? 'pan' : 'x') : (G = null); } return; }
+        G = null; if (e.type === 'pointercancel') return;
+        const dx = e.clientX - g.x, dy = e.clientY - g.y, dt = performance.now() - g.t;
+        if (g.m === 'swipe') { if (Math.abs(dx) > 45 || (Math.abs(dx) > 28 && Math.abs(dx) / dt > 0.45)) step(dx < 0 ? 1 : -1); }
+        else if (g.m === 'pan') { if (performance.now() - g.lt < 80 && (Math.abs(g.vx) > 0.15 || Math.abs(g.vy) > 0.15)) fling(g.vx, g.vy); }
+        else if (!g.m && e.pointerType !== 'mouse' && dt < 350) tap(e);
+      };
+      on(stage, 'pointerup', pend); on(stage, 'pointercancel', pend);
       on(stage, 'dragstart', e => e.preventDefault());
       /* butoane */
       const fsOk = !!(document.fullscreenEnabled && rf.requestFullscreen), fsb = $('[data-a=fs]'); if (!fsOk) fsb.hidden = true;
+      /* panouri „bottom sheet” pe mobil: unul singur deschis; glisare în jos / buton / Esc / atingere în afară închid */
+      const scrimSync = () => { const o = cs() && (UI.side || !strip$.hidden || !!rf.dataset.sheet); scrim.hidden = !o; rf.classList.toggle('sh', o); rf.querySelectorAll('[data-a=lnk],[data-a=more]').forEach(b => b.setAttribute('aria-expanded', rf.dataset.sheet === (b.dataset.a === 'lnk' ? 'links' : 'more'))); };
+      const closeAll = () => { rf.dataset.sheet = ''; if (UI.side) sideOpen(false); if (!strip$.hidden) setStrip(false); scrimSync(); };
+      const tgSheet = n => { const w = rf.dataset.sheet === n; closeAll(); rf.dataset.sheet = w ? '' : n; scrimSync(); };
+      on(scrim, 'click', closeAll);
+      on(rf, 'pointerdown', e => {
+        const g = e.target.closest('.rf-grab'); if (!g || e.target.closest('button')) return; const sh = g.parentElement, y0 = e.clientY, t0 = performance.now(); let dy = 0; try { g.setPointerCapture(e.pointerId); } catch { }
+        const mv = v => { dy = Math.max(0, v.clientY - y0); sh.style.transition = 'none'; sh.style.transform = `translateY(${dy}px)`; };
+        const up = () => { g.removeEventListener('pointermove', mv); g.removeEventListener('pointerup', up); g.removeEventListener('pointercancel', up); sh.style.transition = ''; sh.style.transform = ''; if (dy > 70 || dy / (performance.now() - t0) > 0.5) closeAll(); };
+        g.addEventListener('pointermove', mv); g.addEventListener('pointerup', up); g.addEventListener('pointercancel', up);
+      });
       const sideTab = t => { UI.tab = t; side.querySelectorAll('[data-t]').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t)); side.querySelectorAll('.rf-pan').forEach(p => p.hidden = p.dataset.p !== t); rf.querySelectorAll('.rf-tools [data-a=search],.rf-tools [data-a=text]').forEach(b => b.setAttribute('aria-expanded', UI.side && b.dataset.a === t)); if (t === 'text') showText(); };
-      const sideOpen = (open, t) => { UI.side = open; side.hidden = !open; rf.classList.toggle('side', open); if (open) sideTab(t || UI.tab); else rf.querySelectorAll('.rf-tools [data-a=search],.rf-tools [data-a=text]').forEach(b => b.setAttribute('aria-expanded', 'false')); later(layout, 30); };
+      const sideOpen = (open, t) => { if (open && cs()) { rf.dataset.sheet = ''; if (!strip$.hidden) setStrip(false); } UI.side = open; side.hidden = !open; rf.classList.toggle('side', open); if (open) sideTab(t || UI.tab); else rf.querySelectorAll('.rf-tools [data-a=search],.rf-tools [data-a=text]').forEach(b => b.setAttribute('aria-expanded', 'false')); scrimSync(); later(layout, 30); };
       on(rf, 'click', e => {
         const b = e.target.closest('[data-a]'); if (!b || b.disabled) return;
         ({ prev: () => step(-1), next: () => step(1), zin: () => zoomTo(z * 1.4), zout: () => zoomTo(z / 1.4),
-          fs: () => document.fullscreenElement ? document.exitFullscreen() : rf.requestFullscreen().catch(() => { }),
+          fs: () => closeAll() || document.fullscreenElement ? document.exitFullscreen() : rf.requestFullscreen().catch(() => { }),
+          thumbs: () => setStrip(strip$.hidden), ov: () => { closeAll(); ov.hidden ? openOv() : closeOv(); }, x: closeAll, lnk: () => tgSheet('links'), more: () => tgSheet('more'),
+          snd: () => { UI.snd = !UI.snd; LSS('asfan-rf-snd', UI.snd ? '1' : '0'); sbtn.setAttribute('aria-pressed', UI.snd); if (UI.snd) rustle(); }, listen: () => {},
           search: () => sideOpen(!(UI.side && UI.tab === 'search'), 'search'), text: () => sideOpen(!(UI.side && UI.tab === 'text'), 'text') })[b.dataset.a]();
       });
       on(side, 'click', e => { const t = e.target.closest('[data-t]'); if (t) sideTab(t.dataset.t); });
+      on(document, 'keydown', e => { if (e.key === 'Escape' && cs() && !e.defaultPrevented && ov.hidden && !scrim.hidden) { e.preventDefault(); closeAll(); } });
+      on(rf, 'click', e => { if (e.target.closest('.rf-links a')) { rf.dataset.sheet = ''; scrimSync(); } const t = e.target.closest('.rf-tgl'); if (t) { const o = tp.classList.toggle('mo'); t.setAttribute('aria-expanded', o); } });
       on(document, 'fullscreenchange', () => { const f = document.fullscreenElement === rf; fsb.setAttribute('aria-pressed', f); fsb.textContent = f ? _('Ieși din ecran complet') : _('Ecran complet'); later(layout, 60); });
-      on($('.rf-go'), 'submit', e => { e.preventDefault(); const v = parseInt(gi.value, 10); if (v) goPage(v); });
+      on($('.rf-go'), 'submit', e => { e.preventDefault(); const v = parseInt(gi.value, 10); if (v) { goPage(v); closeAll(); } });
       on(document, 'keydown', e => {
-        if (e.defaultPrevented || e.altKey || e.metaKey || e.ctrlKey || e.target.closest('input,textarea,select,[contenteditable]')) return;
+        if (e.defaultPrevented || e.altKey || e.metaKey || e.ctrlKey || e.target.closest('input,textarea,select,[contenteditable]') || !ov.hidden) return;
         const k = { ArrowLeft: () => step(-1), ArrowRight: () => step(1), Home: () => goSpread(0), End: () => goSpread(spreads.length - 1), '+': () => zoomTo(z * 1.4), '=': () => zoomTo(z * 1.4), '-': () => zoomTo(z / 1.4), 0: () => zoomTo(1) }[e.key];
         if (k) { e.preventDefault(); k(); }
       });
       if (window.ResizeObserver) { const ro = new ResizeObserver(() => layout()); ro.observe(stage); cleanups.push(() => ro.disconnect()); } else on(window, 'resize', layout);
+      vvSync(); on(window, 'resize', () => { vvSync(); rq(); }); on(window, 'orientationchange', () => { vvSync(); rq(); later(() => { vvSync(); rq(); }, 300); });
+      if (window.visualViewport) { on(visualViewport, 'resize', () => { vvSync(); rq(); }); on(visualViewport, 'scroll', vvSync); }
+      on(cmq, 'change', rq); cleanups.push(() => html.classList.remove('rf-lock'));
       cleanups.push(() => { if (document.fullscreenElement === rf) document.exitFullscreen().catch(() => { }); });
       /* bara laterală: căutare + text */
       const qIn = $('#rf-q'), sst = side.querySelector('.rf-st'), sbox = side.querySelector('[data-p=search]'), sul = side.querySelector('.rf-res'); let lastRes = null;
@@ -239,7 +358,7 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
       };
       let st = 0; qIn.value = UI.q; on(qIn, 'input', () => { clearTimeout(st); st = setTimeout(doSearch, 350); });
       on(sbox.querySelector('form'), 'submit', e => { e.preventDefault(); clearTimeout(st); doSearch(); });
-      on(sul, 'click', e => { const a = e.target.closest('a[data-id]'); if (!a || a.dataset.id !== it.id || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); goPage(+a.dataset.p); });
+      on(sul, 'click', e => { const a = e.target.closest('a[data-id]'); if (a && a.dataset.id !== it.id) { UI.side = true; UI.tab = 'text'; } if (!a || a.dataset.id !== it.id || e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); goPage(+a.dataset.p); UI.tab = 'text'; sideOpen(true, 'text'); });
       const txtBox = side.querySelector('.rf-txt'), tnote = side.querySelector('.rf-tn');
       const terms = () => [...new Set(prep(UI.q).n.split(/\s+/).filter(t => t.length > 1))];
       let tk = 0; const refreshText = () => { if (UI.side && UI.tab === 'text') showText(); };
@@ -247,7 +366,102 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
         const my = ++tk; txtBox.textContent = _('Se încarcă…'); const arr = await getText(it.id); if (my !== tk || dead) return;
         const sp = spreads[si], ts = UI.q ? terms() : [], ps = [sp.l, sp.r].filter(Boolean);
         tnote.textContent = it.ocr ? _('Text recunoscut automat (OCR); poate conține erori.') : '';
-        txtBox.innerHTML = ps.map(p => { const t = (arr[p - 1] || '').trim(); return `<h3>${esc(_('pagina {0}', p))}</h3><div class="rf-pre">${t ? (ts.length ? markUp(t, ts) : esc(t)) : `<span class="muted">${esc(_('Nu există text pentru această pagină.'))}</span>`}</div>`; }).join('');
+        txtBox.innerHTML = ps.map(p => { const t = (arr[p - 1] || '').trim(); return `<h3>${esc(_('pagina {0}', p))}</h3><div class="rf-pre" data-pg="${p}">${t ? (ts.length ? markUp(t, ts) : esc(t)) : `<span class="muted">${esc(_('Nu există text pentru această pagină.'))}</span>`}</div>`; }).join('');
+        hl(); const mk = txtBox.querySelector('mark'); if (mk) mk.scrollIntoView({ block: 'nearest', behavior: reduced() ? 'auto' : 'smooth' });
+      }
+
+      /* ---------- miniaturi, prezentare generală ---------- */
+      const strip$ = $('#rf-strip'), ov = $('#rf-ov'), contBox = $('.rf-cont'), tbtn = $('[data-a=thumbs]'), obtn = $('[data-a=ov]'), sbtn = $('[data-a=snd]');
+      const tsrc = p => BASE + it.id + '/t' + pad(p) + '.webp';
+      const lbl = p => p === 1 ? _('Copertă') : p === N && N > 2 ? _('Contracopertă') : p;
+      const thumb = p => `<button type="button" class="rf-t" data-p="${p}" aria-label="${esc(_('pagina {0}', p))}"><img loading="lazy" decoding="async" src="${tsrc(p)}" width="${it.tw || 150}" height="${it.th || Math.round(150 / ratio)}" alt=""><span>${esc(lbl(p))}</span></button>`;
+      const hasT = () => it.thumbs === true;
+      let sbuilt = false, lastStrip = '';
+      const strip = () => {
+        if (!hasT() || strip$.hidden || !spreads[si]) return;
+        if (!sbuilt) { sbuilt = true; strip$.querySelector('.rf-sl').innerHTML = Array.from({ length: N }, (_x, i) => thumb(i + 1)).join(''); }
+        const sp = spreads[si]; let first = null;
+        strip$.querySelectorAll('.rf-t').forEach(b => { const on = +b.dataset.p === sp.l || +b.dataset.p === sp.r; b.toggleAttribute('aria-current', on); if (on && !first) first = b; });
+        if (first && lastStrip !== first.dataset.p) { lastStrip = first.dataset.p; if (cs()) first.scrollIntoView({ block: 'nearest' }); else strip$.scrollTo({ left: first.offsetLeft - strip$.clientWidth / 2 + first.offsetWidth, behavior: reduced() ? 'auto' : 'smooth' }); }
+      };
+      const setStrip = on => { if (on && cs()) { rf.dataset.sheet = ''; if (UI.side) sideOpen(false); } UI.th = on; strip$.hidden = !on || !hasT(); rf.classList.toggle('th', !strip$.hidden); tbtn.setAttribute('aria-pressed', !strip$.hidden); lastStrip = ''; strip(); scrimSync(); later(layout, 30); };
+      const closeOv = () => { if (ov.hidden) return; ov.hidden = true; obtn.setAttribute('aria-expanded', 'false'); obtn.focus(); };
+      const openOv = () => {
+        if (!ov.dataset.b) { ov.dataset.b = 1; ov.innerHTML = `<div class="rf-ovh"><strong>${esc(title)}</strong><button type="button" class="rf-b" data-o="x">${_('Închide')}</button></div><div class="rf-og">${Array.from({ length: N }, (_x, i) => thumb(i + 1)).join('')}</div>`; }
+        ov.hidden = false; obtn.setAttribute('aria-expanded', 'true');
+        const sp = spreads[si]; ov.querySelectorAll('.rf-t').forEach(b => b.toggleAttribute('aria-current', +b.dataset.p === sp.l || +b.dataset.p === sp.r));
+        const c = ov.querySelector('[aria-current]') || ov.querySelector('.rf-t'); c && c.focus({ preventScroll: true }); c && c.scrollIntoView({ block: 'center' });
+      };
+      on(ov, 'click', e => { if (e.target.closest('[data-o=x]')) return closeOv(); const b = e.target.closest('.rf-t'); if (b) { goPage(+b.dataset.p); closeOv(); } });
+      on(strip$, 'click', e => { const b = e.target.closest('.rf-t'); if (b) goPage(+b.dataset.p); });
+      on(document, 'keydown', e => { if (e.key === 'Escape' && !ov.hidden) { e.preventDefault(); closeOv(); } });
+      const thumbsReady = () => { if (!hasT()) return; tbtn.hidden = obtn.hidden = false; setStrip(cs() ? false : UI.th === undefined ? innerWidth >= 900 : UI.th); };
+      if (it.thumbs === undefined) fetch(BASE + it.id + '/meta.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(m => { if (dead) return; it.thumbs = !!m.thumbs; if (m.tw) it.tw = m.tw; if (m.th) it.th = m.th; thumbsReady(); }); else thumbsReady();
+      sbtn.setAttribute('aria-pressed', UI.snd);
+      /* ---------- continuă de la pagina X ---------- */
+      const saved = lastGet(it.id);
+      if (!startPage && saved > 1 && saved <= N) {
+        hold = true; contBox.hidden = false;
+        contBox.innerHTML = `${esc(_('Ai citit ultima dată până la pagina {0}.', saved))} <button type="button" class="rf-b" data-c="go">${esc(_('Continuă de la pagina {0}', saved))}</button> <button type="button" class="rf-b" data-c="no">${_('De la început')}</button>`;
+        on(contBox, 'click', e => { const b = e.target.closest('[data-c]'); if (!b) return; contBox.hidden = true; if (b.dataset.c === 'go') goPage(saved); hold = false; lastSet(it.id, page); });
+      }
+      /* ---------- lectură audio ---------- */
+      const T = window.FANTTS, syn = window.speechSynthesis, canTts = !!(T && syn && typeof SpeechSynthesisUtterance !== 'undefined');
+      const lb = $('[data-a=listen]'), tp = $('#rf-tts'), rd = { on: false, p: 1, ci: 0, tok: 0, lang: 'ro', nav: false };
+      const hl = () => { [L, R].forEach(sl => { const im = sl.firstElementChild; sl.classList.toggle('rd', !!(rd.on && im && +im.dataset.p === rd.p)); }); txtBox.querySelectorAll('[data-pg]').forEach(d => d.classList.toggle('rd', rd.on && +d.dataset.pg === rd.p)); };
+      if (canTts) {
+        lb.hidden = false;
+        const vsel = tp.querySelector('.tts-voice'), rsel = tp.querySelector('.tts-rate'), st = tp.querySelector('.tts-st'), play = tp.querySelector('.tts-play'), tl = tp.querySelector('.rf-tl');
+        let pref = {}; try { pref = JSON.parse(T.LS('asfan-tts') || '{}'); } catch { } if (pref.rate) rsel.value = pref.rate;
+        const ulang = cfg.lang || 'ro', dn = c => { try { return new Intl.DisplayNames([ulang], { type: 'language' }).of(c); } catch { return c; } };
+        let voices = [], used = '', fb = '';
+        const cur = () => voices.find(v => v.voiceURI === vsel.value) || voices[0];
+        const note = () => { const v = cur(); if (!rd.on || !st.textContent) st.textContent = voices.length ? [fb, v && !v.localService ? _('Voce online (☁): textul poate fi trimis furnizorului vocii.') : ''].filter(Boolean).join(' ') : _('Nu există o voce pentru limba {0} pe acest dispozitiv. Instalează una în setările sistemului (de ex. voci „Natural”, „Premium” sau „Enhanced”).', dn(rd.lang)); };
+        const loadV = () => {
+          const all = syn.getVoices(), lg = rd.lang; used = lg; voices = [];
+          for (const g of (T.FB[lg] || [lg])) { const l2 = all.map(v => [v, T.score(v, g)]).filter(x => x[1] >= 0).sort((a, b) => b[1] - a[1]).map(x => x[0]); if (l2.length) { voices = l2; used = g; break; } }
+          vsel.innerHTML = voices.map((v, i) => `<option value="${esc(v.voiceURI)}">${i === 0 ? '★ ' : ''}${esc(v.name)}${used !== lg ? ' (' + esc(v.lang) + ')' : ''}${v.localService ? '' : ' ☁'}</option>`).join('');
+          fb = voices.length && used !== lg ? _('Nu există o voce pentru limba {0} pe acest dispozitiv; se folosește cea mai apropiată: {1}.', dn(lg), dn(used)) : '';
+          const want = pref[lg]; if (want && voices.some(v => v.voiceURI === want)) vsel.value = want;
+          vsel.hidden = !voices.length; play.disabled = !voices.length; tl.textContent = _('Limba paginii: {0}', dn(lg)); st.textContent = ''; note();
+        };
+        const pd = new Map();
+        const pageData = async p => { if (pd.has(p)) return pd.get(p); await getText(it.id); const t = clean((TXT.get(it.id) || [])[p - 1]), d = { ok: nl(t) >= 40, lang: detect(t, rd.lang), chunks: T.split(t.replace(/\n/g, ' ')) }; pd.set(p, d); return d; };
+        const ui2 = () => { play.setAttribute('aria-pressed', rd.on); play.innerHTML = rd.on ? `⏸ <span>${_('Pauză')}</span>` : `▶ <span>${_('Ascultă')}</span>`; lb.setAttribute('aria-pressed', !tp.hidden); hl(); };
+        const halt = () => { rd.tok++; try { syn.cancel(); } catch { } };
+        const end = () => { rd.on = false; halt(); rd.ci = 0; ui2(); };
+        const run = async () => {
+          const my = ++rd.tok; if (!rd.on) return;
+          if (rd.p > N) return end();
+          const d = await pageData(rd.p); if (my !== rd.tok || !rd.on) return;
+          if (!d.ok) { rd.p++; rd.ci = 0; return run(); } /* gunoi OCR: pagina se sare */
+          if (d.lang !== rd.lang || !voices.length) { rd.lang = d.lang; loadV(); }
+          if (!voices.length) return end();
+          if (!inSp(rd.p)) { rd.nav = true; goPage(rd.p); }
+          ui2(); let ci = Math.min(rd.ci, d.chunks.length);
+          const nx = () => {
+            if (my !== rd.tok || !rd.on) return; rd.ci = ci;
+            if (ci >= d.chunks.length) { rd.p++; rd.ci = 0; return run(); }
+            const u = new SpeechSynthesisUtterance(d.chunks[ci]), v = cur(); u.lang = v ? v.lang : rd.lang; if (v) try { u.voice = v; } catch { } u.rate = +rsel.value || 1;
+            u.onend = () => { if (my === rd.tok && rd.on) { ci++; nx(); } };
+            u.onerror = e => { if (my === rd.tok && e.error !== 'canceled' && e.error !== 'interrupted') { end(); st.textContent = _('Lectura nu a putut porni. Încearcă altă voce.'); } };
+            try { syn.speak(u); } catch { end(); }
+          };
+          nx();
+        };
+        const start = p => { rd.on = true; rd.p = p; rd.ci = 0; halt(); st.textContent = ''; try { syn.resume(); } catch { } later(run, 60); ui2(); };
+        rd.restart = () => { if (rd.on) start(page); };
+        play.onclick = () => { if (rd.on) { rd.on = false; halt(); ui2(); } else { rd.on = true; halt(); st.textContent = ''; try { syn.resume(); } catch { } later(run, 60); ui2(); if (!rd.p || !inSp(rd.p)) { rd.p = page; rd.ci = 0; } } };
+        tp.querySelector('.tts-prev').onclick = () => start(Math.max(1, (rd.on || inSp(rd.p) ? rd.p : page) - 1));
+        tp.querySelector('.tts-next').onclick = () => start(Math.min(N, (rd.on || inSp(rd.p) ? rd.p : page) + 1));
+        tp.querySelector('.tts-stop').onclick = () => { end(); rd.p = page; note(); };
+        vsel.onchange = () => { pref[rd.lang] = vsel.value; T.LS('asfan-tts', JSON.stringify(pref)); st.textContent = ''; note(); if (rd.on) { halt(); later(run, 60); } };
+        rsel.onchange = () => { pref.rate = rsel.value; T.LS('asfan-tts', JSON.stringify(pref)); if (rd.on) { halt(); later(run, 60); } };
+        lb.onclick = () => { if (cs() && !scrim.hidden) { closeAll(); if (!tp.hidden) return; } tp.hidden = !tp.hidden; if (tp.hidden) { end(); } else { rd.lang = 'ro'; loadV(); rd.p = page; } ui2(); later(layout, 30); };
+        const vc = () => { if (!tp.hidden) loadV(); };
+        if (syn.addEventListener) syn.addEventListener('voiceschanged', vc); else syn.onvoiceschanged = vc;
+        cleanups.push(() => { rd.on = false; rd.tok++; try { syn.cancel(); } catch { } if (syn.removeEventListener) syn.removeEventListener('voiceschanged', vc); });
+        on(window, 'pagehide', () => { rd.on = false; try { syn.cancel(); } catch { } });
       }
       layout();
       if (UI.side) { sideOpen(true, UI.tab); if (UI.q) doSearch(); }

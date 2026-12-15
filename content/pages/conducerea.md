@@ -18,9 +18,6 @@ Responsabil pentru afaceri organizaționale și corespondența coaliției. Punct
 
 **Gheorghe Tănase** — Purtător de cuvânt
 
-**Gheorghe Cohal** — Jurist  
-Analistul de imagine al FAN. Autor al multor articole și investigații de teren, inclusiv analiza detaliată a Piesei de aluminiu de la Aiud și a cazului Pupezeni.
-
 ## Boardul inițial
 
 - **Chairman** — Nume: Ion Hobana (1931–2011) — Profesie: Scriitor, critic literar, ufolog
@@ -31,4 +28,4 @@ Analistul de imagine al FAN. Autor al multor articole și investigații de teren
 
 ## Colaboratori
 
-**Adrian Butoianu** — inginer, fost vicepreședinte. **Cătălin Bănică** — inginer, fost purtător de cuvânt, investigator de teren (Nănești, Rm. Vâlcea). **Călin N. Turcu** (1942–2006) — inginer din Vălenii de Munte, organizatorul echipei RUFOR (1977), arhiva „samizdat” a revistei (27 numere, 1979–86), donator al celei mai mari biblioteci OZN din România (650+ volume, devenită fond FAN). **Florin Gheorghiță** — inginer din Iași, autor de cărți de referință. **Emil Străinu** — general în retragere, martor direct la cazul Alexeni 1984. **Adrian Pătruț** — președintele Societății Române de Parapsihologie. **Vlad-Ionuț Musceleanu**, **Cezar Darac**, **George Zârnescu**, **Ionel Constantinescu**, **Ioan Dorel Bizeu**, **Alexandru Cosma**, **Daniel Botgros**, **Jean Blagoi** — corespondenți, investigatori, martori.
+**Gheorghe Cohal** — jurist, fost membru al boardului, analistul de imagine al FAN. Autor al multor articole și investigații de teren, inclusiv analiza detaliată a Piesei de aluminiu de la Aiud și a cazului Pupezeni. **Adrian Butoianu** — inginer, fost vicepreședinte. **Cătălin Bănică** — inginer, fost purtător de cuvânt, investigator de teren (Nănești, Rm. Vâlcea). **Călin N. Turcu** (1942–2006) — inginer din Vălenii de Munte, organizatorul echipei RUFOR (1977), arhiva „samizdat” a revistei (27 numere, 1979–86), donator al celei mai mari biblioteci OZN din România (650+ volume, devenită fond FAN). **Florin Gheorghiță** — inginer din Iași, autor de cărți de referință. **Emil Străinu** — general în retragere, martor direct la cazul Alexeni 1984. **Adrian Pătruț** — președintele Societății Române de Parapsihologie. **Vlad-Ionuț Musceleanu**, **Cezar Darac**, **George Zârnescu**, **Ionel Constantinescu**, **Ioan Dorel Bizeu**, **Alexandru Cosma**, **Daniel Botgros**, **Jean Blagoi** — corespondenți, investigatori, martori.

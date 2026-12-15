@@ -18,9 +18,6 @@ Responsable des affaires d’organisation et de la correspondance avec la coalit
 
 **Gheorghe Tănase** — Porte-parole
 
-**Gheorghe Cohal** — Juriste  
-Analyste d’images de FAN. Auteur de nombreux articles et enquêtes de terrain, dont l’analyse détaillée de l’artefact d’aluminium d’Aiud et du cas de Pupezeni.
-
 ## Conseil fondateur
 
 - **Président** — Nom : Ion Hobana (1931–2011) — Profession : écrivain, critique littéraire, ufologue
@@ -31,4 +28,4 @@ Analyste d’images de FAN. Auteur de nombreux articles et enquêtes de terrain,
 
 ## Collaborateurs
 
-**Adrian Butoianu** — ingénieur, ancien vice-président. **Cătălin Bănică** — ingénieur, ancien porte-parole, enquêteur de terrain (Nănești, Rm. Vâlcea). **Călin N. Turcu** (1942–2006) — ingénieur de Vălenii de Munte, organisateur de l’équipe RUFOR (1977), gardien des archives samizdat de la revue (27 numéros, 1979–86), donateur de la plus grande bibliothèque OVNI de Roumanie (plus de 650 volumes, aujourd’hui le fonds de FAN). **Florin Gheorghiță** — ingénieur de Iași, auteur de plusieurs ouvrages de référence. **Emil Străinu** — général à la retraite, témoin direct du cas d’Alexeni 1984. **Adrian Pătruț** — président de la Société roumaine de parapsychologie. **Vlad-Ionuț Musceleanu**, **Cezar Darac**, **George Zârnescu**, **Ionel Constantinescu**, **Ioan Dorel Bizeu**, **Alexandru Cosma**, **Daniel Botgros**, **Jean Blagoi** — correspondants, enquêteurs, témoins.
+**Gheorghe Cohal** — juriste, ancien membre du conseil, analyste d’images de FAN. Auteur de nombreux articles et enquêtes de terrain, dont l’analyse détaillée de l’artefact d’aluminium d’Aiud et du cas de Pupezeni. **Adrian Butoianu** — ingénieur, ancien vice-président. **Cătălin Bănică** — ingénieur, ancien porte-parole, enquêteur de terrain (Nănești, Rm. Vâlcea). **Călin N. Turcu** (1942–2006) — ingénieur de Vălenii de Munte, organisateur de l’équipe RUFOR (1977), gardien des archives samizdat de la revue (27 numéros, 1979–86), donateur de la plus grande bibliothèque OVNI de Roumanie (plus de 650 volumes, aujourd’hui le fonds de FAN). **Florin Gheorghiță** — ingénieur de Iași, auteur de plusieurs ouvrages de référence. **Emil Străinu** — général à la retraite, témoin direct du cas d’Alexeni 1984. **Adrian Pătruț** — président de la Société roumaine de parapsychologie. **Vlad-Ionuț Musceleanu**, **Cezar Darac**, **George Zârnescu**, **Ionel Constantinescu**, **Ioan Dorel Bizeu**, **Alexandru Cosma**, **Daniel Botgros**, **Jean Blagoi** — correspondants, enquêteurs, témoins.

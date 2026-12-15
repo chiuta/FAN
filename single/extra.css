@@ -666,7 +666,7 @@ svg.gc{background:transparent}
 .promos{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:1180px;margin:0 auto;padding:1rem clamp(1rem,3vw,2rem)}
 .promos .course-promo{background:none;border:0;padding:0;margin:0}.promos .course-promo .wrap{max-width:none;height:100%;margin:0;padding:1.4rem 1.6rem}
 .promos .cp-grid.one{max-width:none}.promos .course-promo .lead{font-size:1.02rem;line-height:1.55}.promos .course-promo h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
-@media(max-width:860px){.promos{grid-template-columns:1fr}}
+@media(max-width:860px){.promos{grid-template-columns:minmax(0,1fr)}}.promos>*,.promos .cp-body,.promos .lead{min-width:0;overflow-wrap:anywhere}
 
 /* CLS: spațiu rezervat pentru imagini */
 .pc img.post-cover{width:100%;height:auto;aspect-ratio:740/480;object-fit:cover;max-height:460px;background:var(--bg2)}
@@ -742,3 +742,22 @@ svg.gc{background:transparent}
 .promos .cp-vp{grid-column:1/-1}
 
 .promos .cp-cat{grid-column:1/-1}
+
+/* ---- mobil/atingere: ținte ≥44px, fără depășiri, tipografie fluidă ---- */
+@media(max-width:900px),(pointer:coarse){
+.chips a,.share a,.share button,.acts button,.tl-dec a,.tts button,.tts select,select,.more .btn,.cp-btn,button.btn,.cdbar a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
+.tl-dec a{padding:.2rem .8rem}
+select,input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),textarea{font-size:max(16px,1em)}
+.btn{min-height:44px}
+.top .brand,.ro-more{min-height:44px}.ro-more{display:inline-flex;align-items:center}
+}
+@media(max-width:760px){
+.top{gap:.4rem}.top .brand{flex:1 1 0;min-width:0;min-height:44px;margin-right:0}.top .brand span{min-width:0}.top .brand b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top #tema{margin-left:0}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.page h1,.post h1{font-size:clamp(1.7rem,7.2vw,2.4rem);overflow-wrap:anywhere;hyphens:auto}
+.prose table{font-size:.92rem}.prose td,.prose th{overflow-wrap:anywhere}
+.prose iframe,.prose video,.prose embed,.prose object{max-width:100%}
+.share{gap:.4rem}
+}
+@media(max-width:380px){.hero h1{font-size:clamp(2.8rem,15vw,3.4rem)}.eyebrow{letter-spacing:.16em}}
