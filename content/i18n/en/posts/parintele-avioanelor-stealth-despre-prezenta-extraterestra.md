@@ -1,0 +1,23 @@
+---
+title: The father of “stealth” aircraft on the extraterrestrial presence
+summary: As stated in an article in the May 2010 issue of the MUFON UFO Journal, Benjamin Robert Rich, nicknamed the father of “stealth” aircraft, former director, between 1975 and 1991, of Lockheed Skunk Works…
+---
+
+As emerges from an article that appeared in the May 2010 issue of the MUFON UFO Journal, Benjamin Robert Rich (1925–1995), nicknamed the father of “stealth” aircraft, former director, between 1975 and 1991, of Lockheed Skunk Works, admitted on his deathbed that he had had access to evidence of the extraterrestrial presence on Earth.
+
+Skunk Works was an official nickname of the Lockheed Martin company when it carried out advanced programmes, including the famous military aircraft U-2, SR-7 Blackbird, F-117 Nighthawk, F-22 Raptor and F-35 Lightning II. Ben Rich took part in the design of these, as well as of other aircraft, many of them still secret. The article in the MUFON UFO Journal, written by Tom Keller, an aerospace engineer who worked as a computer analyst for NASA's Jet Propulsion Laboratory, reproduces a series of statements by Ben Rich, made on his deathbed, concerning the reality of extraterrestrial visitors descending from UFOs and the possibility of American military personnel travelling among the stars. We quote some of them below.
+
+“At Skunk Works we were a small but very close-knit group, consisting of about fifty veteran engineers and designers, and perhaps about a hundred mechanics and workers.
+Our objective was to build small series of very advanced aircraft, for ultra-secret missions.”
+
+ 
+
+“We already possess the means necessary for interstellar flight, but these technologies are locked away in black projects. It would be a divine miracle if they ever came to benefit humanity.” “With the technologies we have, we can bring ET home. It would not take a human lifetime to do so. There is an error in the equations and we know what it is. We have the capability to fly among the stars. First of all you must understand that we will not reach the stars by chemical propulsion. Secondly, we must design a new propulsion technology. What we have to do is show where Einstein went wrong.”
+
+Asked how UFO propulsion works, Rich answered with another question: “but how does extrasensory perception work?”, then explaining that the explanation lies in the fact that all points in time and space are connected to one another.
+
+In a 1999 e-mail, the ufologist William L. “Bill” McDonald stated that another legendary Lockheed engineer – John Andrews, a good friend of Rich's – had confirmed to him, in numerous conversations, that the famous unmanned military vehicles (UCAVs) built by this company, as well as other military aircraft, used almost “biomorphic” principles inspired by the extraterrestrial craft that crashed at Roswell. Ben Rich is said to have told Andrews, before dying of cancer, that there are two kinds of UFOs: “some that we built, others that THEY built”. Rich's opinion was initially that the general public must not be told the truth about UFOs and extraterrestrials, because ordinary people would never be able to live with such a truth. Yet in his last months of life he began to wonder “whether that «international corporate board of directors», which is concerned with the «subject», might not perhaps represent an even bigger problem for the personal freedom of citizens than the presence of non-terrestrial visitors”. These ideas are also contained in letters sent by Rich to Andrews as early as 1986, letters that are known and reproduced, including on the internet.
+
+Recently, Boyd Bushman too, a leading researcher at Lockheed Martin Skunk Works, Texas Instruments and Hughes Aircraft, one of the inventors of the Stinger missile, stated “the extraterrestrial UFO visitors are real”.
+
+On the same occasion, to highlight the secrecy surrounding military uses of the UFO phenomenon, an incident was recalled. In 1997 Vice Admiral Thomas R. Wilson, who was head of intelligence for the Joint Chiefs of Staff (and later became director of the US Defense Intelligence Agency), was extremely frustrated when he was given the code names of UFO-related projects and identified those responsible in the corporations involved, but they denied him access to the projects, on the grounds that access is permitted only to those who “absolutely need to know the information in question”, which was not his case. The incident was known and was also confirmed by a naval officer, and by several ufologists, among them Steven Greer and Richard Dolan, as well as by the astronaut Edgar Mitchell, the sixth man to set foot on the Moon.

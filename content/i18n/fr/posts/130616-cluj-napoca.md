@@ -1,0 +1,6 @@
+---
+title: 130616 Cluj Napoca
+summary: S.H., de Cluj-Napoca, étudiant en 6e année, a observé le 16 juin 2013, à 22 h 30, pendant 6 à 7 minutes, avec son amie, à peu près au-dessus de la forêt de Hoia-Baciu, une lumière ponctuelle immobile, à 15–30 degrés…
+---
+
+S.H., de Cluj-Napoca, étudiant en 6e année, a observé le 16.06.2013, à 22 h 30, pendant 6-7 minutes, avec son amie, à peu près au-dessus de la forêt de Hoia-Baciu, une lumière ponctuelle, immobile, située à 15-30 degrés par rapport à l'horizontale. L'intensité de la lumière était à peu près celle d'un lampadaire vu de loin. Le phénomène a été filmé avec l'appareil photo de son amie. La lumière scintillait, avec une fréquence d'environ une seconde. Au début, elle était rouge, puis jaune. Au bout d'une minute environ, elle est descendue de quelques degrés, puis s'est arrêtée. Après encore 1 minute, elle est de nouveau descendue et s'est déplacée vers la droite. La lumière s'est intensifiée et était alternativement rouge ou bleue. À la 4e minute du film, elle est entrée un instant dans un nuage puis, après en être sortie, son intensité a apparemment augmenté, après quoi elle est complètement descendue et a disparu du champ de vision des témoins.

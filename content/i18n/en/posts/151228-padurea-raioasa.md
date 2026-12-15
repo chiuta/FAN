@@ -1,0 +1,25 @@
+---
+title: 151228 Padurea Raioasa
+summary: Ms Cristina Cici from Bucharest, Chitilei road, says that during 2015, and before that, at least five times — and not only she but several other people interested in such things — she saw strange lights in the sky above the Pădurea…
+---
+
+Ms Cristina Cici (a name she uses publicly on Facebook), from Bucharest, Chitilei road, says that during 2015, and before that, at least 5 times — and not only she but several other people interested in such things — she saw strange lights in the sky above the Pădurea Răioasa forest (that is, to the north-west, beyond the town of Chitila), for example "2 lights in the sky that kept switching on and off", or "a light that was spinning, then stopped on the spot and at one point vanished". She says that, although the area is populated, national road 7 towards Piteşti and Târgovişte passing through it, "people don't look up when they drive".
+
+ One observation took place on 28 December 2015. The witness was passing through this area, at around midnight, in a car, together with two other people. They all saw above the forest, very close, a luminous object. "While it was flying, the lights were at 4 angles" and "it had the shape of a pentagon", which then became round, "as if it had changed its shape". It had "a diameter of over 5 metres and had lights on the sides, blue and white, very visible". The object, initially moving, stopped above the treetops of the forest, at an altitude the witness could not estimate, and, after a short time, vanished. While the object was moving, an aeroplane passed above it, but much higher and much faster.
+
+ The person who was driving the car "was afraid to stop". The witnesses wanted to film or photograph the apparition, but "all our phones switched off, died, inexplicably", although their batteries were charged. She had a 12-megapixel phone.
+
+ Those who commented on the observation said it could have been an aeroplane coming in to land or a drone fitted with lights, perhaps a larger one. The witness mentioned, however, that she had seen lights in the sky in that area many times and knows how to tell an aeroplane, a helicopter, a drone and so on apart, and what she saw was none of these. There was a strong wind, which a drone would hardly have withstood: neither flying nor hovering in place at such a height.
+
+ Cristina volunteered, together with the other people who were witnesses, to take part in a systematic observation of these apparitions, provided that she had special, high-performance equipment at her disposal.
+
+ On 28 December 2015, at around midnight, three people who were in a car saw above the Pădurea Răioasa forest, very close, a spectacular luminous object.
+Ms Cristina Cici (a name she uses publicly on Facebook), from Bucharest, Chitilei road, says that during 2015, and before that, at least 5 times — and not only she but several other people interested in such things — she saw strange lights in the sky above the Pădurea Răioasa forest (that is, to the north-west, beyond the town of Chitila), for example "2 lights in the sky that kept switching on and off", or "a light that was spinning, then stopped on the spot and at one point vanished". She says that, although the area is populated, national road 7 towards Piteşti and Târgovişte passing through it, "people don't look up when they drive".
+
+ One observation took place on 28 December 2015. The witness was passing through this area, at around midnight, in a car, together with two other people. They all saw above the forest, very close, a luminous object. "While it was flying, the lights were at 4 angles" and "it had the shape of a pentagon", which then became round, "as if it had changed its shape". It had "a diameter of over 5 metres and had lights on the sides, blue and white, very visible". The object, initially moving, stopped above the treetops of the forest, at an altitude the witness could not estimate, and, after a short time, vanished. While the object was moving, an aeroplane passed above it, but much higher and much faster.
+
+ The person who was driving the car "was afraid to stop". The witnesses wanted to film or photograph the apparition, but "all our phones switched off, died, inexplicably", although their batteries were charged. She had a 12-megapixel phone.
+
+ Those who commented on the observation said it could have been an aeroplane coming in to land or a drone fitted with lights, perhaps a larger one. The witness mentioned, however, that she had seen lights in the sky in that area many times and knows how to tell an aeroplane, a helicopter, a drone and so on apart, and what she saw was none of these. There was a strong wind, which a drone would hardly have withstood: neither flying nor hovering in place at such a height.
+
+ Cristina volunteered, together with the other people who were witnesses, to take part in a systematic observation of these apparitions, provided that she had special, high-performance equipment at her disposal.

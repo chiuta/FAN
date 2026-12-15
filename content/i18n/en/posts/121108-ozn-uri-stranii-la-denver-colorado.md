@@ -1,0 +1,28 @@
+---
+title: 121108 Strange UFOs over Denver, Colorado
+summary: On 8 November 2012, the Denver news channel Fox31 reported that a large number of unidentified flying objects had been captured above the city of Denver.
+---
+
+On 8 November 2012, the Denver (Colorado) news channel Fox31 announced that a large number of unidentified flying objects had been captured above the city of Denver.
+
+The first to report the phenomenon was a man who recorded the images with a video camera, from a hill, towards the south, looking at the city centre. He stated that "The flying objects appear around midday, at about 1.00, several times during the week". They fly too fast to be seen with the naked eye, but they can be seen on video if you examine the frames in slow motion. In the clips posted on the channel's website, the colour contrast was increased to make it easier to follow the objects. To check the information, a Fox31 photojournalist named Noah Skinner went with a camera to the same hill, also at around 1.00, and he too recorded something inexplicable on video.
+
+The opinion of the aviation expert Steve Cowell, a former commercial pilot, instructor and adviser to the FAA (Federal Aviation Administration) on accident prevention, was also sought. Before looking at the recording, he was convinced that he could offer a logical explanation for the phenomenon. After watching the film, Cowell changed his opinion: "They are not aeroplanes, they are not helicopters, nor drones, nor birds. I cannot identify them". He knew of no aircraft that flew so fast. He added that the objects were not insects either. However, he did not exclude one possibility, namely that they might be pieces of rubbish lifted by the wind. But in his professional opinion, "by definition it is an unidentified flying object".
+
+ 
+
+The FAA monitors all air traffic in the state of Colorado, as indeed over the whole territory of the United States. At Fox31's request, it sent a reply saying "We have checked, through air traffic control, that nobody received any report about the activity you describe... and our employees did not observe anything of the kind either, whether visually or by radar". NORAD (North American Aerospace Defense Command), which watches the skies to prevent possible air attacks against the USA and Canada, has its headquarters near Colorado Springs, about 100 km south of Denver. Asked, they too replied that "we have reviewed the recordings and there was no notable air activity in the Denver area in the period of time you indicated".
+
+The man who made the first recordings, and who did not wish his identity to be disclosed, believed he had located the take-off and landing point of the UFOs, in an area of detached houses in the city.
+
+The initial report, made by Heidi Hemmat at the television channel KDVR of Fox31, left the answer open, asking the website's visitors what they thought it was: UFOs, a secret military test, flying rubbish? The number of responses exceeded all expectations. The young presenter of the programme complained that both those who believed and those who did not questioned her journalistic integrity, accusing her of inventing UFOs.
+
+She then commented: "The phenomenon is unexplained; I have talked to all the experts... I do not know what else I could do". Of course, she was told that she had by no means consulted all the experts and could ask, for example, for a "triangulation test", to determine the distance exactly.
+
+The location from which the recordings were made soon became a place where, after midday, amateurs eager to make recordings gathered. Fox31 was flooded with telephone calls and emails from across the country, but also from distant places such as Greece, Croatia, Japan or Korea. The people at Fox31 commented that this was no wonder, since a Google search for the word "UFO" returns 234 million results, which is of course only a fraction of the 3 billion results for the word "sex", but still exceeds by almost 4 times the 83 million results for the word "Jesus".
+
+Many of those who wrote sent photographs of objects with a similar appearance. Others were convinced that they had "solved the mystery". Most opinions pointed to three solutions: a remote-controlled aircraft, military drones, or insects.
+
+Heidi Hemmat commented that the person who made the first recordings spent several days in the area where the UFOs seemed to take off and land, but did not see any remote-controlled flying toy, and neither did the residents of the neighbourhood. The drone hypothesis had been eliminated by the aviation expert Steve Cowell, who also had initially believed that this was the explanation. He added that he had never seen a remote-controlled flying device fly so erratically. For drones, an authorisation from the FAA is required. It had issued hundreds of such authorisations to the University of Colorado, allowing drones to fly north of Denver; but flying drones over the Denver metropolitan area, where the mysterious object was filmed, was strictly forbidden.
+
+By far the most popular explanation is that of an insect. Many said that most probably it is a fly. Heidi Hemmat showed the recordings to the entomologist Mart Ann Hamilton. "It is a difficult problem. I have never seen anything like it," she said. After reviewing the frames repeatedly, she finally declared "I do not think it is an insect. The shape does not match that of an insect". Of course, her opinion will not convince the sceptics, who will say, as one of the commentators on the case remarked ironically: "UFOs are no longer UFOs, we have identified them all as insects".

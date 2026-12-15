@@ -1,0 +1,46 @@
+---
+title: The mummy of a small extraterrestrial in the Atacama?
+summary: 13 ataboy
+---
+
+![13 ataboy](/media/13-ataboy.jpg)
+
+At the so-called “Citizen Hearing on Disclosure”, held from 29 April to 3 May 2013 in Washington, to persuade the American government to disclose everything it knows about the extraterrestrial presence on Earth, Dr Steven M. Greer presented a feature-length documentary, directed by Amardeep Kaleka, entitled “Sirius”. An important figure in this documentary is the mummy of a dwarf humanoid, with a total length of only 13 centimetres, presumed to be non-terrestrial.
+
+The mummy was discovered in 2003 in the Atacama desert in Chile and was bought by Ramón Navia-Osorio Villar, a businessman interested in the UFO phenomenon, president of an institute of exobiological studies in Barcelona, Spain.
+
+Greer related, in an article of 22 April 2013, that he learned of the mummy’s existence in 2009, and that in September 2012 its owner allowed a detailed examination of it. On that occasion DNA samples were obtained, which were to be examined by a team led by Dr Garry Nolan, professor in the Department of Microbiology and Immunology at Stanford University School of Medicine in California, according to a well-established protocol intended for cases of ancient or old DNA. Dr Ralph Lachman, also of Stanford University, a leading international expert in skeletal dysplasias, was to examine the anomalies of the skeleton, using X-ray and CT scan images.
+
+The Atacama humanoid has a total length of only 13 centimetres, the body being extremely dry but intact. The CT scan clearly shows the internal organs of the chest cavity (the lungs and what appear to be the remains of the heart). There is absolutely no doubt that the specimen is a real organism and not a forgery of any kind, a fact confirmed by both Dr Nolan and Dr Lachman.
+
+The creature has only ten ribs, which has never been observed in humans. The skull is unusual, with a vault that is proportionally much wider than in normal humans. The bones are well developed and are not those of a foetus, but the skeleton shows several anomalies. Importantly, the mandible contains mature, not foetal, teeth. A fracture of the right shoulder is visible, as well as a concave fracture of the skull, in the right posterior-lateral part, which was most probably the cause of death.
+
+As a very important point, Dr Lachman established that the humanoid’s appearance is not the result of any deformity, skeletal dysplasia or genetic defect, or of any known human abnormality. The most interesting conclusion was that the humanoid lived for between 6 and 8 years, as attested by the state of the cartilage in the knees, compared with that of normal humans at different ages. He also specified that there is no known case of a human reaching the age of 6–8 years with a height of only 13 centimetres.
+
+It should be mentioned that Dr Manchon of a radiology centre in Barcelona, who had also examined the specimen, specified that this is not a foetus but a being that probably lived for several years. Contrary to some claims made immediately after the mummy was found, the opinions of the two physicians emphasise that the X-ray images show remarkable differences between the stage of development of the skeleton of a foetus and that of the Atacama humanoid.
+
+The mummified corpse allowed a large quantity of good-quality DNA to be extracted, with little and insignificant damage. Dr Nolan stressed that sequence analysis definitively rules out the hypothesis that the specimen is a monkey. He also noted that the preliminary analysis of the genes did not reveal the usual alterations for dwarfism (people of very short stature). So, if it is a genetic disorder, it has not been found for the moment. In any case, it will take another year or even more before a complete manual analysis of the DNA can be carried out. Dr Nolan mentioned that Neanderthals are, genetically, 99.5% identical to humans, and chimpanzees and other great apes 96–97%.
+
+Nolan intended to continue the investigations in this direction, including submitting the DNA samples to other laboratories for independent examination, before publishing the results in an accredited scientific journal.
+
+The humanoid lived many decades or even centuries ago (the exact date is still unknown). Under these conditions, it is hard to understand how a child could have lived 6–8 years, especially in such an arid and underdeveloped area. Even today, in a neonatal intensive care unit it would be difficult to keep a being of such dimensions alive. If it had been a deformed human creature, said Dr Nolan, it does not seem possible that it could have lived to the age of 6–8 years. In addition, the specimen had visible, well-developed teeth in its mouth, which is not found in foetuses of this size.
+
+The mystery is deepened by the reports of Ramón Navia-Osorio Villar and his associates, who travelled to the area where the mummy was found and obtained information from the indigenous inhabitants. They spoke of UFOs and of small creatures matching the description of the humanoid. There is also information in circulation that there are other similar mummies in hard-to-reach places in the area.
+
+Dr Greer wondered, in conclusion, whether the Atacama humanoid could be a hybrid, of the kind spoken of in accounts of UFO abductions, and whether humanity as a whole might not also be the result of hybridisations, as an effect of contacts with extraterrestrial civilisations over millions of years.
+
+From other sources, which Greer does not specify, it appears that Dr Nolan stated that he believes we are nonetheless dealing with a male indigenous inhabitant of the Chilean area, who probably lived in the last century.
+
+Lee Speigel, of the Huffington Post media group, announced that the mummy, nicknamed “Ata Boy” by the media (short for the name of the Atacama desert), might have an earthly cousin, the so-called “Atta Boy”. This was found by the eccentric millionaire Robert LeRoy Ripley (1890–1949), who popularised many strange things through radio and television programmes called “Believe It or Not!”. Atta Boy, 15 centimetres tall, appears in a photograph from 1933, with reference to the Jivaro (or Shuar) Indians of Peru, known for their techniques of making shrunken human heads by drying them with heated stones.
+
+Neal Thompson, author of a biography of Ripley, said that Ripley left no note of where and how he came into possession of “Atta Boy”. All that is known is that he presented it as belonging to the human species. He was fascinated by the techniques of shrinking bodies by drying (after removing the bones) used by the South American Indians and was convinced that he was dealing with a real human being, miniaturised by mummification. Unfortunately, the origin of the artefact is unknown, and after the 1930s it disappeared completely, perhaps being part of a private collection.
+
+Edward Meyer, vice-president of exhibits and archives at Ripley’s, says that he considers “Atta Boy” to be rather a mummified foetus, since, referring to the techniques of the natives, he said that “I have seen shrunken bodies but they looked completely different”.
+
+However, asks Lee Speigel, what can we say about the coincidences between Ata and Atta? Both have the same height, both were found in neighbouring countries of South America, in the area of the Atacama desert, and both bear the same kind of mysterious features.
+
+As Edward Meyer told The Huffington Post, “I wouldn’t even call it a coincidence. I think it’s the same story 70 or 80 years later.” And regarding “Atta Boy” he added: “I wouldn’t say that there is only one. I personally think it is rather a Bolivian mummy than a body shrunk by the Jivaro tribe.” He added that only three cases are known in which a whole body was shrunk by drying, and all three seem to have been made by a German doctor in Peru. Someone showed him how it is done, as the indigenous people did, with the head, and he wanted to take it a step further, shrinking the whole body. “To shrink the body, all the bones have to be taken out. You can tighten the skin but not the bones. That is one of the things, regarding shrunken heads, that people don’t understand,” Meyer added. “The Jivaro Indians keep the head because they believe that the soul dwells there.”
+
+Could there be some relationship between Ata and Atta? It would be excellent if we could find Atta Boy. Meyer therefore considers the Huffington Post group’s interest in this justified. He gave his e-mail address so that anyone who knows anything about where Atta Boy might be at present could pass on this information to him. What is more, the first person who leads to the identification of the place where Atta Boy is to be found will receive admission passes to the 32 Ripley museums (called “Odditorium”) as well as to the Ripley aquariums. If it were found, its DNA samples could be compared with those of Ata.
+
+The debate attracted not only the attention of ufologists but also produced a short article in the renowned and very serious scientific weekly Science of 10 May 2013. The conclusion: Ata is categorically a human being. Unfortunately, the mystery is thus not solved but becomes even more pronounced.

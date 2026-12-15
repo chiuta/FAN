@@ -1,0 +1,9 @@
+---
+title: 150605 Sighetu Marmatiei
+summary: Notre correspondant Ioan Dorel Bizeu nous signale une apparition OVNI à Sighetu Marmației, le 5 juin 2015, entre 23 h 30 et minuit. Il se trouvait dans la rue avec son voisin A.V. et la fille de celui-ci, D., à Sighetu Marmației…
+---
+
+Notre correspondant Ioan Dorel Bizeu nous signale une apparition OVNI survenue à Sighetu Marmației, le 5 juin 2015, entre 23 h 30 et minuit.
+Il se trouvait dans la rue avec son voisin A.V. et la fille de celui-ci, D., à Sighetu Marmației, quartier Cămara, entre la rue Muncitorilor et la rue Progresului, à environ 25 mètres à l’ouest de la rue Muncitorilor. Tous trois ont vu dans le ciel, à une hauteur de 10 à 15 mètres, un phénomène étrange. Il y avait deux cercles concentriques composés de lumières disposées irrégulièrement, à l’horizontale, d’un diamètre d’environ 30 mètres. Le cercle du milieu était composé de lumières plus petites qui se déplaçaient à une vitesse un peu plus grande, tandis que le plus grand cercle était composé de lumières estimées à environ 50 cm, qui se relayaient à intervalle d’une seconde. Les témoins ont appelé quelques voisins, ainsi que l’épouse du correspondant. Le phénomène s’est répété environ 100 mètres plus loin. Il a essayé de le filmer avec son téléphone (8 mégapixels), mais on ne voit rien sur l’enregistrement.
+
+ Le deuxième soir, ils ont attendu que le phénomène se répète, pensant qu’il s’agissait peut-être d’une projection laser, mais ils n’ont vu, vers 23 h, qu’une lumière entourée d’autres lumières plus petites, à une altitude d’environ 3 km. L’apparition a parcouru le ciel, d’un horizon à l’autre, en un peu plus de 2 minutes. Cet aspect m’a lui aussi intrigué. L’épouse du témoin donne une explication mystique des observations, vu le caractère décrit comme « angélique » de la manifestation.

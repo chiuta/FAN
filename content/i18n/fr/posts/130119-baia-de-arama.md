@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Arama
+summary: À Baia de Aramă, le 19 janvier 2013, vers 20 h 30, l’économiste A.P. a observé, avec d’autres témoins, par la fenêtre du salon, une étrange lumière qui clignotait. Il a ouvert la fenêtre et a suivi l’objet aux jumelles…
+---
+
+À Baia de Aramă (Mehedinți), le 19 janvier 2013, vers 20 h 30, l’économiste A.P. a observé, avec d’autres témoins, par la fenêtre du salon, une étrange lumière qui clignotait. Il a ouvert la fenêtre, a suivi l’objet aux jumelles, puis l’a filmé avec une caméra Sony CDR-X190B. L’objet avait une lumière non naturelle, changeait rapidement de couleur — bleu, rouge, blanc, vert, rose, jaune, avec de nombreuses nuances — et, à travers l’objectif, zoom au maximum, il apparaissait sous la forme d’un petit parachute ou d’un champignon. Il se déplaçait d’est en ouest à une vitesse qui n’était pas constante. Parfois, il semblait disparaître en profondeur puis revenait, perdant sa forme, bien que le zoom n’eût pas été modifié. Un professeur de chimie réputé a estimé que l’atmosphère autour de l’objet était très ionisée, ce qui ne peut se faire qu’à des énergies très élevées, inaccessibles aux technologies actuelles. L’observation entière a duré environ 50 minutes. [Le film a été mis sur YouTube](http://www.youtube.com/watch?v=1lS_2nZceBI), où l’on peut le visionner.

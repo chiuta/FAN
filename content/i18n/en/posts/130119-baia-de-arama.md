@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Arama
+summary: In Baia de Aramă, on 19 January 2013, around 20:30, the economist A.P. and other witnesses saw, through the living-room window, a strange flickering light. He opened the window and followed the object through binoculars…
+---
+
+In Baia de Aramă (Mehedinți), on 19 January 2013, at around 20:30, the economist A.P. saw, together with other witnesses, through the living-room window, a strange flickering light. He opened the window, followed the object through binoculars, then filmed it with a Sony CDR-X190B camera. The object had an unnatural light and changed colour rapidly to blue, red, white, green, pink and yellow, with many shades, and through the lens, with the zoom at maximum, it appeared with the shape of a small parachute or a mushroom. It moved from east to west at a speed that was not constant. Sometimes it apparently disappeared into the depths and then returned, losing its shape, although the zoom had not been changed. A reputed professor of chemistry opined that the atmosphere around the object was very highly ionised, which can only be achieved at very high energies, beyond the reach of current technologies. The whole observation lasted about 50 minutes. [The film was put on YouTube](http://www.youtube.com/watch?v=1lS_2nZceBI), where it can be watched.

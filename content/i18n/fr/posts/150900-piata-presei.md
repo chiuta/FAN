@@ -1,0 +1,8 @@
+---
+title: 150900 Piata Presei
+summary: Mihai Raciu, 40 ans, ingénieur du bâtiment, sortait, un jour du début de septembre 2015, à 15 h, du parc Herăstrău en direction de la Piața Presei, à Bucarest. Juste au-dessus de l’immeuble « tour » sur la gauche, de…
+---
+
+Mihai Raciu, 40 ans, ingénieur du bâtiment, sortait, un jour du début de septembre 2015, à 15 h 00, du parc Herăstrău en direction de la Piața Presei, à Bucarest. Exactement au-dessus de l’immeuble « tour » de gauche, parmi les deux qui se trouvent devant le pavillon Romexpo (donc vers l’ouest-sud-ouest), il a vu, à l’œil nu, quelque chose d’argenté brillant au soleil, ayant la forme et la taille d’un « corps » d’avion, comme une ellipse plus mince, allongée.
+Il se trouvait à une altitude « moyenne » et se déplaçait vers la gauche. Après 5-6 secondes au maximum, il a disparu brusquement, tout simplement, complètement. Le ciel était absolument dégagé (bleu), la journée étant ensoleillée et chaude. Jusque-là, l’« objet » volant s’était vu clairement, brillant au soleil, d’où l’étonnement du témoin lorsqu’il a constaté sa disparition. Il a attendu quelques minutes, espérant le revoir, mais il n’est pas réapparu.
+Aucun bruit ne s’est fait entendre et il n’y a eu aucun autre effet particulier. Comme le témoin avait cru au départ qu’il pouvait s’agir d’un avion, il n’a pas pensé à prendre une photo avec son téléphone. Il n’y avait pas d’autres personnes à proximité qui auraient suivi l’événement. En raison du temps très court pendant lequel l’événement s’est déroulé, il n’aurait pas pu non plus montrer à quelqu’un ce qu’il avait vu.

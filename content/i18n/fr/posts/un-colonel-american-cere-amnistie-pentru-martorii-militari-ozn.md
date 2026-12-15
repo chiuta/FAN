@@ -1,0 +1,50 @@
+---
+title: Un colonel américain demande l’amnistie pour les témoins militaires d’OVNI
+summary: Le 16 mai 2012, le média The Huffington Post publiait un article sensationnel intitulé « Amnistie OVNI — Le colonel à la retraite John Alexander demande l’amnistie pour les militaires ayant été témoins d’OVNI ».
+---
+
+Le 16 mai 2012, le média The Huffington Post publiait un article sensationnel intitulé « Amnistie OVNI : le colonel à la retraite John Alexander demande l’amnistie pour les militaires qui ont été témoins d’OVNI ».
+
+Le Dr John Alexander est un ancien militaire aux réalisations notables en physique théorique avancée, ayant eu accès à des niveaux élevés de secret, et auteur en 2011 du livre « UFOs: Myths, Conspiracies and Realities ». Sa vie est une longue histoire située entre la recherche scientifique traditionnelle et l’étude de phénomènes qui défient les explications admises. D’esprit explorateur, il a osé s’engager sur des voies évitées par d’autres hommes de science, qui placent la crainte pour leur réputation personnelle au-dessus de la recherche de la vérité dans des lieux moins fréquentés. Pour ce comportement, il a été à la fois acclamé et blâmé, tant par ses admirateurs que par ses détracteurs.
+
+En tant que directeur de programme au National Laboratory de Los Alamos, il a coordonné la réalisation de rapports sur les armes non létales, destinés au personnel de la Maison-Blanche, au Conseil de sécurité nationale, aux membres du Congrès et à des responsables de haut rang de la défense. En 1960, Alexander a commandé des équipes des forces spéciales « A » (les « bérets verts ») en Indochine. À cette occasion, en Thaïlande, il a rencontré des mystiques bouddhistes, et au Vietnam, dans le delta du Mékong, il avait même un monastère bouddhiste à l’intérieur du camp militaire qu’il commandait. En 1972, il a été parmi les premiers à examiner les artefacts sous-marins uniques devenus connus sous le nom de Bimini Wall, dont certains pensent qu’ils seraient les vestiges de l’Atlantide.
+
+Intéressé par l’étude des états proches de la mort (Near Death Experiences – NDE), John Alexander a complété ses études doctorales sous la direction de la célèbre pionnière de ce domaine, la Dr Elisabeth Kübler-Ross. Alexander est ensuite devenu président de l’association internationale IANDS pour ce domaine, association ayant son siège à l’Université du Connecticut. Avec Cleve Backster, il a mesuré l’influence d’actions à distance sur des leucocytes humains. Alexander a aussi été impliqué, officiellement, de la part de l’armée, dans des études de psychokinésie, de clairvoyance, de programmation neurolinguistique, etc., ce qui supposait, entre autres, de suivre les progrès réalisés par les Russes dans ces domaines.
+
+Alors qu’il était encore dans l’armée, dans les années 80, il a organisé et dirigé un groupe « interagences » pour l’étude des phénomènes aériens non identifiés (OVNI), fait peu connu, puisque le groupe n’a produit aucun document pouvant être consulté par d’autres. Comme le déclare maintenant le colonel, ce groupe de travail est parvenu, entre autres, aux conclusions suivantes :
+
+-          Certains OVNI sont réels et ont une origine inconnue.
+
+-          Environ 5 pour cent de toutes les apparitions restent inexpliquées.
+
+-          De nombreux systèmes de suivi ont réalisé des enregistrements de phénomènes anormaux.
+
+-          Il existe de nombreuses apparitions d’OVNI signalées par des observateurs extrêmement crédibles.
+
+-          Il y a eu des incidents impliquant des interactions entre des OVNI et des systèmes militaires.
+
+-          Il y a eu, entre des OVNI et des avions, des interactions qui ont soulevé des problèmes de sécurité des vols.
+
+-          Plus de 70 pour cent des adultes américains croient que le gouvernement des États-Unis cache des informations sur ce sujet.
+
+-          Les sondages d’opinion indiquent que 20 pour cent de la population mondiale considèrent que les extraterrestres sont ici, sur Terre, et vivent parmi nous.
+
+Par toutes ces activités, Alexander s’est trouvé pendant un quart de siècle au cœur des plus hauts cercles gouvernementaux et militaires des États-Unis. Il a cherché pendant tout ce temps à trouver aussi des traces de la dissimulation de présumés documents sur les OVNI, dont certains dateraient de plusieurs dizaines d’années. Non seulement Alexander n’a pas trouvé de traces de ces camouflages, mais il est parvenu, au terme de ses investigations, à la conviction qu’aux États-Unis la déclassification des OVNI a eu lieu, en grande partie, à de nombreux niveaux.
+
+Maintenant, en 2012, lui-même, avec un groupe de responsables et de chercheurs gouvernementaux de premier plan, a décidé de s’adresser à des responsables militaires et du renseignement de premier rang de l’administration Obama, en demandant qu’une amnistie soit déclarée, s’étendant à tout militaire qui a été amené, à un moment donné, à jurer de garder le secret sur des rencontres avec des OVNI.
+
+« Le problème a à voir avec le mouvement général de divulgation [du secret OVNI] », a déclaré Alexander. « La communauté OVNI — et, pour parler franchement, la population en général — part de la prémisse que le sujet des OVNI est tenu secret et que toute l’information qui s’y rapporte est implicitement secrète. Ma position est que cette prémisse n’est pas vraie ».
+
+Comme il l’a révélé, en mai 2012, en exclusivité pour The Huffington Post, Alexander a envoyé des lettres au secrétaire à la Défense Leon Panetta, au directeur de la CIA le général David Petraeus et au directeur du Renseignement national le général James Clapper, lettres dans lesquelles il propose une solution à coût zéro et gagnant-gagnant, par laquelle consolider la confiance du public américain dans le gouvernement des États-Unis, en se référant spécifiquement à la problématique des Objets volants non identifiés.
+
+Dans sa lettre, il affirme entre autres ce qui suit : « Mon hypothèse est que A) il n’existe pas de politique du secret [OVNI] et B) il existe des agents, dans certains cercles, qui croient qu’on devrait garder le secret. Donc ils camouflent pratiquement les choses. Autrement dit, il est plus simple de dire à quelqu’un de s’asseoir et de se taire que d’essayer de comprendre ce qui se passe réellement ».
+
+Alexander a annoncé publiquement sa demande d’amnistie lors des récentes cérémonies d’inauguration du Musée national des essais atomiques, à Las Vegas, Nevada. Ce musée, affilié au célèbre musée Smithsonian, comprend, de façon assez inattendue, aussi une exposition sur les révélations concernant la « Zone 51 », considérée comme l’installation d’essais militaires la plus secrète des États-Unis, ainsi que des pièces liées au phénomène OVNI, parmi lesquelles une intitulée, de manière surprenante, « Artefact extraterrestre authentique ».
+
+Allan Palmer, directeur du musée, déclarait que les interventions de personnalités comme Alexander sont extrêmement importantes. Palmer, aviateur militaire vétéran, maintes fois décoré, a expliqué ensuite : « J’ai connu des gens qui ont vu des choses qu’ils n’ont pas pu expliquer mais qui étaient extrêmement réticents à en parler à qui que ce soit ». « La raison était que nous avions tous accès à des niveaux de sécurité très élevés » ; dans ces conditions, le simple fait de déclarer que l’on a vu quelque chose sans savoir quoi, ou que l’on pense que cela pouvait être un OVNI, suffit pour être envoyé à une visite médicale, sinon même chez le psychiatre de l’hôpital de la base militaire. « Le résultat pouvait être le retrait de l’accès aux niveaux de sécurité élevés, ne serait-ce que temporairement, ce qui signifiait que l’on ne pouvait plus voler et que l’on se retrouvait avec des mentions négatives dans son dossier d’aviateur. Si l’on voyait un OVNI, on en concluait que l’on n’était pas maître de ses sens, avec des pénalisations sur le plan de la rémunération et de la carrière ».
+
+Dans les lettres envoyées à Panetta, Petraeus et Clapper, Alexander affirme que « d’anciens militaires prétendent être liés par des serments de garder le secret sur certaines informations, ou avoir été ouvertement menacés par des responsables gouvernementaux. On a même rapporté des menaces de mort si certaines informations sur les OVNI étaient divulguées ». Le colonel a attiré l’attention des trois responsables gouvernementaux sur le fait que parfois « un certain niveau de secret a été invoqué à l’égard du personnel militaire américain », citant le cas du pilote de l’Air Force Milton Torres, qui a reçu l’ordre de tirer des missiles sur un OVNI gigantesque apparu au-dessus de la Grande-Bretagne le 20 septembre 1957. « Il a reçu l’ordre de se taire, étant menacé par un responsable inconnu de perdre sinon sa licence de vol. Torres a respecté cet ordre jusqu’en 2008, quand, au ministère de la Défense du Royaume-Uni, son cas a été déclassifié avec de nombreux autres documents similaires. Aux États-Unis, aucun document concernant cet incident n’a été trouvé. Dans de nombreux autres cas, apparemment, le personnel de sécurité a périodiquement averti ou menacé tant des militaires que des civils au sujet du signalement d’informations sur les OVNI ».
+
+Le colonel Alexander n’essaie pas d’amener le gouvernement à rendre publique une quelconque information affirmant que certains OVNI sont des vaisseaux extraterrestres. Il veut seulement qu’on crée cette ambiance dans laquelle les membres de la communauté des militaires se sentent à l’aise pour relater les expériences qu’ils ont vécues.
+
+Si, à la suite des efforts d’Alexander, une lettre officielle d’amnistie était émise, le colonel suggère que les résultats pourraient s’observer dans plusieurs directions. « Je pense qu’il y en a qui possèdent des informations dont ils croient qu’ils n’ont pas le droit de parler ; ceux-là se sentiraient libres de dire ce qu’ils savent », explique-t-il. « À l’inverse, je suppose qu’il y en a d’autres, qui ont fabriqué des histoires et disent avoir été menacés ; ceux-là devraient soit donner une explication, soit s’évaporer pour qu’on ne les voie plus ».

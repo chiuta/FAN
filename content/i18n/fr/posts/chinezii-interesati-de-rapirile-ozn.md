@@ -1,0 +1,27 @@
+---
+title: Les Chinois et les enlèvements par OVNI
+summary: La Chine s’intéresse de plus en plus à la question des extraterrestres et des objets volants non identifiés. Il ne s’agit pas seulement de lumières vues dans le ciel par des témoins isolés, mais d’observations avec un grand nombre de témoins, d’aéro…
+---
+
+La Chine s’intéresse de plus en plus à la question des extraterrestres et des objets volants non identifiés. Il ne s’agit pas seulement de lumières vues dans le ciel par des témoins isolés, mais d’observations avec un grand nombre de témoins, d’aéroports bloqués à cause des OVNI ou de spectaculaires enlèvements à connotation sexuelle.
+En juin 2010, l’aéroport international de Hangzhou a été bloqué pendant une heure, l’explication annoncée officiellement étant l’apparition d’un OVNI au-dessus de l’aéroport.
+À cause de lui, 18 vols ont été perturbés et 2 000 passagers retardés. Dans les mois suivants, huit autres observations « de masse » ont eu lieu ; la dernière, le 11 septembre, a conduit, selon ABC News, à la fermeture, là aussi pour une heure, de l’aéroport de la ville de Baotou, en Mongolie-Intérieure.
+
+ 
+
+Zhou Xiaoqiang, 62 ans, secrétaire général de l’organisation pour la recherche sur les OVNI de Pékin, a participé à l’enquête sur le phénomène survenu à l’aéroport de Hangzhou, enquête qui n’a pas réussi à élucider le mystère. Il a commenté que son organisation avait reçu en 2010 plus de 200 signalements, plus du double de ceux de 2008. Wang Sichao, chercheur à l’observatoire astronomique de l’Académie des sciences de Chine, situé sur la Montagne Pourpre, explique cette tendance en disant qu’« avec l’amélioration de la vie matérielle et culturelle en Chine, de plus en plus de gens peuvent photographier et filmer les choses étranges qu’ils observent. Les médias font connaître les observations d’OVNI au grand public, et grâce à Internet les témoignages sont beaucoup plus faciles à recueillir ».
+
+Dans le numéro du 31 octobre 2010 de la publication China Daily est rappelé l’un des rapports d’enlèvement par OVNI les plus connus de Chine. Cela s’est passé en juin 1994, près de la localité de Wuchang, dans la province du Heilongjiang. Meng Zhaoguo travaillait dans une exploitation forestière lorsqu’il a vu, avec deux autres ouvriers, une explosion lumineuse sur le flanc d’une montagne. Croyant à un accident d’hélicoptère, il s’y est dirigé. En s’approchant de l’objet, il s’est senti, à un moment donné, comme frappé au front et a perdu connaissance. Lorsqu’il a repris ses esprits, il était désorienté, incapable de communiquer. Il était terrorisé par tout ce qui était en fer.
+
+Comme le relatait le témoin, au cours de la nuit suivante, est apparue dans sa chambre une créature féminine, haute de trois mètres, avec six doigts aux mains et « les poils des jambes tressés », mais par ailleurs d’aspect humain bien proportionné.
+L’apparition l’a invité à faire l’amour, ce qui, d’après Meng, s’est effectivement produit, pendant quarante minutes, tandis qu’ils flottaient, en apesanteur, au-dessus de son épouse et de sa fille, qui dormaient profondément. Puis la visiteuse a disparu. Le lendemain, notre homme a constaté qu’il avait une cicatrice inexplicable de 5 centimètres sur la cuisse. Le médecin qui l’a examiné par la suite aurait dit que « la lésion ne pouvait pas être produite par une cause ordinaire ou par une intervention chirurgicale ».
+
+Il affirme aussi qu’un mois après cet événement, une force l’a fait léviter, traverser le mur de la pièce, après quoi, à bord d’un vaisseau, il a rencontré d’autres non-terrestres. Ils parlaient chinois. Comme il le disait, « ils m’ont montré un objet de cristal, à travers lequel j’ai vu des forêts, des glaciers et les combustibles fossiles de la Terre. Ils m’ont parlé de la situation actuelle des ressources de la Terre et m’ont dit qu’il est important de protéger l’environnement ».
+
+Meng a demandé à revoir sa visiteuse nocturne, mais — disait-il — on lui a répondu que ce n’était pas possible ; en revanche, sur une planète très lointaine, « dans plus de 60 ans naîtra un extraterrestre qui aura les gènes d’un Terrien et que je pourrai rencontrer ».
+
+Comme Meng l’a encore déclaré à Zhang Zixuan et Erik Nilsson, auteurs de l’article du China Daily, « Je ne croyais pas à l’existence des extraterrestres avant de les rencontrer », mais « Voir, c’est croire. Nous ne pouvons pas expliquer les OVNI et les extraterrestres parce que nos technologies ne sont pas assez avancées. Mais cela ne veut pas dire que de telles choses n’existent pas ».
+
+Zhang Jingping, responsable du service d’observation de l’Association sino-internationale d’ufologie, a dirigé les investigations dans l’affaire Meng. Entre autres, en 2003, celui-ci a passé des examens médicaux et un test au détecteur de mensonges de la police. Il a aussi été hypnotisé, afin d’essayer de déterminer l’authenticité de ses affirmations. Ces épreuves montraient qu’il disait apparemment la vérité. Zhang Jingping commentait qu’il faut garder l’esprit ouvert. « Nous avons inventé l’avion et nous sommes allés sur la Lune. Pourquoi les extraterrestres ne pourraient-ils pas nous rendre visite eux aussi ? »
+
+L’histoire de Meng, comme d’autres semblables, a été accueillie, même par les ufologues, soit avec scepticisme, soit avec ouverture. Mais les communautés d’ufologues de Chine qui étudient de tels rapports sont de plus en plus nombreuses.

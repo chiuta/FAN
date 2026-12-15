@@ -1,0 +1,28 @@
+---
+title: “Reverse engineering” of an alloy recovered at Roswell?
+summary: The ufologist Tony Bragalia set out to shed light on claims that the remains of the alleged UFO crash at Roswell in 1947 were handed over to the American military industry, which managed to reproduce part of…
+---
+
+The ufologist Tony Bragalia set out to shed light on claims that the remains of the alleged UFO crash at Roswell in 1947 were handed over to the American military industry, which managed to reproduce part of them through “reverse engineering”, thereby gaining an advantage over the Soviets.
+
+Claims to this effect have also been included in several books, among them “The Day After Roswell” (1997) by Philip Corso and “Area 51” (2011) by Annie Jacobsen.
+
+The Roswell witnesses stated, among other things, that they had gathered from the ground extraordinarily thin and light metal fragments which, if bent, then returned without a trace to their previous shape. These remains were apparently sent to Wright-Patterson base (to the legendary “Hangar 18”).
+
+The ufologist Tony Bragalia carried out a thorough investigation on this, concentrating on a nickel-titanium metal alloy called “nitinol”, which has the properties attributed to the objects recovered from the crash. He asked whether this “memory” metal might have been collected at Roswell and then “planted” in American industry. The traces of the alleged affair led to the Battelle Memorial Institute. Documents show that, in the months following the Roswell incident, the Air Force base at Wright-Patterson contacted the Battelle Institute with a view to studies on memory metals based on nickel-titanium alloys. These studies were indeed carried out, since they are cited in several other works. Only, when it was wished to examine them, it was said that they could no longer be found.
+
+ 
+
+The testimonies of two Air Force generals also support the hypothesis of the origin of nitinol in the Roswell remains. When the ufologist Kevin Randle asked General Arthur Exon, of Wright-Patterson base, what metal had been found in the remains collected at Roswell, he referred specifically to titanium.
+
+It is true that, as early as the 1930s, there was research in Europe too on “pseudo-elasticity”, with aluminium alloys. The studies begun with the nickel-titanium alloy at Battelle, after 1947, were, however, something quite different. Officially it is said that nitinol was discovered in the early 1960s, at the Naval Ordnance Laboratory in Maryland. Only, Bragalia, speaking with the recognised authors of the discovery, learned that they could specify neither the year nor the way in which they had made the discovery. In their articles, on the other hand, there were references to work carried out at Battelle. There, as chief metallurgist, had worked Dr Howard Cross, who presented, in December 1948, to the Office of Naval Research, a paper on “Titanium-based alloys”, and in 1949 a “second progress report”. Both are cited even into the 1970s in articles from the Naval Ordnance Laboratory, including in works whose authors are the official discoverers of the alloy. And the Office confirmed, moreover, its permanent collaboration with Battelle.
+
+Recently discovered documents have also underlined NASA’s interest in “memory” materials, which could be used in new types of “thermoelastic” engines and in the exploitation of unconventional energies. In tests carried out on the “nitinol” alloy, NASA was, unexpectedly, also interested in whether the alloy reacts to mental suggestions, with a view to building in the future command and navigation systems directed by “mind energy”. It is known that some writings have speculated that UFOs are controlled by such systems.
+
+The 1949 Battelle report, considered lost, was finally found and declassified in 2009, following a formal request under the freedom of information law. The document was missing 30% of its pages, others being unnumbered, but it contained the methods and steps for producing titanium alloys, essential for nitinol, and also gave the names of the first researchers who collaborated in obtaining the alloy. Among them was Elroy John Center (died 1991), of whom it had long been known that in 1960 he had stated, in private, that at the time he worked at Battelle he examined a fragment of a crashed UFO bearing strange hieroglyphic marks. And members of his family also told of the special interest he had in UFOs and extraterrestrials.
+
+It was also learned that the Battelle metallurgist Howard Cross was, by a bizarre coincidence, an undercover collaborator of Project Blue Book, devoted to the UFO phenomenon, and that it was he who subsequently “planted” the studies on titanium alloys in the laboratories of the Office of Naval Research.
+
+In April 2011 Bragalia also contacted Colonel Richard Weaver, the author of the 1994 Air Force report entitled “The Roswell Report: Case Closed”, which states that only a balloon from Project Mogul crashed at Roswell. Weaver admitted that he knew about the testimonies concerning metal debris that regained its shape after bending, but did not know of the research on nitinol. He also added that, indeed, the materials used for the Project Mogul balloons, although flexible, did not have the property of returning to their original shape. Weaver did not even raise the question of where the collected remains could have ended up, considering it his duty only to examine the documents to which he had access.
+
+Bragalia also cites several reports by people who claimed to have touched a UFO with their own hands and who stated that these, “although metallic in appearance, had the elasticity of rubber”.
