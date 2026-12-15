@@ -11,7 +11,7 @@ Organizații și resurse partenere ale FAN, prin care lucrăm sau spre care trim
 - [biblioteca.asfan.online](https://biblioteca.asfan.online/) — biblioteca virtuală (fond Turcu + FAN)
 - [harta.asfan.online](https://harta.asfan.online/) — harta interactivă colaborativă
 - [cronologia.asfan.online](https://cronologia.asfan.online/) — calendarul evenimentelor (OpenWebCalendar)
-- [enciclopedia.asfan.online](https://enciclopedia.asfan.online/) — propunere de wiki colaborativ
+- [enciclopedia.asfan.online](https://enciclopedia.asfan.online/) — compendiu rațional-științific, peste 200 de intrări: cazuri istorice, instituții, concepte, cercetători, metodologie
 - [roufo.net](https://roufo.net/) — agregator multi-utilizator
 - [romaniaufo.net](https://romaniaufo.net/) — platformă colaborativă
 

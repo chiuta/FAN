@@ -11,7 +11,7 @@ FAN's partner organisations and resources — those we work with, and those to w
 - [biblioteca.asfan.online](https://biblioteca.asfan.online/) — virtual library (Turcu + FAN collection)
 - [harta.asfan.online](https://harta.asfan.online/) — collaborative interactive map
 - [cronologia.asfan.online](https://cronologia.asfan.online/) — events calendar (OpenWebCalendar)
-- [enciclopedia.asfan.online](https://enciclopedia.asfan.online/) — proposed collaborative wiki
+- [enciclopedia.asfan.online](https://enciclopedia.asfan.online/) — rational-scientific compendium, over 200 entries: historical cases, institutions, concepts, researchers, methodology
 - [roufo.net](https://roufo.net/) — multi-user aggregator
 - [romaniaufo.net](https://romaniaufo.net/) — collaborative platform
 
