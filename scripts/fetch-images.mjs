@@ -16,7 +16,7 @@ async function worker() {
     const [key, url] = j, dst = join(ROOT, 'content', key);
     if (await exists(dst)) { skip++; continue; }
     try {
-      const r = await fetch(url, { headers: { 'user-agent': 'asfan-fediverse-ro image fetch (https://asfan.fediverse.ro)' } });
+      const r = await fetch(url, { headers: { 'user-agent': 'asfan-fediverse-ro image fetch (https://fan.fediverse.ro)' } });
       if (!r.ok || !/^image\//.test(r.headers.get('content-type') || '')) throw new Error(r.status + ' ' + r.headers.get('content-type'));
       await writeFile(dst, Buffer.from(await r.arrayBuffer())); ok++;
     } catch (e) { fail++; console.error('eșec', url, String(e.message || e)); }
