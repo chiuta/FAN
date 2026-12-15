@@ -1,6 +1,7 @@
 ---
 title: Lesson 1 — Lights, discs, encounters
 summary: Nocturnal lights — 60–70% of reports. Often Venus, satellites, aircraft, headlights, weather balloons. - Daylight discs — rarer, more significant (e.g. Emil Barnea 1968). - Radar-visual observations — the hardest to dismiss. - Close encount
+cover: /media/fb/asfan-fb-090.jpg
 ---
 
 - **Nocturnal lights** — 60–70% of reports. Often Venus, satellites, aircraft, headlights, weather balloons.

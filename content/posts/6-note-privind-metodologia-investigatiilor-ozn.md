@@ -3,7 +3,7 @@ title: 6. NOTE PRIVIND METODOLOGIA INVESTIGATIILOR OZN
 date: 1900-01-01
 tags: Instruire OZN
 summary: S-ar putea ca cititorul acestor randuri sa doreasca el insusi sa realizeze investigarea unor cazuri raportate sau la care a fost martor. Recomandam ca o astfel de activitate sa nu se faca la intamplare ci urmand o metodologie. Pe 
-cover: 
+cover: /media/fb/asfan-fb-095.jpg
 source: https://asfanufo.ro/index.php/instruire-ozn/122-6-note-privind-metodologia-investigatiilor-ozn
 draft: false
 dated: false

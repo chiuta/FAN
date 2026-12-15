@@ -3,7 +3,7 @@ title: CARTI
 date: 2020-05-12
 tags: Evenimente
 summary: Cateva dintre cartile publicate de membri FAN in ultimii ani —
-cover: 
+cover: /media/fb/asfan-fb-037.jpg
 source: https://asfanufo.ro/index.php/evenimente/274-carti
 draft: false
 ---

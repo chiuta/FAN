@@ -1,6 +1,7 @@
 ---
 title: Key Romanian authors — selection
 summary: De ce tac civilizațiile extraterestre (Albatros 1983; ed. II Pavcon 2022) - Calculatorul electronic și gândirea umană (Albatros 1979) - Sinergetica gândirii (All 1994) - Sfidarea extraterestră (Coresi 1995) - Întâlniri de gradul 4 (ed. II M
+cover: /media/fb/asfan-fb-046.jpg
 ---
 
 ### 25+ — Dan D. Farcaș

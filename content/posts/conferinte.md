@@ -3,7 +3,7 @@ title: CONFERINTE
 date: 2020-05-12
 tags: Evenimente
 summary: Principalele conferinte publice organizate de FAN au fost — - Conferintele din 2000-2003 - Conferinta lui Roberto Pinotti 2007 - Conferinta lui Dumitru Prunariu 2009 - Conferinta Cristinei Aldea 2009 - Conferinta internation
-cover: 
+cover: /media/fb/asfan-fb-099.jpg
 source: https://asfanufo.ro/index.php/evenimente/269-conferinte
 draft: false
 ---

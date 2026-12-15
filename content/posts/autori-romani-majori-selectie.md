@@ -3,7 +3,7 @@ title: Autori români majori — selecție
 date: 1900-01-01
 tags: Evenimente
 summary: De ce tac civilizațiile extraterestre (Albatros 1983; ed. II Pavcon 2022) - Calculatorul electronic și gândirea umană (Albatros 1979) - Sinergetica gândirii (All 1994) - Sfidarea extraterestră (Coresi 1995) - Întâlniri de gradul 4 (ed. II M
-cover: 
+cover: /media/fb/asfan-fb-046.jpg
 source: https://site.asfan.online/
 draft: false
 dated: false

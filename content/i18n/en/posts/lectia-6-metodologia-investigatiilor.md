@@ -1,6 +1,7 @@
 ---
 title: Lesson 6 — Investigation methodology
 summary: Lesson 6 — Investigation methodology
+cover: /media/fb/asfan-fb-095.jpg
 ---
 
 1. Intake of the report — standardised form + phone contact + email.

@@ -3,7 +3,7 @@ title: 1. LUMINI, DISCURI, INTÂLNIRI APROPIATE
 date: 1900-01-01
 tags: Instruire OZN
 summary: Fenomenul OZN, fenomene aerospatiale neidentificate; cazuri tipice
-cover: 
+cover: /media/fb/asfan-fb-090.jpg
 source: https://asfanufo.ro/index.php/instruire-ozn/127-1-lumini-discuri-intalniri-apropiate
 draft: false
 dated: false

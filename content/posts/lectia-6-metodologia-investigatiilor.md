@@ -3,7 +3,7 @@ title: Lecția 6 — Metodologia investigațiilor
 date: 1900-01-01
 tags: Instruire OZN
 summary: Lecția 6 — Metodologia investigațiilor
-cover: 
+cover: /media/fb/asfan-fb-095.jpg
 source: https://site.asfan.online/
 draft: false
 dated: false
