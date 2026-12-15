@@ -6,7 +6,7 @@ FAN's partner organisations and resources — those we work with, and those to w
 
 ## Our platforms
 
-- [raportare.asfan.online](https://raportare.asfan.online/o/docs/forms/mZGoU2SqarBzC68A95RFio/14) — reporting form, surveys, member database
+- [raportare.asfan.online](https://raportare.asfan.online/) — VEGHE, the new sighting-reporting platform
 - [arhiva.asfan.online](https://arhiva.asfan.online/) — electronic archive of case files
 - [biblioteca.asfan.online](https://biblioteca.asfan.online/) — virtual library (Turcu + FAN collection)
 - [harta.asfan.online](https://harta.asfan.online/) — collaborative interactive map

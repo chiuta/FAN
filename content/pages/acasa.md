@@ -20,7 +20,7 @@ Adresată Parlamentului European, Consiliului UE și Comisiei Europene. Cerere: 
 
 Acest fișier HTML este documentarea statică de referință. Lucrul colaborativ — raportări, arhive, hărți, bibliografii, agregatoare de știri — se desfășoară pe platformele dedicate de mai jos.
 
-- [raportare.asfan.online](https://raportare.asfan.online/o/docs/forms/mZGoU2SqarBzC68A95RFio/14) — Raportări de cazuri, sondaje interne și externe, baza de date a membrilor FAN.
+- [raportare.asfan.online](https://raportare.asfan.online/) — VEGHE, platforma nouă de raportare a observațiilor (o înlocuiește pe cea veche, nefuncțională).
 
 - [arhiva.asfan.online](https://arhiva.asfan.online/) — Dosare complete de caz, documente scanate și fotografii istorice.
 

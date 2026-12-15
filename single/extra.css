@@ -654,3 +654,16 @@ svg.gc{background:transparent}
 .band .card,.band .qr-card,.card{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .card .cover{aspect-ratio:370/240}.card .cover img,.card .cover svg.gc{width:100%;height:100%;aspect-ratio:370/240;object-fit:cover}
 .card .cover{display:block;overflow:hidden}.card .cover img{display:block}
+
+/* bannere către platformele partenere: curs și raportare */
+.course-promo .wrap{padding-block:2rem}.cp-grid.one{display:block;max-width:70ch}
+.course-promo .eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:var(--acc2)}
+.course-promo h2{margin:.2rem 0 .6rem;font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.1}.course-promo h2 em{color:var(--acc);font-style:italic}
+.course-promo .lead{max-width:62ch;color:var(--mut)}.cp-act{margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem}
+.course-promo .wrap{border-left:3px solid var(--acc);background:var(--glass);border-radius:0 12px 12px 0;padding-inline:clamp(1rem,3vw,2rem);margin-block:.6rem}
+@media(max-width:560px){.cp-act .btn{width:100%;text-align:center}}
+
+.promos{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:1180px;margin:0 auto;padding:1rem clamp(1rem,3vw,2rem)}
+.promos .course-promo{background:none;border:0;padding:0;margin:0}.promos .course-promo .wrap{max-width:none;height:100%;margin:0;padding:1.4rem 1.6rem}
+.promos .cp-grid.one{max-width:none}.promos .course-promo .lead{font-size:1.02rem;line-height:1.55}.promos .course-promo h2{font-size:clamp(1.5rem,2.6vw,2.1rem)}
+@media(max-width:860px){.promos{grid-template-columns:1fr}}

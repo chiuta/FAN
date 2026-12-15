@@ -6,7 +6,7 @@ Organizații și resurse partenere ale FAN, prin care lucrăm sau spre care trim
 
 ## Platformele noastre
 
-- [raportare.asfan.online](https://raportare.asfan.online/o/docs/forms/mZGoU2SqarBzC68A95RFio/14) — formular de raportare, sondaje, baza membrilor
+- [raportare.asfan.online](https://raportare.asfan.online/) — VEGHE, platforma nouă de raportare a observațiilor
 - [arhiva.asfan.online](https://arhiva.asfan.online/) — arhiva electronică a dosarelor de caz
 - [biblioteca.asfan.online](https://biblioteca.asfan.online/) — biblioteca virtuală (fond Turcu + FAN)
 - [harta.asfan.online](https://harta.asfan.online/) — harta interactivă colaborativă

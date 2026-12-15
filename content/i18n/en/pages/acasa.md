@@ -20,7 +20,7 @@ Addressed to the European Parliament, the Council of the EU, and the European Co
 
 This HTML file is the static reference document. The collaborative work — reports, archives, maps, bibliographies, news aggregators — happens on the dedicated platforms below.
 
-- [raportare.asfan.online](https://raportare.asfan.online/o/docs/forms/mZGoU2SqarBzC68A95RFio/14) — Case reports, internal and external surveys, FAN member database.
+- [raportare.asfan.online](https://raportare.asfan.online/) — VEGHE, the new sighting-reporting platform (replaces the old, non-working one).
 
 - [arhiva.asfan.online](https://arhiva.asfan.online/) — Complete case files, scanned documents, and historical photographs.
 
