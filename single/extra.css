@@ -613,5 +613,5 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
 
 /* coperți generate */
 svg.gc{display:block;width:100%;height:auto;aspect-ratio:370/240;color:var(--fg);background:var(--bg2)}
-.gcw svg.gc{aspect-ratio:21/9;max-height:340px;border-radius:6px}
+.gcw svg.gc{aspect-ratio:740/480;max-width:560px;margin:0 auto;border-radius:6px}
 .card .cover svg.gc{width:100%}
