@@ -347,5 +347,7 @@
   "Linkuri externe cu rel=noopener": "Liens externes avec rel=noopener",
   "Fără dependențe la rulare; singura dependență de construire e esbuild": "Aucune dépendance à l'exécution ; la seule dépendance de construction est esbuild",
   "security.txt la /.well-known/security.txt": "security.txt à /.well-known/security.txt",
-  "Calitate și securitate": "Qualité et sécurité"
+  "Calitate și securitate": "Qualité et sécurité",
+  "Globul cazurilor OZN": "Globe des cas OVNI",
+  "Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul.": "Faites glisser le globe pour le faire tourner ; touchez un point lumineux pour ouvrir le cas."
 }

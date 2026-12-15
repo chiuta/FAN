@@ -106,6 +106,7 @@ for (const lang of LANGS) {
       footerPages: (site.footerNav || []).map(n => { const sl = n.href.replace(/\//g, ''); return [sl, I ? (I.footer[sl] || n.label) : n.label]; }),
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
+      geo: JSON.parse(await readFile(join(ROOT, 'content/cases-geo.json'), 'utf8').catch(() => 'null')), land: JSON.parse(await readFile(join(ROOT, 'content/land-mask.json'), 'utf8').catch(() => 'null')),
       quality: { ...JSON.parse(await readFile(join(ROOT, 'content/quality.json'), 'utf8').catch(() => '{}')), built: new Date().toISOString().slice(0, 10), posts: posts.length, pages: pages.length, csp: true },
       lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag),
       sections: sections.map(([k, sl, nm]) => [sl, nm]), sec: Object.fromEntries(sections.map(([k, sl]) => [k, sl]))

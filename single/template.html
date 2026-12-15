@@ -380,6 +380,109 @@ function qualityLive() {
   set('qs-sw', true, _('fără analiză, fără pixeli de urmărire, fără fingerprinting'));
 }
 
+
+/* ---------- efecte 3D (doar pe dispozitive compatibile; fără dependențe) ---------- */
+const FX3 = (() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, c = navigator.connection || {};
+  const cap = (navigator.hardwareConcurrency || 4) > 2 && (navigator.deviceMemory || 8) > 2 && !c.saveData && !/2g/.test(c.effectiveType || '');
+  const ok = cap && !reduce, fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  document.documentElement.classList.toggle('fx3d', ok);
+  return { cap, reduce, ok, fine, vt: ok && !!document.startViewTransition };
+})();
+const addStop = fn => { const prev = stop; stop = () => { try { prev && prev(); } catch { } fn(); }; };
+const rafLoop = (cv, step, fps = 40) => { let raf = 0, last = 0, on = true, vis = true; const io = 'IntersectionObserver' in window ? new IntersectionObserver(e => { vis = e[0].isIntersecting; if (vis && on && !raf) raf = requestAnimationFrame(f); }) : null; io && io.observe(cv);
+  function f(ms) { raf = 0; if (!on || !vis || document.hidden) return; if (ms - last >= 1000 / fps) { last = ms; step(ms); } raf = requestAnimationFrame(f); }
+  const vc = () => { if (!document.hidden && !raf && on && vis) raf = requestAnimationFrame(f); }; document.addEventListener('visibilitychange', vc); raf = requestAnimationFrame(f);
+  return () => { on = false; cancelAnimationFrame(raf); io && io.disconnect(); document.removeEventListener('visibilitychange', vc); }; };
+
+/* Glob 3D: continente din puncte (grilă de 2,5°, ~1,7 KB în date), cazurile ca puncte luminoase; se rotește, se trage cu degetul, un click deschide articolul. */
+const globeBand = (title, lead) => FX3.cap && cfg.geo ? `<section class="globe-band" aria-label="${esc(title)}"><div class="globe-wrap"><canvas id="globe" role="img" aria-label="${esc(title)}"></canvas><div class="globe-tip" id="gtip" aria-live="polite"></div></div><p class="globe-lead muted">${esc(lead)}</p></section>` : '';
+function globeInit(items) {
+  const cv = $('#globe'); if (!cv || !cfg.geo || !cfg.land) return;
+  const ctx = cv.getContext('2d'), L = cfg.land, D = FX3.fine ? 1 : 1, TAU = 6.2832;
+  const B = []; for (let i = 0; i < L.d.length; i++) { const v = L.d.charCodeAt(i) - 48; for (let b = 5; b >= 0; b--) B.push((v >> b) & 1); }
+  const vec = (la, lo) => { la *= Math.PI / 180; lo *= Math.PI / 180; return [Math.cos(la) * Math.sin(lo), Math.sin(la), Math.cos(la) * Math.cos(lo)]; };
+  const land = []; for (let j = 0; j < L.h; j++) for (let i = 0; i < L.w; i++) if (B[j * L.w + i]) land.push(vec(90 - (j + .5) * L.step, -180 + (i + .5) * L.step));
+  const pts = items.map(p => { const g = cfg.geo[p.s]; return g ? { p, v: vec(g[0], g[1]), ph: Math.random() * TAU } : null; }).filter(Boolean);
+  let W = 0, H = 0, R = 0, rot = 1.2, tilt = .35, vr = FX3.reduce ? 0 : .0035, drag = null, hov = null, idle = 0, t0 = performance.now();
+  const size = () => { const d = Math.min(devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); R = Math.min(W, H) * .42; };
+  size(); addEventListener('resize', size);
+  const proj = v => { const cr = Math.cos(rot), sr = Math.sin(rot), ct = Math.cos(tilt), st = Math.sin(tilt); let x = v[0] * cr - v[2] * sr, z = v[0] * sr + v[2] * cr, y = v[1]; const y2 = y * ct - z * st, z2 = y * st + z * ct; return [W / 2 + x * R, H / 2 - y2 * R, z2]; };
+  const cs = getComputedStyle(document.documentElement); let acc = '#ff4a3d', acc2 = '#ffc16a', fg = '#f4efe4';
+  const al = (c, a) => { const m = c.match(/rgba?\(([^)]+)\)/); if (m) { const v = m[1].split(',').slice(0, 3).join(','); return `rgba(${v},${a})`; } return c; };
+  const pal = () => { const g = k => cs.getPropertyValue(k).trim(); acc = g('--acc') || acc; acc2 = g('--acc2') || acc2; fg = g('--fg') || fg; };
+  const frame = ms => {
+    pal(); ctx.clearRect(0, 0, W, H);
+    const g = ctx.createRadialGradient(W / 2, H / 2, R * .85, W / 2, H / 2, R * 1.25); g.addColorStop(0, al(acc, .33)); g.addColorStop(1, 'transparent'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = 'rgba(8,6,16,.55)'; ctx.beginPath(); ctx.arc(W / 2, H / 2, R, 0, TAU); ctx.fill(); ctx.strokeStyle = al(acc, .53); ctx.lineWidth = 1.2; ctx.stroke();
+    ctx.globalAlpha = 1; ctx.fillStyle = fg;
+    for (const v of land) { const q = proj(v); if (q[2] <= 0) continue; ctx.globalAlpha = .12 + .5 * q[2]; ctx.fillRect(q[0] - 1.1, q[1] - 1.1, 2.2, 2.2); }
+    ctx.globalAlpha = .13; ctx.strokeStyle = fg; ctx.lineWidth = .6;
+    for (let la = -60; la <= 60; la += 30) { ctx.beginPath(); let st = false; for (let lo = -180; lo <= 180; lo += 6) { const q = proj(vec(la, lo)); if (q[2] > 0) { st ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); st = true; } else st = false; } ctx.stroke(); }
+    ctx.globalAlpha = 1; let best = null, bd = 18;
+    for (const o of pts) {
+      const q = proj(o.v); o.q = q; if (q[2] <= .02) continue;
+      const pulse = .5 + .5 * Math.sin(ms / 420 + o.ph), isH = hov === o, r = (isH ? 6 : 3.2) + pulse * 2;
+      const gg = ctx.createRadialGradient(q[0], q[1], 0, q[0], q[1], r * 3.2); gg.addColorStop(0, acc2); gg.addColorStop(.3, al(acc, .8)); gg.addColorStop(1, 'transparent'); ctx.globalAlpha = .55 + .45 * q[2]; ctx.fillStyle = gg; ctx.beginPath(); ctx.arc(q[0], q[1], r * 3.2, 0, TAU); ctx.fill();
+      ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(q[0], q[1], isH ? 3 : 1.8, 0, TAU); ctx.fill();
+      if (mx >= 0) { const d = Math.hypot(q[0] - mx, q[1] - my); if (d < bd) { bd = d; best = o; } }
+    }
+    ctx.globalAlpha = 1;
+    if (best !== hov) { hov = best; const tip = $('#gtip'); if (tip) { tip.textContent = hov ? `${hov.p.t}` : ''; tip.classList.toggle('on', !!hov); } cv.style.cursor = hov ? 'pointer' : drag ? 'grabbing' : 'grab'; }
+    if (hov && hov.q) { const tip = $('#gtip'); if (tip) { tip.style.left = hov.q[0] + 'px'; tip.style.top = hov.q[1] + 'px'; } }
+  };
+  let mx = -1, my = -1, moved = 0;
+  const pos = e => { const r = cv.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; };
+  cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); pos(e); drag = { x: e.clientX, y: e.clientY, r: rot, t: tilt }; moved = 0; vr = 0; });
+  cv.addEventListener('pointermove', e => { pos(e); if (drag) { const dx = e.clientX - drag.x, dy = e.clientY - drag.y; moved = Math.max(moved, Math.hypot(dx, dy)); rot = drag.r + dx / R * 1.1; tilt = Math.max(-1.2, Math.min(1.2, drag.t + dy / R * .9)); } });
+  cv.addEventListener('pointerup', e => { drag = null; idle = performance.now(); if (moved < 6 && hov) { location.hash = '#/articol/' + hov.p.s; } });
+  cv.addEventListener('pointerleave', () => { mx = my = -1; });
+  cv.style.touchAction = 'pan-y'; cv.style.cursor = 'grab';
+  const stopLoop = rafLoop(cv, ms => { if (!drag) { if (!FX3.reduce && (performance.now() - idle > 2500)) vr = vr || .0035; rot += vr; } frame(ms); }, FX3.ok ? 45 : 20);
+  frame(0); addStop(() => { stopLoop(); removeEventListener('resize', size); });
+}
+
+/* Cer 3D: stele cu perspectivă (se apropie la derulare), parallax la mișcarea cursorului sau a telefonului, și din când în când un obiect luminos care schimbă brusc direcția. */
+(() => {
+  if (!FX3.ok) return;
+  const cv = document.createElement('canvas'); cv.id = 'sky'; cv.setAttribute('aria-hidden', 'true'); document.body.prepend(cv);
+  const ctx = cv.getContext('2d'); let W = 0, H = 0, px = 0, py = 0, tx = 0, ty = 0, sy = scrollY, sv = 0, ufo = null, nextU = performance.now() + 6000;
+  const N = innerWidth < 700 ? 90 : 170, S = Array.from({ length: N }, () => ({ x: Math.random() * 2 - 1, y: Math.random() * 2 - 1, z: Math.random() * .95 + .05 }));
+  const size = () => { const d = Math.min(devicePixelRatio || 1, 1.5); W = innerWidth; H = innerHeight; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); };
+  size(); addEventListener('resize', size);
+  addEventListener('pointermove', e => { tx = e.clientX / W - .5; ty = e.clientY / H - .5; }, { passive: true });
+  if (window.DeviceOrientationEvent && typeof DeviceOrientationEvent.requestPermission !== 'function') addEventListener('deviceorientation', e => { if (e.gamma != null) { tx = Math.max(-.5, Math.min(.5, e.gamma / 60)); ty = Math.max(-.5, Math.min(.5, ((e.beta || 45) - 45) / 60)); } }, { passive: true });
+  let last = 0;
+  const draw = ms => {
+    requestAnimationFrame(draw); if (document.hidden || ms - last < 33) return; last = ms;
+    if (document.documentElement.dataset.theme !== 'metamorfoza') { if (cv.style.display !== 'none') cv.style.display = 'none'; return; } cv.style.display = '';
+    const dy = scrollY - sy; sy = scrollY; sv += (Math.min(Math.abs(dy), 120) / 120 - sv) * .15; px += (tx - px) * .06; py += (ty - py) * .06;
+    ctx.clearRect(0, 0, W, H); const cx = W / 2, cy = H / 2, sp = .0007 + sv * .012;
+    for (const s of S) { s.z -= sp * (1.2 - s.z * .6); if (s.z < .04) { s.x = Math.random() * 2 - 1; s.y = Math.random() * 2 - 1; s.z = 1; }
+      const k = 1 / s.z, X = cx + (s.x - px * .5 * (1 - s.z)) * k * W * .18, Y = cy + (s.y - py * .5 * (1 - s.z)) * k * H * .18; if (X < -20 || X > W + 20 || Y < -20 || Y > H + 20) { s.z = 1; continue; }
+      const a = Math.min(1, (1 - s.z) * 1.4 + .15), r = Math.min(3, .6 + k * .14); ctx.globalAlpha = a * .8; ctx.fillStyle = '#fff'; ctx.fillRect(X - r / 2, Y - r / 2, r, r);
+      if (sv > .05) { ctx.globalAlpha = a * .35 * Math.min(1, sv * 3); ctx.strokeStyle = '#fff'; ctx.lineWidth = r * .6; ctx.beginPath(); ctx.moveTo(X, Y); ctx.lineTo(X + (X - cx) * sv * .12, Y + (Y - cy) * sv * .12); ctx.stroke(); } }
+    ctx.globalAlpha = 1;
+    if (!ufo && ms > nextU) { const dir = Math.random() < .5 ? 1 : -1; ufo = { x: dir > 0 ? -30 : W + 30, y: H * (.12 + Math.random() * .4), vx: dir * (2.4 + Math.random() * 1.4), vy: 0, t: 0, turn: 60 + Math.random() * 60 }; }
+    if (ufo) { ufo.t++; if (ufo.t === Math.floor(ufo.turn)) { ufo.vy = (Math.random() < .5 ? -1 : 1) * Math.abs(ufo.vx) * 1.1; ufo.vx *= .15; } if (ufo.t === Math.floor(ufo.turn) + 22) { ufo.vx = ufo.vx / .15 * (Math.random() < .5 ? 1 : -1); ufo.vy = 0; }
+      ufo.x += ufo.vx; ufo.y += ufo.vy; const g = ctx.createRadialGradient(ufo.x, ufo.y, 0, ufo.x, ufo.y, 26); g.addColorStop(0, 'rgba(255,255,255,.95)'); g.addColorStop(.25, 'rgba(255,200,140,.55)'); g.addColorStop(1, 'transparent'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(ufo.x, ufo.y, 26, 0, 6.283); ctx.fill();
+      if (ufo.x < -80 || ufo.x > W + 80 || ufo.y < -80 || ufo.y > H + 80) { ufo = null; nextU = ms + 14000 + Math.random() * 16000; } }
+  };
+  requestAnimationFrame(draw);
+})();
+
+/* Înclinare 3D la cursor pentru carduri și siglă (doar cu mouse; fără a intra în conflict cu animațiile la scroll) */
+if (FX3.ok && FX3.fine) {
+  document.addEventListener('pointermove', e => {
+    const card = e.target.closest && e.target.closest('.card'); if (card) { const r = card.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; card.style.setProperty('--ry', (x * 9).toFixed(2) + 'deg'); card.style.setProperty('--rx', (-y * 9).toFixed(2) + 'deg'); card.classList.add('tilt'); }
+    const h = $('.hero'); if (h && h.contains(e.target)) { const r = h.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; h.style.setProperty('--ly', (x * 24).toFixed(1) + 'deg'); h.style.setProperty('--lx', (-y * 24).toFixed(1) + 'deg'); }
+  }, { passive: true });
+  document.addEventListener('pointerout', e => { const c = e.target.closest && e.target.closest('.card'); if (c && !c.contains(e.relatedTarget)) { c.style.removeProperty('--rx'); c.style.removeProperty('--ry'); c.classList.remove('tilt'); } });
+}
+/* Tranziții între pagini: coperta cardului apăsat „zboară” în pagina articolului */
+document.addEventListener('click', e => { if (!FX3.vt) return; const a = e.target.closest && e.target.closest('a[href^="#/articol/"]'); const cv = a && (a.closest('.card') || a).querySelector('.cover, img'); if (cv) cv.style.viewTransitionName = 'cvr'; }, true);
+const go = () => { if (FX3.vt) { try { document.startViewTransition(() => route()); return; } catch { } } route(); };
+
 /* ---------- vizualizări ---------- */
 const views = {
   home() {
@@ -395,7 +498,7 @@ const views = {
       <p class="eyebrow">${_('Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate')}</p><h1>ASFAN <em>România</em></h1><p class="lead">${esc(cfg.tagline)}</p>
       <p><a class="btn" href="#/eticheta/${S.reports || 'raportari-recente'}">${_('Raportări recente')}</a> <a class="btn ghost" href="${VEGHE.url}" rel="noopener">${_('Raportează o observație')} ↗</a> <a class="btn ghost" href="#/pagina/despre">${_('Despre FAN')}</a></p>
       <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul>
-      <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>${courseBand()}<div class="ro-cols"><div class="ro-main">
+      <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>${courseBand()}${(cfg.sec || {}).world ? `<div class="wrap">${globeBand(_('Globul cazurilor OZN'), _('Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul.'))}<p class="globe-more"><a class="btn ghost" href="#/eticheta/${cfg.sec.world}">${_('Cazuri OZN din lume')} →</a></p></div>` : ''}<div class="ro-cols"><div class="ro-main">
     ${band('media', `<h2 class="sect">${_('Secțiunile site-ului')}</h2><ul class="chips big">${SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => `<li><a href="#/eticheta/${sl}">${esc(nm)} <span>${tags.get(sl).p.length}</span></a></li>`).join('')}</ul>`)}
     ${acasa ? band('laborator', `<div class="prose">${fix(acasa.h)}</div>`) : ''}
     ${rep.length ? band('afise', `<h2 class="sect">${_('Raportări recente')}</h2><div class="grid">${rep.map(card).join('')}</div><p class="more"><a href="#/eticheta/${S.reports}">${_('Toate raportările →')}</a></p>`) : ''}
@@ -514,6 +617,7 @@ function timeline(t) {
     <a class="tl-more" href="#/articol/${p.s}">${_('Citește cazul')} →</a></article></li>`).join('');
   return wrap(`<p class="meta"><a href="#/etichete">${_('← Etichete')}</a></p>
     <header class="tl-head"><h1>${_('Cazuri OZN din lume')}</h1><p class="tl-lead">${_('{0} cazuri, din {1} până în {2}', items.length, yr(items[0]), yr(items[items.length - 1]))} · ${_('{0} țări și regiuni', ctry.length)}</p></header>
+    ${globeBand(_('Globul cazurilor OZN'), _('Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul.'))}
     <div class="tl-tools" role="search"><input id="tlq" type="search" placeholder="${esc(_('Caută un caz…'))}" aria-label="${esc(_('Caută un caz…'))}">
     <select id="tlc" aria-label="${esc(_('Țara'))}"><option value="">${_('Toate țările')}</option>${ctry.map(c => `<option>${esc(c)}</option>`).join('')}</select>
     <span id="tln" class="muted" aria-live="polite"></span></div>
@@ -552,6 +656,8 @@ function route() {
   if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); }
   if (name === 'eticheta') { if (dec(b) === (cfg.sec || {}).world && $('.tl')) tlInit(); else tagList(tags.get(dec(b))?.p || []); }
   if (name === 'qr') qrPage();
+  if (name === 'eticheta' && dec(b) === (cfg.sec || {}).world && $('#globe')) globeInit([...(tags.get(dec(b))?.p || [])]);
+  if (name === 'home' && $('#globe')) { const w = tags.get((cfg.sec || {}).world); if (w) { const g = $('#globe'); const io = new IntersectionObserver(en => { if (en[0].isIntersecting) { io.disconnect(); globeInit(w.p); } }, { rootMargin: '200px' }); io.observe(g); addStop(() => io.disconnect()); } }
   if (name === 'pagina' && b === 'calitate') setTimeout(qualityLive, 50);
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
 }
@@ -766,7 +872,7 @@ $('#lb').addEventListener('touchend', e => { if (lbX == null) return; const d = 
 function closeLb() { const lb = $('#lb'); if (lb.hidden) return; if (sndFrom === 'lb') sndSet('', ''); lbPlay(false); lb.hidden = true; if (lbFrom) lbFrom.focus(); }
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && $('#menu').classList.contains('open')) { $('#menu').classList.remove('open'); const bgn = $('.burger'); bgn.setAttribute('aria-expanded', 'false'); bgn.focus(); } if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-lb]')) { e.preventDefault(); lbFrom = e.target; lbShow(e.target); $('#lb').hidden = false; $('.lb-x').focus(); return; } if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
-addEventListener('hashchange', () => { sndSet('', ''); ttsStop(); route(); });
+addEventListener('hashchange', () => { sndSet('', ''); ttsStop(); go(); });
 
 /* ---------- hero: orbite animate ---------- */
 /* Sunet cosmic: reproduce caracterul coloanei sonore a documentarului Voyager (analizată spectral):
