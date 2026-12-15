@@ -1,0 +1,23 @@
+---
+title: CARTI
+date: 2020-05-12
+tags: Evenimente
+summary: Cateva dintre cartile publicate de membri FAN in ultimii ani —
+cover: 
+source: https://asfanufo.ro/index.php/evenimente/274-carti
+draft: false
+---
+
+Cateva dintre cartile publicate de membri FAN in ultimii ani:
+
+ [- OZN Azi - Pentagonul recunoaște](https://asfanufo.ro/index.php/evenimente/277-ozn-azi-pentagonul-recunoaste)
+
+- [Hipercivilizatii](https://asfanufo.ro/index.php/evenimente/270-hipercivilizatii)
+
+ - [OZN-uri deasupra Romaniei](https://asfanufo.ro/index.php/evenimente/271-ozn-uri-deasupra-romaniai)
+
+ - [Enigma lumilor paralele](https://asfanufo.ro/index.php/evenimente/272-enigma-lumilor-paralele-2)
+
+ - [Alecu Marciuc - La hotarele posibilului](https://asfanufo.ro/index.php/evenimente/273-alecu-marciuc-la-hotarele-posibilului)
+
+ - [Doua carti cu Emil Strainu](https://asfanufo.ro/index.php/evenimente/151-carte-farcas-strainu)

@@ -1,0 +1,14 @@
+# asfan.fediverse.ro — FAN-România
+
+Site static al **FAN** (Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate), care reunește conținutul `asfanufo.ro` (Joomla, ~210 articole) și `site.asfan.online` (documentare integrală RO/EN). Fără cookie-uri, fără urmărire, GitHub Pages. Generator propriu, fără dependențe; **Node.js 24+**. Modelul: `string.fediverse.ro`.
+
+- `content/posts`, `content/pages` — conținutul (RO); `content/i18n/en/` — traduceri EN preluate din site.asfan.online. Materialele fără dată cunoscută au `dated: false` (data nu se afișează).
+- Teme: **FAN** (implicită, ca site.asfan.online), **ASFANUFO** (clasic, ca asfanufo.ro) și temele animate/contrast.
+- `content/media-map.json` — imaginile rămân legate de originalele de pe asfanufo.ro; `npm run images` le descarcă în `content/media` (rulează-l de pe calculatorul tău, apoi commit).
+
+```bash
+npm run build:single   # index.html (single-file)
+npm run build          # site complet în dist/
+npm run admin          # administrare locală
+```
+Publicare: push pe `main` → GitHub Actions. `CNAME`: `asfan.fediverse.ro`. Commit-uri cu `alexio@trom.tf`. Licență: Apache-2.0.

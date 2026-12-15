@@ -1,0 +1,46 @@
+---
+title: Legături web — site-uri partenere
+---
+
+Organizații și resurse partenere ale FAN, prin care lucrăm sau spre care trimitem cititorii pentru surse primare și metodologii adiționale.
+
+## Platformele noastre
+
+- [raportare.asfan.online](https://raportare.asfan.online/o/docs/forms/mZGoU2SqarBzC68A95RFio/14) — formular de raportare, sondaje, baza membrilor
+- [arhiva.asfan.online](https://arhiva.asfan.online/) — arhiva electronică a dosarelor de caz
+- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — biblioteca virtuală (fond Turcu + FAN)
+- [harta.asfan.online](https://harta.asfan.online/) — harta interactivă colaborativă
+- [cronologia.asfan.online](https://cronologia.asfan.online/) — calendarul evenimentelor (OpenWebCalendar)
+- [enciclopedia.asfan.online](https://enciclopedia.asfan.online/) — propunere de wiki colaborativ
+- [roufo.net](https://roufo.net/) — agregator multi-utilizator
+- [romaniaufo.net](https://romaniaufo.net/) — platformă colaborativă
+
+## Coaliție internațională
+
+- [icer.network](https://icer.network/) — International Coalition for Extraterrestrial Research
+- [icerassociation.org](https://www.icerassociation.org/) — ICER Association
+- [world-conversation-day.info](https://www.world-conversation-day.info/) — Ziua Conversației Mondiale
+
+## Asociații-soră
+
+- EuroUfoNet — Dan D. Farcaș reprezentant RO
+- SOBEPS — Belgia
+- CUFOS (Center for UFO Studies) — SUA, fondat de Hynek
+- MUFON (Mutual UFO Network) — SUA
+- CUN Italia — Centro Ufologico Nazionale
+- NARCAP — National Aviation Reporting Center on Anomalous Phenomena
+- GEIPAN (CNES, Franța) — 100.000 pagini / 1600 cazuri / 28% inexplicabile
+
+## Publicații referite
+
+- *European Journal of UFO and Abduction Studies* (Southampton, 1999–2003)
+- *Magazin Istoric* (articolul Arama 1968)
+- *Flying Saucer Review* Vol. 53/1 Spring 2008 (prezentare FAN)
+- *La Gazette Forteene* Vol. I, 2002 (Ion Hobana)
+
+## Canalele noastre
+
+- [asfanufo.ro](https://www.asfanufo.ro/) — site principal (Joomla)
+- [facebook.com/asfanufo](https://www.facebook.com/asfanufo/)
+- [youtube.com/asfanufo](https://www.youtube.com/asfanufo)
+- [asfan-ozn.blogspot.com](https://asfan-ozn.blogspot.com/)

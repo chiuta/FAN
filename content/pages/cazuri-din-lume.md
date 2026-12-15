@@ -1,0 +1,68 @@
+---
+title: Cazuri OZN din lume — cronologie
+---
+
+Listă cronologică a celor mai cunoscute cazuri OZN/UAP din istorie, din diverse țări, de la gravurile din secolul al XVI-lea până la audierile din Congresul SUA din 2023. Fiecare caz are propriul articol, cu context și **explicațiile propuse** — pentru că „neidentificat” nu înseamnă „extraterestru”: multe cazuri au primit explicații convingătoare (planete, baloane, meteori, fenomene atmosferice), altele rămân deschise. Lista nu este exhaustivă (cazurile românești sunt în secțiunea *Istorie*); datele și detaliile provin din literatura ufologică și din documente oficiale, iar relatările martorilor sunt prezentate ca atare.
+
+- **1561** — [Nürnberg 1561 — „bătălia” din cer](/articol/nurnberg-1561-batalia-din-cer/) · Germania
+- **1566** — [Basel 1566 — sfere negre în fața Soarelui](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · Elveția
+- **1878** — [Denison, Texas 1878 — „farfuria zburătoare”](/articol/denison-texas-1878-farfuria-zburatoare/) · SUA
+- **1896** — [Valul „aeronavelor misterioase” 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · SUA
+- **1909** — [Aeronavele-fantomă din Noua Zeelandă, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · Noua Zeelandă
+- **1913** — [„Procesiunea meteorilor” din 1913](/articol/procesiunea-meteorilor-din-1913/) · Canada
+- **1933** — [„Avioanele-fantomă” scandinave, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · Suedia
+- **1942** — [Bătălia de la Los Angeles, 1942](/articol/batalia-de-la-los-angeles-1942/) · SUA
+- **1944** — [„Foo fighters” — piloții aliați, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · Europa / Pacific
+- **1946** — [„Rachetele-fantomă” din 1946](/articol/rachetele-fantoma-din-1946/) · Suedia
+- **1947** — [Kenneth Arnold — Muntele Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · SUA
+- **1947** — [Roswell, 1947](/articol/roswell-1947/) · SUA
+- **1948** — [Incidentul Mantell, 1948](/articol/incidentul-mantell-1948/) · SUA
+- **1948** — [Chiles–Whitted, 1948](/articol/chiles-whitted-1948/) · SUA
+- **1948** — [Lupta aeriană Gorman, 1948](/articol/lupta-aeriana-gorman-1948/) · SUA
+- **1950** — [Fotografiile din McMinnville, 1950](/articol/fotografiile-din-mcminnville-1950/) · SUA
+- **1950** — [Filmul din Great Falls, 1950](/articol/filmul-din-great-falls-1950/) · SUA
+- **1951** — [Luminile din Lubbock, 1951](/articol/luminile-din-lubbock-1951/) · SUA
+- **1952** — [Valul de la Washington D.C., 1952](/articol/valul-de-la-washington-d-c-1952/) · SUA
+- **1952** — [Monstrul din Flatwoods, 1952](/articol/monstrul-din-flatwoods-1952/) · SUA
+- **1954** — [Valul francez din 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · Franța
+- **1955** — [Kelly–Hopkinsville, 1955](/articol/kelly-hopkinsville-1955/) · SUA
+- **1957** — [Antônio Vilas Boas, 1957](/articol/antonio-vilas-boas-1957/) · Brazilia
+- **1957** — [Levelland, Texas, 1957](/articol/levelland-texas-1957/) · SUA
+- **1959** — [Boianai, 1959](/articol/boianai-1959/) · Papua Noua Guinee
+- **1961** — [Betty și Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · SUA
+- **1964** — [Lonnie Zamora — Socorro, 1964](/articol/lonnie-zamora-socorro-1964/) · SUA
+- **1965** — [Kecksburg, 1965](/articol/kecksburg-1965/) · SUA
+- **1966** — [„Gazul de mlaștină” — Michigan, 1966](/articol/gazul-de-mlastina-michigan-1966/) · SUA
+- **1966** — [Westall, 1966](/articol/westall-1966/) · Australia
+- **1967** — [Falcon Lake, 1967](/articol/falcon-lake-1967/) · Canada
+- **1967** — [Shag Harbour, 1967](/articol/shag-harbour-1967/) · Canada
+- **1973** — [Pascagoula, 1973](/articol/pascagoula-1973/) · SUA
+- **1975** — [Travis Walton, 1975](/articol/travis-walton-1975/) · SUA
+- **1976** — [Incidentul din Teheran, 1976](/articol/incidentul-din-teheran-1976/) · Iran
+- **1977** — [Operațiunea Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · Brazilia
+- **1977** — [Fenomenul Petrozavodsk, 1977](/articol/fenomenul-petrozavodsk-1977/) · URSS
+- **1978** — [Dispariția lui Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · Australia
+- **1978** — [Luminile din Kaikoura, 1978](/articol/luminile-din-kaikoura-1978/) · Noua Zeelandă
+- **1979** — [Incidentul de la Manises, 1979](/articol/incidentul-de-la-manises-1979/) · Spania
+- **1980** — [Su-22 la La Joya, 1980](/articol/su-22-la-la-joya-1980/) · Peru
+- **1980** — [Rendlesham Forest, 1980](/articol/rendlesham-forest-1980/) · Regatul Unit
+- **1980** — [Cash–Landrum, 1980](/articol/cash-landrum-1980/) · SUA
+- **1981** — [Trans-en-Provence, 1981](/articol/trans-en-provence-1981/) · Franța
+- **1981** — [Luminile din Hessdalen, din 1981](/articol/luminile-din-hessdalen-din-1981/) · Norvegia
+- **1986** — [„Noaptea oficială a OZN-urilor”, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · Brazilia
+- **1986** — [Zborul JAL 1628, Alaska, 1986](/articol/zborul-jal-1628-alaska-1986/) · SUA
+- **1989** — [Voronej, 1989](/articol/voronej-1989/) · URSS
+- **1989** — [Valul belgian, 1989–1990](/articol/valul-belgian-1989-1990/) · Belgia
+- **1994** — [Școala Ariel, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · Zimbabwe
+- **1996** — [Varginha, 1996](/articol/varginha-1996/) · Brazilia
+- **1997** — [Luminile din Phoenix, 1997](/articol/luminile-din-phoenix-1997/) · SUA
+- **2004** — [Campeche, 2004](/articol/campeche-2004/) · Mexic
+- **2004** — [USS Nimitz — „Tic Tac”, 2004](/articol/uss-nimitz-tic-tac-2004/) · SUA
+- **2006** — [Aeroportul O’Hare, Chicago, 2006](/articol/aeroportul-o-hare-chicago-2006/) · SUA
+- **2007** — [Guernsey, 2007](/articol/guernsey-2007/) · Regatul Unit
+- **2008** — [Stephenville, Texas, 2008](/articol/stephenville-texas-2008/) · SUA
+- **2014** — [Elicopterul Marinei chiliene, 2014](/articol/elicopterul-marinei-chiliene-2014/) · Chile
+- **2015** — [„GoFast” și „Gimbal”, 2015](/articol/gofast-si-gimbal-2015/) · SUA
+- **2017** — [Dezvăluirile AATIP, 2017](/articol/dezvaluirile-aatip-2017/) · SUA
+- **2021** — [Raportul ODNI privind UAP, 2021](/articol/raportul-odni-privind-uap-2021/) · SUA
+- **2023** — [Audierea din Congres, 2023](/articol/audierea-din-congres-2023/) · SUA

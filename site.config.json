@@ -1,0 +1,39 @@
+{
+  "title": "FAN-România",
+  "tagline": "Studiul rațional și documentat al fenomenelor aerospațiale neidentificate — cazuri, investigații, istorie, arhivă RUFOR",
+  "description": "FAN-România (Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate): raportări recente, investigații de teren, istoria cazurilor OZN din România (1517–2025), contacte E.T., revista RUFOR, filme, cursul OZN și opiniile membrilor. Fără cookie-uri.",
+  "url": "https://asfan.fediverse.ro",
+  "lang": "ro",
+  "author": "FAN-România",
+  "email": "alexio@trom.tf",
+  "support": "",
+  "repo": "https://github.com/chiuta/FAN",
+  "postsOnHome": 6,
+  "nav": [],
+  "footerNav": [
+    {
+      "label": "Despre FAN",
+      "href": "/despre/"
+    },
+    {
+      "label": "Conducerea",
+      "href": "/conducerea/"
+    },
+    {
+      "label": "Raportează o observație",
+      "href": "/raporteaza-o-observatie/"
+    },
+    {
+      "label": "Legături web",
+      "href": "/legaturi-web/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    },
+    {
+      "label": "Note legale și confidențialitate",
+      "href": "/ddf/"
+    }
+  ]
+}
