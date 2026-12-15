@@ -9,17 +9,16 @@ Conducerea actuală (versiunea engleză a site-ului) și boardul inițial din 19
 **Dan D. Farcaș** — Președinte · Ph.D., matematician, IT  
 Reprezentantul român în rețeaua internațională EuroUfoNet. Cel mai prolific autor român pe teme ufologice contemporane. Autor al ipotezei hipercivilizațiilor.
 
-**Adrian Butoianu** — Vicepreședinte · Inginer
-
-**Adrian Urzică** — Director executiv · Inginer  
+**Adrian Urzică** — Vicepreședinte · Inginer  
 Responsabil pentru afaceri organizaționale și corespondența coaliției. Punct principal de contact.
+
+**Clara Constantin** — Director executiv
 
 **Mihai Șușnea** — Trezorier · Economist
 
-**Cătălin Bănică** — Purtător de cuvânt · Inginer  
-Investigator de teren (Nănești, Rm. Vâlcea).
+**Gheorghe Tănase** — Purtător de cuvânt
 
-**Gheorghe Cohal** — Director executiv (RO) · Jurist  
+**Gheorghe Cohal** — Jurist  
 Analistul de imagine al FAN. Autor al multor articole și investigații de teren, inclusiv analiza detaliată a Piesei de aluminiu de la Aiud și a cazului Pupezeni.
 
 ## Boardul inițial
@@ -32,4 +31,4 @@ Analistul de imagine al FAN. Autor al multor articole și investigații de teren
 
 ## Colaboratori
 
-**Călin N. Turcu** (1942–2006) — inginer din Vălenii de Munte, organizatorul echipei RUFOR (1977), arhiva „samizdat” a revistei (27 numere, 1979–86), donator al celei mai mari biblioteci OZN din România (650+ volume, devenită fond FAN). **Florin Gheorghiță** — inginer din Iași, autor de cărți de referință. **Emil Străinu** — general în retragere, martor direct la cazul Alexeni 1984. **Adrian Pătruț** — președintele Societății Române de Parapsihologie. **Vlad-Ionuț Musceleanu**, **Cezar Darac**, **George Zârnescu**, **Ionel Constantinescu**, **Ioan Dorel Bizeu**, **Alexandru Cosma**, **Daniel Botgros**, **Jean Blagoi** — corespondenți, investigatori, martori.
+**Adrian Butoianu** — inginer, fost vicepreședinte. **Cătălin Bănică** — inginer, fost purtător de cuvânt, investigator de teren (Nănești, Rm. Vâlcea). **Călin N. Turcu** (1942–2006) — inginer din Vălenii de Munte, organizatorul echipei RUFOR (1977), arhiva „samizdat” a revistei (27 numere, 1979–86), donator al celei mai mari biblioteci OZN din România (650+ volume, devenită fond FAN). **Florin Gheorghiță** — inginer din Iași, autor de cărți de referință. **Emil Străinu** — general în retragere, martor direct la cazul Alexeni 1984. **Adrian Pătruț** — președintele Societății Române de Parapsihologie. **Vlad-Ionuț Musceleanu**, **Cezar Darac**, **George Zârnescu**, **Ionel Constantinescu**, **Ioan Dorel Bizeu**, **Alexandru Cosma**, **Daniel Botgros**, **Jean Blagoi** — corespondenți, investigatori, martori.

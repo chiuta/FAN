@@ -44,4 +44,4 @@ S-a lansat o nouă organizație OZN globală - **Coaliția internațională pent
 
  Gary Heseltine (Marea Britanie), vicepreședinte ICER Tel: 0044 7970 364368
 
- Reprezentant ICER pentru România și președinte FAN Dan D. Farcaș. Reprezentant adjunct ICER și Director executiv FAN Adrian Urzica: 0727783893, 0721155560
+ Reprezentant ICER pentru România și președinte FAN Dan D. Farcaș. Reprezentant adjunct ICER și Vicepreședinte FAN Adrian Urzică: 0727783893, 0721155560
