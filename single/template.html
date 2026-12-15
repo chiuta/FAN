@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ro" data-theme="asfan">
+<html lang="ro" data-theme="metamorfoza">
 <head>
 <meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -162,7 +162,7 @@ function applyPrefs() {
   s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.ro);
   d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
 }
-const DEF = () => 'asfan'; // implicit: Metamorfoză (Piramida dacă se cere mișcare redusă)
+const DEF = () => matchMedia('(prefers-reduced-motion: reduce)').matches ? 'piramida' : 'metamorfoza'; // implicit: Metamorfoză (Piramida dacă se cere mișcare redusă)
 const chosen = () => { const t = LS('asfan-tema'); return THEMES.some(x => x[0] === t) ? t : DEF(); };
 const resolve = t => t !== 'auto' ? t : matchMedia('(prefers-contrast: more)').matches ? 'contrast' : matchMedia('(prefers-color-scheme: light)').matches ? 'asfan' : 'coarda';
 let MFsync = () => { };
