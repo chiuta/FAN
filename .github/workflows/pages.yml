@@ -28,7 +28,7 @@ jobs:
       - run: |
           node scripts/build-single.mjs --site dist
           node scripts/verify-security.mjs dist
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
   deploy:
