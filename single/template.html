@@ -60,11 +60,14 @@ for (const p of posts) for (const t of p.g) { const k = slugify(t); if (!tags.ha
 /* ---------- imagini: original la rezoluție maximă, cu rezervă ---------- */
 const orig = l => (cfg.localBase || '') + l; // local întâi (același domeniu), apoi copia din repo
 const img = (l, cls = '', alt = '', gc = '') => `<img ${gc ? `data-gc="${esc(gc)}" ` : ''}${cls ? `class="${cls}" ` : ''}src="${esc(orig(l))}" data-fb="${esc(alt0(l))}" alt="${esc(alt)}" loading="lazy" decoding="async">`;
-addEventListener('error', e => {
-  const t = e.target;
-  if (t && t.tagName === 'IMG' && t.dataset.fb && t.src !== t.dataset.fb) { t.src = t.dataset.fb; delete t.dataset.fb; }
-  else if (t && t.tagName === 'IMG' && t.dataset.gc) { const q = bySlug.get(t.dataset.gc); if (q) { const w = document.createElement('span'); w.innerHTML = genCover(q); t.replaceWith(w.firstChild); } }
-}, true);
+const imgFail = t => {
+  if (!t || t.tagName !== 'IMG') return;
+  if (t.dataset.fb && t.src !== t.dataset.fb) { t.src = t.dataset.fb; delete t.dataset.fb; }
+  else if (t.dataset.gc) { const q = bySlug.get(t.dataset.gc); if (q) { const w = document.createElement('span'); w.innerHTML = genCover(q); t.replaceWith(w.firstChild); } }
+};
+addEventListener('error', e => imgFail(e.target), true);
+// plasă de siguranță: imagini care au eșuat înainte de atașarea ascultătorului sau fără eveniment
+setInterval(() => document.querySelectorAll('img[data-gc]').forEach(t => { if (t.complete && !t.naturalWidth && t.getAttribute('src')) imgFail(t); }), 1200);
 const fix = h => h
   .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${esc(orig(p))}" data-fb="${esc(alt0(p))}"${r.replace(/\sloading="[^"]*"/, '')} loading="lazy" decoding="async">`)
   .replace(/href="\/articol\/([^"\/]+)\/"/g, 'href="#/articol/$1"')
