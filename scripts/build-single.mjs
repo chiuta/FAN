@@ -65,6 +65,10 @@ async function loadAll(dir, lang) {
   }
   return out;
 }
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', hellip: '…', ndash: '–', mdash: '—', laquo: '«', raquo: '»' };
+const htmlText = h => String(h || '').replace(/<(script|style|iframe|svg)[\s\S]*?<\/\1>/gi, ' ').replace(/<\/(p|div|li|h[1-6]|tr|blockquote|figcaption|ul|ol|table)>|<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '')
+  .replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, c) => c[0] === '#' ? String.fromCodePoint(c[1].toLowerCase() === 'x' ? parseInt(c.slice(2), 16) : +c.slice(1)) : (ENT[c.toLowerCase()] ?? m)).replace(/\s+/g, ' ').trim(); // text simplu pentru indexul de căutare
+const rufTxt = await (async () => { let n = 0; try { for (const d of await readdir(join(ROOT, 'content/media/rufor'), { withFileTypes: true })) if (d.isDirectory()) n += (await stat(join(ROOT, 'content/media/rufor', d.name, 'text.json')).catch(() => ({ size: 0 }))).size; } catch { } return n; })();
 const SITE_NAME = 'ASFAN-România';
 const e = x => String(x ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
@@ -121,13 +125,13 @@ for (const lang of LANGS) {
       roOutline: JSON.parse(await readFile(join(ROOT, 'content/ro-outline.json'), 'utf8').catch(() => 'null')),
       geo: JSON.parse(await readFile(join(ROOT, 'content/cases-geo.json'), 'utf8').catch(() => 'null')), land: JSON.parse(await readFile(join(ROOT, 'content/land-mask.json'), 'utf8').catch(() => 'null')),
       quality: { ...JSON.parse(await readFile(join(ROOT, 'content/quality.json'), 'utf8').catch(() => '{}')), built: new Date().toISOString().slice(0, 10), posts: posts.length, pages: pages.length, csp: true },
-      rufor: up0 + 'rufor', lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag),
+      rufor: up0 + 'rufor', search: up0 + 'search', rufTxt, lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag),
       sections: sections.map(([k, sl, nm]) => [sl, nm]), sec: Object.fromEntries(sections.map(([k, sl]) => [k, sl]))
     },
     T: I ? I.ui : {},
     posts: SITE_DIR ? posts.map(({ x, ...p }) => ({ ...p, h: '', hx: 1 })) : posts, pages, IM: im, OG: posts.filter(ogOk).map(p => p.s)
   };
-  if (SITE_DIR) { data.cfg.dataBase = (lang === 'ro' ? '' : '../') + 'd/' + lang + '/'; for (const p of posts) await put(`d/${lang}/${p.s}.html`, p.h); await put(`d/${lang}/search.json`, JSON.stringify(Object.fromEntries(posts.map(p => [p.s, p.x])))); } // corpurile articolelor se încarcă la cerere
+  if (SITE_DIR) { data.cfg.dataBase = (lang === 'ro' ? '' : '../') + 'd/' + lang + '/'; for (const p of posts) await put(`d/${lang}/${p.s}.html`, p.h); await put(`d/${lang}/search.json`, JSON.stringify(Object.fromEntries(posts.map(p => [p.s, htmlText(p.h)])))); await put(`d/${lang}/pages.json`, JSON.stringify(Object.fromEntries(pages.map(p => [p.s, htmlText(p.h)])))); } // corpurile articolelor se încarcă la cerere
   const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, '');
   const up = lang === 'ro' || !SITE_DIR ? '' : '../';
   if (SITE_DIR) await put(`d/${lang}/data.json`, json);
@@ -212,6 +216,10 @@ ${fixHtml(body)}</article>
   if (ESB) js = (await ESB.transform(js, { loader: 'js', minify: true, legalComments: 'none', target: 'es2020' })).code;
   await mkdir(od, { recursive: true }); await writeFile(join(od, 'rufor.js'), js); await writeFile(join(od, 'rufor.css'), rcss);
   console.log(`rufor.js ${(js.length / 1024).toFixed(1)} KB, rufor.css ${(rcss.length / 1024).toFixed(1)} KB`);
+  let sjs = await readFile(join(ROOT, 'single/search.js'), 'utf8'), scss = minCss(await readFile(join(ROOT, 'single/search.css'), 'utf8'));
+  if (ESB) sjs = (await ESB.transform(sjs, { loader: 'js', minify: true, legalComments: 'none', target: 'es2020' })).code;
+  await writeFile(join(od, 'search.js'), sjs); await writeFile(join(od, 'search.css'), scss);
+  console.log(`search.js ${(sjs.length / 1024).toFixed(1)} KB, search.css ${(scss.length / 1024).toFixed(1)} KB`);
 }
 if (!SITE_DIR) process.exit(0);
 

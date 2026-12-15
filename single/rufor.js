@@ -51,6 +51,28 @@
     } catch { }
   };
 
+  /* ---- încărcarea textelor (partajată cu căutarea globală din search.js, prin window.__rufor.idx) ---- */
+  const loadCatalog = BASE => CATP || (CATP = fetch(BASE + 'catalog.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(c => {
+    c.all = []; c.byId = {};
+    for (const s of c.series) { s.issues.forEach((it, i) => { it.ser = s; it.i = i; c.all.push(it); c.byId[it.id] = it; }); }
+    return c;
+  }).catch(e => { CATP = null; throw e; }));
+  const FAILED = new Set();
+  const getTextB = (BASE, id, signal) => TXP.get(id) || (TXT.has(id) ? Promise.resolve(TXT.get(id)) : (() => {
+    const p = fetch(BASE + id + '/text.json', signal ? { signal } : undefined).then(r => { if (!r.ok) throw new Error('http'); return r.json(); }).then(a => {
+      const o = [], n = []; (Array.isArray(a) ? a : []).forEach(s => { const x = prep(s); o.push(x.o); n.push(x.n); });
+      TXT.set(id, o); IDX.set(id, n); FAILED.delete(id); return o;
+    }).catch(e => { TXP.delete(id); if (signal && signal.aborted) throw e; FAILED.add(id); return []; });
+    TXP.set(id, p); return p;
+  })());
+  /* descarcă progresiv toate numerele (6 în paralel); signal îl poate opri; întoarce numărul de eșecuri */
+  const loadAll = async (BASE, cat, prog, signal) => {
+    const q = cat.all.filter(it => !TXT.has(it.id)), tot = cat.all.length; let done = tot - q.length; if (prog) prog(done, tot);
+    await Promise.all(Array.from({ length: 6 }, async () => { while (q.length) { if (signal && signal.aborted) return; const it = q.shift(); try { await getTextB(BASE, it.id, signal); } catch { return; } done++; if (prog) prog(done, tot); } }));
+    if (signal && signal.aborted) throw new DOMException('abort', 'AbortError');
+    return cat.all.filter(it => FAILED.has(it.id)).length;
+  };
+
   function mount(root, X) {
     const { _, esc, cfg } = X;
     const BASE = (cfg.localBase ? cfg.localBase + '/' : '/') + 'media/rufor/';
@@ -60,23 +82,10 @@
     const later = (fn, ms) => { const t = setTimeout(fn, ms); timers.push(t); return t; };
     const titleOf = it => { const m = /^RUFOR nr\.\s*(.+)$/.exec(it.title || ''); return m ? _('RUFOR nr. {0}', m[1]) : (it.title || it.id); };
     const serTitle = s => ({ oficiala: _('Seria oficială'), samizdat: _('Seria samizdat') })[s.key] || s.title;
-    const loadCat = () => CATP || (CATP = fetch(BASE + 'catalog.json').then(r => { if (!r.ok) throw 0; return r.json(); }).then(c => {
-      c.all = []; c.byId = {};
-      for (const s of c.series) { s.issues.forEach((it, i) => { it.ser = s; it.i = i; c.all.push(it); c.byId[it.id] = it; }); }
-      return c;
-    }).catch(e => { CATP = null; throw e; }));
-    const getText = id => TXP.get(id) || (TXT.has(id) ? Promise.resolve(TXT.get(id)) : (() => {
-      const p = fetch(BASE + id + '/text.json').then(r => r.ok ? r.json() : []).catch(() => []).then(a => {
-        const o = [], n = []; (Array.isArray(a) ? a : []).forEach(s => { const x = prep(s); o.push(x.o); n.push(x.n); });
-        TXT.set(id, o); IDX.set(id, n); return o;
-      });
-      TXP.set(id, p); return p;
-    })());
+    const loadCat = () => loadCatalog(BASE);
+    const getText = id => getTextB(BASE, id);
     const ensureIndex = (cat, prog) => {
-      if (!IDXP) IDXP = (async () => {
-        const q = cat.all.slice(); let done = 0; const tot = q.length;
-        await Promise.all(Array.from({ length: 6 }, async () => { while (q.length) { const it = q.shift(); await getText(it.id); done++; IDXP.prog && IDXP.prog(done, tot); } }));
-      })();
+      if (!IDXP) IDXP = loadAll(BASE, cat, (a, b) => IDXP && IDXP.prog && IDXP.prog(a, b));
       IDXP.prog = prog; return IDXP;
     };
     const markUp = (raw, terms) => {
@@ -468,5 +477,5 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
     }
     return () => { dead = true; token++; timers.forEach(clearTimeout); cleanups.forEach(f => f()); };
   }
-  window.__rufor = { mount };
+  window.__rufor = { mount, idx: { prep, catalog: loadCatalog, loadAll, IDX, TXT, FAILED, setQ: q => { UI.q = String(q || '') } } };
 })();
