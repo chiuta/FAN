@@ -210,3 +210,6 @@ html.rf-lock,html.rf-lock body{overflow:hidden;overscroll-behavior:none}
   .rf-res a{min-height:44px}
 }
 @media(min-width:481px) and (max-width:899px){.rf-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rf:not(.m) .rf-strip{flex-direction:column;overflow:hidden}
+.rf:not(.m) .rf-sl{display:flex;flex-direction:row;flex-wrap:nowrap;gap:.45rem;overflow-x:auto;overflow-y:hidden;padding:.35rem .2rem .5rem;scrollbar-width:thin;scroll-snap-type:x proximity}
+.rf:not(.m) .rf-grab{display:none}
