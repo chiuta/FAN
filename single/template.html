@@ -854,7 +854,7 @@ function hero() {
     const home = !location.hash || location.hash === '#/' || location.hash === '#', sc = Math.min(W, H) * (W > 900 ? .29 : .23), cx = W * (W > 900 ? (home ? .69 : .8) : .5), cy = H * (W > 900 ? .52 : .3);
     const lk = LOCK[lockKey()], tgt = lk === undefined ? 0 : 1; if (lk !== undefined) ovIdx = lk;
     ov = reduce ? tgt : ov + (tgt - ov) * Math.min(1, dt * 2.4); if (Math.abs(tgt - ov) < .004) ov = tgt;
-    const s = reduce ? 2.4 : t * .1 + scrollY / H * .55, i0 = Math.floor(s) % 7, i1 = (i0 + 1) % 7, m = sm((s % 1 - .5) / .5), ry = t * .24 + (px > 0 ? (px / W - .5) * .8 : 0), cyaw = Math.cos(ry), syaw = Math.sin(ry), tilt = .42, ct = Math.cos(tilt), st = Math.sin(tilt);
+    const s = reduce ? 2.4 : 2 + t * .1 + scrollY / H * .55, i0 = Math.floor(s) % 7, i1 = (i0 + 1) % 7, m = sm((s % 1 - .5) / .5), ry = t * .24 + (px > 0 ? (px / W - .5) * .8 : 0), cyaw = Math.cos(ry), syaw = Math.sin(ry), tilt = .42, ct = Math.cos(tilt), st = Math.sin(tilt);
     const f0 = SH[i0], f1 = SH[i1], f2 = SH[ovIdx], need1 = m > 0, szk = 1 + (stride - 1) * .35;
     ctx.clearRect(0, 0, W, H);
     let n = 0;
