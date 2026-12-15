@@ -610,3 +610,8 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
 /* galerie foto */
 .prose p:has(> img + img){display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.6rem;margin:1rem 0 2rem}
 .prose p:has(> img + img) img{width:100%;height:170px;object-fit:cover;cursor:zoom-in;border:1px solid var(--line)}
+
+/* coperți generate */
+svg.gc{display:block;width:100%;height:auto;aspect-ratio:370/240;color:var(--fg);background:var(--bg2)}
+.gcw svg.gc{aspect-ratio:21/9;max-height:340px;border-radius:6px}
+.card .cover svg.gc{width:100%}
