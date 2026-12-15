@@ -349,5 +349,16 @@
   "security.txt la /.well-known/security.txt": "security.txt at /.well-known/security.txt",
   "Calitate și securitate": "Quality and security",
   "Globul cazurilor OZN": "Globe of UFO cases",
-  "Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul.": "Drag the globe to rotate it; tap a glowing point to open the case."
+  "Redă cronologia": "Play timeline",
+  "Anul de început": "Start year",
+  "Perioada": "Period",
+  "Cazuri în perioada aleasă": "Cases in the chosen period",
+  "Toate perioadele": "All periods",
+  "Un an": "One year",
+  "ani": "years",
+  "caz": "case",
+  "cazuri": "cases",
+  "România": "Romania",
+  "Înapoi la glob": "Back to the globe",
+  "Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul. Folosește cronologia pentru un an sau o perioadă; zoomul pe România arată cazurile românești pe hartă.": "Drag the globe to rotate it; tap a glowing point to open the case. Use the timeline to see a year or a period, and zoom to Romania for the Romanian cases."
 }

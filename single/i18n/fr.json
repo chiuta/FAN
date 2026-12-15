@@ -349,5 +349,16 @@
   "security.txt la /.well-known/security.txt": "security.txt à /.well-known/security.txt",
   "Calitate și securitate": "Qualité et sécurité",
   "Globul cazurilor OZN": "Globe des cas OVNI",
-  "Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul.": "Faites glisser le globe pour le faire tourner ; touchez un point lumineux pour ouvrir le cas."
+  "Redă cronologia": "Lancer la chronologie",
+  "Anul de început": "Année de début",
+  "Perioada": "Période",
+  "Cazuri în perioada aleasă": "Cas de la période choisie",
+  "Toate perioadele": "Toutes les périodes",
+  "Un an": "Un an",
+  "ani": "ans",
+  "caz": "cas",
+  "cazuri": "cas",
+  "România": "Roumanie",
+  "Înapoi la glob": "Retour au globe",
+  "Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul. Folosește cronologia pentru un an sau o perioadă; zoomul pe România arată cazurile românești pe hartă.": "Faites glisser le globe ; touchez un point lumineux pour ouvrir le cas. Utilisez la chronologie pour voir une année ou une période, et zoomez sur la Roumanie pour les cas roumains."
 }

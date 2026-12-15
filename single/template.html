@@ -395,51 +395,89 @@ const rafLoop = (cv, step, fps = 40) => { let raf = 0, last = 0, on = true, vis 
   const vc = () => { if (!document.hidden && !raf && on && vis) raf = requestAnimationFrame(f); }; document.addEventListener('visibilitychange', vc); raf = requestAnimationFrame(f);
   return () => { on = false; cancelAnimationFrame(raf); io && io.disconnect(); document.removeEventListener('visibilitychange', vc); }; };
 
-/* Glob 3D: continente din puncte (grilă de 2,5°, ~1,7 KB în date), cazurile ca puncte luminoase; se rotește, se trage cu degetul, un click deschide articolul. */
-const globeBand = (title, lead) => FX3.cap && cfg.geo ? `<section class="globe-band" aria-label="${esc(title)}"><div class="globe-wrap"><canvas id="globe" role="img" aria-label="${esc(title)}"></canvas><div class="globe-tip" id="gtip" aria-live="polite"></div></div><p class="globe-lead muted">${esc(lead)}</p></section>` : '';
-function globeInit(items) {
-  const cv = $('#globe'); if (!cv || !cfg.geo || !cfg.land) return;
-  const ctx = cv.getContext('2d'), L = cfg.land, D = FX3.fine ? 1 : 1, TAU = 6.2832;
+/* Glob 3D: continente din puncte (grilă de 2,5°), toate cazurile (articolele site-ului + Enciclopedia FAN) ca puncte luminoase, cu cursor de timp
+   (un an sau o perioadă) și zoom continuu până la harta României, cu contur și localități, când sunt multe cazuri românești. */
+const globeBand = (title, lead) => FX3.cap && cfg.globe && cfg.globe.length ? `<section class="globe-band" aria-label="${esc(title)}"><div class="globe-wrap"><canvas id="globe" role="img" aria-label="${esc(title)}"></canvas><div class="globe-tip" id="gtip"></div>
+  <div class="globe-hud"><span id="gcount" class="gcount" aria-live="polite"></span><button type="button" class="gbtn" id="gro"></button></div></div>
+  <div class="globe-ctl"><button type="button" class="gbtn" id="gplay" aria-pressed="false" aria-label="${esc(_('Redă cronologia'))}">▶</button>
+    <label class="sr" for="gyear">${esc(_('Anul de început'))}</label><div class="gslide"><canvas id="ghist" aria-hidden="true"></canvas><input type="range" id="gyear" min="0" max="100" step="1" value="0"></div>
+    <label class="sr" for="gwin">${esc(_('Perioada'))}</label><select id="gwin"><option value="0">${_('Toate perioadele')}</option><option value="1">${_('Un an')}</option><option value="5">5 ${_('ani')}</option><option value="10">10 ${_('ani')}</option><option value="25">25 ${_('ani')}</option><option value="50">50 ${_('ani')}</option><option value="100">100 ${_('ani')}</option></select></div>
+  <p class="globe-lead muted">${esc(lead)}</p><ul class="sr" id="glist" aria-label="${esc(_('Cazuri în perioada aleasă'))}"></ul></section>` : '';
+function globeInit() {
+  const cv = $('#globe'); if (!cv || !cfg.globe) return;
+  const ctx = cv.getContext('2d'), L = cfg.land, TAU = 6.2832, ENC = 'https://enciclopedia.asfan.online/#e-';
   const B = []; for (let i = 0; i < L.d.length; i++) { const v = L.d.charCodeAt(i) - 48; for (let b = 5; b >= 0; b--) B.push((v >> b) & 1); }
   const vec = (la, lo) => { la *= Math.PI / 180; lo *= Math.PI / 180; return [Math.cos(la) * Math.sin(lo), Math.sin(la), Math.cos(la) * Math.cos(lo)]; };
   const land = []; for (let j = 0; j < L.h; j++) for (let i = 0; i < L.w; i++) if (B[j * L.w + i]) land.push(vec(90 - (j + .5) * L.step, -180 + (i + .5) * L.step));
-  const pts = items.map(p => { const g = cfg.geo[p.s]; return g ? { p, v: vec(g[0], g[1]), ph: Math.random() * TAU } : null; }).filter(Boolean);
-  let W = 0, H = 0, R = 0, rot = 1.2, tilt = .35, vr = FX3.reduce ? 0 : .0035, drag = null, hov = null, idle = 0, t0 = performance.now();
-  const size = () => { const d = Math.min(devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); R = Math.min(W, H) * .42; };
-  size(); addEventListener('resize', size);
-  const proj = v => { const cr = Math.cos(rot), sr = Math.sin(rot), ct = Math.cos(tilt), st = Math.sin(tilt); let x = v[0] * cr - v[2] * sr, z = v[0] * sr + v[2] * cr, y = v[1]; const y2 = y * ct - z * st, z2 = y * st + z * ct; return [W / 2 + x * R, H / 2 - y2 * R, z2]; };
+  const pts = cfg.globe.map(c => ({ c, v: vec(c.lat, c.lon), ph: Math.random() * TAU, a: 1 }));
+  const outline = (cfg.roOutline || []).map(([lo, la]) => vec(la, lo));
+  const CITIES = [['București', 44.43, 26.10], ['Cluj-Napoca', 46.77, 23.59], ['Iași', 47.16, 27.59], ['Timișoara', 45.75, 21.23], ['Constanța', 44.18, 28.65], ['Brașov', 45.65, 25.61], ['Craiova', 44.32, 23.80], ['Oradea', 47.05, 21.92], ['Galați', 45.43, 28.05], ['Sibiu', 45.80, 24.15], ['Suceava', 47.65, 26.26], ['Arad', 46.19, 21.31]].map(([n, la, lo]) => ({ n, v: vec(la, lo) }));
+  const yMin = Math.min(...pts.map(o => o.c.y)), yMax = Math.max(...pts.map(o => o.c.y)), nRO = pts.filter(o => o.c.ro).length;
+  const RO = { la: 45.95 * Math.PI / 180, lo: 25.0 * Math.PI / 180 };
+  let W = 0, H = 0, R0 = 0, rot = 1.2, tilt = .35, zoom = 1, zt = 0, ztTarget = 0, vr = FX3.reduce ? 0 : .0035, drag = null, hov = null, idle = 0, mx = -1, my = -1, moved = 0, playing = false;
+  let win = 0, y0 = yMin;
+  const $y = $('#gyear'), $w = $('#gwin'), $p = $('#gplay'), $c = $('#gcount'), $r = $('#gro'), $h = $('#ghist'), $l = $('#glist'), tip = $('#gtip');
+  $y.min = yMin; $y.max = yMax; $y.value = yMin; $r.textContent = `🇷🇴 ${_('România')} (${nRO}) ⤢`;
+  const size = () => { const d = Math.min(devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * d; cv.height = H * d; ctx.setTransform(d, 0, 0, d, 0, 0); R0 = Math.min(W, H) * .42; hist(); };
+  const zMax = () => Math.max(2, Math.min(.84 * H / (4.7 * .01745), .82 * W / (9.6 * Math.cos(RO.la) * .01745)) / R0);
+  const inWin = c => !win || (c.y >= y0 && c.y <= y0 + win - 1);
+  const hist = () => { if (!$h) return; const d = Math.min(devicePixelRatio || 1, 2), w = $h.clientWidth, h = $h.clientHeight; $h.width = w * d; $h.height = h * d; const g = $h.getContext('2d'); g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, w, h);
+    const nb = Math.min(60, Math.max(20, Math.floor(w / 6))), bk = new Array(nb).fill(0), bw = (yMax - yMin + 1) / nb; pts.forEach(o => bk[Math.min(nb - 1, Math.floor((o.c.y - yMin) / bw))]++); const mxb = Math.max(...bk) || 1; const css = getComputedStyle(document.documentElement);
+    bk.forEach((n, i) => { const yy = yMin + i * bw, on = !win || (yy + bw > y0 && yy <= y0 + win - 1); g.globalAlpha = on ? .95 : .28; g.fillStyle = css.getPropertyValue('--acc2').trim() || '#ffc16a'; const bh = Math.max(n ? 2 : 0, n / mxb * (h - 2)); g.fillRect(i * w / nb + 1, h - bh, w / nb - 2, bh); }); g.globalAlpha = 1; };
+  const label = () => { const n = pts.filter(o => inWin(o.c)).length; const per = !win ? `${yMin}–${yMax}` : win === 1 ? String(y0) : `${y0}–${Math.min(yMax, y0 + win - 1)}`; $c.textContent = `${per} · ${n} ${n === 1 ? _('caz') : _('cazuri')}`;
+    $l.innerHTML = pts.filter(o => inWin(o.c)).slice(0, 80).map(o => `<li>${o.c.y} — <a href="${o.c.s ? '#/articol/' + o.c.s : ENC + o.c.e}">${esc(o.c.t)}</a></li>`).join(''); hist(); };
+  $y.oninput = () => { y0 = +$y.value; label(); }; $w.onchange = () => { win = +$w.value; $y.disabled = !win; if (win === 1 && y0 < yMin) y0 = yMin; label(); };
+  $y.disabled = true; $h.onclick = e => { if (!win) return; const r = $h.getBoundingClientRect(); y0 = Math.round(yMin + (e.clientX - r.left) / r.width * (yMax - yMin)); $y.value = y0; label(); };
+  let pt = 0; $p.onclick = () => { playing = !playing; $p.setAttribute('aria-pressed', String(playing)); $p.textContent = playing ? '❚❚' : '▶'; if (playing) { if (!win) { win = 10; $w.value = '10'; $y.disabled = false; y0 = yMin; } vr = 0; } else idle = performance.now(); };
+  $r.onclick = () => { ztTarget = ztTarget ? 0 : 1; $r.textContent = ztTarget ? `⤺ ${_('Înapoi la glob')}` : `🇷🇴 ${_('România')} (${nRO}) ⤢`; vr = 0; };
+  addEventListener('keydown', kd); function kd(e) { if (e.key === 'Escape' && ztTarget) $r.click(); }
+  size(); label(); addEventListener('resize', size);
+  const al = (c, a) => { const m = c.match(/rgba?\(([^)]+)\)/); if (m) return `rgba(${m[1].split(',').slice(0, 3).join(',')},${a})`; const h = c.replace('#', ''); if (h.length === 6) return `rgba(${parseInt(h.slice(0, 2), 16)},${parseInt(h.slice(2, 4), 16)},${parseInt(h.slice(4), 16)},${a})`; return c; };
   const cs = getComputedStyle(document.documentElement); let acc = '#ff4a3d', acc2 = '#ffc16a', fg = '#f4efe4';
-  const al = (c, a) => { const m = c.match(/rgba?\(([^)]+)\)/); if (m) { const v = m[1].split(',').slice(0, 3).join(','); return `rgba(${v},${a})`; } return c; };
   const pal = () => { const g = k => cs.getPropertyValue(k).trim(); acc = g('--acc') || acc; acc2 = g('--acc2') || acc2; fg = g('--fg') || fg; };
+  let R = R0;
+  const proj = v => { const cr = Math.cos(rot), sr = Math.sin(rot), ct = Math.cos(tilt), st = Math.sin(tilt); const x = v[0] * cr - v[2] * sr, z = v[0] * sr + v[2] * cr, y = v[1]; const y2 = y * ct - z * st, z2 = y * st + z * ct; return [W / 2 + x * R, H / 2 - y2 * R, z2]; };
+  const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
   const frame = ms => {
-    pal(); ctx.clearRect(0, 0, W, H);
-    const g = ctx.createRadialGradient(W / 2, H / 2, R * .85, W / 2, H / 2, R * 1.25); g.addColorStop(0, al(acc, .33)); g.addColorStop(1, 'transparent'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = 'rgba(8,6,16,.55)'; ctx.beginPath(); ctx.arc(W / 2, H / 2, R, 0, TAU); ctx.fill(); ctx.strokeStyle = al(acc, .53); ctx.lineWidth = 1.2; ctx.stroke();
-    ctx.globalAlpha = 1; ctx.fillStyle = fg;
-    for (const v of land) { const q = proj(v); if (q[2] <= 0) continue; ctx.globalAlpha = .12 + .5 * q[2]; ctx.fillRect(q[0] - 1.1, q[1] - 1.1, 2.2, 2.2); }
-    ctx.globalAlpha = .13; ctx.strokeStyle = fg; ctx.lineWidth = .6;
-    for (let la = -60; la <= 60; la += 30) { ctx.beginPath(); let st = false; for (let lo = -180; lo <= 180; lo += 6) { const q = proj(vec(la, lo)); if (q[2] > 0) { st ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); st = true; } else st = false; } ctx.stroke(); }
+    pal();
+    // animații: zoom spre România, redare cronologie, rotație
+    if (zt !== ztTarget) { const sp = FX3.reduce ? 1 : .014; zt = ztTarget > zt ? Math.min(ztTarget, zt + sp) : Math.max(ztTarget, zt - sp); }
+    const e = ease(zt); zoom = 1 + (zMax() - 1) * e; R = R0 * zoom;
+    if (ztTarget || zt > 0) { const tr = ((RO.lo - rot) % TAU + 3 * Math.PI) % TAU - Math.PI; rot += tr * (.05 + .1 * e); tilt += (RO.la - tilt) * (.05 + .1 * e); }
+    if (playing && !drag) { pt += 1; if (pt % 6 === 0) { y0 += Math.max(1, Math.round((yMax - yMin) / 220 * (win >= 25 ? 2 : 1))); if (!pts.some(o => inWin(o.c))) { const nx = pts.map(o => o.c.y).filter(y => y > y0 + win - 1).sort((a, b) => a - b)[0]; if (nx) y0 = Math.max(y0, nx - win + 1); } if (y0 > yMax) y0 = yMin; $y.value = y0; label(); } }
+    ctx.clearRect(0, 0, W, H);
+    const gl = 1 - e; // intensitatea „globului”
+    if (gl > .02) { ctx.globalAlpha = gl; const g = ctx.createRadialGradient(W / 2, H / 2, R * .85, W / 2, H / 2, R * 1.25); g.addColorStop(0, al(acc, .33)); g.addColorStop(1, 'transparent'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = 'rgba(8,6,16,.55)'; ctx.beginPath(); ctx.arc(W / 2, H / 2, Math.min(R, 4000), 0, TAU); ctx.fill(); ctx.strokeStyle = al(acc, .53); ctx.lineWidth = 1.2; ctx.stroke(); }
+    ctx.fillStyle = fg;
+    if (gl > .02) { for (const v of land) { const q = proj(v); if (q[2] <= 0 || q[0] < -8 || q[0] > W + 8 || q[1] < -8 || q[1] > H + 8) continue; ctx.globalAlpha = (.12 + .5 * q[2]) * gl; ctx.fillRect(q[0] - 1.1, q[1] - 1.1, 2.2, 2.2); }
+      ctx.globalAlpha = .13 * gl; ctx.strokeStyle = fg; ctx.lineWidth = .6; for (let la = -60; la <= 60; la += 30) { ctx.beginPath(); let st = false; for (let lo = -180; lo <= 180; lo += 6) { const q = proj(vec(la, lo)); if (q[2] > 0) { st ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); st = true; } else st = false; } ctx.stroke(); } }
+    // conturul României: discret pe glob, plin și cu localități la zoom
+    if (outline.length) { ctx.beginPath(); outline.forEach((v, i) => { const q = proj(v); i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); }); ctx.closePath();
+      ctx.globalAlpha = Math.min(1, .35 + e); ctx.strokeStyle = al(acc2, .9); ctx.lineWidth = .8 + 1.6 * e; ctx.stroke(); if (e > .05) { ctx.globalAlpha = e * .5; ctx.fillStyle = al(acc, .12); ctx.fill(); } }
+    if (e > .3) { ctx.globalAlpha = Math.min(1, (e - .3) * 1.6) * .16; ctx.strokeStyle = fg; ctx.lineWidth = .5; for (let la = 43; la <= 49; la++) { ctx.beginPath(); let st = false; for (let lo = 19; lo <= 31; lo += .5) { const q = proj(vec(la, lo)); st ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); st = true; } ctx.stroke(); } for (let lo = 20; lo <= 30; lo++) { ctx.beginPath(); let st = false; for (let la = 43; la <= 49; la += .5) { const q = proj(vec(la, lo)); st ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); st = true; } ctx.stroke(); }
+      ctx.globalAlpha = Math.min(1, (e - .4) * 1.8); ctx.fillStyle = fg; ctx.font = '12px system-ui,sans-serif'; ctx.textAlign = 'center'; for (const ct of CITIES) { const q = proj(ct.v); ctx.beginPath(); ctx.arc(q[0], q[1], 2.5, 0, TAU); ctx.fill(); ctx.fillText(ct.n, q[0], q[1] - 7); } }
     ctx.globalAlpha = 1; let best = null, bd = 18;
     for (const o of pts) {
-      const q = proj(o.v); o.q = q; if (q[2] <= .02) continue;
-      const pulse = .5 + .5 * Math.sin(ms / 420 + o.ph), isH = hov === o, r = (isH ? 6 : 3.2) + pulse * 2;
-      const gg = ctx.createRadialGradient(q[0], q[1], 0, q[0], q[1], r * 3.2); gg.addColorStop(0, acc2); gg.addColorStop(.3, al(acc, .8)); gg.addColorStop(1, 'transparent'); ctx.globalAlpha = .55 + .45 * q[2]; ctx.fillStyle = gg; ctx.beginPath(); ctx.arc(q[0], q[1], r * 3.2, 0, TAU); ctx.fill();
+      const tgt = inWin(o.c) ? 1 : 0; o.a += (tgt - o.a) * .18; const q = proj(o.v); o.q = q; if (o.a < .03 || q[2] <= .02 || q[0] < -30 || q[0] > W + 30 || q[1] < -30 || q[1] > H + 30) continue;
+      const isH = hov === o, pulse = .5 + .5 * Math.sin(ms / 420 + o.ph), r = ((isH ? 6 : 3.2) + pulse * 2) * (o.c.ro ? 1.15 : 1), col = o.c.ro ? '#ffd24a' : acc2;
+      const gg = ctx.createRadialGradient(q[0], q[1], 0, q[0], q[1], r * 3.2); gg.addColorStop(0, col); gg.addColorStop(.3, al(o.c.ro ? '#ff9f1a' : acc, .8)); gg.addColorStop(1, 'transparent'); ctx.globalAlpha = (.55 + .45 * q[2]) * o.a; ctx.fillStyle = gg; ctx.beginPath(); ctx.arc(q[0], q[1], r * 3.2, 0, TAU); ctx.fill();
       ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(q[0], q[1], isH ? 3 : 1.8, 0, TAU); ctx.fill();
-      if (mx >= 0) { const d = Math.hypot(q[0] - mx, q[1] - my); if (d < bd) { bd = d; best = o; } }
+      if (mx >= 0 && o.a > .5) { const d = Math.hypot(q[0] - mx, q[1] - my); if (d < bd) { bd = d; best = o; } }
     }
     ctx.globalAlpha = 1;
-    if (best !== hov) { hov = best; const tip = $('#gtip'); if (tip) { tip.textContent = hov ? `${hov.p.t}` : ''; tip.classList.toggle('on', !!hov); } cv.style.cursor = hov ? 'pointer' : drag ? 'grabbing' : 'grab'; }
-    if (hov && hov.q) { const tip = $('#gtip'); if (tip) { tip.style.left = hov.q[0] + 'px'; tip.style.top = hov.q[1] + 'px'; } }
+    if (best !== hov) { hov = best; tip.textContent = hov ? `${hov.c.y} · ${hov.c.t}${hov.c.e ? ' ↗' : ''}` : ''; tip.classList.toggle('on', !!hov); cv.style.cursor = hov ? 'pointer' : zt > .5 ? 'default' : drag ? 'grabbing' : 'grab'; }
+    if (hov && hov.q) { tip.style.left = Math.max(80, Math.min(W - 80, hov.q[0])) + 'px'; tip.style.top = hov.q[1] + 'px'; }
   };
-  let mx = -1, my = -1, moved = 0;
   const pos = e => { const r = cv.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; };
-  cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); pos(e); drag = { x: e.clientX, y: e.clientY, r: rot, t: tilt }; moved = 0; vr = 0; });
+  cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); pos(e); moved = 0; if (zt < .2) { drag = { x: e.clientX, y: e.clientY, r: rot, t: tilt }; vr = 0; } });
   cv.addEventListener('pointermove', e => { pos(e); if (drag) { const dx = e.clientX - drag.x, dy = e.clientY - drag.y; moved = Math.max(moved, Math.hypot(dx, dy)); rot = drag.r + dx / R * 1.1; tilt = Math.max(-1.2, Math.min(1.2, drag.t + dy / R * .9)); } });
-  cv.addEventListener('pointerup', e => { drag = null; idle = performance.now(); if (moved < 6 && hov) { location.hash = '#/articol/' + hov.p.s; } });
+  cv.addEventListener('pointerup', () => { drag = null; idle = performance.now();
+    if (moved < 6) { if (hov) { if (hov.c.s) location.hash = '#/articol/' + hov.c.s; else window.open(ENC + hov.c.e, '_blank', 'noopener'); } else if (!ztTarget) { const ro = proj(vec(45.95, 25.0)); if (ro[2] > 0 && Math.hypot(ro[0] - mx, ro[1] - my) < R0 * .09) $r.click(); } } });
   cv.addEventListener('pointerleave', () => { mx = my = -1; });
   cv.style.touchAction = 'pan-y'; cv.style.cursor = 'grab';
-  const stopLoop = rafLoop(cv, ms => { if (!drag) { if (!FX3.reduce && (performance.now() - idle > 2500)) vr = vr || .0035; rot += vr; } frame(ms); }, FX3.ok ? 45 : 20);
-  frame(0); addStop(() => { stopLoop(); removeEventListener('resize', size); });
+  const stopLoop = rafLoop(cv, ms => { if (!drag && !playing && !ztTarget && !FX3.reduce && performance.now() - idle > 2500) vr = vr || .0035; if (!drag && !ztTarget && !playing) rot += vr; frame(ms); }, FX3.ok ? 45 : 20);
+  frame(0); addStop(() => { stopLoop(); removeEventListener('resize', size); removeEventListener('keydown', kd); });
 }
 
 /* Cer 3D: stele cu perspectivă (se apropie la derulare), parallax la mișcarea cursorului sau a telefonului, și din când în când un obiect luminos care schimbă brusc direcția. */
@@ -498,7 +536,7 @@ const views = {
       <p class="eyebrow">${_('Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate')}</p><h1>ASFAN <em>România</em></h1><p class="lead">${esc(cfg.tagline)}</p>
       <p><a class="btn" href="#/eticheta/${S.reports || 'raportari-recente'}">${_('Raportări recente')}</a> <a class="btn ghost" href="${VEGHE.url}" rel="noopener">${_('Raportează o observație')} ↗</a> <a class="btn ghost" href="#/pagina/despre">${_('Despre FAN')}</a></p>
       <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul>
-      <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>${courseBand()}${(cfg.sec || {}).world ? `<div class="wrap">${globeBand(_('Globul cazurilor OZN'), _('Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul.'))}<p class="globe-more"><a class="btn ghost" href="#/eticheta/${cfg.sec.world}">${_('Cazuri OZN din lume')} →</a></p></div>` : ''}<div class="ro-cols"><div class="ro-main">
+      <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>${courseBand()}${(cfg.sec || {}).world ? `<div class="wrap">${globeBand(_('Globul cazurilor OZN'), _('Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul. Folosește cronologia pentru un an sau o perioadă; zoomul pe România arată cazurile românești pe hartă.'))}<p class="globe-more"><a class="btn ghost" href="#/eticheta/${cfg.sec.world}">${_('Cazuri OZN din lume')} →</a></p></div>` : ''}<div class="ro-cols"><div class="ro-main">
     ${band('media', `<h2 class="sect">${_('Secțiunile site-ului')}</h2><ul class="chips big">${SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => `<li><a href="#/eticheta/${sl}">${esc(nm)} <span>${tags.get(sl).p.length}</span></a></li>`).join('')}</ul>`)}
     ${acasa ? band('laborator', `<div class="prose">${fix(acasa.h)}</div>`) : ''}
     ${rep.length ? band('afise', `<h2 class="sect">${_('Raportări recente')}</h2><div class="grid">${rep.map(card).join('')}</div><p class="more"><a href="#/eticheta/${S.reports}">${_('Toate raportările →')}</a></p>`) : ''}
@@ -617,7 +655,7 @@ function timeline(t) {
     <a class="tl-more" href="#/articol/${p.s}">${_('Citește cazul')} →</a></article></li>`).join('');
   return wrap(`<p class="meta"><a href="#/etichete">${_('← Etichete')}</a></p>
     <header class="tl-head"><h1>${_('Cazuri OZN din lume')}</h1><p class="tl-lead">${_('{0} cazuri, din {1} până în {2}', items.length, yr(items[0]), yr(items[items.length - 1]))} · ${_('{0} țări și regiuni', ctry.length)}</p></header>
-    ${globeBand(_('Globul cazurilor OZN'), _('Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul.'))}
+    ${globeBand(_('Globul cazurilor OZN'), _('Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul. Folosește cronologia pentru un an sau o perioadă; zoomul pe România arată cazurile românești pe hartă.'))}
     <div class="tl-tools" role="search"><input id="tlq" type="search" placeholder="${esc(_('Caută un caz…'))}" aria-label="${esc(_('Caută un caz…'))}">
     <select id="tlc" aria-label="${esc(_('Țara'))}"><option value="">${_('Toate țările')}</option>${ctry.map(c => `<option>${esc(c)}</option>`).join('')}</select>
     <span id="tln" class="muted" aria-live="polite"></span></div>
@@ -656,8 +694,8 @@ function route() {
   if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); }
   if (name === 'eticheta') { if (dec(b) === (cfg.sec || {}).world && $('.tl')) tlInit(); else tagList(tags.get(dec(b))?.p || []); }
   if (name === 'qr') qrPage();
-  if (name === 'eticheta' && dec(b) === (cfg.sec || {}).world && $('#globe')) globeInit([...(tags.get(dec(b))?.p || [])]);
-  if (name === 'home' && $('#globe')) { const w = tags.get((cfg.sec || {}).world); if (w) { const g = $('#globe'); const io = new IntersectionObserver(en => { if (en[0].isIntersecting) { io.disconnect(); globeInit(w.p); } }, { rootMargin: '200px' }); io.observe(g); addStop(() => io.disconnect()); } }
+  if (name === 'eticheta' && dec(b) === (cfg.sec || {}).world && $('#globe')) globeInit();
+  if (name === 'home' && $('#globe')) { const w = tags.get((cfg.sec || {}).world); if (w) { const g = $('#globe'); const io = new IntersectionObserver(en => { if (en[0].isIntersecting) { io.disconnect(); globeInit(); } }, { rootMargin: '200px' }); io.observe(g); addStop(() => io.disconnect()); } }
   if (name === 'pagina' && b === 'calitate') setTimeout(qualityLive, 50);
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
 }

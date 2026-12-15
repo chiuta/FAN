@@ -106,6 +106,12 @@ for (const lang of LANGS) {
       footerPages: (site.footerNav || []).map(n => { const sl = n.href.replace(/\//g, ''); return [sl, I ? (I.footer[sl] || n.label) : n.label]; }),
       localBase: SITE_DIR ? (process.env.LOCAL_BASE || '') : 'content',
       fallbackBase: `https://raw.githubusercontent.com/${repoPath}/main/content`,
+      globe: await (async () => { const rd = async f => JSON.parse(await readFile(join(ROOT, f), 'utf8').catch(() => 'null')); const geo = await rd('content/cases-geo.json') || {}, enc = await rd('content/enc-cases.json') || [];
+        const site = posts.filter(p => geo[p.s]).map(p => ({ t: p.t, y: +String(p.d).slice(0, 4), d: p.d, lat: geo[p.s][0], lon: geo[p.s][1], s: p.s, ro: 0 }));
+        const dist = (a, b) => Math.hypot(a.lat - b.lat, (a.lon - b.lon) * Math.cos(a.lat * Math.PI / 180));
+        const extra = enc.filter(c => !site.some(x => x.y === c.y && dist(x, c) < 3)).map(c => ({ t: c.t, y: c.y, d: c.d, lat: c.lat, lon: c.lon, e: c.e, ro: c.ro, pl: c.pl }));
+        return [...site, ...extra].sort((a, b) => String(a.d).localeCompare(String(b.d))); })(),
+      roOutline: JSON.parse(await readFile(join(ROOT, 'content/ro-outline.json'), 'utf8').catch(() => 'null')),
       geo: JSON.parse(await readFile(join(ROOT, 'content/cases-geo.json'), 'utf8').catch(() => 'null')), land: JSON.parse(await readFile(join(ROOT, 'content/land-mask.json'), 'utf8').catch(() => 'null')),
       quality: { ...JSON.parse(await readFile(join(ROOT, 'content/quality.json'), 'utf8').catch(() => '{}')), built: new Date().toISOString().slice(0, 10), posts: posts.length, pages: pages.length, csp: true },
       lang, loc: ST.loc, base, ogdir: ogDir(lang), langs: langLinks(), eventTag: slugifyL(evTag),
