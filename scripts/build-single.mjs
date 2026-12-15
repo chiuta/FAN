@@ -103,11 +103,12 @@ for (const lang of LANGS) {
       sections: sections.map(([k, sl, nm]) => [sl, nm]), sec: Object.fromEntries(sections.map(([k, sl]) => [k, sl]))
     },
     T: I ? I.ui : {},
-    posts: SITE_DIR ? posts.map(p => ({ ...p, h: '', hx: 1 })) : posts, pages, IM: im, OG: posts.filter(ogOk).map(p => p.s)
+    posts: SITE_DIR ? posts.map(({ x, ...p }) => ({ ...p, h: '', hx: 1 })) : posts, pages, IM: im, OG: posts.filter(ogOk).map(p => p.s)
   };
-  if (SITE_DIR) { data.cfg.dataBase = (process.env.LOCAL_BASE || '') + '/d/' + lang + '/'; for (const p of posts) await put(`d/${lang}/${p.s}.html`, p.h); } // corpurile articolelor se încarcă la cerere
+  if (SITE_DIR) { data.cfg.dataBase = (lang === 'ro' ? '' : '../') + 'd/' + lang + '/'; for (const p of posts) await put(`d/${lang}/${p.s}.html`, p.h); await put(`d/${lang}/search.json`, JSON.stringify(Object.fromEntries(posts.map(p => [p.s, p.x])))); } // corpurile articolelor se încarcă la cerere
   const json = JSON.stringify(data).replace(/</g, '\\u003c').replace(/[\u2028\u2029]/g, '');
   const up = lang === 'ro' || !SITE_DIR ? '' : '../';
+  if (SITE_DIR) await put(`d/${lang}/data.json`, json);
   let bgCss = '';
   for (const n of bgNames) bgCss += SITE_DIR ? `.bgi-${n}{--bgi:url("${up}bg/${n}.webp")}\n` : `.bgi-${n}{--bgi:url("data:image/webp;base64,${bgB64[n]}")}\n`;
   const css = minCss(css0) + '\n' + bgCss;
@@ -141,7 +142,7 @@ ${extra}`;
 <ul>${posts.map(p => `<li><a href="articol/${p.s}/">${e(p.t)}</a> <small>(${p.d})</small></li>`).join('')}</ul>
 <p>${e(ST.pages)}: ${pages.map(p => `<a href="pagina/${p.s}/">${e(p.t)}</a>`).join(' · ')}</p></div></noscript>`;
   const html = tpl.replace('<html lang="ro"', `<html lang="${lang}"`)
-    .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => json)
+    .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => SITE_DIR ? '' : json).replace('<!--@DATAURL-->', () => SITE_DIR ? `<link rel="preload" as="fetch" href="${up}d/${lang}/data.json" crossorigin>` : '')
     .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript);
   await mkdir(dirname(outFile(lang)), { recursive: true });
   await writeFile(outFile(lang), html);
