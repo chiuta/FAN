@@ -25,7 +25,7 @@
   
   <div class="ro-bar"><div class="ro-w"><span>FAN · Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate</span><time id="rodate"></time></div></div>
   <div class="ro-ban"><div class="ro-w"><a class="ro-logo" href="#/" aria-label="ASFAN-România — acasă"></a><div class="ro-r"><p>Fenomene Aerospațiale Neidentificate</p><div class="ro-big" role="img" aria-label="FAN"></div></div></div></div>
-  <div class="ro-nav"><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Meniu principal: deschide sau închide">Meniu</button>
+  <div class="ro-nav"><a class="brand" href="#/" aria-label="ASFAN-România — acasă"><img class="logo" alt="" width="40" height="40"><span><b>ASFAN-România</b><small>Fenomene Aerospațiale Neidentificate</small></span></a><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Meniu principal: deschide sau închide">Meniu</button>
   <nav id="menu" aria-label="Principal"></nav>
   <button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button></div>
 </header>
@@ -479,7 +479,7 @@ $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(c
   <p class="muted">${_('Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău.')} ${cfg.support ? ` · <a href="${esc(cfg.support)}" rel="noopener">${_('Susține site-ul')}</a>` : ''} · <a href="mailto:${esc(cfg.email)}">${_('Contact')}</a></p>`;
 (() => {
   document.documentElement.lang = cfg.lang || 'ro';
-  $('.skip').textContent = _('Sari la conținut'); const bg = $('.burger'); bg.textContent = _('Meniu'); bg.removeAttribute('aria-label'); bg.setAttribute('aria-describedby', 'menu');
+  $('.skip').textContent = _('Sari la conținut'); const bgo = $('.brand .logo'); if (bgo && !bgo.getAttribute('src')) bgo.src = LOGO; const bg = $('.burger'); bg.textContent = _('Meniu'); bg.removeAttribute('aria-label'); bg.setAttribute('aria-describedby', 'menu');
   $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect');
   fxFill(); const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
 })();
