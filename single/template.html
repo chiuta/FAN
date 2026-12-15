@@ -362,7 +362,7 @@ const qualityView = p => {
   return `<article class="wrap post quality"><h1>${esc(p.t)}</h1><div class="prose">${fix(p.h)}</div>
   <section aria-labelledby="q1"><h2 id="q1">${_('Scoruri Lighthouse')}</h2>
     <div class="qms">${meter(S.performance ?? 0, _('Performanță'))}${meter(S.accessibility ?? 0, _('Accesibilitate'))}${meter(S.bestPractices ?? 0, _('Bune practici'))}${meter(S.seo ?? 0, 'SEO')}</div>
-    <p class="muted">${_('Măsurat la')} ${esc(A.date || Q.built || '')} · ${esc(A.tool || '')} · FCP ${M.fcp ?? '–'} s · LCP ${M.lcp ?? '–'} s · TBT ${M.tbt ?? '–'} ms · CLS ${M.cls ?? '–'}</p></section>
+    <p class="muted">${_('Măsurat la')} ${esc(A.date || Q.built || '')} · ${esc(_(A.tool || ''))} · FCP ${M.fcp ?? '–'} s · LCP ${M.lcp ?? '–'} s · TBT ${M.tbt ?? '–'} ms · CLS ${M.cls ?? '–'}</p></section>
   <section aria-labelledby="q2"><h2 id="q2">${_('Performanță în direct (această vizită)')}</h2>
     <ul class="qlist">${row('qp-ttfb', _('Timp până la primul octet'))}${row('qp-fcp', _('Prima afișare (FCP)'))}${row('qp-lcp', _('Cel mai mare element (LCP)'))}${row('qp-cls', _('Salturi de aspect (CLS)'))}${row('qp-load', _('Încărcare completă'))}${row('qp-size', _('Date transferate'))}${row('qp-req', _('Cereri de rețea'))}</ul></section>
   <section aria-labelledby="q3"><h2 id="q3">${_('Securitate verificată acum, în browserul tău')}</h2>

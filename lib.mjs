@@ -58,7 +58,7 @@ export function md(src, lang = 'ro') {
     if (l.startsWith('>')) {
       const buf = [];
       while (i < lines.length && lines[i].startsWith('>')) buf.push(lines[i++].replace(/^>\s?/, ''));
-      out.push(`<blockquote>${md(buf.join('\n'))}</blockquote>`); continue;
+      out.push(`<blockquote>${md(buf.join('\n'), lang)}</blockquote>`); continue;
     }
     if (/^\s*([-*]|\d+\.)\s+/.test(l)) {
       const ordered = /^\s*\d+\./.test(l); const buf = [];

@@ -442,6 +442,7 @@
     "Text recunoscut automat (OCR); poate conține erori.": "Automatically recognised text (OCR); may contain errors.",
     "Nu există text pentru această pagină.": "There is no text for this page.",
     "Răsfoiește numerele online": "Browse the issues online",
-    "Cititorul nu a putut fi încărcat.": "The reader could not be loaded."
+    "Cititorul nu a putut fi încărcat.": "The reader could not be loaded.",
+    "Lighthouse 12, emulare mobil, rețea 4G încetinită, CPU ×4": "Lighthouse 12, mobile emulation, throttled 4G network, CPU ×4"
   }
 }
