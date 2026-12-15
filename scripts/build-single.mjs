@@ -39,6 +39,7 @@ const LNAME = { ro: 'Română', en: 'English', fr: 'Français' };
 const I18N = { ro: null };
 for (const l of LANGS.slice(1)) I18N[l] = JSON.parse(await readFile(join(ROOT, `single/i18n/${l}.json`), 'utf8'));
 const BASE = { ro: '', en: '/en', fr: '/fr' };
+const META = {}; for (const l of LANGS.slice(1)) META[l] = JSON.parse(await readFile(join(ROOT, `content/i18n/${l}/meta.json`), 'utf8').catch(() => '{}'));
 const slugifyL = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const now = new Date();
 
@@ -54,7 +55,11 @@ async function loadAll(dir, lang) {
         const t = parseFront(await readFile(tf, 'utf8'));
         meta = { ...meta, title: t.meta.title || meta.title, summary: t.meta.summary ?? meta.summary }; body = t.body;
         meta.tags = (meta.tags || []).map(g => I18N[lang].tags[g] || g);
-      } else rl = true;
+      } else {
+        rl = true; // fără traducere de corp: titlul și rezumatul pot totuși veni din meta.json
+        const mj = META[lang] && META[lang][slug]; if (mj) meta = { ...meta, title: mj[0] || meta.title, summary: mj[1] ?? meta.summary };
+        meta.tags = (meta.tags || []).map(g => I18N[lang].tags[g] || g);
+      }
     }
     out.push({ meta, body, slug, rl });
   }
