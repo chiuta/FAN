@@ -4,6 +4,8 @@
 import { readdir, readFile, writeFile, mkdir, cp, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
+let ESB = null; try { ESB = await import('esbuild'); } catch { console.log('esbuild lipsește — fără minimizare (npm install)'); }
+const minHtml = async h => { if (!ESB) return h; const parts = h.split(/(<script>[\s\S]*?<\/script>|<style>[\s\S]*?<\/style>)/g); for (let i = 1; i < parts.length; i += 2) { const m = parts[i].match(/^<(script|style)>([\s\S]*)<\/\1>$/); if (!m || m[2].length < 2000) continue; try { const r = await ESB.transform(m[2], { loader: m[1] === 'script' ? 'js' : 'css', minify: true, legalComments: 'none', target: 'es2020' }); parts[i] = `<${m[1]}>${r.code.trim()}</${m[1]}>`; } catch (er) { console.log('minimizare omisă:', er.message.split('\n')[0]); } } return parts.join(''); };
 import { fileURLToPath } from 'node:url';
 import { parseFront, md, slugify } from '../lib.mjs';
 
@@ -141,9 +143,9 @@ ${extra}`;
   const noscript = `<noscript><div class="noscript-box"><h1>${e(SITE_NAME)}</h1><p>${e(ST.noscript)}</p>
 <ul>${posts.map(p => `<li><a href="articol/${p.s}/">${e(p.t)}</a> <small>(${p.d})</small></li>`).join('')}</ul>
 <p>${e(ST.pages)}: ${pages.map(p => `<a href="pagina/${p.s}/">${e(p.t)}</a>`).join(' · ')}</p></div></noscript>`;
-  const html = tpl.replace('<html lang="ro"', `<html lang="${lang}"`)
+  const html = await minHtml(tpl.replace('<html lang="ro"', `<html lang="${lang}"`)
     .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => SITE_DIR ? '' : json).replace('<!--@DATAURL-->', () => SITE_DIR ? `<link rel="preload" as="fetch" href="${up}d/${lang}/data.json" crossorigin>` : '')
-    .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript);
+    .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript));
   await mkdir(dirname(outFile(lang)), { recursive: true });
   await writeFile(outFile(lang), html);
   console.log(`${outFile(lang)}: ${(html.length / 1e6).toFixed(2)} MB · ${posts.length} articole, ${pages.length} pagini, ${Object.keys(im).length} imagini externe`);

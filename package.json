@@ -5,11 +5,16 @@
   "type": "module",
   "license": "Apache-2.0",
   "private": true,
-  "engines": { "node": ">=24" },
+  "engines": {
+    "node": ">=24"
+  },
   "scripts": {
     "build": "node scripts/build-single.mjs --site dist",
     "build:single": "node scripts/build-single.mjs",
     "images": "node scripts/fetch-images.mjs",
     "admin": "node admin/server.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }

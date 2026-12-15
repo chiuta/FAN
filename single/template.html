@@ -244,8 +244,11 @@ function qrCanvas(text, px = 1024) {
   for (let r = 0; r < n; r++) for (let k = 0; k < n; k++) if (q.isDark(r, k)) x.fillRect((k + m) * s, (r + m) * s, s, s);
   return c;
 }
-const qrCard = (title, url) => `<div class="qr-card" data-url="${esc(url)}">
-  <h2 class="qt">${esc(title)}</h2><div class="qr-img">${qrSvg(url)}</div>
+let qrT = 0;
+const lazyQr = () => { qrT = 0; document.querySelectorAll('.qr-img[data-lazy]').forEach(el => { const u = el.dataset.lazy; el.removeAttribute('data-lazy'); el.style.aspectRatio = ''; el.innerHTML = qrSvg(u); }); };
+const qrSoon = () => { if (!qrT) qrT = setTimeout(() => (window.requestIdleCallback || (f => f()))(lazyQr, { timeout: 600 }), 0); };
+const qrCard = (title, url) => (qrSoon(), "") + `<div class="qr-card" data-url="${esc(url)}">
+  <h2 class="qt">${esc(title)}</h2><div class="qr-img" data-lazy="${esc(url)}" style="aspect-ratio:1"></div>
   <p class="muted url">${esc(url)}</p>
   <p class="acts"><button data-qr="png">PNG</button><button data-qr="svg">SVG</button><button data-copy="${esc(url)}">${_('Copiază linkul')}</button></p></div>`;
 function download(name, blob) { const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
@@ -831,8 +834,9 @@ function hero() {
 /* ---------- Metamorfoză: un câmp de particule care își schimbă forma odată cu timpul și cu derularea paginii ---------- */
 const mfBoot = () => {
   const cv = $('#mf'); if (!cv) return;
+  if ((navigator.hardwareConcurrency || 4) <= 2 || (navigator.deviceMemory || 8) <= 2 || (navigator.connection && navigator.connection.saveData)) { cv.hidden = true; return; } // dispozitive slabe: rămâne fundalul fractal, fără particule
   const ctx = cv.getContext('2d'), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const N = innerWidth < 700 ? 1100 : 2400, TAU = 6.2832, GOLD = 2.39996;
+  const N = innerWidth < 700 ? 600 : 1500, TAU = 6.2832, GOLD = 2.39996;
   let W = 0, H = 0, D = 1, raf = 0, running = false, px = -999, py = -999, frameNo = 0, cAcc = '#ff4a3d', cAcc2 = '#ffc16a', cFg = '#f4efe4';
   const P = Array.from({ length: N }, (_, i) => ({ u: i / N, v: Math.random(), r: Math.random(), g: Math.random() < .55 ? 0 : Math.random() < .7 ? 1 : 2, dx: 0, dy: 0 }));
   const SX = new Float32Array(N), SY = new Float32Array(N), SS = new Float32Array(N), SG = new Uint8Array(N);
