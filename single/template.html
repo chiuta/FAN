@@ -407,6 +407,18 @@ const globeBand = (title, lead) => FX3.cap && cfg.globe && cfg.globe.length ? `<
     <label class="sr" for="gyear">${esc(_('Anul de început'))}</label><div class="gslide"><canvas id="ghist" aria-hidden="true"></canvas><input type="range" id="gyear" min="0" max="100" step="1" value="0"></div>
     <label class="sr" for="gwin">${esc(_('Perioada'))}</label><select id="gwin"><option value="0">${_('Toate perioadele')}</option><option value="1">${_('Un an')}</option><option value="5">5 ${_('ani')}</option><option value="10">10 ${_('ani')}</option><option value="25">25 ${_('ani')}</option><option value="50">50 ${_('ani')}</option><option value="100">100 ${_('ani')}</option></select></div>
   <p class="globe-lead muted">${esc(lead)}</p><ul class="sr" id="glist" aria-label="${esc(_('Cazuri în perioada aleasă'))}"></ul></section>` : '';
+function locInit() {
+  const cv = $('#loc'); if (!cv || !cfg.land) return; const c = cfg.globe.find(o => o.s === cv.dataset.s); if (!c) return;
+  const L = cfg.land, ctx = cv.getContext('2d'), N = 220, R = 96, cx = N / 2, cy = N / 2, la0 = c.lat * Math.PI / 180, lo0 = c.lon * Math.PI / 180;
+  const B = []; for (let i = 0; i < L.d.length; i++) { const v = L.d.charCodeAt(i) - 48; for (let b = 5; b >= 0; b--) B.push((v >> b) & 1); }
+  const css = getComputedStyle(document.documentElement), fg = css.getPropertyValue('--fg').trim() || '#f4efe4', acc = css.getPropertyValue('--acc').trim() || '#ff4a3d';
+  const proj = (la, lo) => { la *= Math.PI / 180; lo = lo * Math.PI / 180 - lo0; const x = Math.cos(la) * Math.sin(lo), y = Math.cos(la0) * Math.sin(la) - Math.sin(la0) * Math.cos(la) * Math.cos(lo), z = Math.sin(la0) * Math.sin(la) + Math.cos(la0) * Math.cos(la) * Math.cos(lo); return [x, y, z]; };
+  ctx.clearRect(0, 0, N, N); ctx.beginPath(); ctx.arc(cx, cy, R, 0, 6.2832); ctx.globalAlpha = .12; ctx.fillStyle = fg; ctx.fill(); ctx.globalAlpha = .5; ctx.strokeStyle = fg; ctx.stroke();
+  ctx.fillStyle = fg; ctx.globalAlpha = .7;
+  for (let j = 0; j < L.h; j++) for (let i = 0; i < L.w; i++) if (B[j * L.w + i]) { const [x, y, z] = proj(90 - (j + .5) * L.step, -180 + (i + .5) * L.step); if (z > 0) ctx.fillRect(cx + x * R - .9, cy - y * R - .9, 1.8, 1.8); }
+  ctx.globalAlpha = 1; ctx.strokeStyle = acc; ctx.fillStyle = acc; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(cx, cy, 5, 0, 6.2832); ctx.fill(); ctx.beginPath(); ctx.arc(cx, cy, 12, 0, 6.2832); ctx.stroke();
+  cv.title = `${c.lat.toFixed(2)}°, ${c.lon.toFixed(2)}°`;
+}
 function globeInit() {
   const cv = $('#globe'); if (!cv || !cfg.globe) return;
   const ctx = cv.getContext('2d'), L = cfg.land, TAU = 6.2832, ENC = 'https://enciclopedia.asfan.online/#e-';
@@ -574,7 +586,7 @@ const views = {
       ${toc.length > 2 ? `<details class="toc" open><summary>${_('Cuprins')}</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
       <div class="prose">${fix(p.h)}</div>${chips(p.g)}
       ${share(p.t, postUrl(p))}
-      <div class="qr-row one">${qrCard(_('Cod QR al articolului'), postUrl(p))}<div class="qr-side"><p><a class="btn ghost" href="#/afis/${p.s}">${_('Afiș cu cod QR (tipărire)')}</a></p>${p.src ? `<p class="muted"><a href="${esc(p.src)}" rel="noopener" target="_blank">${_('Adresa originală')}</a></p>` : ''}</div></div>
+      <div class="qr-row one">${qrCard(_('Cod QR al articolului'), postUrl(p))}<div class="qr-side"><p><a class="btn ghost" href="#/afis/${p.s}">${_('Afiș cu cod QR (tipărire)')}</a></p>${(cfg.globe||[]).some(c => c.s === p.s) ? `<p class="loc"><canvas id="loc" width="220" height="220" data-s="${p.s}" role="img" aria-label="${esc(_('Locația cazului pe glob'))}"></canvas><span class="muted">${_('Locația pe glob')}</span><a href="#/" data-globe="1">${_('Vezi toate cazurile pe glob →')}</a></p>` : ''}${p.src ? `<p class="muted"><a href="${esc(p.src)}" rel="noopener" target="_blank">${_('Adresa originală')}</a></p>` : ''}</div></div>
       <nav class="pn" aria-label="${esc(_('Articole vecine'))}">${prev ? `<a href="#/articol/${prev.s}"><small>${_('Mai vechi')}</small>${esc(prev.t)}</a>` : '<span></span>'}${next ? `<a class="r" href="#/articol/${next.s}"><small>${_('Mai nou')}</small>${esc(next.t)}</a>` : '<span></span>'}</nav></article>`;
   },
   pagina(s) {
@@ -701,6 +713,8 @@ function route() {
   if (name === 'eticheta' && dec(b) === (cfg.sec || {}).world && $('#globe')) globeInit();
   if (name === 'home' && $('#globe')) { const w = tags.get((cfg.sec || {}).world); if (w) { const g = $('#globe'); const io = new IntersectionObserver(en => { if (en[0].isIntersecting) { io.disconnect(); globeInit(); } }, { rootMargin: '200px' }); io.observe(g); addStop(() => io.disconnect()); } }
   if (name === 'pagina' && b === 'calitate') setTimeout(qualityLive, 50);
+  if (name === 'articol' && $('#loc')) locInit();
+  if (name === 'articol') $$('a[data-globe]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); location.hash = '#/'; setTimeout(() => { const g = $('#globe'); if (g) g.scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 900); }));
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
 }
 /* ---------- lectură audio (Web Speech API; vocile vin de la browser/sistem) ---------- */

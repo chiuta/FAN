@@ -736,3 +736,4 @@ svg.gc{background:transparent}
 @media(max-width:600px){.globe-ctl{flex-wrap:wrap}.gslide{flex:1 1 100%;order:3}}
 
 .promos .cp-tab{grid-column:1/-1}
+.qr-side .loc{display:grid;gap:.3rem;justify-items:start;margin:.6rem 0}#loc{width:168px;height:168px}
