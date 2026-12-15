@@ -633,3 +633,22 @@ svg.gc,.card .cover img{max-width:100%}
 
 .hero-logo,.flogo{border-radius:50%}.hero-logo{background:none!important;box-shadow:0 6px 24px rgba(0,0,0,.45)}
 .card .cover::after,.strip a::after,.posters .pz::after,.ss-stage::after,.pc::after,.lb::before{border-radius:50%}
+
+.img-ph{display:block;width:100%;min-height:140px;aspect-ratio:16/10;background:var(--bg2) var(--logo) center/72px no-repeat;border:1px solid color-mix(in srgb,var(--fg) 14%,transparent);border-radius:6px;opacity:.85}
+.strip .img-ph,.posters .img-ph{min-height:120px;aspect-ratio:3/4;width:auto}
+.prose .img-ph{max-width:520px;margin:1rem auto}
+
+/* transparență generală: animația de fundal se vede prin toate suprafețele */
+:root{--glass:color-mix(in srgb,var(--bg) 34%,transparent);--glass2:color-mix(in srgb,var(--bg2) 40%,transparent)}
+header.top{background:color-mix(in srgb,var(--bg) 30%,transparent)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.card,.band .card,.qr-card,.band .qr-card{background:var(--glass2)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.wrap.post,.wrap.page{background:color-mix(in srgb,var(--bg) 22%,transparent)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+blockquote,.tl-card,.prose pre,.prose table,details,.pz,button.pz,.ss-stage,.tl-dec,#foot,footer{background:var(--glass)!important}
+.tl-dec{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.tl-card,blockquote,details{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+input,select,textarea{background:var(--glass)!important}
+svg.gc{background:transparent}
+.img-ph{background-color:var(--glass2)}
+.chips a,.btn.ghost{background:color-mix(in srgb,var(--bg) 22%,transparent)}
+@media(prefers-reduced-transparency:reduce){header.top,.card,.qr-card,.wrap.post,.wrap.page,blockquote,.tl-card,.tl-dec,input,select{background:var(--bg2)!important;-webkit-backdrop-filter:none;backdrop-filter:none}}
+.band .card,.band .qr-card,.card{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}

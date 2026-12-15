@@ -64,10 +64,15 @@ const imgFail = t => {
   if (!t || t.tagName !== 'IMG') return;
   if (t.dataset.fb && t.src !== t.dataset.fb) { t.src = t.dataset.fb; delete t.dataset.fb; }
   else if (t.dataset.gc) { const q = bySlug.get(t.dataset.gc); if (q) { const w = document.createElement('span'); w.innerHTML = genCover(q); t.replaceWith(w.firstChild); } }
+  else if (!t.closest('.lb,.ss-stage') && !t.dataset.ph) { // imagine externă indisponibilă: substituent cu sigla, nu pictograma de imagine ruptă
+    const w = document.createElement('span'); w.className = 'img-ph'; w.setAttribute('role', 'img'); w.setAttribute('aria-label', t.alt || _('Imagine indisponibilă'));
+    const cs = t.getAttribute('width'), ch = t.getAttribute('height'); if (cs && ch) w.style.aspectRatio = cs + '/' + ch;
+    w.dataset.ph = '1'; if (t.className) w.className += ' ' + t.className; t.replaceWith(w);
+  }
 };
 addEventListener('error', e => imgFail(e.target), true);
 // plasă de siguranță: imagini care au eșuat înainte de atașarea ascultătorului sau fără eveniment
-setInterval(() => document.querySelectorAll('img[data-gc]').forEach(t => { if (t.complete && !t.naturalWidth && t.getAttribute('src')) imgFail(t); }), 1200);
+setInterval(() => document.querySelectorAll('img').forEach(t => { if (t.complete && !t.naturalWidth && t.getAttribute('src')) imgFail(t); }), 1200);
 const fix = h => h
   .replace(/<img src="(\/media\/[^"]+)"([^>]*)>/g, (m, p, r) => `<img src="${esc(orig(p))}" data-fb="${esc(alt0(p))}"${r.replace(/\sloading="[^"]*"/, '')} loading="lazy" decoding="async">`)
   .replace(/href="\/articol\/([^"\/]+)\/"/g, 'href="#/articol/$1"')
