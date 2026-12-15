@@ -23,9 +23,11 @@ jobs:
       - name: Aduce imaginile de pe asfanufo.ro (dacă serverul le permite)
         continue-on-error: true
         run: node scripts/fetch-images.mjs
-      - run: npm install --no-audit --no-fund
+      - run: npm ci --ignore-scripts --no-fund
+      - run: npm audit --omit=dev --audit-level=high
       - run: |
           node scripts/build-single.mjs --site dist
+          node scripts/verify-security.mjs dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

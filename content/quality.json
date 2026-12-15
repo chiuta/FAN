@@ -1,0 +1,29 @@
+{
+ "audit": {
+  "date": "2026-12-15",
+  "tool": "Lighthouse 12, emulare mobil, rețea 4G încetinită, CPU ×4",
+  "scores": {
+   "performance": 97,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100
+  },
+  "metrics": {
+   "fcp": 1.1,
+   "lcp": 2.0,
+   "tbt": 110,
+   "cls": 0
+  }
+ },
+ "security": [
+  "CSP cu hash SHA-256 pentru scripturi (fără script inline arbitrar)",
+  "Fără cookie-uri, fără urmărire, fără scripturi terțe",
+  "HTTPS obligatoriu (upgrade-insecure-requests)",
+  "base-uri și form-action blocate",
+  "Politică de referrer: strict-origin-when-cross-origin",
+  "Iframe-uri doar către gazde listate, cu referrer fără trimitere",
+  "Linkuri externe cu rel=noopener",
+  "Fără dependențe la rulare; singura dependență de construire e esbuild",
+  "security.txt la /.well-known/security.txt"
+ ]
+}

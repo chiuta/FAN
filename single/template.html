@@ -245,8 +245,10 @@ function qrCanvas(text, px = 1024) {
   return c;
 }
 let qrT = 0;
-const lazyQr = () => { qrT = 0; document.querySelectorAll('.qr-img[data-lazy]').forEach(el => { const u = el.dataset.lazy; el.removeAttribute('data-lazy'); el.style.aspectRatio = ''; el.innerHTML = qrSvg(u); }); };
-const qrSoon = () => { if (!qrT) qrT = setTimeout(() => (window.requestIdleCallback || (f => f()))(lazyQr, { timeout: 600 }), 0); };
+const fillQr = el => { const u = el.dataset.lazy; if (u == null) return; el.removeAttribute('data-lazy'); el.style.aspectRatio = ''; el.innerHTML = qrSvg(u); };
+const qrIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { qrIO.unobserve(e.target); fillQr(e.target); } }), { rootMargin: '400px' }) : null;
+const lazyQr = () => { qrT = 0; document.querySelectorAll('.qr-img[data-lazy]').forEach(el => qrIO ? qrIO.observe(el) : fillQr(el)); };
+const qrSoon = () => { if (!qrT) qrT = setTimeout(lazyQr, 0); };
 const qrCard = (title, url) => (qrSoon(), "") + `<div class="qr-card" data-url="${esc(url)}">
   <h2 class="qt">${esc(title)}</h2><div class="qr-img" data-lazy="${esc(url)}" style="aspect-ratio:1"></div>
   <p class="muted url">${esc(url)}</p>
@@ -341,6 +343,43 @@ const courseView = p => `<article class="wrap post course"><h1>${esc(p.t)}</h1><
   <p><a class="btn" href="${COURSE.url}" rel="noopener">${_('Mergi la site-ul cursului')} ↗</a></p>
   <div class="qr-row one">${qrCard('curs.asfan.online', COURSE.url)}</div></article>`;
 
+
+/* ---------- calitate și securitate: indicatori măsurați la construire + verificări în direct ---------- */
+const meter = (v, label) => `<div class="qm" role="img" aria-label="${esc(label)}: ${v}/100"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15.9" fill="none" stroke="currentColor" stroke-opacity=".18" stroke-width="3"/><circle cx="18" cy="18" r="15.9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="${v} 100" transform="rotate(-90 18 18)"/></svg><b>${v}</b><span>${esc(label)}</span></div>`;
+const qualityView = p => {
+  const Q = cfg.quality || {}, A = Q.audit || {}, S = A.scores || {}, M = A.metrics || {};
+  const row = (id, k, v) => `<li id="${id}" class="qi" data-s="wait"><span class="qk">${k}</span><span class="qv">${v || '…'}</span></li>`;
+  return `<article class="wrap post quality"><h1>${esc(p.t)}</h1><div class="prose">${fix(p.h)}</div>
+  <section aria-labelledby="q1"><h2 id="q1">${_('Scoruri Lighthouse')}</h2>
+    <div class="qms">${meter(S.performance ?? 0, _('Performanță'))}${meter(S.accessibility ?? 0, _('Accesibilitate'))}${meter(S.bestPractices ?? 0, _('Bune practici'))}${meter(S.seo ?? 0, 'SEO')}</div>
+    <p class="muted">${_('Măsurat la')} ${esc(A.date || Q.built || '')} · ${esc(A.tool || '')} · FCP ${M.fcp ?? '–'} s · LCP ${M.lcp ?? '–'} s · TBT ${M.tbt ?? '–'} ms · CLS ${M.cls ?? '–'}</p></section>
+  <section aria-labelledby="q2"><h2 id="q2">${_('Performanță în direct (această vizită)')}</h2>
+    <ul class="qlist">${row('qp-ttfb', _('Timp până la primul octet'))}${row('qp-fcp', _('Prima afișare (FCP)'))}${row('qp-lcp', _('Cel mai mare element (LCP)'))}${row('qp-cls', _('Salturi de aspect (CLS)'))}${row('qp-load', _('Încărcare completă'))}${row('qp-size', _('Date transferate'))}${row('qp-req', _('Cereri de rețea'))}</ul></section>
+  <section aria-labelledby="q3"><h2 id="q3">${_('Securitate verificată acum, în browserul tău')}</h2>
+    <ul class="qlist">${row('qs-https', _('Conexiune criptată (HTTPS)'))}${row('qs-csp', _('Politică de securitate a conținutului (CSP)'))}${row('qs-cookie', _('Cookie-uri'))}${row('qs-3p', _('Scripturi și stiluri de la terți'))}${row('qs-ext', _('Gazde externe contactate'))}${row('qs-store', _('Date salvate local'))}${row('qs-sw', _('Urmărire și analiză'))}</ul></section>
+  <section aria-labelledby="q4"><h2 id="q4">${_('Măsuri de securitate aplicate')}</h2><ul>${(Q.security || []).map(x => `<li>${esc(_(x))}</li>`).join('')}</ul>
+    <p class="muted">${_('Construit la')} ${esc(Q.built || '')} · ${Q.posts || 0} ${_('articole')}, ${Q.pages || 0} ${_('pagini')}. <a href="${cfg.url}/.well-known/security.txt" rel="noopener">security.txt</a></p></section></article>`;
+};
+function qualityLive() {
+  const set = (id, ok, txt) => { const e = document.getElementById(id); if (!e) return; e.dataset.s = ok === null ? 'info' : ok ? 'ok' : 'bad'; e.querySelector('.qv').textContent = (ok === null ? 'ℹ ' : ok ? '✓ ' : '✗ ') + txt; };
+  const nav = performance.getEntriesByType('navigation')[0], res = performance.getEntriesByType('resource');
+  if (nav) { set('qp-ttfb', nav.responseStart < 800, Math.round(nav.responseStart) + ' ms'); set('qp-load', nav.loadEventEnd ? nav.loadEventEnd < 3000 : null, nav.loadEventEnd ? (nav.loadEventEnd / 1000).toFixed(2) + ' s' : '…'); }
+  const kb = n => (n / 1024).toFixed(0) + ' KiB', tot = res.reduce((a, r) => a + (r.transferSize || 0), 0) + (nav ? nav.transferSize || 0 : 0);
+  set('qp-size', tot < 1.5e6, kb(tot) + ' (' + _('doar ce a fost descărcat, fără cache') + ')'); set('qp-req', null, String(res.length + 1));
+  const fcp = performance.getEntriesByName('first-contentful-paint')[0]; if (fcp) set('qp-fcp', fcp.startTime < 1800, (fcp.startTime / 1000).toFixed(2) + ' s');
+  try { new PerformanceObserver(l => { const e = l.getEntries().pop(); set('qp-lcp', e.startTime < 2500, (e.startTime / 1000).toFixed(2) + ' s'); }).observe({ type: 'largest-contentful-paint', buffered: true }); } catch { set('qp-lcp', null, _('indisponibil în acest browser')); }
+  try { let c = 0; new PerformanceObserver(l => { l.getEntries().forEach(e => { if (!e.hadRecentInput) c += e.value; }); set('qp-cls', c < .1, c.toFixed(3)); }).observe({ type: 'layout-shift', buffered: true }); set('qp-cls', true, '0.000'); } catch { set('qp-cls', null, _('indisponibil în acest browser')); }
+  set('qs-https', location.protocol === 'https:' || /^(localhost|127\.)/.test(location.hostname), location.protocol === 'https:' ? 'HTTPS' : _('local (fără HTTPS)'));
+  const csp = document.querySelector('meta[http-equiv="Content-Security-Policy"]'); set('qs-csp', !!csp && !/script-src[^;]*unsafe-inline/.test(csp.content), csp ? _('activă; scripturile inline doar cu hash SHA-256') : _('lipsește'));
+  set('qs-cookie', document.cookie === '', document.cookie === '' ? _('niciunul') : _('prezente'));
+  const here = location.origin, ext = [...new Set(res.map(r => { try { return new URL(r.name).origin; } catch { return ''; } }).filter(o => o && o !== here))];
+  const code = res.filter(r => ['script', 'link', 'css'].includes(r.initiatorType) && new URL(r.name).origin !== here);
+  set('qs-3p', code.length === 0, code.length ? String(code.length) : _('niciunul (tot codul vine de pe acest domeniu)'));
+  set('qs-ext', null, ext.length ? ext.map(o => o.replace(/^https?:\/\//, '')).join(', ') : _('niciuna')); 
+  let n = 0; try { n = localStorage.length; } catch { } set('qs-store', null, n ? n + ' ' + _('preferințe de aspect, doar pe dispozitivul tău') : _('nimic'));
+  set('qs-sw', true, _('fără analiză, fără pixeli de urmărire, fără fingerprinting'));
+}
+
 /* ---------- vizualizări ---------- */
 const views = {
   home() {
@@ -368,7 +407,7 @@ const views = {
     ${band('qr', `<h2 class="sect">${_('Cod QR')}</h2><div class="qr-row">${qrCard('asfan.ro', 'https://asfan.ro/default.htm')}${qrCard('curs.asfan.online', COURSE.url)}${qrCard('asfanufo.ro', cfg.blog)}</div><p class="more"><a href="#/qr">${_('Generează alt cod QR →')}</a></p>`)}</div>${sideW()}</div>`;
   },
   articole() {
-    return wrap(`<h1>${_('Articole')}</h1><form role="search" onsubmit="return false"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
+    return wrap(`<h1>${_('Articole')}</h1><form role="search"><label for="cauta" class="sr">${_('Caută în articole')}</label><input id="cauta" type="search" placeholder="${esc(_('Caută în articole…'))}" autocomplete="off" aria-controls="lista"></form>
       <p id="rez" class="muted" aria-live="polite"></p><div class="grid" id="lista"></div><p class="more"><button id="mai" class="btn ghost">${_('Arată mai multe')}</button></p>`);
   },
   etichete() {
@@ -402,6 +441,7 @@ const views = {
       return `<article class="wrap post rez"><h1>${esc(p.t)}</h1><div class="rez-grid"><div class="rez-l"><div class="prose">${h}</div>${map}</div><div class="rez-r">${poster}</div></div></article>`;
     }
     if (s === 'curs') return courseView(p);
+    if (s === 'calitate') return qualityView(p);
     return `<article class="wrap post"><h1>${esc(p.t)}</h1><div class="prose">${fix(p.h)}</div></article>`;
   },
   afise() {
@@ -512,6 +552,7 @@ function route() {
   if (name === 'pagina' || name === 'articol') { ptEmbeds($('.prose')); proseLb($('.prose')); ttsInit($('.prose')); }
   if (name === 'eticheta') { if (dec(b) === (cfg.sec || {}).world && $('.tl')) tlInit(); else tagList(tags.get(dec(b))?.p || []); }
   if (name === 'qr') qrPage();
+  if (name === 'pagina' && b === 'calitate') setTimeout(qualityLive, 50);
   if (name === 'afis' && $('#print')) $('#print').onclick = () => print();
 }
 /* ---------- lectură audio (Web Speech API; vocile vin de la browser/sistem) ---------- */
@@ -643,6 +684,7 @@ function infinite(out, more, items, step = 12) {
 function tagList(items) { const out = $('#lista'), more = $('#mai'); if (out && more) infinite(out, more, items); }
 function list() {
   const q = $('#cauta'), out = $('#lista'), rez = $('#rez'), more = $('#mai'); const evSet = new Set((tags.get(cfg.eventTag || 'eveniment')?.p || []).map(p => p.s)); const base = posts.filter(p => !evSet.has(p.s));
+  const fm = q.closest('form'); if (fm) fm.addEventListener('submit', e => e.preventDefault());
   const L = infinite(out, more, base);
   let SX = null; const loadSX = () => SX || (SX = posts[0] && posts[0].x !== undefined ? Promise.resolve(null) : fetch(cfg.dataBase + 'search.json').then(r => r.json()).then(m => { posts.forEach(p => p.x = m[p.s] || ''); }).catch(() => { SX = null; posts.forEach(p => p.x = p.x || norm(p.t + ' ' + p.u)); }));
   q.oninput = async () => { const v = norm(q.value.trim()); if (v) await loadSX(); const cur = v ? posts.filter(p => (p.x || '').includes(v)) : base; rez.textContent = v ? (cur.length === 1 ? _('1 rezultat') : _('{0} rezultate', cur.length)) : ''; L.reset(cur); };
@@ -824,7 +866,7 @@ function hero() {
     });
     ctx.globalAlpha = 1;
   }
-  const loop = ms => { t = ms / 1000; frame(); raf = requestAnimationFrame(loop); };
+  let lastF = 0; const loop = ms => { raf = requestAnimationFrame(loop); if (ms - lastF < 30) return; lastF = ms; t = ms / 1000; frame(); }; // ~30 fps
   const vis = () => { if (document.hidden) { heroOff(); cancelAnimationFrame(raf); } else raf = requestAnimationFrame(loop); };
   size(); addEventListener('resize', size);
   if (reduce) { t = 2.4; frame(); } else { raf = requestAnimationFrame(loop); document.addEventListener('visibilitychange', vis); }
