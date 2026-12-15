@@ -6,7 +6,7 @@ The newest articles surface here. For the full archive, use the left menu: *Hist
 
 ## Latest — European UAP/UFO Day
 
-Fifteen associations from ten EU member states (FAN-Romania among them) launched an unprecedented appeal in late 2024 for the European Union to address the UAP question with urgency. The initiators return on 20 March 2025, European UAP/UFO Day, with Charles-Maxence Layet's article: *"The EU, European strategic autonomy, and unidentified aerospace phenomena?"*
+Fifteen associations from ten EU member states (ASFAN-Romania among them) launched an unprecedented appeal in late 2024 for the European Union to address the UAP question with urgency. The initiators return on 20 March 2025, European UAP/UFO Day, with Charles-Maxence Layet's article: *"The EU, European strategic autonomy, and unidentified aerospace phenomena?"*
 
 > From Washington to Paris, from Berlin to London, from nuclear installations to our military bases — has the European sky become a theatre of unidentified operations? — *Charles-Maxence Layet, March 2025*
 

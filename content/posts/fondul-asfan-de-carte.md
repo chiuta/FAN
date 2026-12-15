@@ -2,13 +2,13 @@
 title: Fondul FAN de carte
 date: 2024-05-20
 tags: Evenimente
-summary: FAN-România ppune la dispoziția publicului un Fond de uz intern și Biblioteca publică FAN, cu peste 200 de cărți de ufologie si domenii conexe, în cadrul Bibliotecii Metropolitane București, filiala Emil Gârleanu, program — Lun
+summary: ASFAN-România ppune la dispoziția publicului un Fond de uz intern și Biblioteca publică FAN, cu peste 200 de cărți de ufologie si domenii conexe, în cadrul Bibliotecii Metropolitane București, filiala Emil Gârleanu, program — Lun
 cover: 
 source: https://asfanufo.ro/index.php/evenimente/224-fonul-asfan-de-carte
 draft: false
 ---
 
-FAN-România ppune la dispoziția publicului un **Fond de uz intern** și **Biblioteca publică FAN**, cu peste 200 de cărți de ufologie si domenii conexe, în cadrul Bibliotecii Metropolitane București, filiala Emil Gârleanu, program: Luni 09:00-16:00; Marți - Vineri 09:00-19:00; Sâmbătă 09:00-13:00
+ASFAN-România ppune la dispoziția publicului un **Fond de uz intern** și **Biblioteca publică FAN**, cu peste 200 de cărți de ufologie si domenii conexe, în cadrul Bibliotecii Metropolitane București, filiala Emil Gârleanu, program: Luni 09:00-16:00; Marți - Vineri 09:00-19:00; Sâmbătă 09:00-13:00
  Telefon:+ 4 021 539.65.22
  Adresă și mijloace de transport: București, Sectorul 3: Bd. Octavian Goga 6, Bl. M25; tramvai: 19, 23, 27 – Stația Octavian Goga; autobuz: 104, 123, 124 – Stația Bulevardul Mircea Vodă; 133 – Stația Bulevardul Octavian Goga.
 Cărțile din biblioteca publică sunt următoarele:

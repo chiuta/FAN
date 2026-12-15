@@ -6,7 +6,7 @@ Cele mai noi articole apar aici. Pentru arhiva integrală, folosește meniul din
 
 ## Cel mai recent — Ziua europeană a UAP/OZN
 
-Cincisprezece asociații din zece țări UE (între care FAN-România) au lansat un apel fără precedent la sfârșitul anului 2024 pentru ca Uniunea Europeană să abordeze de urgență problema UAP. Inițiatorii revin pe 20 martie 2025, ziua europeană a UAP/OZN, cu articolul lui Charles-Maxence Layet: *„UE, autonomia strategică europeană și fenomenele aerospațiale neidentificate?”*
+Cincisprezece asociații din zece țări UE (între care ASFAN-România) au lansat un apel fără precedent la sfârșitul anului 2024 pentru ca Uniunea Europeană să abordeze de urgență problema UAP. Inițiatorii revin pe 20 martie 2025, ziua europeană a UAP/OZN, cu articolul lui Charles-Maxence Layet: *„UE, autonomia strategică europeană și fenomenele aerospațiale neidentificate?”*
 
 > De la Washington la Paris, de la Berlin la Londra, de la instalațiile nucleare la bazele noastre militare, cerul european a devenit oare un teatru de operațiuni neidentificate? — *Charles-Maxence Layet, martie 2025*
 

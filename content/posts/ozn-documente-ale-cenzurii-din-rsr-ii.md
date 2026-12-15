@@ -52,9 +52,9 @@ Deși principalele referințe (autor și conținut) rămân la fel de neidentifi
 
  ***        
 
-     În măsura în care vom găsi date noi, vom apela la bunăvoința FAN-România pentru a ne găzdui comunicările. Trebuie însă înțeles că Problema O.Z.N. nu a reprezentat nicidecum o preocupare principală a Direcției Generale de Presă și Tipărituri (instituția care se ocupa cu cenzura). Cele 3 + 2 situații prezentate provin din prelucrarea a cca. 50 de dosare, însumând peste un 1.5 metri liniari de unități arhivistice. Oferim acest detaliu pentru a se înțelege exact ponderea subiectului în cadrul general al activității DGPT.
+     În măsura în care vom găsi date noi, vom apela la bunăvoința ASFAN-România pentru a ne găzdui comunicările. Trebuie însă înțeles că Problema O.Z.N. nu a reprezentat nicidecum o preocupare principală a Direcției Generale de Presă și Tipărituri (instituția care se ocupa cu cenzura). Cele 3 + 2 situații prezentate provin din prelucrarea a cca. 50 de dosare, însumând peste un 1.5 metri liniari de unități arhivistice. Oferim acest detaliu pentru a se înțelege exact ponderea subiectului în cadrul general al activității DGPT.
 
- **Vlad-Ionuț Musceleanu (colaborator extern FAN-România)**
+ **Vlad-Ionuț Musceleanu (colaborator extern ASFAN-România)**
 
      Mulțumim personalului SANIC de la Sala de studiu a Arhivelor Naționale Istorice Centrale pentru sprijinul acordat în această documentare.
 

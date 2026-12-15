@@ -1,4 +1,4 @@
-# fan.fediverse.ro — FAN-România
+# fan.fediverse.ro — ASFAN-România
 
 Site static al **FAN** (Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate), care reunește conținutul `asfanufo.ro` (Joomla, ~210 articole) și `site.asfan.online` (documentare integrală RO/EN). Fără cookie-uri, fără urmărire, GitHub Pages. Generator propriu, fără dependențe; **Node.js 24+**. Modelul: `string.fediverse.ro`.
 

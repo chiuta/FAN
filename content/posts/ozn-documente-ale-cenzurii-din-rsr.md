@@ -58,7 +58,7 @@ Un picnic extraterestru (paleoastronautic), confirmat de sculpturi megalitice (�
 
  În încheiere, revenim la ceea ce afirmam în deschidere: relația fostului regim cu tematica fenomenului OZN a fost fluidă (dinamică). Urmând exemplul URSS și al celorlalte țări socialiste, a existat o alternare, atent calculată, între perioadele de relaxare și cele de interzicere totală. Ar fi total greșit ca, plecând de la ce am afirmat noi mai sus, să se înțeleagă că ufologii români au fost niște dizidenți, iar ufologia un act de rezistență.
 
- **Vlad-Ionuț Musceleanu (colaborator extern FAN-România)**
+ **Vlad-Ionuț Musceleanu (colaborator extern ASFAN-România)**
 
   
 

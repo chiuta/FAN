@@ -2,7 +2,7 @@
 title: Dan D. Farcaș *(n. 1940)*
 ---
 
-Matematician, specialist IT, ufolog. Ph.D. în matematică. *Președintele actual al FAN-România.* Cel mai prolific autor român pe teme ufologice contemporane. Reprezentantul român în rețeaua internațională EuroUfoNet. Membru al board-ului editorial al *European Journal of UFO and Abduction Studies* (EJUFOAS), Southampton, 2000–2003.
+Matematician, specialist IT, ufolog. Ph.D. în matematică. *Președintele actual al ASFAN-România.* Cel mai prolific autor român pe teme ufologice contemporane. Reprezentantul român în rețeaua internațională EuroUfoNet. Membru al board-ului editorial al *European Journal of UFO and Abduction Studies* (EJUFOAS), Southampton, 2000–2003.
 
 ## Biografie profesională
 

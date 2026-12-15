@@ -9,7 +9,7 @@ draft: false
 dated: false
 ---
 
-Cincisprezece asociații din zece țări UE (între care și FAN România) au lansat un apel fără precedent la sfârșitul anului 2024 pentru ca Uniunea Europeană să abordeze de urgență problema UAP. Inițiatorii revin, cu ocazia zilei europene a UAP/OZN (20 martie), cu articolul atașat. Distribuiți la cei interesați.
+Cincisprezece asociații din zece țări UE (între care și ASFAN România) au lansat un apel fără precedent la sfârșitul anului 2024 pentru ca Uniunea Europeană să abordeze de urgență problema UAP. Inițiatorii revin, cu ocazia zilei europene a UAP/OZN (20 martie), cu articolul atașat. Distribuiți la cei interesați.
 
 20 martie 2025, Ziua Europeană a UAP.
 

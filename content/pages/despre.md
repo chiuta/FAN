@@ -1,5 +1,5 @@
 ---
-title: Despre FAN-România
+title: Despre ASFAN-România
 ---
 
 Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate este o organizație non-guvernamentală, non-profit, înființată în *1998*. Studiază fenomenele aerospațiale neidentificate în concordanță cu cunoștințele și ipotezele științei contemporane, cu accent pe cazurile românești.

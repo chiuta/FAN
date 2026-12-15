@@ -1,7 +1,7 @@
 {
-  "name": "FAN-Romania",
+  "name": "ASFAN-Romania",
   "tagline": "The rational, documented study of unidentified aerospace phenomena — cases, investigations, history, the RUFOR archive",
-  "description": "FAN-Romania (Association for the Study of Unidentified Aerospace Phenomena): recent reports, field investigations, the history of UFO cases in Romania (1517–2025), E.T. contacts, the RUFOR magazine, films, the UFO course and members’ opinions. No cookies.",
+  "description": "ASFAN-Romania (Association for the Study of Unidentified Aerospace Phenomena): recent reports, field investigations, the history of UFO cases in Romania (1517–2025), E.T. contacts, the RUFOR magazine, films, the UFO course and members’ opinions. No cookies.",
   "footer": {
     "despre": "About FAN",
     "conducerea": "Board",
@@ -47,7 +47,7 @@
   },
   "stub": {
     "open": "Open in the FAN app",
-    "foot": "FAN-Romania — no cookies, no tracking.",
+    "foot": "ASFAN-Romania — no cookies, no tracking.",
     "noscript": "The site works best with JavaScript enabled. Without it, you can read the articles directly:",
     "pages": "Pages",
     "nf": "Page not found",
@@ -56,7 +56,7 @@
     "cardfoot": "FAN · unidentified aerospace phenomena",
     "locale": "en_US",
     "loc": "en-GB",
-    "rss": "Latest articles from FAN-Romania",
+    "rss": "Latest articles from ASFAN-Romania",
     "date": "en-GB"
   },
   "ui": {
@@ -240,7 +240,7 @@
     "Toate testimonialele →": "All testimonials →",
     "Nu există o voce pentru limba {0} pe acest dispozitiv; se folosește cea mai apropiată: {1}.": "No voice for {0} is available on this device; using the closest one: {1}.",
     "FAN (documentar)": "FAN (documentary)",
-    "FAN-România": "FAN-Romania",
+    "ASFAN-România": "ASFAN-Romania",
     "ASFANUFO (clasic)": "ASFANUFO (classic)",
     "Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate": "Association for the Study of Unidentified Aerospace Phenomena",
     "Aspectul clasic al site-ului asfanufo.ro: albastru corporativ, meniu orizontal, listă de articole cu imagine în stânga și bară laterală": "The classic look of asfanufo.ro: corporate blue, horizontal menu, article list with the image on the left, and a sidebar",

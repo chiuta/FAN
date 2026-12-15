@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="FAN">
 <meta name="format-detection" content="telephone=no">
-<title>FAN-România</title>
+<title>ASFAN-România</title>
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#f1ebdd">
 <!--@META-->
@@ -24,7 +24,7 @@
 <header class="top" role="banner">
   
   <div class="ro-bar"><div class="ro-w"><span>FAN · Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate</span><time id="rodate"></time></div></div>
-  <div class="ro-ban"><div class="ro-w"><a class="ro-logo" href="#/" aria-label="FAN-România — acasă"></a><div class="ro-r"><p>Studiul rațional și documentat al fenomenelor aerospațiale neidentificate</p><div class="ro-big" role="img" aria-label="FAN"></div></div></div></div>
+  <div class="ro-ban"><div class="ro-w"><a class="ro-logo" href="#/" aria-label="ASFAN-România — acasă"></a><div class="ro-r"><p>Studiul rațional și documentat al fenomenelor aerospațiale neidentificate</p><div class="ro-big" role="img" aria-label="FAN"></div></div></div></div>
   <div class="ro-nav"><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Deschide sau închide meniul principal">Meniu</button>
   <nav id="menu" aria-label="Principal"></nav>
   <button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button></div>
@@ -285,7 +285,7 @@ const views = {
     const top = [...tags].sort((a, b) => b[1].p.length - a[1].p.length).slice(0, 18);
     return `<section class="hero"><canvas id="orb" aria-hidden="true"></canvas><div class="hero-text">
       <img class="hero-logo" src="${LOGO}" alt="" width="88" height="88">
-      <p class="eyebrow">${_('Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate')}</p><h1>FAN <em>România</em></h1><p class="lead">${esc(cfg.tagline)}</p>
+      <p class="eyebrow">${_('Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate')}</p><h1>ASFAN <em>România</em></h1><p class="lead">${esc(cfg.tagline)}</p>
       <p><a class="btn" href="#/eticheta/${S.reports || 'raportari-recente'}">${_('Raportări recente')}</a> <a class="btn ghost" href="#/pagina/raporteaza-o-observatie">${_('Raportează o observație')}</a> <a class="btn ghost" href="#/pagina/despre">${_('Despre FAN')}</a></p>
       <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul>
       <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section><div class="ro-cols"><div class="ro-main">
@@ -349,7 +349,7 @@ const views = {
     const p = bySlug.get(s); if (!p) return notFound();
     document.title = `${_('Afiș')} — ${p.t}`;
     return `<section class="wrap"><p class="noprint"><a href="#/articol/${p.s}">${_('← Articolul')}</a> · <button class="btn" id="print">${_('Tipărește / salvează PDF')}</button></p>
-      <div class="poster-sheet"><p class="eyebrow">FAN-România</p><h1>${esc(p.t)}</h1><p class="meta">${fmt(p.d)}</p>
+      <div class="poster-sheet"><p class="eyebrow">ASFAN-România</p><h1>${esc(p.t)}</h1><p class="meta">${fmt(p.d)}</p>
       ${p.c ? img(p.c, 'poster-img') : ''}<p class="poster-sum">${esc(p.u)}</p>
       <div class="poster-qr">${qrSvg(postUrl(p), 10, 2)}<p>${esc(postUrl(p))}</p></div></div></section>`;
   }
@@ -383,7 +383,7 @@ function setBg(name, b) {
 }
 let stop = null, cvs = null, paletteChanged = () => { };
 function setMeta(title, desc, path, image) {
-  const full = title === _('FAN-România') ? title : `${title} · FAN`, url = cfg.url + (cfg.base || '') + path, img = image || cfg.url + '/og-default.jpg';
+  const full = title === _('ASFAN-România') ? title : `${title} · FAN`, url = cfg.url + (cfg.base || '') + path, img = image || cfg.url + '/og-default.jpg';
   document.title = full; $('#live').textContent = full;
   const set = (sel, v) => { const e = $(sel); if (e) e.setAttribute(sel.includes('link') ? 'href' : 'content', v); };
   set('meta[name=description]', desc); set('link[rel=canonical]', url);
@@ -430,8 +430,8 @@ function route() {
   chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina' || name === 'eticheta') ? '/' + b : ''));
   $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
   if (name === 'articol' && bySlug.get(dec(b))) { const p = bySlug.get(dec(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, (OGS.has(p.s) ? cfg.url + '/og/' + (cfg.ogdir || '') + p.s + '.jpg' : '')); }
-  else if (name === 'pagina' && pages.find(x => x.s === dec(b))) { const p = pages.find(x => x.s === dec(b)); setMeta(p.t, p.t + ' — FAN-România', `/pagina/${p.s}/`); }
-  else setMeta(({ home: _('FAN-România'), articole: _('Articole'), etichete: _('Etichete'), afise: _('Afișe și imagini'), qr: _('Coduri QR'), eticheta: _('Etichetă'), afis: _('Afiș') })[name] || _('Pagina nu a fost găsită'), cfg.description, name === 'home' ? '/' : '/#/' + name);
+  else if (name === 'pagina' && pages.find(x => x.s === dec(b))) { const p = pages.find(x => x.s === dec(b)); setMeta(p.t, p.t + ' — ASFAN-România', `/pagina/${p.s}/`); }
+  else setMeta(({ home: _('ASFAN-România'), articole: _('Articole'), etichete: _('Etichete'), afise: _('Afișe și imagini'), qr: _('Coduri QR'), eticheta: _('Etichetă'), afis: _('Afiș') })[name] || _('Pagina nu a fost găsită'), cfg.description, name === 'home' ? '/' : '/#/' + name);
   scrollTo(0, 0); const hd = $('h1', app) || app; hd.setAttribute('tabindex', '-1'); hd.focus({ preventScroll: true });
   if (name === 'home') hero();
   if (name === 'articole') list();

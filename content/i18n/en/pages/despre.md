@@ -1,5 +1,5 @@
 ---
-title: About FAN-Romania
+title: About ASFAN-Romania
 ---
 
 The Romanian Association for the Study of Unidentified Aerospace Phenomena is a non-governmental, non-profit organisation established in *1998*. It studies unidentified aerospace phenomena in line with contemporary scientific knowledge and hypotheses, with a particular focus on Romanian cases.
