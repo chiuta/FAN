@@ -26,4 +26,6 @@ Marius B.
 
 Nous remercions Marius pour l'observation ; nous verrons comment récupérer aussi le film.
 
+![blog-o-lumina-pe-cer-care-ma-urmarea 1](/media/blog-o-lumina-pe-cer-care-ma-urmarea-1.jpg)
+
 *Source : [Une lumière dans le ciel qui me suivait](https://asfan-ozn.blogspot.com/2019/08/o-lumina-pe-cer-care-ma-urmarea.html) — le blog UFO-OZN.*

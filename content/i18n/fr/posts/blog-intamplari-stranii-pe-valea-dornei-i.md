@@ -30,4 +30,6 @@ Les jours suivants, Toader, qui dit être de nature très résistant aux maladie
 
 La photo jointe est une carte de la zone où se sont produits ces événements. La localité est soulignée d'un trait rouge.
 
+![blog-intamplari-stranii-pe-valea-dornei-i 1](/media/blog-intamplari-stranii-pe-valea-dornei-i-1.jpg)
+
 *Source : [Întâmplări stranii pe Valea Dornei (I)](https://asfan-ozn.blogspot.com/2019/03/intampari-stranii-pe-valea-dornei-i.html) — le blog UFO-OZN.*

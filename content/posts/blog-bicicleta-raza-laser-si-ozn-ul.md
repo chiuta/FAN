@@ -41,5 +41,6 @@ Peste doua zile, tânăra avea să constate că, deși pustulele cu lichid se sp
 Partea mai ciudată este că, în urmă cu două săptămâni, am observat că, pe măsură ce rana se vindeca, pe pielea arsă apare nu numai forma ceasului ci și formele rotitelor din interiorul lui.
 
 Este un fel de tatuaj și nu știu dacă va dispărea vreo dată, după cum nu-mi pot explica nici care este motivația acestei arsuri, nici de ce acest incident misterios mi s-a întâmplat tocmai mie."
+![blog-bicicleta-raza-laser-si-ozn-ul 1](/media/blog-bicicleta-raza-laser-si-ozn-ul-1.jpg)
 
 *Sursa: [Bicicleta, raza laser și OZN-ul](https://asfan-ozn.blogspot.com/2019/04/bicicleta-raza-laser-si-ozn-ul.html) — blogul UFO-OZN.*

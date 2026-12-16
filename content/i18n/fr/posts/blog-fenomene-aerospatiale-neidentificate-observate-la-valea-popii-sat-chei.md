@@ -37,4 +37,14 @@ summary: Les deux observations ont été faites par le commandant au long cours 
 
 **Nous remercions monsieur V.G. pour les observations signalées et les collègues de l'association qui ont recueilli ces observations, enregistrées dans notre base de données.**
 
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 1](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-1.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 2](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-2.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 3](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-3.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 4](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-4.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 5](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-5.jpg)
+
 *Source : [Phénomènes aérospatiaux non identifiés observés à Valea Popii, village de Cheia](https://asfan-ozn.blogspot.com/2019/11/fenomene-aerospatiale-neidentificate.html) — le blog UFO-OZN.*

@@ -43,5 +43,14 @@ draft: false
 **Mulțumim** **domnului V.G. pentru** **observațiile** **semnalate** **și** **colegilor de la** **asociație** **care au colectat** **aceste** **** **observații** **ce au fost** **înregistrate** **** **în** **baza** **noastră** **de date.**
 
 ****
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 1](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-1.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 2](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-2.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 3](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-3.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 4](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-4.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 5](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-5.jpg)
 
 *Sursa: [Fenomene aerospațiale neidentificate observate la Valea Popii, sat Cheia](https://asfan-ozn.blogspot.com/2019/11/fenomene-aerospatiale-neidentificate.html) — blogul UFO-OZN.*

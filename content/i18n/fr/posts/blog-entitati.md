@@ -21,4 +21,6 @@ Une collègue de travail, aujourd'hui retraitée, m'a raconté la même chose, q
 
 Intéressant, non ?.... Et vous, que pensez-vous de telles rencontres ? Avez-vous vécu de telles expériences ?
 
+![blog-entitati 1](/media/blog-entitati-1.jpg)
+
 *Source : [Entități](https://asfan-ozn.blogspot.com/2019/02/entitati.html) — le blog UFO-OZN.*

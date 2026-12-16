@@ -25,5 +25,6 @@ Cazul 3
 O colega de serviciu care acum este pensionara mi-a relatat același lucru care i s-a întâmplat în urma cu câteva luni. Într-o noapte după orele douăsprezece, s-a trezit sa meargă la baie, a aprins lumina pe hol și absolut uimita a văzut în holul propriei case o entitate înalta de aproape 3 metri ca o umbra densa, ce se profila pe perete. Nu avea cum sa fie umbra ei proprie deoarece becul era în fata ei! Mi-a spus ca nu s-a speriat absolut deloc, s-a apropiat, și cu mana a mângâiat ușor peretele iar umbra s-a retras ca și cum s-ar strânge o cortina pana a dispărut.
 
 Interesant nu?....Voi ce părere aveți de asemenea întâlniri? Ați trăit asemenea experiențe?
+![blog-entitati 1](/media/blog-entitati-1.jpg)
 
 *Sursa: [Entități](https://asfan-ozn.blogspot.com/2019/02/entitati.html) — blogul UFO-OZN.*

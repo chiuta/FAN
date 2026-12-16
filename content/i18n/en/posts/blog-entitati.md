@@ -21,4 +21,6 @@ A colleague from work, who is now retired, told me the same thing that happened 
 
 Interesting, isn't it?....What do you think of such encounters? Have you had such experiences?
 
+![blog-entitati 1](/media/blog-entitati-1.jpg)
+
 *Source: [Entități](https://asfan-ozn.blogspot.com/2019/02/entitati.html) — the UFO-OZN blog.*

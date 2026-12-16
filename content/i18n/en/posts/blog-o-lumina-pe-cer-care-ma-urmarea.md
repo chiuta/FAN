@@ -26,4 +26,6 @@ Marius B.
 
 We thank Marius for the sighting; we will see how we can recover the film as well.
 
+![blog-o-lumina-pe-cer-care-ma-urmarea 1](/media/blog-o-lumina-pe-cer-care-ma-urmarea-1.jpg)
+
 *Source: [O lumină pe cer care mă urmărea](https://asfan-ozn.blogspot.com/2019/08/o-lumina-pe-cer-care-ma-urmarea.html) — the UFO-OZN blog.*

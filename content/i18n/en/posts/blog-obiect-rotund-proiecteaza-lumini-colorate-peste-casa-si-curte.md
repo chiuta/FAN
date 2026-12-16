@@ -23,4 +23,6 @@ We thank Nicoleta for the sightings sent to the association.
 
 Note: the photo is unrelated to the sighting described above; it is only for illustration.
 
+![blog-obiect-rotund-proiecteaza-lumini-colorate-peste-casa-si-curte 1](/media/blog-obiect-rotund-proiecteaza-lumini-colorate-peste-casa-si-curte-1.jpg)
+
 *Source: [Obiect rotund, proiectează lumini colorate peste casă și curte](https://asfan-ozn.blogspot.com/2019/08/obiect-rotund-ce-proiecteaza-lumini.html) — the UFO-OZN blog.*

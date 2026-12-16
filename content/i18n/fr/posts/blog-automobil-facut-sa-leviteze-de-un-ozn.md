@@ -33,4 +33,6 @@ Mais après quelques dizaines de mètres seulement, Laurențiu a senti qu'il se 
 
 « Roulant à une telle vitesse, je n'ai même pas senti à quelle vitesse je suis arrivé chez moi, à Buhuși. L'OVNI m'a suivi tout le temps, mais j'ai remarqué que lorsque je traversais les villages, sur le trajet, il s'élevait toujours à une plus grande hauteur, et la vitesse de ma voiture diminuait, même si j'appuyais à fond sur l'accélérateur, comme on dit ! J'avais l'impression de rouler sur un coussin d'air, que parfois je filais si vite que je ne touchais même pas le sol... Je suis arrivé devant la cour, je suis sorti de la voiture, mais l'OVNI était toujours là, immobile cependant, comme s'il avait attendu de voir ce que j'allais faire. Il est resté encore environ cinq minutes, puis il a envoyé un rayon vers la maison, comme s'il avait voulu me montrer qu'ils avaient voulu à tout prix me ramener là en sécurité. Puis il s'est élevé à toute vitesse, se perdant à l'horizon, en direction de Bacău. »
 
+![blog-automobil-facut-sa-leviteze-de-un-ozn 1](/media/blog-automobil-facut-sa-leviteze-de-un-ozn-1.jpg)
+
 *Source : [Une automobile fait léviter par un OVNI](https://asfan-ozn.blogspot.com/2019/07/automobil-facut-sa-leviteze-de-un-ozn.html) — le blog UFO-OZN.*

@@ -37,4 +37,6 @@ We thank Mr. Sandu M. for the sightings he sent. Of course we are interested in 
 
 Note: the photo is unrelated to the sightings.
 
+![blog-observatii-fara-explicatie 1](/media/blog-observatii-fara-explicatie-1.jpg)
+
 *Source: [Observații fără explicație](https://asfan-ozn.blogspot.com/2019/10/observatii-fara-explicatie.html) — the UFO-OZN blog.*

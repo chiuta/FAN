@@ -27,4 +27,6 @@ Je vous prie de tirer vous-mêmes les conclusions, ce que j'ai vu ne ressemble �
 
 Avec toute ma considération, Șerban V. »
 
+![blog-obiect-de-forma-piramidala-la-bucuresti 1](/media/blog-obiect-de-forma-piramidala-la-bucuresti-1.jpg)
+
 *Source : [Obiect de formă piramidală la București](https://asfan-ozn.blogspot.com/2019/02/obiect-de-forma-piramidala-la-bucuresti.html) — le blog UFO-OZN.*

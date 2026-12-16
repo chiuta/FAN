@@ -45,5 +45,6 @@ A doua zi, duminică, s-au întâlnit și, de parcă s-ar fi vorbit înainte, au
 
 "Sunt sigur că fenomenul s-a produs datorită scufundări misterioasei aeronave în Prut, dar grozav as vrea să aflu ce s-a întâmplat cu acea farfurie zburătoare. Părerea mea este ca ea a ieșit din apă după ce s-a scufundat în adâncuri, nu părea să se fi prăbușit, adică intrarea ei în apă nu s-a datorat, în mod cert, unui accident", este de părere tânărul. Dar prietenul lui Dan îl contrazice. El susține ca OZN-ul s-a prăbușit din cauza unei defecțiuni. "că prea a căzut brusc, în picaj, ca un avion care intră în vrie", și probabil crede liceanul, a preferat sa se scufunde în Prut decât să se prăbușească peste sat.
 Interesant este că, după cum susțin cei doi, în zilele ce au urmat, mai multi săteni au observat, deși cerul era înnorat și nu se vedea nici urma de Luna, o stranie luminozitate apărând din apele Prutului, luminozitate ce nu părea sa vină din exterior ci chiar din adâncuri.....
+![blog-doi-tineri-vasluieni-sustin-ca-au-vazut-cu-ochii-lor-cum-o-farfurie-zb 1](/media/blog-doi-tineri-vasluieni-sustin-ca-au-vazut-cu-ochii-lor-cum-o-farfurie-zb-1.jpg)
 
 *Sursa: [Doi tineri vasluieni susțin ca au văzut cu ochii lor cum o farfurie zburătoare s-a scufundat în apele Prutului](https://asfan-ozn.blogspot.com/2019/02/doi-tineri-vasluieni-sustin-ca-au-vazut.html) — blogul UFO-OZN.*

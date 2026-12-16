@@ -31,4 +31,6 @@ We thank Mr. Andrei Ion (fictitious name) for the sighting sent to the associati
 
 Note: the gentleman did not want us to use his real name in this post.
 
+![blog-ozn-sub-forma-de-clopot 1](/media/blog-ozn-sub-forma-de-clopot-1.jpg)
+
 *Source: [OZN sub forma de clopot](https://asfan-ozn.blogspot.com/2019/07/ozn-sub-forma-de-clopot.html) — the UFO-OZN blog.*

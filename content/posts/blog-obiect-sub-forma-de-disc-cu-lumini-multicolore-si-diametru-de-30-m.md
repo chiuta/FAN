@@ -31,5 +31,6 @@ Acest zgomot mi-a dat fiori deoarece în serile de vară, extrem de liniștite, 
 Cu stimă Silviu T.
 
 Observația a fost primită de domnul Dan D. Farcaș pe mail-ul personal.
+![blog-obiect-sub-forma-de-disc-cu-lumini-multicolore-si-diametru-de-30-m 1](/media/blog-obiect-sub-forma-de-disc-cu-lumini-multicolore-si-diametru-de-30-m-1.jpg)
 
 *Sursa: [Obiect sub formă de disc cu lumini multicolore și diametru de 30 m](https://asfan-ozn.blogspot.com/2019/06/obiect-sub-forma-de-disc-cu-lumini.html) — blogul UFO-OZN.*

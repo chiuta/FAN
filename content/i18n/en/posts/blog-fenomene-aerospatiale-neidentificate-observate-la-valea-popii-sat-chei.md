@@ -37,4 +37,14 @@ summary: The two sightings were made by Commander V. G., 65, a naval officer, gr
 
 **We thank Mr. V.G. for reporting the sightings and the colleagues from the association who collected these sightings, which were recorded in our database.**
 
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 1](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-1.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 2](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-2.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 3](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-3.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 4](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-4.jpg)
+
+![blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei 5](/media/blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei-5.jpg)
+
 *Source: [Fenomene aerospațiale neidentificate observate la Valea Popii, sat Cheia](https://asfan-ozn.blogspot.com/2019/11/fenomene-aerospatiale-neidentificate.html) — the UFO-OZN blog.*

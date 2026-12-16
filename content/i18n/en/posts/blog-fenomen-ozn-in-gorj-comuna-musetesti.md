@@ -13,4 +13,16 @@ There were several phenomena, but they all began with 2 black dots in the sky, a
 
 We thank Mr. Valentin for the description and the photos he sent.
 
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 1](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-1.jpg)
+
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 2](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-2.jpg)
+
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 3](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-3.jpg)
+
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 4](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-4.jpg)
+
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 5](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-5.jpg)
+
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 6](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-6.jpg)
+
 *Source: [UFO Phenomenon in Gorj, Mușetești Commune](https://asfan-ozn.blogspot.com/2019/05/fenomen-ozn-in-gorj-comuna-musetesti.html) — the UFO-OZN blog.*

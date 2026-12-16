@@ -26,4 +26,6 @@ Bien que nous ayons fait des démarches pour entrer en possession du film tourn�
 
 Note : la photo n'est pas une photographie des lumières observées au Royaume-Uni.
 
+![blog-o-observatie-interesanta-din-marea-britanie 1](/media/blog-o-observatie-interesanta-din-marea-britanie-1.jpg)
+
 *Source : [O observație interesantă din Marea Britanie](https://asfan-ozn.blogspot.com/2019/05/o-observatie-interesanta-din-marea.html) — le blog UFO-OZN.*

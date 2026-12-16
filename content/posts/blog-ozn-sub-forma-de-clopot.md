@@ -35,5 +35,6 @@ Observația a fost primită pe mail asfanufo@yahoo.com sub formă de chestionar 
 Mulțumim domnului Andrei Ion (nume fictiv) pentru observația trimisă la asociație.
 
 Nota: domnul nu a dorit să folosim numele real în această postare.
+![blog-ozn-sub-forma-de-clopot 1](/media/blog-ozn-sub-forma-de-clopot-1.jpg)
 
 *Sursa: [OZN sub forma de clopot](https://asfan-ozn.blogspot.com/2019/07/ozn-sub-forma-de-clopot.html) — blogul UFO-OZN.*

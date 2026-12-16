@@ -23,4 +23,6 @@ Moi, depuis que j'ai trouvé la vraie foi, je ne bois que de l'eau... Que vous d
 
 Le lendemain, en sortant donner à manger à la volaille, j'ai trouvé dans la cour, juste sous les fenêtres des chambres, des traces de pas comme d'un ours, mais sans doigts ni griffes, et le talon était plus enfoncé dans le sol, comme quand l'ours ou l'homme marche en s'appuyant plus lourdement sur les talons ! »
 
+![blog-intamplari-stranii-pe-valea-dornei-ii 1](/media/blog-intamplari-stranii-pe-valea-dornei-ii-1.jpg)
+
 *Source : [Întâmplări stranii pe Valea Dornei (II)](https://asfan-ozn.blogspot.com/2019/03/intamplari-stranii-pe-valea-dornei-ii_9.html) — le blog UFO-OZN.*

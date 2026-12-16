@@ -30,5 +30,6 @@ Cu deosebită considerație.
 Marius B.
 
 Mulțumim Marius pentru observație, o să vedem cum recuperam și filmul.
+![blog-o-lumina-pe-cer-care-ma-urmarea 1](/media/blog-o-lumina-pe-cer-care-ma-urmarea-1.jpg)
 
 *Sursa: [O lumină pe cer care mă urmărea](https://asfan-ozn.blogspot.com/2019/08/o-lumina-pe-cer-care-ma-urmarea.html) — blogul UFO-OZN.*

@@ -25,5 +25,6 @@ In alte nopți senine, am mai văzut obiecte zburătoare care traversau cerul cu
 Mulțumim, Mina pentru observațiile trimise.
 
 Poza nu are legătura cu obiectul văzut de Mina, doar ca are o forma aproximativ triunghiulara.
+![blog-cateva-observatii-primite-din-ialomita-ii 1](/media/blog-cateva-observatii-primite-din-ialomita-ii-1.jpg)
 
 *Sursa: [Câteva observații primite din Ialomița (II)](https://asfan-ozn.blogspot.com/2019/01/cateva-observatii-primite-din-ialomita.html) — blogul UFO-OZN.*

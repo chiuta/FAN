@@ -24,4 +24,8 @@ Je suis biologiste et l'étude au microscope m'a probablement donné un sens de 
 
 Merci à Mina pour les observations envoyées.
 
+![blog-cateva-observatii-primite-din-ialomita-i 1](/media/blog-cateva-observatii-primite-din-ialomita-i-1.jpg)
+
+![blog-cateva-observatii-primite-din-ialomita-i 2](/media/blog-cateva-observatii-primite-din-ialomita-i-2.jpg)
+
 *Source : [Câteva observații primite din Ialomița (I)](https://asfan-ozn.blogspot.com/2019/01/cateva-cazuri-primite-din-ialomita.html) — le blog UFO-OZN.*

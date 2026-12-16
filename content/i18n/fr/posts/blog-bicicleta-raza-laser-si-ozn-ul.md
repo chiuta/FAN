@@ -37,4 +37,6 @@ Le plus étrange, c'est que, il y a deux semaines, j'ai remarqué qu'à mesure q
 
 C'est une sorte de tatouage et je ne sais pas s'il disparaîtra un jour, comme je ne m'explique ni quelle est la motivation de cette brûlure, ni pourquoi cet incident mystérieux m'est arrivé justement à moi. »
 
+![blog-bicicleta-raza-laser-si-ozn-ul 1](/media/blog-bicicleta-raza-laser-si-ozn-ul-1.jpg)
+
 *Source : [Bicicleta, raza laser și OZN-ul](https://asfan-ozn.blogspot.com/2019/04/bicicleta-raza-laser-si-ozn-ul.html) — le blog UFO-OZN.*

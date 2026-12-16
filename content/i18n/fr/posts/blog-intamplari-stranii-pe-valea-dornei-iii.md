@@ -13,4 +13,6 @@ Au début du mois de novembre, un nouvel événement étrange allait se produire
 
 « Je me suis creusé la tête de mille façons et je n'ai pas pu trouver d'explication. J'ai raconté à mes amis, mais ils ne m'ont pas cru ! Plus tard, j'ai appris que des chercheurs avaient fait des mesures dans la forêt et que plusieurs sources avaient des traces de radioactivité dans l'eau ; ils ont conseillé aux gens de ne plus boire l'eau de là. Alors mon esprit s'est éclairé et j'ai compris le but de ces visites, et je me garde de boire encore de l'eau de la montagne. Je n'ose pas dire qui étaient ces êtres, tout ce qu'ils ont fait, c'était pour me sauver la vie ! »
 
+![blog-intamplari-stranii-pe-valea-dornei-iii 1](/media/blog-intamplari-stranii-pe-valea-dornei-iii-1.jpg)
+
 *Source : [Întâmplări stranii pe Valea Dornei (III)](https://asfan-ozn.blogspot.com/2019/03/intamplari-stranii-pe-valea-dornei-iii.html) — le blog UFO-OZN.*

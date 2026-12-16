@@ -24,5 +24,8 @@ In încheiere vreau să mă repet spunând că nu voi transmite date cu privire 
 Mulțumim Claudia pentru relatări și după cum vezi păstram anonimatul celor care doresc asta.
 
 Notă: poza nu are legătură cu observația fetelor, este doar pentru exemplificare.
+![blog-doua-intamplari-din-buzau 1](/media/blog-doua-intamplari-din-buzau-1.jpg)
+
+![blog-doua-intamplari-din-buzau 2](/media/blog-doua-intamplari-din-buzau-2.jpg)
 
 *Sursa: [Două întâmplări din Buzău](https://asfan-ozn.blogspot.com/2019/08/doua-intamplari-din-buzau.html) — blogul UFO-OZN.*

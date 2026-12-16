@@ -43,5 +43,14 @@ Vă atașez pozele urmând ca dumneavoastră să le analizați și să trageți 
 Aș fi bucuros să aflu părerea dumneavoastră.
 
 Vă mulțumesc cu respect M. Adrian.
+![blog-obiect-luminos-in-com-tiream-jud-satu-mare 1](/media/blog-obiect-luminos-in-com-tiream-jud-satu-mare-1.jpg)
+
+![blog-obiect-luminos-in-com-tiream-jud-satu-mare 2](/media/blog-obiect-luminos-in-com-tiream-jud-satu-mare-2.jpg)
+
+![blog-obiect-luminos-in-com-tiream-jud-satu-mare 3](/media/blog-obiect-luminos-in-com-tiream-jud-satu-mare-3.jpg)
+
+![blog-obiect-luminos-in-com-tiream-jud-satu-mare 4](/media/blog-obiect-luminos-in-com-tiream-jud-satu-mare-4.jpg)
+
+![blog-obiect-luminos-in-com-tiream-jud-satu-mare 5](/media/blog-obiect-luminos-in-com-tiream-jud-satu-mare-5.jpg)
 
 *Sursa: [Obiect luminos în com. Tiream, jud. Satu Mare](https://asfan-ozn.blogspot.com/2019/05/obiect-luminos-in-com-tiream-jud-satu.html) — blogul UFO-OZN.*

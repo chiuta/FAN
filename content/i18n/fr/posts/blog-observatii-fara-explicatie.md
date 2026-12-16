@@ -35,4 +35,6 @@ Nous remercions monsieur Sandu M. pour les observations envoyées. Bien sûr, le
 
 Note : la photo n'a aucun rapport avec les observations.
 
+![blog-observatii-fara-explicatie 1](/media/blog-observatii-fara-explicatie-1.jpg)
+
 *Source : [Observations sans explication](https://asfan-ozn.blogspot.com/2019/10/observatii-fara-explicatie.html) — le blog UFO-OZN.*

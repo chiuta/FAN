@@ -23,4 +23,6 @@ But I, since I found the true faith, drink nothing but water... What can I tell 
 
 The next day, when I went out to feed the poultry, I found in the yard, right under the bedroom windows, footprints like a bear's, but they had no toes and no claws, and the heel was pressed deeper into the ground, the way it is when a bear or a man walks, putting more weight on the heels!"
 
+![blog-intamplari-stranii-pe-valea-dornei-ii 1](/media/blog-intamplari-stranii-pe-valea-dornei-ii-1.jpg)
+
 *Source: [Întâmplări stranii pe Valea Dornei (II)](https://asfan-ozn.blogspot.com/2019/03/intamplari-stranii-pe-valea-dornei-ii_9.html) — the UFO-OZN blog.*

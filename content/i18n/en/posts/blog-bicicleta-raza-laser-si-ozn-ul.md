@@ -37,4 +37,6 @@ The stranger part is that two weeks ago I noticed that, as the wound healed, not
 
 It is a kind of tattoo and I do not know whether it will ever disappear, just as I cannot explain either the motive for this burn or why this mysterious incident happened precisely to me."
 
+![blog-bicicleta-raza-laser-si-ozn-ul 1](/media/blog-bicicleta-raza-laser-si-ozn-ul-1.jpg)
+
 *Source: [Bicicleta, raza laser și OZN-ul](https://asfan-ozn.blogspot.com/2019/04/bicicleta-raza-laser-si-ozn-ul.html) — the UFO-OZN blog.*

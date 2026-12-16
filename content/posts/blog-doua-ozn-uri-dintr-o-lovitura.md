@@ -23,5 +23,6 @@ Nota:
 -Din textul trimis au fost excluse date cu caracter personal și textul a fost un pic aranjat pentru publicare.
 
 -Poza nu are legătură cu textul, este doar pentru exemplificare.
+![blog-doua-ozn-uri-dintr-o-lovitura 1](/media/blog-doua-ozn-uri-dintr-o-lovitura-1.jpg)
 
 *Sursa: [Două OZN-uri dintr-o lovitură](https://asfan-ozn.blogspot.com/2020/05/doua-ozn-uri-dintr-o-lovitura.html) — blogul UFO-OZN.*

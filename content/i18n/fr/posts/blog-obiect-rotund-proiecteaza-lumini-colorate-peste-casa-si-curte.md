@@ -23,4 +23,6 @@ Nous remercions Nicoleta pour les observations envoyées à l'association.
 
 Note : la photo n'a aucun rapport avec l'observation décrite ci-dessus, elle n'est là qu'à titre d'illustration.
 
+![blog-obiect-rotund-proiecteaza-lumini-colorate-peste-casa-si-curte 1](/media/blog-obiect-rotund-proiecteaza-lumini-colorate-peste-casa-si-curte-1.jpg)
+
 *Source : [Objet rond, il projette des lumières colorées sur la maison et la cour](https://asfan-ozn.blogspot.com/2019/08/obiect-rotund-ce-proiecteaza-lumini.html) — le blog UFO-OZN.*

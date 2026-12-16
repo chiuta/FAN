@@ -39,4 +39,14 @@ I would be glad to hear your opinion.
 
 Thank you, respectfully, M. Adrian.
 
+![blog-obiect-luminos-in-com-tiream-jud-satu-mare 1](/media/blog-obiect-luminos-in-com-tiream-jud-satu-mare-1.jpg)
+
+![blog-obiect-luminos-in-com-tiream-jud-satu-mare 2](/media/blog-obiect-luminos-in-com-tiream-jud-satu-mare-2.jpg)
+
+![blog-obiect-luminos-in-com-tiream-jud-satu-mare 3](/media/blog-obiect-luminos-in-com-tiream-jud-satu-mare-3.jpg)
+
+![blog-obiect-luminos-in-com-tiream-jud-satu-mare 4](/media/blog-obiect-luminos-in-com-tiream-jud-satu-mare-4.jpg)
+
+![blog-obiect-luminos-in-com-tiream-jud-satu-mare 5](/media/blog-obiect-luminos-in-com-tiream-jud-satu-mare-5.jpg)
+
 *Source: [Luminous Object in Tiream Commune, Satu Mare County](https://asfan-ozn.blogspot.com/2019/05/obiect-luminos-in-com-tiream-jud-satu.html) — the UFO-OZN blog.*

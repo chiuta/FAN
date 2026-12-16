@@ -13,4 +13,6 @@ Description of the observation:
 
 Note: the photo does not show the circle in Ialomița, only the phenomenon.
 
+![blog-cateva-observatii-primite-din-ialomita-iii 1](/media/blog-cateva-observatii-primite-din-ialomita-iii-1.jpg)
+
 *Source: [Câteva observații primite din Ialomița (III)](https://asfan-ozn.blogspot.com/2019/01/cateva-observatii-primite-din-ialomita_28.html) — the UFO-OZN blog.*

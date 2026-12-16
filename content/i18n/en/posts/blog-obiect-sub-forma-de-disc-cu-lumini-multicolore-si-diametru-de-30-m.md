@@ -27,4 +27,6 @@ Respectfully, Silviu T.
 
 The observation was received by Mr. Dan D. Farcaș on his personal e-mail.
 
+![blog-obiect-sub-forma-de-disc-cu-lumini-multicolore-si-diametru-de-30-m 1](/media/blog-obiect-sub-forma-de-disc-cu-lumini-multicolore-si-diametru-de-30-m-1.jpg)
+
 *Source: [Disc-Shaped Object with Multicoloured Lights and a Diameter of 30 m](https://asfan-ozn.blogspot.com/2019/06/obiect-sub-forma-de-disc-cu-lumini.html) — the UFO-OZN blog.*

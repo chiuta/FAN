@@ -19,4 +19,6 @@ Note:
 
 -The photo is unrelated to the text; it is only for illustration.
 
+![blog-doua-ozn-uri-dintr-o-lovitura 1](/media/blog-doua-ozn-uri-dintr-o-lovitura-1.jpg)
+
 *Source: [Două OZN-uri dintr-o lovitură](https://asfan-ozn.blogspot.com/2020/05/doua-ozn-uri-dintr-o-lovitura.html) — the UFO-OZN blog.*

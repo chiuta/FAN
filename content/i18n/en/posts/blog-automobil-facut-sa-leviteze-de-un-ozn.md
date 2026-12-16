@@ -33,4 +33,6 @@ But after only a few dozen meters, Laurențiu felt something strange was happeni
 
 "Going at such speed, I didn't even feel how quickly I got home, to Buhuși. The UFO followed me the whole time, but I noticed that when I passed through villages along the way, it would always rise to a greater height, and the speed of my car would drop, even though I was flooring the accelerator, as they say! It seemed to me that I was riding on an air cushion, that sometimes I was racing so fast that I wasn't even touching the ground... I arrived in front of the yard, got out of the car, but the UFO was still there, hanging motionless, as if waiting to see what I would do. It stayed for about five minutes more, then sent a ray toward the house, as if it wanted to show me that they had wished at all costs to bring me there safely. Then it rose at speed, vanishing into the distance, toward Bacău."
 
+![blog-automobil-facut-sa-leviteze-de-un-ozn 1](/media/blog-automobil-facut-sa-leviteze-de-un-ozn-1.jpg)
+
 *Source: [Automobil făcut să leviteze de un OZN](https://asfan-ozn.blogspot.com/2019/07/automobil-facut-sa-leviteze-de-un-ozn.html) — the UFO-OZN blog.*

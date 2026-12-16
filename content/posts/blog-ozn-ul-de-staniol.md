@@ -25,5 +25,6 @@ Vali B.
 Sursa: Mesajul a fost primit pe mesageria pagini de Facebook a ASFAN-ului
 
 Poza nu este trimisa de persoana care a facut observatia.
+![blog-ozn-ul-de-staniol 1](/media/blog-ozn-ul-de-staniol-1.jpg)
 
 *Sursa: [OZN-ul de "staniol"](https://asfan-ozn.blogspot.com/2019/03/ozn-ul-de-staniol.html) — blogul UFO-OZN.*

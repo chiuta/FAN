@@ -34,5 +34,6 @@ De fapt, nu știu cum mergea, că nu-l vedeam de ierburi, decât de la genunchi 
 In zilele ce au urmat, Toader, care din fire spune că este foarte rezistent la boli, s-a plâns de dureri de cap, amețeli și oboseala accentuata. "Eu nu-s un om leneș, dar îmi vine mereu să zac, n-avem chef de nimic. M-a doftoricit nevasta cum s-o priceput mai bine, cu ceaiuri și alifii, dar degeaba. Pană la urmă, m-am dus la spital, la Bistrița. M-au consultat medicii, mi-au făcut analize și au constat că nu aveam nici un fel de boală, ci doar putină anemie, în schimb prezentam ușoare semne de iradiere! De unde, n-aveam habar și nici ei nu puteau să-mi spuna".
 
 Poza atașată este o hartă a zonei unde au avut loc aceste întâmplări. Localitatea este subliniata cu o linie roșie.
+![blog-intamplari-stranii-pe-valea-dornei-i 1](/media/blog-intamplari-stranii-pe-valea-dornei-i-1.jpg)
 
 *Sursa: [Întâmplări stranii pe Valea Dornei (I)](https://asfan-ozn.blogspot.com/2019/03/intampari-stranii-pe-valea-dornei-i.html) — blogul UFO-OZN.*

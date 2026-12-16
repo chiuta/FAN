@@ -27,5 +27,6 @@ Mezinul în vârstă de sase ani, părea, după spusele tatălui său, foarte ag
 Eu însă când am găsit adevărata credință, nu beau decât apă.... Ce să va zic, spusele copilului m-au cam pus pe gânduri, dar l-am pus să povestească mai departe. El mi-a destăinuit că piticul l-a invitat apoi să vadă stelele, și cum Todiraș se codea, i-a dat să bea o băutură verde, cam amară, și atunci zice că s-a trezit și a început să plângă.
 
 A doua zi când am ieșit să dau de mâncare la orătănii, am găsit în curte, chiar sub ferestrele de la dormitoare, urme de pași ca de urs, dar nu aveau degete și nici ghiare, iar călcâiul era mai îndesat în pământ, cum e când calcă ursul sau omul, de se lasă mai cu greutate pe călcâie!"
+![blog-intamplari-stranii-pe-valea-dornei-ii 1](/media/blog-intamplari-stranii-pe-valea-dornei-ii-1.jpg)
 
 *Sursa: [Întâmplări stranii pe Valea Dornei (II)](https://asfan-ozn.blogspot.com/2019/03/intamplari-stranii-pe-valea-dornei-ii_9.html) — blogul UFO-OZN.*

@@ -20,4 +20,6 @@ Merci, Mina, pour les observations envoyées.
 
 La photo n'a aucun rapport avec l'objet vu par Mina, simplement elle a une forme approximativement triangulaire.
 
+![blog-cateva-observatii-primite-din-ialomita-ii 1](/media/blog-cateva-observatii-primite-din-ialomita-ii-1.jpg)
+
 *Source : [Câteva observații primite din Ialomița (II)](https://asfan-ozn.blogspot.com/2019/01/cateva-observatii-primite-din-ialomita.html) — le blog UFO-OZN.*

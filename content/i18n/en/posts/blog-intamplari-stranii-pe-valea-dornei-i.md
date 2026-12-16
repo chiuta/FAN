@@ -30,4 +30,6 @@ In the days that followed, Toader, who by nature says he is very resistant to il
 
 The attached photo is a map of the area where these events took place. The locality is underlined with a red line.
 
+![blog-intamplari-stranii-pe-valea-dornei-i 1](/media/blog-intamplari-stranii-pe-valea-dornei-i-1.jpg)
+
 *Source: [Întâmplări stranii pe Valea Dornei (I)](https://asfan-ozn.blogspot.com/2019/03/intampari-stranii-pe-valea-dornei-i.html) — the UFO-OZN blog.*

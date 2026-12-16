@@ -31,4 +31,6 @@ Nous remercions monsieur Andrei Ion (nom fictif) pour l'observation envoyée à 
 
 Note : monsieur n'a pas souhaité que nous utilisions son vrai nom dans cette publication.
 
+![blog-ozn-sub-forma-de-clopot 1](/media/blog-ozn-sub-forma-de-clopot-1.jpg)
+
 *Source : [OVNI en forme de cloche](https://asfan-ozn.blogspot.com/2019/07/ozn-sub-forma-de-clopot.html) — le blog UFO-OZN.*

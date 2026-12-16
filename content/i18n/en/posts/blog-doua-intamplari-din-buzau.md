@@ -20,4 +20,8 @@ We thank Claudia for the accounts and, as you can see, we keep the anonymity of 
 
 Note: the photo is unrelated to the girls' sighting; it is only for illustration.
 
+![blog-doua-intamplari-din-buzau 1](/media/blog-doua-intamplari-din-buzau-1.jpg)
+
+![blog-doua-intamplari-din-buzau 2](/media/blog-doua-intamplari-din-buzau-2.jpg)
+
 *Source: [Două întâmplări din Buzău](https://asfan-ozn.blogspot.com/2019/08/doua-intamplari-din-buzau.html) — the UFO-OZN blog.*

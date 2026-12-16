@@ -21,4 +21,6 @@ Source: The message was received in the messages of the ASFAN Facebook page
 
 The picture was not sent by the person who made the observation.
 
+![blog-ozn-ul-de-staniol 1](/media/blog-ozn-ul-de-staniol-1.jpg)
+
 *Source: [The "Tinfoil" UFO](https://asfan-ozn.blogspot.com/2019/03/ozn-ul-de-staniol.html) — the UFO-OZN blog.*

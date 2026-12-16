@@ -13,4 +13,16 @@ Il y a eu plusieurs phénomènes, mais tout a commencé par 2 points noirs dans 
 
 Nous remercions Monsieur Valentin pour la description et pour les photos envoyées.
 
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 1](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-1.jpg)
+
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 2](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-2.jpg)
+
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 3](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-3.jpg)
+
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 4](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-4.jpg)
+
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 5](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-5.jpg)
+
+![blog-fenomen-ozn-in-gorj-comuna-musetesti 6](/media/blog-fenomen-ozn-in-gorj-comuna-musetesti-6.jpg)
+
 *Source : [Fenomen OZN in Gorj, Comuna Mușetești](https://asfan-ozn.blogspot.com/2019/05/fenomen-ozn-in-gorj-comuna-musetesti.html) — le blog UFO-OZN.*

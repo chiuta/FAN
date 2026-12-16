@@ -27,4 +27,6 @@ Please draw your own conclusions, what I saw resembles nothing in the specialist
 
 With much esteem, Șerban V."
 
+![blog-obiect-de-forma-piramidala-la-bucuresti 1](/media/blog-obiect-de-forma-piramidala-la-bucuresti-1.jpg)
+
 *Source: [Obiect de formă piramidală la București](https://asfan-ozn.blogspot.com/2019/02/obiect-de-forma-piramidala-la-bucuresti.html) — the UFO-OZN blog.*

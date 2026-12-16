@@ -19,4 +19,6 @@ Note :
 
 - La photo n'a aucun rapport avec le texte, elle n'est là qu'à titre d'illustration.
 
+![blog-doua-ozn-uri-dintr-o-lovitura 1](/media/blog-doua-ozn-uri-dintr-o-lovitura-1.jpg)
+
 *Source : [Deux OVNI d'un seul coup](https://asfan-ozn.blogspot.com/2020/05/doua-ozn-uri-dintr-o-lovitura.html) — le blog UFO-OZN.*

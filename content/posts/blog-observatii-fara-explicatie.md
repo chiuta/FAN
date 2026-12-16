@@ -41,5 +41,6 @@ O zi frumoasă în continuare și numai bine!"
 Mulțumim domnului Sandu M. pentru observațiile trimise. Bineînțeles că ne interesează observațiile din Romania și nu numai. Așteptam și alte observații.
 
 Nota: poza nu are legătură cu observațiile.
+![blog-observatii-fara-explicatie 1](/media/blog-observatii-fara-explicatie-1.jpg)
 
 *Sursa: [Observații fără explicație](https://asfan-ozn.blogspot.com/2019/10/observatii-fara-explicatie.html) — blogul UFO-OZN.*

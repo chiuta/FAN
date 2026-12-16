@@ -21,4 +21,6 @@ Source : le message a été reçu sur la messagerie de la page Facebook de l'ASF
 
 La photo n'a pas été envoyée par la personne qui a fait l'observation.
 
+![blog-ozn-ul-de-staniol 1](/media/blog-ozn-ul-de-staniol-1.jpg)
+
 *Source : [OZN-ul de "staniol"](https://asfan-ozn.blogspot.com/2019/03/ozn-ul-de-staniol.html) — le blog UFO-OZN.*

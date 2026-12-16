@@ -28,5 +28,8 @@ O perioada cam de vreo 3 săptămâni de zile am fost ,,cu capul în nori,, apoi
 Eu sunt biolog și probabil studiul la microscop mi-a dat un simt al recunoașterii anumitor lucruri fenomene neobișnuite, oricând aș putea recunoaște un adevărat OZN. Este ceva aparte - știi că nu aparține lumii tale."
 
 Mulțumim Minei pentru observațiile trimise.
+![blog-cateva-observatii-primite-din-ialomita-i 1](/media/blog-cateva-observatii-primite-din-ialomita-i-1.jpg)
+
+![blog-cateva-observatii-primite-din-ialomita-i 2](/media/blog-cateva-observatii-primite-din-ialomita-i-2.jpg)
 
 *Sursa: [Câteva observații primite din Ialomița (I)](https://asfan-ozn.blogspot.com/2019/01/cateva-cazuri-primite-din-ialomita.html) — blogul UFO-OZN.*

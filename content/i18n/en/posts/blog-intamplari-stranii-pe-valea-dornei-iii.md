@@ -13,4 +13,6 @@ At the beginning of November, another strange event was to take place. Toader S.
 
 "I racked my brain every which way and couldn't find an explanation. I told my friends, but they didn't believe me! Later I found out that some researchers had taken measurements in the forest and several springs had traces of radioactivity in the water, and they advised people not to drink water from there any more. Then it dawned on me and I understood the purpose of those visits, and I keep away from drinking mountain water any more. I don't dare say who those beings might have been, all they did was to save my life!"
 
+![blog-intamplari-stranii-pe-valea-dornei-iii 1](/media/blog-intamplari-stranii-pe-valea-dornei-iii-1.jpg)
+
 *Source: [Strange Happenings in Valea Dornei (III)](https://asfan-ozn.blogspot.com/2019/03/intamplari-stranii-pe-valea-dornei-iii.html) — the UFO-OZN blog.*

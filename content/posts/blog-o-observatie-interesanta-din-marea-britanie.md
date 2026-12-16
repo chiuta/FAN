@@ -30,5 +30,6 @@ Mulțumim lui Alina pentru încredere și observația trimisa.
 Deși am făcut demersuri pentru a intra în posesia filmului făcut cu telefonul, încă nu am primit acel film, așteptăm și filmul.
 
 Nota: poza nu este o fotografie a luminilor observate în UK.
+![blog-o-observatie-interesanta-din-marea-britanie 1](/media/blog-o-observatie-interesanta-din-marea-britanie-1.jpg)
 
 *Sursa: [O observație interesantă din Marea Britanie](https://asfan-ozn.blogspot.com/2019/05/o-observatie-interesanta-din-marea.html) — blogul UFO-OZN.*

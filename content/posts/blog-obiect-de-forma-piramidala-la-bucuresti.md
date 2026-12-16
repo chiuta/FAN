@@ -31,5 +31,6 @@ Acum când stau sa mă gândesc, era cam de 2-3 ori dimensiunea unui elicopter c
 Va rog să trageți dumneavoastră concluziile, ce am văzut eu nu seamăna cu nimic din literatura de specialitate.
 
 Cu multă stimă, Șerban V."
+![blog-obiect-de-forma-piramidala-la-bucuresti 1](/media/blog-obiect-de-forma-piramidala-la-bucuresti-1.jpg)
 
 *Sursa: [Obiect de formă piramidală la București](https://asfan-ozn.blogspot.com/2019/02/obiect-de-forma-piramidala-la-bucuresti.html) — blogul UFO-OZN.*

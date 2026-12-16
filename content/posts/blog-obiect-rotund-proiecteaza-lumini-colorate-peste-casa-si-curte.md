@@ -27,5 +27,6 @@ Altceva, aici este o zonă, camp agricol, intre localitatea Mitreni și DN4, und
 Mulțumim Nicoleta pentru observațiile trimise la asociație.
 
 Nota: poza nu are legătură cu observația descrisă mai sus, este doar pentru exemplificare.
+![blog-obiect-rotund-proiecteaza-lumini-colorate-peste-casa-si-curte 1](/media/blog-obiect-rotund-proiecteaza-lumini-colorate-peste-casa-si-curte-1.jpg)
 
 *Sursa: [Obiect rotund, proiectează lumini colorate peste casă și curte](https://asfan-ozn.blogspot.com/2019/08/obiect-rotund-ce-proiecteaza-lumini.html) — blogul UFO-OZN.*

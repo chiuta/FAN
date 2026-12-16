@@ -26,4 +26,6 @@ Although we have made efforts to obtain the film made with the phone, we have no
 
 Note: the picture is not a photograph of the lights observed in the UK.
 
+![blog-o-observatie-interesanta-din-marea-britanie 1](/media/blog-o-observatie-interesanta-din-marea-britanie-1.jpg)
+
 *Source: [An Interesting Observation from Great Britain](https://asfan-ozn.blogspot.com/2019/05/o-observatie-interesanta-din-marea.html) — the UFO-OZN blog.*

@@ -17,5 +17,6 @@ La începutul lunii noiembrie, o nouă întâmplare stranie avea să se petreac�
 ## Din ziua aceea vizitele au încetat cu desăvârșire.
 
 "Mi-am frământat mintea în fel și chip și n-am putut să găsesc o explicație. Am povestit prietenilor, dar nu m-au crezut! Mai târziu am aflat că niște cercetători au făcut măsurători în pădure și câteva izvoare aveau urme de radioactivitate în apă, au sfătuit oamenii să nu mai bea apă de acolo. Atunci mi s-a luminat mintea și am priceput scopul acelor vizite și mă feresc să mai beau apă din munte. Nu mă încumet să spun cine-or fi fost acele ființe, tot ce au făcut a fost ca să-mi salveze viata!"
+![blog-intamplari-stranii-pe-valea-dornei-iii 1](/media/blog-intamplari-stranii-pe-valea-dornei-iii-1.jpg)
 
 *Sursa: [Întâmplări stranii pe Valea Dornei (III)](https://asfan-ozn.blogspot.com/2019/03/intamplari-stranii-pe-valea-dornei-iii.html) — blogul UFO-OZN.*

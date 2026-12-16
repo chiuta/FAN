@@ -20,4 +20,8 @@ Nous remercions Claudia pour ses récits et, comme tu le vois, nous préservons 
 
 Note : la photo n'a aucun rapport avec l'observation des filles, elle n'est là qu'à titre d'illustration.
 
+![blog-doua-intamplari-din-buzau 1](/media/blog-doua-intamplari-din-buzau-1.jpg)
+
+![blog-doua-intamplari-din-buzau 2](/media/blog-doua-intamplari-din-buzau-2.jpg)
+
 *Source : [Deux événements à Buzău](https://asfan-ozn.blogspot.com/2019/08/doua-intamplari-din-buzau.html) — le blog UFO-OZN.*
