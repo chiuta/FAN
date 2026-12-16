@@ -77,6 +77,7 @@ const minCss = x => x.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*([{};,>])\s*/
 const css0 = (await readFile(join(ROOT, 'assets/style.css'), 'utf8')) + '\n' + (await readFile(join(ROOT, 'single/extra.css'), 'utf8'));
 const bgNames = ['home', 'articole', 'etichete', 'laborator', 'media', 'afise', 'qr', 'contact', 'articol'];
 const SECTION_TAGS = [['news', 'Noutăți externe'], ['reports', 'Raportări recente'], ['et', 'Contacte E.T.'], ['events', 'Evenimente'], ['rufor', 'Revista RUFOR'], ['films', 'Filme'], ['history', 'Istorie'], ['world', 'Cazuri din lume'], ['investigations', 'Investigații ASFAN'], ['opinions', 'Opinii și ipoteze'], ['training', 'Instruire OZN']];
+const astroSrc = await readFile(join(ROOT, 'single/astro.js'), 'utf8');
 const qr = (await readFile(join(ROOT, 'vendor/qrcode.js'), 'utf8')).replace(/<\/script/gi, '<\\/script');
 const tpl = await readFile(join(ROOT, 'single/template.html'), 'utf8');
 const bgB64 = {};
@@ -168,7 +169,7 @@ ${extra}`;
 <ul>${posts.map(p => `<li><a href="articol/${p.s}/">${e(p.t)}</a> <small>(${p.d})</small></li>`).join('')}</ul>
 <p>${e(ST.pages)}: ${pages.map(p => `<a href="pagina/${p.s}/">${e(p.t)}</a>`).join(' · ')}</p></div></noscript>`;
   const html = await minHtml(tpl.replace('<html lang="ro"', `<html lang="${lang}"`)
-    .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@DATA*/', () => SITE_DIR ? '' : json).replace('<!--@DATAURL-->', () => SITE_DIR ? `<link rel="preload" as="fetch" href="${up}d/${lang}/data.json" crossorigin>` : '')
+    .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@ASTRO*/', () => astroSrc).replace('/*@DATA*/', () => SITE_DIR ? '' : json).replace('<!--@DATAURL-->', () => SITE_DIR ? `<link rel="preload" as="fetch" href="${up}d/${lang}/data.json" crossorigin>` : '')
     .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript));
   await mkdir(dirname(outFile(lang)), { recursive: true });
   await writeFile(outFile(lang), seal(html));
