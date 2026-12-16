@@ -1,0 +1,12 @@
+---
+title: 1993.08.16 – Observation d'OVNI à Grădinari (Olt) : la « boule de feu » et les six témoins
+summary: Les époux Enache ont fui une lumière bleutée ; six témoins ont ensuite vu trois lumières alignées et des lumières sur le lac de retenue.
+---
+
+Cas du département d'Olt, présenté dans l'« Encyclopédie des observations en Roumanie » de Călin N. Turcu.
+
+À 22 h 45, le 16 août 1993, les époux Marian et Iuliana Enache, dans les champs à environ 1 km de la lisière de Satu-Nou (commune de Grădinari), dans un silence complet et sans vent, ont vu une lumière vive et forte venue de nulle part. Depuis le taillis de Voicești, une énorme et effrayante « boule de feu » « roulait » vers eux, sautillant légèrement comme une plume et répandant sur la vallée une forte lumière bleutée, s'approchant lentement du nord. Marian a démonté en hâte le moteur d'irrigation, et ils ont pris la fuite vers le village, oubliant leur véhicule tout-terrain aux portières ouvertes.
+
+À l'entrée du village, trois lycéens de 16 ans – Ilie Liviu Dumitru, Daniela Cepăreanu et Adina-Elena Zâmbroianu – guettaient la « pluie d'étoiles » annoncée à la radio et ont d'abord ri de leur récit. Le professeur Nicolae Cepăreanu a sorti sa voiture et tous les six sont descendus dans la vallée. L'horizon nord était très éclairé, avec des lumières comme des « projecteurs » et de petites lumières là où il n'y avait pas de ligne électrique. Le professeur a allumé trois fois les phares, et trois lumières sont apparues au loin, dont une rouge au-dessus, venant vers eux au-dessus du maïs : un objet sans contour visible, avec un gros gyrophare rouge vif au sommet et deux feux latéraux qui s'allumaient à mesure qu'il avançait ; aux signaux des phares, il a accéléré vers eux. Plus tard, trois lumières alignées (bleue, jaune, verte) se sont levées derrière une bosse, à 400-500 m, et ont commencé à se déplacer en ligne droite droit sur les témoins. Tous ont sauté dans la voiture et fui, s'arrêtant à la première maison du village, où ils sont montés sur le puits.
+
+De là, ils ont vu, vers le taillis de Voicești, trois lumières (blanche, verte, rouge) qui grossissaient et rétrécissaient, sur la digue du lac de retenue, et au-dessus du lac de fortes lumières comme des néons sont apparues spontanément, comme sortant de l'eau. Ils les ont suivies environ une heure et demie, jusqu'à 1 h 15 dans la nuit du 16 au 17 août, lorsque les lumières « dansaient » encore sur le lac en changeant de position.

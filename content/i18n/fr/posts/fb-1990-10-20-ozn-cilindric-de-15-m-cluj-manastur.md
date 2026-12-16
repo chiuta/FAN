@@ -1,0 +1,10 @@
+---
+title: 1990.10.20 – Deux cylindres de plus de 15 m devant le balcon, Cluj-Mănăștur
+summary: Un mécanicien de locomotive retraité a vu du 8e étage deux objets cylindriques silencieux aux « yeux de verre » ; cas de « Ils sont ici » (t. II) de Timothy Good, p. 93.
+---
+
+Le cas figure dans « Ils sont ici », t. II, de Timothy Good, p. 93 (traduit aussi en roumain). Le journal de Cluj « Adevărul liber » avait publié un court article sur une nouvelle apparition d'OVNI ; la reporter Monica Ghet de la revue « Ecranul », en présence du Dr Savel Cheptea (chargé de cours à l'Université de Cluj), a enregistré les déclarations du témoin Ion Baghiu, mécanicien de locomotive retraité.
+
+Le témoin : dans la nuit du 20 au 21 octobre, vers 2 h 30, de la fenêtre de la cuisine il a vu au-dessus du quartier Mănăștur, à 2 000-3 000 m, une vingtaine de petites lumières jaunes dans un contour arrondi et une source plus grande à la base, émettant par intermittence un faisceau orange très intense. Il a observé jusqu'à 4 h du matin ; sa fille aînée et la voisine du dessus, Aurora Balaj, ont aussi vu le phénomène. Après 3 h 00, plus près de l'immeuble, deux lumières bleutée et violette, comme des tubes fluorescents, projetaient deux cônes de lumière vers le sol pendant quelques minutes.
+
+Après 4 h 00, un très grand objet cylindrique est passé lentement et silencieusement, en vol plané, devant son balcon du huitième étage : rouge sombre, sans lumières, long de plus de 15 m, de 3-4 m de diamètre, avec une surface verticale d'environ 70 cm à l'avant portant six « yeux de verre » comme des lentilles sombres d'environ 10 cm, et quatre fenêtres sombres à cadres noirs. Il est resté environ deux minutes près du balcon, puis s'est retiré en oscillant légèrement et a disparu. Un second cylindre de même taille est alors apparu, blanc-verdâtre, sans fenêtres, avec quatre tubes comme des objectifs de caméra de télévision tournant lentement, suspendu en oblique à environ 45° ; il s'est lui aussi retiré. À la fin, à 5 h 20, le témoin a vu six lumières s'éloigner lentement vers le nord, vers la forêt de Baciu. Il n'avait pas peur mais n'a pas osé sortir sur le balcon.

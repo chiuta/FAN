@@ -1,0 +1,10 @@
+---
+title: 1993.08.13 – Un écran de lumière près de Câmpina et un engin en forme d'œuf
+summary: La famille Popa de Ploiești est restée 18-20 minutes près d'un « écran de brume laiteuse » pulsant ; cas de l'« Encyclopédie des observations en Roumanie », p. 163.
+---
+
+Le cas figure dans l'« Encyclopédie des observations en Roumanie » de Călin N. Turcu, p. 163. La famille Popa de Ploiești – Costin (ingénieur, 52 ans), Mariana (économiste, 45) et Diana (étudiante, 22) – est partie le vendredi 13 août 1993 chez des amis près de Câmpina, avec un détour par Puchenii Mari, contournant Ploiești par la rocade, près du complexe pétrochimique de Brazi.
+
+La nuit tombée, sur un tronçon désert entre deux villages, le moteur s'est arrêté sans raison apparente et les phares se sont éteints. Costin a levé le capot et, en allumant la lampe torche, a ressenti « un violent choc électrique » de la main à l'épaule ; sa femme a éteint et rallumé la lampe et ils ont conclu à une crampe due à l'engourdissement. Soudain, un violent courant d'air les a tous frappés « comme un poing invisible », sans bruit. Puis ils ont vu, à droite de la route, à 25-30 m, près de buissons, un « écran de brume laiteuse » pulsant : approximativement rectangulaire, d'environ 10 m de long et 2,5-3 m de haut, à un demi-mètre au-dessus de l'herbe, blanc-jaunâtre, d'intensité variant toutes les 2-3 secondes.
+
+Ils sont restés dans la voiture 18-20 minutes, sans bruit ni effet thermique, craignant un enlèvement. L'écran a alors commencé à se déplacer lentement vers la gauche, s'allongeant et s'amincissant jusqu'à devenir une bande de lumière d'environ 30 m de long et 1 m de large en travers de la route, immobile deux minutes de plus ; puis il s'est éteint en moins de dix secondes, laissant « un œuf de lumière long de trois mètres et large de deux », devenu très brillant, qui s'est élevé dans la nuit et a disparu sans bruit. Aussitôt le moteur a démarré. Ils sont arrivés à destination à 22 h 35, après une « aventure » de 30-40 minutes, blêmes et tremblants ; leurs hôtes ont dit que dans la région on signalait des lumières étranges, des cercles d'herbe brûlée et des animaux soudain agités.

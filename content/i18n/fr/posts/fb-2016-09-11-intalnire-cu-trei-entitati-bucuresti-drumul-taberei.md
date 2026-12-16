@@ -1,0 +1,6 @@
+---
+title: 2016.09.11 – Rencontre avec trois entités, Bucarest (Drumul Taberei)
+summary: Un homme de 40 ans, réveillé par des alarmes de voitures, a vu derrière le rideau trois silhouettes dans une lumière blanc-bleu, qui sont parties sous forme de lumières.
+---
+
+Témoin : M. Costin, 40 ans. 11 septembre 2016, 4 h 33, ciel dégagé sans Lune. Brusquement réveillé par des alarmes de voitures (entendues même par les fenêtres fermées), il a vu derrière le rideau une lumière blanc éclatant aux émanations bleues et trois « entités » : une petite, brun foncé avec du jaune sur les mains, aux grands yeux brillants, qui se balançait et le regardait ; une deuxième, noire et plus grande, comme en costume noir, collée au radiateur et à la vitre ; une troisième, mal vue, qui a « ri » en partant. Elles semblaient paisibles. En partant, elles se sont transformées en trois lumières blanc-verdâtre et ont rapetissé. Plus tard, il a remarqué sur la main de fines entailles blanches et un engourdissement sous la peau de la main droite ; il se demande s'il a un implant. Il ne se souvient pas d'avoir été emmené à bord. Il a aussi entendu des sons étranges (eau qui coule et voix indistinctes) lors d'un appel téléphonique.

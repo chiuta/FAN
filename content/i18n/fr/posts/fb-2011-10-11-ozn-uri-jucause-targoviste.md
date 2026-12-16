@@ -1,0 +1,8 @@
+---
+title: 2011.10.11 – OVNI « joueurs » à Târgoviște
+summary: Trois objets (deux petits discoïdaux et un grand trapézoïdal à coupole) ont échangé des lumières colorées pendant 15-18 minutes.
+---
+
+Témoin : Camelia Ilie (nom fictif), 44 ans, assistante de direction. Le 11 octobre 2011, vers 4 h 20, depuis le 2e étage d'un immeuble, elle a vu vers le sud-sud-ouest, à environ 45° de hauteur, deux petits objets lumineux (blanc éclatant), dont elle a établi le lent déplacement par rapport à la pleine Lune. Un son de turbine de centrale hydroélectrique, avec écho, l'a poussée à ouvrir la fenêtre. Au bout d'une minute, un troisième objet, beaucoup plus grand, est apparu ; un jeu de lumières a commencé entre eux : l'un « donnait le ton » d'une couleur et les autres répondaient tour à tour (jaune, vert, indigo, bleu, rouge, violet, blanc). La formation a traversé lentement le ciel vers l'est et est passée au-dessus de l'immeuble ; elle a pris des images et une courte vidéo avec son téléphone.
+
+L'un des petits objets était un disque à lumières clignotantes sur les bords ; le grand était un trapèze grand côté en haut, avec une coupole et une lumière clignotante au sommet, des rectangles vivement éclairés à intervalles égaux et quelque chose comme de la brume ou de la vapeur dessous. Le phénomène a duré 15-18 minutes ; la témoin est restée agitée, avec un léger mal de tête toute la journée. En mai 2010, du même endroit, elle avait vu un point de lumière diffuse dont se sont détachés trois autres, tournant autour du central pendant environ 60 secondes. Elle se décrit comme un « Thomas l'incrédule » passionnée d'astronomie.
