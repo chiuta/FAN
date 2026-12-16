@@ -1,0 +1,6 @@
+---
+title: 1981 – L'OVNI en forme d'œuf de Tecuci
+summary: Un militaire du contingent a vu huit lumières, puis un objet grand comme un stade, tel un œuf renversé ; l'officier a interdit aux soldats de parler.
+---
+
+Observation reçue de Dan I., 58 ans, de la région de Tulcea. En août-septembre 1981, alors qu'il avait 20 ans et faisait son service militaire, à 21 h 20, sur une colline près de Tecuci, il a vu huit lumières sur la colline d'en face ; l'une s'est élevée à environ 200 m et est venue vers lui, sans bruit de moteur, de plus en plus grande, avec une lumière blanche dessous qui éclairait le terrain (il a vu ses bottes), avec deux pulsations. Elle est passée à moins de 800-1 000 m, grande comme un stade, comme un œuf renversé pointe en avant, avec des lumières comme des pointes et de petites lumières autour, puis a fait une courbe à 90°. Cela a duré environ trois minutes. Ses camarades, environ 70, sont sortis de la baraque et l'ont vue. Un lieutenant-major leur a interdit de parler ; le témoin, qui travaillait au central téléphonique, a été interrogé et a écrit qu'il n'avait rien vu. Cette nuit-là, il a rêvé d'un vaisseau-œuf sur un support, au-dessus des nuages, d'où partaient de nombreux fils.
