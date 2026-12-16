@@ -1,0 +1,21 @@
+---
+title: Vălenii de Munte, 1974
+summary: The 8 February 1974 sighting of two luminous spheres at Vălenii de Munte, investigated by Călin Turcu, and the marks found on the nearby hill, in an account adapted by Dan D. Farcaș.
+---
+On 2 February 1974, around 18:00, a large number of witnesses observed a bright, shining object moving in a SW - NW direction, with a long, colored trail, scattering little stars and sparks around it. Since the phenomenon was reported from several localities - from Bucharest to Piatra Neamț - it may have been a bolide.
+
+Călin Turcu contacted a large number of witnesses, from 17 localities in the Teleajen valley, including many pupils from Vălenii de Munte, in order to compile a file on this case.
+
+In this atmosphere, on the morning of 8 February 1974, Călin Turcu was urgently called by a group of girl pupils from the School Children's Home in Vălenii de Munte, who had observed an unusual phenomenon a short while earlier. Upon arriving there, he established that at 7:20, the pupil Steluța Sotrean (15 years old) saw the following, from the second floor of the school dormitory, together with nine other girls whom she had alerted (aged between 11 and 18), toward the west, on the ridge of Bughii Hill, located 1.5 - 1.8 kilometers away:
+
+At 5-6 meters above the treetops, against a background of cloudy sky, two luminous, orange spheres floated at a small distance from each other, horizontally, enveloped in a whitish halo. The two spheres then moved closer to each other and merged into an oval that had an excrescence in its upper left part, after which the new "object" moved very slowly toward W - SW, growing smaller. At one point, however, it suddenly accelerated and moved away at great speed in the same direction. No noise that could be attributed to the apparition was heard, only some of the witnesses mentioned the insistent barking of dogs. Călin Turcu timed the sequence of these stages separately with each witness, reaching the conclusion that the entire observation lasted about 40 seconds.
+
+After identifying the place of the phenomenon as exactly as he could, Călin Turcu, together with the witnesses, climbed the hill to look for possible traces. The fact that the objects had not been seen approaching gave rise to the hypothesis that they had risen from behind the trees. Once there, on a plateau that had been plowed since autumn, they found two fresh marks, apparently made by the big wheels of a tractor that had slipped on the soft ground. The marks, parallel and oriented east-west, were 150 cm long, 35 cm wide, with a maximum depth of 35 cm, with the inner sides 138 cm apart. Around the two depressions there were mounds of excavated earth. At the bottom of the depressions there was a greenish liquid. Sixteen samples were taken, but they were later lost, owing to an unfortunate combination of circumstances, before they could be analyzed. Returning to the site after this mishap, Călin Turcu no longer found the greenish liquid, the marks had lost their freshness, and the soil samples - analyzed later - showed no special characteristics.
+
+Călin Turcu argues that it is nevertheless unlikely that the depressions were tractor tracks, because no other fresh tracks were visible around, no traces of the front wheels were visible anywhere, and no other traces of big wheels were visible apart from the two depressions. The track gauge between the "wheels" was 185 cm, which does not correspond to any known type of tractor. The water in the surrounding puddles was gray, only that in the two pits was greenish. On the sides of the pits there were perpendicular striations, which should have disappeared in the case of slipping wheels. Moreover, the depressions - visibly fresh - coincided too closely with the place of the morning observation.
+
+The whole atmosphere in the girls' dormitory, as well as the comments made there afterwards, ruled out the hypothesis of a prank. "The girls saw something." Could it have been an optical phenomenon of reflection of the sunlight, which was about to rise, on the clouds to the west? Very unlikely.
+
+(Adapted by Dan D. Farcaș, from Călin Turcu's volume *UFO Cases in Romania*, Ed. Sincron, 1992)
+
+*Source: [Vălenii de Munte, 1974](https://asfan.ro/new_page_5.htm) — archive of the old asfan.ro website.*

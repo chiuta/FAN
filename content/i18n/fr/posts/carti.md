@@ -7,12 +7,12 @@ Quelques-uns des livres publiés par des membres de ASFAN ces dernières années
 
  [- OVNI aujourd’hui – le Pentagone reconnaît](https://asfanufo.ro/index.php/evenimente/277-ozn-azi-pentagonul-recunoaste)
 
-- [Hypercivilisations](https://asfanufo.ro/index.php/evenimente/270-hipercivilizatii)
+- [Hypercivilisations](/articol/carte-hipercivilizatii-dan-d-farcas/)
 
- - [OVNI au-dessus de la Roumanie](https://asfanufo.ro/index.php/evenimente/271-ozn-uri-deasupra-romaniai)
+ - [OVNI au-dessus de la Roumanie](/articol/carte-ozn-uri-deasupra-romaniei/)
 
- - [L’énigme des mondes parallèles](https://asfanufo.ro/index.php/evenimente/272-enigma-lumilor-paralele-2)
+ - [L’énigme des mondes parallèles](/articol/carte-enigma-lumilor-paralele/)
 
- - [Alecu Marciuc – Aux frontières du possible](https://asfanufo.ro/index.php/evenimente/273-alecu-marciuc-la-hotarele-posibilului)
+ - [Alecu Marciuc – Aux frontières du possible](/articol/carte-alecu-marciuc-la-hotarele-posibilului/)
 
- - [Deux livres avec Emil Străinu](https://asfanufo.ro/index.php/evenimente/151-carte-farcas-strainu)
+ - [Deux livres avec Emil Străinu](/articol/carti-farcas-strainu-ozn-extraterestrii-pregatesc-invazia/)

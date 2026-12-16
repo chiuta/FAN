@@ -1,0 +1,9 @@
+---
+title: "Book: Enigma lumilor paralele (The Enigma of Parallel Worlds) (Dan D. Farcaș)"
+summary: Dan D. Farcaș's 367-page book, published in September 2017 by Școala Ardeleană, deals with cases of extrasensory perception, the methodology of examining them and working hypotheses.
+---
+In September 2017 the book, of 367 pages, "Enigma lumilor paralele" (The Enigma of Parallel Worlds) by Dan D. Farcaș appeared from the publisher "Școala Ardeleană" of Cluj-Napoca. The book belongs to the "Noua Spiritualitate" ("New Spirituality") collection, coordinated by Prof. Dr. Dumitru Constantin-Dulcan, who also signs the preface.
+
+The first part sets out cases of: extrasensory perception, diagnoses and healings at a distance, Akasha, time travel, channeling, telepathy, hypnosis, telekinesis, dowsing, out-of-body travel, the near-death state, reincarnations, their connection with the UFO phenomenon, abductions, visits, the connection with folklore and holy figures etc. Most of the cases were examined by the author in Romania. The second part discusses the methodology applied in examining such cases, the limits of the scientific approach, the problem of testimony, possible explanations through insufficiently known properties of reality, the memory of matter, the collective unconscious etc. Working hypotheses are discussed such as: cosmic hypercivilisations, the Matrix, the Divinity etc. The third part raises questions such as: does humanity have a purpose? The importance of human beauty as a foundation of love and goodness is argued, as is that of pluralism. The book can be found online or can be ordered from the publisher.
+
+*Source: [Book: Enigma lumilor paralele (The Enigma of Parallel Worlds) (Dan D. Farcaș)](https://asfanufo.ro/index.php/evenimente/272-enigma-lumilor-paralele-2) — ASFAN-România.*

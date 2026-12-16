@@ -12,7 +12,7 @@
   const pad = p => String(p).padStart(3, '0');
   const ORIG = 'https://asfanufo.ro/index.php/revista-rufor';
   let CATP = null, IDXP = null; const IDX = new Map(), TXT = new Map(), TXP = new Map();
-  const UI = { q: '', side: false, tab: 'search', snd: false };
+  const UI = { q: '', side: true, tab: 'text', snd: false };
   const LSG = k => { try { return localStorage.getItem(k); } catch { return null; } }, LSS = (k, v) => { try { localStorage.setItem(k, v); } catch { } };
   try { UI.snd = LSG('asfan-rf-snd') === '1'; } catch { }
   const lastGet = id => { try { return +(JSON.parse(LSG('asfan-rf-pg') || '{}')[id]) || 0; } catch { return 0; } };
@@ -506,8 +506,10 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
         cleanups.push(() => { rd.on = false; rd.tok++; try { syn.cancel(); } catch { } if (syn.removeEventListener) syn.removeEventListener('voiceschanged', vc); });
         on(window, 'pagehide', () => { rd.on = false; try { syn.cancel(); } catch { } });
       }
+      if (canTts) lb.addEventListener('click', () => { UI.aud = !tp.hidden; });
       layout();
       if (UI.side) { sideOpen(true, UI.tab); if (UI.q) doSearch(); }
+      if (canTts && UI.aud !== false && !cs() && tp.hidden) lb.click(); // desktop: panoul text și cititorul audio sunt deschise implicit
     }
     return () => { dead = true; token++; timers.forEach(clearTimeout); cleanups.forEach(f => f()); };
   }

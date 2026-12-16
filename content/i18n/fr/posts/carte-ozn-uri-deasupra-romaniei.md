@@ -1,0 +1,17 @@
+---
+title: "Livre : OZN-uri deasupra României (OVNI au-dessus de la Roumanie) (Dan D. Farcaș)"
+summary: Le livre de Dan D. Farcaș, paru en novembre 2017 chez Lifestyle, est la version roumaine de « UFOs over Romania » et contient une sélection des cas OVNI les plus importants de Roumanie.
+---
+Début novembre 2017 est paru, aux éditions « Lifestyle », partie du Groupe Éditorial Trei, dans la collection « Trebuie să știi » (« Tu dois savoir »), coordonnée par Constantin Dumitru-Palcus, le livre « OZN-uri deasupra României » (OVNI au-dessus de la Roumanie) de Dan D. Farcaș. C'est la version roumaine, réalisée par l'auteur, de l'original en langue anglaise UFOs over Romania, paru en 2016 aux éditions Flying Disk Press, d'Angleterre. Le livre contient une sélection des cas OVNI les plus importants sur le territoire de la Roumanie, depuis des signalements dans des chroniques et des peintures d'églises jusqu'à nos jours. Une importance égale a été accordée aux divers types assimilés à ce phénomène, depuis des objets ou des lumières qui ne peuvent être identifiés, y compris photographies ou films, jusqu'aux cas militaires, surtout ceux d'aviateurs. Sont exposées plusieurs rencontres avec des êtres venus dans des véhicules non identifiés, ou apparus de nulle part. Sont inclus des enlèvements possibles et des cas « mixtes » très intéressants où apparaissent des personnages folkloriques, religieux ou apparemment d'autres mondes. Le livre se trouve dans les librairies plus importantes, chez les distributeurs en ligne ou peut être commandé sur le site de l'éditeur. Le livre a eu un lancement le 6 décembre, à 18 h 30 à la librairie « Humanitas » du bd Elisabeta de Bucarest.
+
+Le livre - destiné initialement aux lecteurs anglophones - est aussi une histoire de l'ufologie roumaine, avec les principales personnes impliquées, organisations, revues et livres. De même, dans le dernier chapitre, on fait d'importantes considérations méthodologiques et on discute une hypothèse concernant les explications possibles du phénomène. La version anglaise a obtenu de nombreuses appréciations positives. L'une d'elles est celle de Nick Pope, ancien chef du projet OVNI du Ministère de la Défense du Royaume-Uni (1991-1994) : « Un livre extraordinaire, contenant une multitude de détails fascinants sur un grand nombre de cas, des observations faites par des pilotes jusqu'aux rencontres avec des entités extraterrestres. La richesse des détails le rend précieux pour quiconque s'intéresse à ce domaine ».
+
+Nous reproduisons ci-dessous la couverture de la version anglaise. Les appréciations de plusieurs ufologues connus sont à remarquer.
+
+Le livre a reçu des appréciations favorables de la part d'ufologues comme Nick Pope (UK), John Hanson (UK), Albert Rosales (USA), Irena Scott (USA), Brian Allan (UK), A.J. Gevaerd (Brésil), Timo Koskenniemi (Finlande) etc. La parution du livre a été commentée dans le journal TheSun L'auteur a accordé aussi une interview, à propos du livre, à l'émission TheMooreShow Le livre a aussi été présenté par l'auteur à la Conférence internationale d'ufologie de Rome, novembre 2016, organisée par le CUN Italie.
+
+En 2018 est paru aussi une version en langue allemande : UFOs über Rumänien, et en 2019 une version en langue espagnole : OVNIs SOBRE RUMANIA.
+
+Au printemps 2020 est parue aussi une version française : OVNIs en Roumanie :
+
+*Source : [Livre : OZN-uri deasupra României (OVNI au-dessus de la Roumanie) (Dan D. Farcaș)](https://asfanufo.ro/index.php/evenimente/271-ozn-uri-deasupra-romaniai) — ASFAN-România.*

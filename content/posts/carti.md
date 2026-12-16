@@ -12,12 +12,12 @@ Câteva dintre cărțile publicate de membri ASFAN în ultimii ani:
 
  [- OZN Azi - Pentagonul recunoaște](https://asfanufo.ro/index.php/evenimente/277-ozn-azi-pentagonul-recunoaste)
 
-- [Hipercivilizații](https://asfanufo.ro/index.php/evenimente/270-hipercivilizatii)
+- [Hipercivilizații](/articol/carte-hipercivilizatii-dan-d-farcas/)
 
- - [OZN-uri deasupra României](https://asfanufo.ro/index.php/evenimente/271-ozn-uri-deasupra-romaniai)
+ - [OZN-uri deasupra României](/articol/carte-ozn-uri-deasupra-romaniei/)
 
- - [Enigma lumilor paralele](https://asfanufo.ro/index.php/evenimente/272-enigma-lumilor-paralele-2)
+ - [Enigma lumilor paralele](/articol/carte-enigma-lumilor-paralele/)
 
- - [Alecu Marciuc - La hotarele posibilului](https://asfanufo.ro/index.php/evenimente/273-alecu-marciuc-la-hotarele-posibilului)
+ - [Alecu Marciuc - La hotarele posibilului](/articol/carte-alecu-marciuc-la-hotarele-posibilului/)
 
- - [Două cărți cu Emil Străinu](https://asfanufo.ro/index.php/evenimente/151-carte-farcas-strainu)
+ - [Două cărți cu Emil Străinu](/articol/carti-farcas-strainu-ozn-extraterestrii-pregatesc-invazia/)
