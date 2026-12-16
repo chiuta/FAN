@@ -1,0 +1,10 @@
+---
+title: Deux autres événements étranges de Laurențiu U. de Târgoviște
+summary: 1 – Un rayon de lumière entrant dans le sol et aveuglant un groupe aux ruines de Chindia ; 2 – un moniteur à tube qui s'est allumé tout seul.
+---
+
+1 – Quand j'avais 16-17 ans (2006-07), je suis allé boire une bière (environ 10 personnes) aux ruines (où se trouve la Tour de Chindia) vers 22 h 30 ; à un moment il s'est mis à pleuvoir et nous nous sommes abrités dans une grotte réputée hantée. L'un de nous s'est mis à sauter sur les barreaux de la grotte en criant « Vlad, prends-moi, prends-moi maintenant », jusqu'à ce que la lumière qui nous éclairait s'éteigne. Seul le projecteur qui nous éclairait était éteint, les autres étaient allumés. Nous sommes tous sortis en courant, et quand nous sommes revenus environ 30 minutes plus tard, le projecteur était allumé. Alors un autre malin du groupe s'est mis à dire « Donne-nous un signe, montre-toi. » Rien d'autre d'inhabituel ne s'est produit, la pluie s'est arrêtée, et quand nous avons décidé de rentrer (vers 3 h du matin), nous nous sommes réunis en cercle pour trinquer ; à ce moment j'ai regardé vers le bas et j'ai vu une forte lumière que je suppose venue d'en haut et qui est entrée dans le sol (c'était du pavé cubique) et je n'ai rien vu pendant environ 10 secondes, tant la lumière était forte. Sans aucun bruit, sans rien ; la pluie avait cessé, il n'y avait plus de nuages dans le ciel. Nous avons tous vu la même chose, nous avons tous été aveuglés quelques secondes. Je précise que nous l'avons raconté à tous nos amis et que personne ne nous a crus.
+
+2 – J'avais 13-14 ans (2003-04), je ne me souviens plus de la saison ; j'étais au lit à regarder la télévision, j'ai entendu un clic et j'ai regardé le moniteur que j'avais éteint environ 30 minutes plus tôt ; c'était un moniteur à tube avec un gros bouton rond difficile à enfoncer qui faisait du bruit (il fallait un peu de force pour l'allumer). Il s'est allumé tout seul, et la LED, jusque-là éteinte, le confirmait.
+
+Note : la photo n'a aucun rapport avec les événements de Laurențiu, elle est seulement là pour la présentation.
