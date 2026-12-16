@@ -20,3 +20,19 @@ We have scheduled a similar meeting next year but the location will be different
 Accommodation was at Bianca guesthouse.
 
 #asfancamp #runcucamp
+![Camp participants at Bianca guesthouse](/media/fb/tabara-2025-1.webp)
+
+![The Heroes' Cross at Runcu, with the ASFAN group](/media/fb/tabara-2025-2.webp)
+
+![View of the hill from the guesthouse](/media/fb/tabara-2025-3.webp)
+
+![The Runcu energy centre – the pyramid](/media/fb/tabara-2025-4.webp)
+
+![The gazebo on the plateau](/media/fb/tabara-2025-5.webp)
+
+![The Heroes' Cross against the light](/media/fb/tabara-2025-6.webp)
+
+![Evening conversations at the table](/media/fb/tabara-2025-7.webp)
+
+![Evening, preparing the drone for filming](/media/fb/tabara-2025-8.webp)
+

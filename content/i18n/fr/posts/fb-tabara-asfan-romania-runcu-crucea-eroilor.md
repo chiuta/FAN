@@ -20,3 +20,19 @@ Nous avons programmé une rencontre semblable l'an prochain mais le lieu sera di
 L'hébergement était à la pension Bianca.
 
 #campasfan #campruncu
+![Les participants au camp, à la pension Bianca](/media/fb/tabara-2025-1.webp)
+
+![La Croix des Héros de Runcu, avec le groupe ASFAN](/media/fb/tabara-2025-2.webp)
+
+![Vue sur la colline depuis la pension](/media/fb/tabara-2025-3.webp)
+
+![Le centre énergétique de Runcu – la pyramide](/media/fb/tabara-2025-4.webp)
+
+![Le belvédère sur le plateau](/media/fb/tabara-2025-5.webp)
+
+![La Croix des Héros à contre-jour](/media/fb/tabara-2025-6.webp)
+
+![Soirée, discussions à table](/media/fb/tabara-2025-7.webp)
+
+![Soirée, préparatifs de prises de vues au drone](/media/fb/tabara-2025-8.webp)
+
