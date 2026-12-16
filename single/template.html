@@ -774,6 +774,7 @@ function route() {
     chrome('#/articole'); return; } }
   const v = views[name]; app.innerHTML = v ? v(dec(b)) : notFound();
   setBg(name, b);
+  if (name !== 'home' && !$('.ro-side', app)) app.insertAdjacentHTML('beforeend', `<div class="wrap ro-footw">${sideW().replace('class="ro-side"', 'class="ro-side ro-foot"')}</div>`);
   chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina' || name === 'eticheta') ? '/' + b : ''));
   $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false');
   if (name === 'articol' && bySlug.get(dec(b))) { const p = bySlug.get(dec(b)); setMeta(p.t, p.u, `/articol/${p.s}/`, (OGS.has(p.s) ? cfg.url + '/og/' + (cfg.ogdir || '') + p.s + '.jpg' : '')); }

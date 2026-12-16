@@ -776,3 +776,9 @@ button.srch svg{flex:0 0 auto}
 .ro-side .xw-l{list-style:none;margin:0 0 .6rem;padding:0}.ro-side .xw-l li{padding:.5rem 0;border-bottom:1px solid rgba(0,0,0,.14);font-size:15px;line-height:1.4}
 .ro-side .xw-s{font-size:13px;opacity:.72;margin:.3rem 0}.ro-side .xw-b{display:block;margin:.45rem 0;padding:.65rem .8rem;background:#8a3a28;color:#fff!important;text-decoration:none;font-weight:700;text-align:center}
 .ro-side .xw-b.alt{background:#1b1714}.ro-side .xw-b:hover,.ro-side .xw-b:focus-visible{filter:brightness(1.15);outline:2px solid currentColor;outline-offset:2px}
+
+/* Widgeturi pe toate paginile: sub conținut, în grilă */
+.ro-side.ro-foot{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem 2rem;margin:2.5rem 0 1rem;padding-top:1.5rem;border-top:1px solid rgba(0,0,0,.18)}
+.ro-side.ro-foot .ro-w2{margin:0}
+/* Tema implicită / mobil: widgeturile și pe prima pagină, în grilă */
+:where(.ro-side):not(.ro-foot){display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem 2rem;max-width:1140px;margin:2rem auto;padding:0 1rem}
