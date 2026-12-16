@@ -773,3 +773,4 @@ button.srch svg{flex:0 0 auto}
 [data-theme=asfanufo] button.srch{color:#fff}
 @media(max-width:420px){.top button.srch{width:44px;min-width:44px}.top #tema{padding:.25rem .6rem;margin-left:.25rem;margin-right:.25rem}.top .burger{padding-left:.6rem;padding-right:.6rem}.top .brand b{font-size:.95rem}}
 .more:has(#mai[hidden]),#mai[hidden]{display:none!important}
+.rf-art>.tts{position:sticky;top:.5rem;z-index:6;background:var(--bg2,#14101c);box-shadow:0 6px 18px rgba(0,0,0,.35)}

@@ -160,31 +160,15 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
 
     /* ---------- cititorul ---------- */
     function initRead(lg) {
-      const T = window.FANTTS, syn = window.speechSynthesis, tb = root.querySelector('#rf-tb');
-      if (!(T && syn && typeof SpeechSynthesisUtterance !== 'undefined') || !tb) return;
-      const ps = [...tb.querySelectorAll('p[lang],h2')], bar = document.createElement('div');
-      bar.className = 'rf-rd'; bar.hidden = true;
-      bar.innerHTML = `<button type="button" class="rf-b" data-r="pp">${_('Pauză')}</button><button type="button" class="rf-b" data-r="st">${_('Oprește citirea')}</button><span class="muted">${_('Apasă pe un paragraf ca să asculți de acolo.')}</span>`;
-      tb.before(bar); tb.classList.add('rf-clk');
-      let cur = -1, tok = 0, paused = false;
-      const voice = () => { const vs = syn.getVoices(); for (const l of T.FB[lg] || [lg]) { let b = null, bs = -1; for (const v of vs) { const sc = T.score(v, l); if (sc > bs) { bs = sc; b = v; } } if (b && bs >= 0) return b; } return null; };
-      const mark = i => { ps.forEach(e => e.classList.remove('rf-now')); if (ps[i]) { ps[i].classList.add('rf-now'); ps[i].scrollIntoView({ block: 'center', behavior: reduced() ? 'auto' : 'smooth' }); } };
-      const stop = () => { tok++; cur = -1; paused = false; try { syn.cancel(); } catch { } ps.forEach(e => e.classList.remove('rf-now')); bar.hidden = true; bar.querySelector('[data-r=pp]').textContent = _('Pauză'); };
-      const speak = i => {
-        if (dead || i >= ps.length) return stop();
-        cur = i; const my = ++tok, parts = T.split(ps[i].textContent), v = voice(); let j = 0; mark(i); bar.hidden = false;
-        const nx = () => {
-          if (my !== tok || dead) return; if (j >= parts.length) return speak(i + 1);
-          const u = new SpeechSynthesisUtterance(parts[j++]); u.lang = (v && v.lang) || lg; if (v) u.voice = v;
-          u.onend = nx; u.onerror = e => { if (e.error !== 'canceled' && e.error !== 'interrupted' && my === tok) stop(); };
-          try { syn.speak(u); } catch { stop(); }
-        };
-        try { syn.cancel(); syn.resume(); } catch { } later(nx, 60);
-      };
-      on(tb, 'click', e => { if (e.target.closest('a,button')) return; const el = e.target.closest('p[lang],h2'); if (!el) return; const sel = getSelection && getSelection(); if (sel && String(sel).length) return; speak(ps.indexOf(el)); });
-      on(bar, 'click', e => { const b = e.target.closest('[data-r]'); if (!b) return; if (b.dataset.r === 'st') return stop(); try { if (paused) { syn.resume(); paused = false; b.textContent = _('Pauză'); } else { syn.pause(); paused = true; b.textContent = _('Continuă'); } } catch { } });
-      cleanups.push(() => { tok++; try { syn.cancel(); } catch { } });
-      on(window, 'pagehide', () => { tok++; try { syn.cancel(); } catch { } });
+      const T = window.FANTTS, tb = root.querySelector('#rf-tb');
+      if (!(T && T.attach && window.speechSynthesis && typeof SpeechSynthesisUtterance !== 'undefined') || !tb) return;
+      const sel = 'p[lang],h2', blocks = () => [...tb.querySelectorAll(sel)];
+      // panou complet: Ascultă / Pauză, paragraf anterior–următor, oprire, voce, viteză
+      const ctl = T.attach({ host: tb, scope: tb, lang: lg, blocks, textOf: el => el.textContent });
+      if (!ctl) return;
+      tb.classList.add('rf-clk');
+      // clic pe un paragraf = citește de acolo
+      on(tb, 'click', e => { if (e.target.closest('a,button')) return; const el = e.target.closest(sel); if (!el) return; const sl = getSelection && getSelection(); if (sl && String(sl).length) return; ctl.start(el); });
     }
     function textView(cat, it) {
       const $ = q => root.querySelector(q), lang = (cfg.lang || 'ro'), title = titleOf(it), my = ++token;
