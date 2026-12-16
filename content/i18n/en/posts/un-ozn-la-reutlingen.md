@@ -15,7 +15,7 @@ http://www.youtube.com/watch?v=yefcVOd5YHY
 
  
 
-On 25 August, Sorin Ghilea, from Arad, a FAN affiliate, commented on the films in a programme broadcast by three television stations in western Romania. Dan Farcaș from Bucharest also took part in the discussion by telephone. The film of the programme can be watched at the address:
+On 25 August, Sorin Ghilea, from Arad, a ASFAN affiliate, commented on the films in a programme broadcast by three television stations in western Romania. Dan Farcaș from Bucharest also took part in the discussion by telephone. The film of the programme can be watched at the address:
 
 http://www.baricada.ro/preview_arhiva_video.php?id=1184&keepThis=true&TB_iframe=true&height=550&width=760
 

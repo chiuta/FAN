@@ -2,7 +2,7 @@
 title: Filme și materiale video
 ---
 
-FAN a produs sau a participat la **materiale video** disponibile pe YouTube ([youtube.com/asfanufo](https://www.youtube.com/asfanufo)). Listate descrescător după număr de accesări.
+ASFAN a produs sau a participat la **materiale video** disponibile pe YouTube ([youtube.com/asfanufo](https://www.youtube.com/asfanufo)). Listate descrescător după număr de accesări.
 
 ## Videoclipuri pe canalul YouTube
 

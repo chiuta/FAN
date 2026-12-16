@@ -14,5 +14,5 @@ cover: /media/fb/asfan-fb-095.jpg
 8. Cross-reference with Bucharest ACC, COAP, Meteo România.
 9. Checking conventional explanations: aircraft, satellites, Venus, drones, meteors.
 10. Image analysis — by Gheorghe Cohal.
-11. Drafting of the report — standard FAN format.
+11. Drafting of the report — standard ASFAN format.
 12. Archiving — electronic database + physical copies.

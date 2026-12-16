@@ -1,9 +1,9 @@
 ---
 title: UFOs. Documents of the Censorship Office of the Socialist Republic of Romania
-summary: The FAN collaborator Ionuț Musceleanu found in the archives exceptional documents on censorship in Romania of the UFO phenomenon and related ones. Here is his article on the subject, with illustrations —
+summary: The ASFAN collaborator Ionuț Musceleanu found in the archives exceptional documents on censorship in Romania of the UFO phenomenon and related ones. Here is his article on the subject, with illustrations —
 ---
 
-The FAN collaborator **Ionuț Musceleanu** found in the archives exceptional documents on the censorship in Romania of the UFO phenomenon and related ones. Here is his article on the subject, with illustrations:
+The ASFAN collaborator **Ionuț Musceleanu** found in the archives exceptional documents on the censorship in Romania of the UFO phenomenon and related ones. Here is his article on the subject, with illustrations:
 
              The former regime's relationship with the theme of the UFO phenomenon was ambiguous, fluid and opportunistic. We are in a position to present, **for the very first time**, archive documents that prove the censoring of information concerning UFOs in the Socialist Republic of Romania.
 

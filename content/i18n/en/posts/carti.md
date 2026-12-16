@@ -1,9 +1,9 @@
 ---
 title: BOOKS
-summary: A few of the books published by FAN members in recent years —
+summary: A few of the books published by ASFAN members in recent years —
 ---
 
-A few of the books published by FAN members in recent years:
+A few of the books published by ASFAN members in recent years:
 
  [- UFOs Today - the Pentagon admits](https://asfanufo.ro/index.php/evenimente/277-ozn-azi-pentagonul-recunoaste)
 

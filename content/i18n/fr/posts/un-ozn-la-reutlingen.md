@@ -13,7 +13,7 @@ http://www.youtube.com/watch?v=NneWmuJaEcs
 http://www.youtube.com/watch?v=oEzZa8RENVY
 http://www.youtube.com/watch?v=yefcVOd5YHY
 
-Le 25 août, Sorin Ghilea, d’Arad, affilié à FAN, a commenté les films dans une émission diffusée par trois chaînes de télévision de l’ouest de la Roumanie. Dan Farcaș, de Bucarest, a participé aux discussions par téléphone. Le film de l’émission peut être visionné à l’adresse :
+Le 25 août, Sorin Ghilea, d’Arad, affilié à ASFAN, a commenté les films dans une émission diffusée par trois chaînes de télévision de l’ouest de la Roumanie. Dan Farcaș, de Bucarest, a participé aux discussions par téléphone. Le film de l’émission peut être visionné à l’adresse :
 
 http://www.baricada.ro/preview_arhiva_video.php?id=1184&keepThis=true&TB_iframe=true&height=550&width=760
 

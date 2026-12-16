@@ -1,9 +1,9 @@
 ---
 title: LIVRES
-summary: Quelques-uns des livres publiés par des membres de FAN ces dernières années —
+summary: Quelques-uns des livres publiés par des membres de ASFAN ces dernières années —
 ---
 
-Quelques-uns des livres publiés par des membres de FAN ces dernières années :
+Quelques-uns des livres publiés par des membres de ASFAN ces dernières années :
 
  [- OVNI aujourd’hui – le Pentagone reconnaît](https://asfanufo.ro/index.php/evenimente/277-ozn-azi-pentagonul-recunoaste)
 

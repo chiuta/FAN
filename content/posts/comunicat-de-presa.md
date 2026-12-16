@@ -67,6 +67,6 @@ Olanda / Joachim Dekkers / UAP Coalition Netherlands / președinte / Această a
 Regatul Unit / Michael Hudson / British UFO Research Association / coordonator / Această adresă de email este protejată contra spambots. Trebuie să activați JavaScript pentru a o vedea.
  [https://bufora.org.uk/](https://bufora.org.uk/)
 
-România / Dan Farcaș / Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate (FAN) / președinte Această adresă de email este protejată contra spambots. Trebuie să activați JavaScript pentru a o vedea. / h[ttps://www.asfanufo.ro/index](https://www.asfanufo.ro/index)
+România / Dan Farcaș / Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate (ASFAN) / președinte Această adresă de email este protejată contra spambots. Trebuie să activați JavaScript pentru a o vedea. / h[ttps://www.asfanufo.ro/index](https://www.asfanufo.ro/index)
 
 Suedia / Clas Svahn / UFO-Sverige / vicepreședinte / Această adresă de email este protejată contra spambots. Trebuie să activați JavaScript pentru a o vedea. / [https://www.ufo.se/](https://www.ufo.se/)

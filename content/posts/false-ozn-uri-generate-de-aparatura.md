@@ -29,7 +29,7 @@ Pe fotografii și filmări apar uneori globuri luminoase, opace sau transparente
 
  Un alt film de acest tip a fost realizat de V.N. din Brăila, în noiembrie 2015. Două pete luminoase ciudate par să plutească încoace și încolo prin curtea casei sale. [Una dintre filmări a fost pusă pe youtube](https://www.youtube.com/watch?feature=player_embedded&v=GDNBZN6x77I). Din păcate, este vorba tot de păianjeni. Autorul observă, absolut normal, că deși avea un câine și patru pisici, nici un animal nu a avut un comportament ciudat în nopțile cu apariții. Ba mai mult, în imagini apar doi trecători. Nu par să observe nici ei sferele luminoase. Mai bizar ni se pare însă că proprietarul afirmă, [la televiziunea KanalD](http://www.kanald.ro/aparitie-ciudata-la-braila--un-corp-foarte-luminat--care-la-un-moment--dat-se-divide-a-fost-surprins-de-camerele-de-supraveghere-ale-unui--localnic_58273.html#sthash.FsfpWe8Q.GzsoA5a0.dpuf), că a ieșit în curte, încercând să alunge micile OZN-uri cu matura, dar acestea nu numai că nu s-au îndepărtat, dar erau de neatins. Noi ne îndoim și de faptul că martorul le-a văzut.
 
- Menționăm în încheiere că, în decursul anilor, la FAN am primit mai multe filme asemănătoare, toate datorate păianjenilor.
+ Menționăm în încheiere că, în decursul anilor, la ASFAN am primit mai multe filme asemănătoare, toate datorate păianjenilor.
 
   
 

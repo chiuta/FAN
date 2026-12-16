@@ -8,11 +8,11 @@ The Romanian Association for the Study of Unidentified Aerospace Phenomena is a 
 
 Official date of incorporation: 28 September 1998 — by legal ruling of the Bucharest Municipal Tribunal, approved by the Ministry of Research and Technology and the General Mayor of the Capital. Fiscal code: 14096553.
 
-FAN draws on the support of institutions holding relevant information and of laboratories equipped with modern instrumentation. It assesses the social and psychological effects of unidentified sightings, with a view to accurate public communication.
+ASFAN draws on the support of institutions holding relevant information and of laboratories equipped with modern instrumentation. It assesses the social and psychological effects of unidentified sightings, with a view to accurate public communication.
 
 ## Seat & contact
 
-Seat: „Admiral Vasile Urseanu” Astronomical Observatory, Bd. Lascăr Catargiu 21, 010662 Bucharest, with the attention line "pentru FAN".
+Seat: „Admiral Vasile Urseanu” Astronomical Observatory, Bd. Lascăr Catargiu 21, 010662 Bucharest, with the attention line "pentru ASFAN".
 
 Phones: [(+4) 0770 942 417](tel:+40770942417), [(+4) 0727 783 893](tel:+40727783893) (Adrian Urzică — organisational matters), [(+4) 0771 661 458](tel:+40771661458).
 
@@ -24,4 +24,4 @@ Phones: [(+4) 0770 942 417](tel:+40770942417), [(+4) 0727 783 893](tel:+40727783
 
 ## Publications
 
-FAN has no periodical of its own. Members publish chiefly in Romanian science-popularisation magazines and in books. Papers have appeared in the *European Journal of UFO and Abduction Studies* (EJUFOAS), Southampton, United Kingdom (1999–2003), with representation on the editorial board. FAN is part of the EuroUfoNet network, represented by Dan D. Farcaș.
+ASFAN has no periodical of its own. Members publish chiefly in Romanian science-popularisation magazines and in books. Papers have appeared in the *European Journal of UFO and Abduction Studies* (EJUFOAS), Southampton, United Kingdom (1999–2003), with representation on the editorial board. ASFAN is part of the EuroUfoNet network, represented by Dan D. Farcaș.

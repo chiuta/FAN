@@ -360,7 +360,7 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
 .ro-bar,.ro-ban,.ro-side{display:none}.ro-nav{display:contents}.ro-cols,.ro-main{display:contents}
 @media print{.ro-bar,.ro-ban,.ro-side{display:none!important}}
 
-/* ===== Teme FAN: „FAN” (documentar, ca site.asfan.online) și „ASFANUFO” (clasic, ca asfanufo.ro) ===== */
+/* ===== Teme ASFAN: „ASFAN” (documentar, ca site.asfan.online) și „ASFANUFO” (clasic, ca asfanufo.ro) ===== */
 [data-theme=asfan]{--bg:#f1ebdd;--bg2:#ece4d2;--fg:#1b1714;--mut:#544b42;--acc:#6b2a1c;--acc2:#1b1714;--line:#cfc5ad;--on:#fff;--star:#8a3a28;--cvl:40;--hue:4;--hero-a:#1b1714;--glow:#f1ebdd;--head:#f1ebdd;--r:0}
 [data-theme=asfan] body{background:#f1ebdd;font-size:calc(16px*var(--fs,1))}
 [data-theme=asfan] #bg,[data-theme=asfan] #mf,[data-theme=asfan] .hero,[data-theme=asfan] .band::before{display:none!important}

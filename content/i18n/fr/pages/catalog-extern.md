@@ -20,7 +20,7 @@ Un catalogue chronologique de récits d’êtres rencontrés dans des cas UAP ou
 
 Une fiche est retenue si le témoin dit avoir vu un être, si la description permet un portrait, et si le récit le place hors du monde ordinaire en le liant, même indirectement, aux UAP. Chaque fiche porte quatre étiquettes : lien UAP, apparence (non humaine, humanoïde, d’aspect humain), cadre (ufologique, paranormal, religieux, folklorique, occulte) et source (récit du témoin, rapport d’époque, raconté plus tard, canular avoué). Un indice de documentation de 1 à 5 mesure la solidité du dossier (plusieurs témoins, témoin nommé, rapport contemporain, traces physiques, implication officielle), non sa véracité. Récits et explications contraires sont traités comme des affirmations, avec la même exigence.
 
-## Lien avec FAN
+## Lien avec ASFAN
 
 Les cas de [Cas dans le monde](#/pagina/cazuri-din-lume) et de l’Encyclopédie peuvent être comparés à ce catalogue, sans présumer que les descriptions coïncident.
 

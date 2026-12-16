@@ -1,9 +1,9 @@
 ---
 title: CONFÉRENCES
-summary: Les principales conférences publiques organisées par FAN ont été : les conférences de 2000-2003 ; la conférence de Roberto Pinotti, 2007 ; la conférence de Dumitru Prunariu, 2009 ; la conférence de Cristina Aldea, 2009 ; la conférence internationale…
+summary: Les principales conférences publiques organisées par ASFAN ont été : les conférences de 2000-2003 ; la conférence de Roberto Pinotti, 2007 ; la conférence de Dumitru Prunariu, 2009 ; la conférence de Cristina Aldea, 2009 ; la conférence internationale…
 ---
 
-**Les principales conférences publiques** organisées par FAN ont été :
+**Les principales conférences publiques** organisées par ASFAN ont été :
  - [Les conférences de 2000-2003](https://asfanufo.ro/index.php/evenimente/265-conferinte-publice-2000-2003)
  - [La conférence de Roberto Pinotti, 2007](https://asfanufo.ro/index.php/evenimente/101-conferinta-roberto-pinotti)
  - [La conférence de Dumitru Prunariu, 2009](https://asfanufo.ro/index.php/evenimente/99-conferinta-dumitru-prunariu)

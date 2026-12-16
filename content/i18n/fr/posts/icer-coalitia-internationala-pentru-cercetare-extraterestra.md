@@ -1,9 +1,9 @@
 ---
 title: ICER – Coalition internationale pour la recherche extraterrestre
-summary: Une nouvelle organisation OVNI mondiale a été lancée — la Coalition internationale pour la recherche extraterrestre — dans laquelle la Roumanie et FAN sont représentées.
+summary: Une nouvelle organisation OVNI mondiale a été lancée — la Coalition internationale pour la recherche extraterrestre — dans laquelle la Roumanie et ASFAN sont représentées.
 ---
 
-Une nouvelle organisation OVNI mondiale a été lancée — **la Coalition internationale pour la recherche extraterrestre (*International Coalition for Extraterrestrial Research* - ICER), dans laquelle la Roumanie et FAN sont représentées.**
+Une nouvelle organisation OVNI mondiale a été lancée — **la Coalition internationale pour la recherche extraterrestre (*International Coalition for Extraterrestrial Research* - ICER), dans laquelle la Roumanie et ASFAN sont représentées.**
 
  VOIR : [**[https://www.icerassociation.org](https://www.icerassociation.org/knowledge/contact-phenomenon)**](https://icer.network/)
  L'ICER est une organisation à but non lucratif, composée de scientifiques, d'universitaires et de chercheurs de premier plan du phénomène OVNI/FAN (Phénomènes aérospatiaux non identifiés) de 27 pays de 5 continents, unanimes à reconnaître que nous ne sommes pas seuls dans le Cosmos.
@@ -18,7 +18,7 @@ Une nouvelle organisation OVNI mondiale a été lancée — **la Coalition inter
 
  Le lancement de l'organisation intervient après les événements récents, authentifiés :
 
- • Un article du *New York Times* du 16 décembre 2017 a révélé un programme, auparavant secret, de recherche sur le phénomène OVNI / FAN entre 2007 et 2012, doté d'un budget de 22 millions de dollars.
+ • Un article du *New York Times* du 16 décembre 2017 a révélé un programme, auparavant secret, de recherche sur le phénomène OVNI / ASFAN entre 2007 et 2012, doté d'un budget de 22 millions de dollars.
 
  • Cet article a confirmé que des pilotes de chasse de l'*US Navy* avaient enregistré des images extraordinaires de véhicules aériens non identifiés opérant dans l'espace aérien des États-Unis, au moyen d'une série de vidéos infrarouges réalisées en 2004 et 2015.
 
@@ -38,4 +38,4 @@ Une nouvelle organisation OVNI mondiale a été lancée — **la Coalition inter
 
  Gary Heseltine (Royaume-Uni), vice-président de l'ICER Tél. : 0044 7970 364368
 
- Représentant de l'ICER pour la Roumanie et président de la FAN : Dan D. Farcaș. Représentant adjoint de l'ICER et vice-président de la FAN : Adrian Urzică : 0727783893, 0721155560
+ Représentant de l'ICER pour la Roumanie et président de la ASFAN : Dan D. Farcaș. Représentant adjoint de l'ICER et vice-président de la ASFAN : Adrian Urzică : 0727783893, 0721155560

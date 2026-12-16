@@ -13,5 +13,5 @@ summary: Leçon 6 — Méthodologie des enquêtes
 8. Corrélation avec l’ACC Bucarest, le COAP, Meteo România.
 9. Vérification des explications conventionnelles : aéronefs, satellites, Vénus, drones, météores.
 10. Analyse des images — par Gheorghe Cohal.
-11. Établissement du rapport — format standard FAN.
+11. Établissement du rapport — format standard ASFAN.
 12. Archivage — base de données électronique + copies physiques.

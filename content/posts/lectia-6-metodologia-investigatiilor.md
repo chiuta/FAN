@@ -19,5 +19,5 @@ dated: false
 8. Corelare cu ACC București, COAP, Meteo România.
 9. Verificarea explicațiilor convenționale: aeronave, sateliți, Venus, drone, meteori.
 10. Analiza imaginilor — de către Gheorghe Cohal.
-11. Întocmirea raportului — format standard FAN.
+11. Întocmirea raportului — format standard ASFAN.
 12. Arhivarea — bază de date electronică + copii fizice.

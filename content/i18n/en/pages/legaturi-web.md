@@ -2,13 +2,13 @@
 title: Web links — partner sites
 ---
 
-FAN's partner organisations and resources — those we work with, and those to which we refer readers for primary sources and complementary methodologies.
+ASFAN's partner organisations and resources — those we work with, and those to which we refer readers for primary sources and complementary methodologies.
 
 ## Our platforms
 
 - [raportare.asfan.online](https://raportare.asfan.online/) — VEGHE, the new sighting-reporting platform
 - [arhiva.asfan.online](https://arhiva.asfan.online/) — electronic archive of case files
-- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — virtual library (Turcu + FAN collection)
+- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — virtual library (Turcu + ASFAN collection)
 - [harta.asfan.online](https://harta.asfan.online/) — collaborative interactive map
 - [cronologia.asfan.online](https://cronologia.asfan.online/) — events calendar (OpenWebCalendar)
 - [enciclopedia.asfan.online](https://enciclopedia.asfan.online/) — rational-scientific compendium, over 200 entries: historical cases, institutions, concepts, researchers, methodology
@@ -35,7 +35,7 @@ FAN's partner organisations and resources — those we work with, and those to w
 
 - *European Journal of UFO and Abduction Studies* (Southampton, 1999–2003)
 - *Magazin Istoric* (Arama's 1968 article)
-- *Flying Saucer Review* Vol. 53/1, Spring 2008 (FAN profile)
+- *Flying Saucer Review* Vol. 53/1, Spring 2008 (ASFAN profile)
 - *La Gazette Fortéenne* Vol. I, 2002 (Ion Hobana)
 
 ## Our channels

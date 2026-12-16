@@ -20,7 +20,7 @@ A chronological catalogue of reports of beings met in UAP cases or linked to a n
 
 A record is included if the witness says they saw a being, the description allows a portrait, the account places it outside the ordinary world and links it, even indirectly, to UAPs. Each has four tags: UAP link, appearance (non-human, humanoid, human-looking), frame (ufological, paranormal, religious, folkloric, occult) and source (the witness's own account, reported at the time, told later, admitted hoax). A documentation index from 1 to 5 measures how well a case is supported (several witnesses, a named witness, a contemporary report, physical traces, official involvement), not whether it is true. Accounts and counter-explanations are treated as claims, by the same standard.
 
-## Link to FAN
+## Link to ASFAN
 
 The cases in [World cases](#/pagina/cazuri-din-lume) and in the Encyclopaedia can be compared with this catalogue, without assuming the descriptions coincide.
 

@@ -2,11 +2,11 @@
 title: Contact
 ---
 
-Dacă doriți să raportați o observație sau să participați la activitățile FAN, folosiți orice canal de mai jos.
+Dacă doriți să raportați o observație sau să participați la activitățile ASFAN, folosiți orice canal de mai jos.
 
 ## Adresă de corespondență
 
-Observatorul Astronomic „Amiral Vasile Urseanu” Bd. Lascăr Catargiu nr. 21 010662 București *cu mențiunea „pentru FAN”*
+Observatorul Astronomic „Amiral Vasile Urseanu” Bd. Lascăr Catargiu nr. 21 010662 București *cu mențiunea „pentru ASFAN”*
 
 ## Telefoane
 
@@ -18,4 +18,4 @@ Email: [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com) Facebook: [facebook.com/a
 
 ## Reprezentare internațională
 
-FAN este reprezentantul național al României în **International Coalition for Extraterrestrial Research** ([icer.network](https://icer.network/)).
+ASFAN este reprezentantul național al României în **International Coalition for Extraterrestrial Research** ([icer.network](https://icer.network/)).

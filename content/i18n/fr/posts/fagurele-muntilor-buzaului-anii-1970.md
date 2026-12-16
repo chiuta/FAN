@@ -7,4 +7,4 @@ Auteur de l'article : **Gheorghe Cohal**. Un témoin anonyme (AV), dans les ann�
 
 **Structure interne :** de petits tuyaux carrés aux parois d'environ 1 mm, d'un matériau apparemment silicaté. Au microscope : des *microsphères colorées* (blanc, noir, doré, rouge, vert, bleu, jaune) intégrées dans les « alvéoles ».
 
-**Enquête de la FAN (1999) :** Gheorghe Cohal + Harald Alexandrescu. Consultations : Faculté de géologie, Musée Grigore Antipa, Institut des métaux rares — aucun résultat.
+**Enquête de la ASFAN (1999) :** Gheorghe Cohal + Harald Alexandrescu. Consultations : Faculté de géologie, Musée Grigore Antipa, Institut des métaux rares — aucun résultat.

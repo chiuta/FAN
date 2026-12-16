@@ -30,9 +30,9 @@ The same historians also commissioned an X-ray (Roentgen) analysis in an industr
 
 In Part III we shall present the testimony of eyewitnesses directly involved in the journey of the Piece from Aiud. Of course, this is again an absolute first, although the people were in plain sight and were willing to speak. They should have been interviewed long, very long ago. But, ...
 
- **NB**. In a private conversation with Mr Dan D. Farcaș, the president of FAN, before the first part of our mini-series was published, he was puzzled by the wording "We have chosen to protect the identity of the source to spare it a certain 'fauna'".
+ **NB**. In a private conversation with Mr Dan D. Farcaș, the president of ASFAN, before the first part of our mini-series was published, he was puzzled by the wording "We have chosen to protect the identity of the source to spare it a certain 'fauna'".
 
- Shortly after the material was published on the FAN Facebook page, an illiterate individual validated our choice with a ridiculous comment, apparently stemming from a misunderstanding of the context:
+ Shortly after the material was published on the ASFAN Facebook page, an illiterate individual validated our choice with a ridiculous comment, apparently stemming from a misunderstanding of the context:
 
  "Marius Stan: *you did well to protect the designer's identity, you would have made a laughing stock of him*".
 

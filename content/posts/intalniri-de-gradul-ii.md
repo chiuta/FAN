@@ -163,9 +163,9 @@ Din mai multe motive asociația noastră nu considera cercetarea acestui caz în
 
 - de asemenea ar putea să existe o posibilă legătură cu alte cazuri din zona (Cerțești, zona de curbură a Carpaților, etc.).
 
-Asociația FAN își propune să continue investigațiile atât în acest caz neobișnuit, misterios, cât și în alte cazuri românești, serioase, pentru care așteptăm sesizări chiar și din partea dumneavoastră.
+Asociația ASFAN își propune să continue investigațiile atât în acest caz neobișnuit, misterios, cât și în alte cazuri românești, serioase, pentru care așteptăm sesizări chiar și din partea dumneavoastră.
 
-Cele de mai sus reprezintă Conferința FAN susținută în decembrie 2001 la Casa de Cultura a Studenților din București
+Cele de mai sus reprezintă Conferința ASFAN susținută în decembrie 2001 la Casa de Cultura a Studenților din București
 
  
 

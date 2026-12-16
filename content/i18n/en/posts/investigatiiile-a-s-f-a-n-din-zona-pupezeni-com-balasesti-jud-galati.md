@@ -5,7 +5,7 @@ summary: On 29–30 November 2003, our association made a field trip to the vill
 
 On 29–30 November 2003 our association made a field trip to the village of Pupezeni (Bălășești commune, Galați County), situated 20 km east of the town of Bârlad and 10 km north of the locality of Cerțești. The village of Pupezeni consists of approximately 50 houses and 350 souls, isolated among hills partly covered with forests. The people are very friendly and welcoming, simple descendants of the free peasants (răzeși) of old, with serene, calm and pure faces, unshakeable in their ancestral faith and customs, just like the surrounding landscape, which induces a particular relaxation in anyone visiting these places for the first time.
 
-In response to repeated reports from Mr Ionel Constantinescu, who works for Romanian Television and is originally from Pupezeni, Mr Gheorghe Cohal and Mr Ion Nutu, FAN members, travelled on 29–30 November 2003 to the above-mentioned locality to investigate and, if possible, record luminous phenomena observed by the locals in the surroundings of the village.
+In response to repeated reports from Mr Ionel Constantinescu, who works for Romanian Television and is originally from Pupezeni, Mr Gheorghe Cohal and Mr Ion Nutu, ASFAN members, travelled on 29–30 November 2003 to the above-mentioned locality to investigate and, if possible, record luminous phenomena observed by the locals in the surroundings of the village.
 
 We left Bucharest around 8 a.m. on the morning of 29 November, accompanied by Mr Ionel Constantinescu. We arrived in the village at 3 p.m. and, immediately after settling into our lodgings, we made a trip into the area to get to know the surroundings and the people who had entirely by chance seen night lights and had been unable to give them a plausible explanation at the time.
 
@@ -107,7 +107,7 @@ The next witness was Mircea Manole, who noticed strange lights almost every week
 
 The time planned for the first trip to the village of Pupezeni having run out, we said goodbye and headed for Bucharest around 6 p.m., not before presenting our hosts with the video recordings we had made.
 
-The technical equipment of the FAN team consisted of: a video camera, a voice recorder, a compass, a radiation detector, a metal detector.
+The technical equipment of the ASFAN team consisted of: a video camera, a voice recorder, a compass, a radiation detector, a metal detector.
 
  
 
@@ -141,4 +141,4 @@ Conclusions:
 
 Note
 
-Phenomena like the above were also reported during the following years, according to Mr Ionel Constantinescu, who visited the village several times, but no further investigations were made by FAN. The video cassette of the trip is at the FAN headquarters.
+Phenomena like the above were also reported during the following years, according to Mr Ionel Constantinescu, who visited the village several times, but no further investigations were made by ASFAN. The video cassette of the trip is at the ASFAN headquarters.

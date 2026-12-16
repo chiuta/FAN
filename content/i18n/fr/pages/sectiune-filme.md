@@ -2,7 +2,7 @@
 title: Films et matériel vidéo
 ---
 
-FAN a produit ou participé à **contenus vidéo** disponibles sur YouTube ([youtube.com/asfanufo](https://www.youtube.com/asfanufo)). Classés par nombre de vues décroissant.
+ASFAN a produit ou participé à **contenus vidéo** disponibles sur YouTube ([youtube.com/asfanufo](https://www.youtube.com/asfanufo)). Classés par nombre de vues décroissant.
 
 ## Vidéos de la chaîne YouTube
 

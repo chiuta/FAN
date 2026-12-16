@@ -1,7 +1,7 @@
 ---
 title: Cazul Nănești (Vrancea) — 30 iunie 2001
 date: 2001-06-30
-tags: Investigații FAN
+tags: Investigații ASFAN
 summary: Investigatori — Gheorghe Cohal, Cătălin Bănică (FAN) + echipa britanică Pioneer Productions (17 iunie 2012).
 cover: 
 source: https://site.asfan.online/

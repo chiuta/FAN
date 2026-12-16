@@ -21,7 +21,7 @@ On a night in November 1992, three military helicopters encountered an unidentif
 
  *"In the morning, we were called to report in the commander's office, where General Alexandru was also waiting for us. All he told us was – gentlemen, be careful what you say, because last night you saw nothing! Do you understand me? You saw nothing. And he made a gesture as if zipping his mouth shut. From this I deduced that we had to keep our mouths shut, which we did until now***"**, said Commander Smoleanu.
 
- The former fighter pilot chose to break his silence about this encounter in an interview given in 2012 to the journalist Florin Mitu, of the publication *Stiri de Buzau*, and then through statements made to the FAN investigators.
+ The former fighter pilot chose to break his silence about this encounter in an interview given in 2012 to the journalist Florin Mitu, of the publication *Stiri de Buzau*, and then through statements made to the ASFAN investigators.
 
  Used to false sensations in flight and to all sorts of optical illusions, Commander Smoleanu cannot explain the phenomenon he experienced two decades ago. He is convinced that even now, after more than 20 years, he took a risk when he decided to speak about this incident. After the first accounts from him appeared in the press, he received "some phone calls". It was not pleasant, but he refuses to discuss the subject any further. *And he adds: "I cannot give you the names of my colleagues because I cannot take any risk on their behalf. I chose to speak because even now I do not understand why there was so much secrecy about this incident"*.
 

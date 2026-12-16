@@ -2,13 +2,13 @@
 title: Legături web — site-uri partenere
 ---
 
-Organizații și resurse partenere ale FAN, prin care lucrăm sau spre care trimitem cititorii pentru surse primare și metodologii adiționale.
+Organizații și resurse partenere ale ASFAN, prin care lucrăm sau spre care trimitem cititorii pentru surse primare și metodologii adiționale.
 
 ## Platformele noastre
 
 - [raportare.asfan.online](https://raportare.asfan.online/) — VEGHE, platforma nouă de raportare a observațiilor
 - [arhiva.asfan.online](https://arhiva.asfan.online/) — arhiva electronică a dosarelor de caz
-- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — biblioteca virtuală (fond Turcu + FAN)
+- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — biblioteca virtuală (fond Turcu + ASFAN)
 - [harta.asfan.online](https://harta.asfan.online/) — harta interactivă colaborativă
 - [cronologia.asfan.online](https://cronologia.asfan.online/) — calendarul evenimentelor (OpenWebCalendar)
 - [enciclopedia.asfan.online](https://enciclopedia.asfan.online/) — compendiu rațional-științific, peste 200 de intrări: cazuri istorice, instituții, concepte, cercetători, metodologie
@@ -35,7 +35,7 @@ Organizații și resurse partenere ale FAN, prin care lucrăm sau spre care trim
 
 - *European Journal of UFO and Abduction Studies* (Southampton, 1999–2003)
 - *Magazin Istoric* (articolul Arama 1968)
-- *Flying Saucer Review* Vol. 53/1 Spring 2008 (prezentare FAN)
+- *Flying Saucer Review* Vol. 53/1 Spring 2008 (prezentare ASFAN)
 - *La Gazette Forteene* Vol. I, 2002 (Ion Hobana)
 
 ## Canalele noastre

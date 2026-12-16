@@ -32,4 +32,4 @@ Pour le traitement complet, voir la section [Opinions et hypothèses §05.3](#op
 
 ## Communication
 
-On peut écrire à Dan D. Farcaș par le canal officiel de FAN : [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com).
+On peut écrire à Dan D. Farcaș par le canal officiel de ASFAN : [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com).

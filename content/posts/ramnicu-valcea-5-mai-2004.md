@@ -12,8 +12,8 @@ draft: false
 
 În timpul studiului imaginilor mărite și redate cadru cu cadru, s-a observat că obiectul este de fapt un corp compus sau un grup de 4 lumini așezate simetric care se deplasează printre ramurile și frunzele copacilor situați între camera de luat vederi și obiectul filmat. Dispariția fenomenului se produce în mod instantaneu, ca și cum s-ar stinge sau ar dispare brusc în timpul deplasării fără să-și modifice traiectoria sau viteza.
 
-Știrea împreună cu imaginile inedite au fost difuzate în ziua de 13.05.2004 pe canalul românesc de televiziune Antena 1. O echipă a asociației noastre, FAN, alcătuită din domnii Ion Hobana, Alecu Marciuc, Alexandru Musat și Gheorghe Cohal s-a deplasat la Râmnicu Vâlcea și a purtat discuții la postul local de televiziune VL1 cu cei implicați în eveniment (directorul postului local de televiziune - d-l Cozma, realizatorul filmului - cameramanul Luigi Chitan, cât și cu tehnicienii care au prelucrat imaginile), urmând a se studia cazul și a se trage concluzii.
+Știrea împreună cu imaginile inedite au fost difuzate în ziua de 13.05.2004 pe canalul românesc de televiziune Antena 1. O echipă a asociației noastre, ASFAN, alcătuită din domnii Ion Hobana, Alecu Marciuc, Alexandru Musat și Gheorghe Cohal s-a deplasat la Râmnicu Vâlcea și a purtat discuții la postul local de televiziune VL1 cu cei implicați în eveniment (directorul postului local de televiziune - d-l Cozma, realizatorul filmului - cameramanul Luigi Chitan, cât și cu tehnicienii care au prelucrat imaginile), urmând a se studia cazul și a se trage concluzii.
 
-În timpul discuțiilor s-au făcut filmări de către FAN pe support Digital 8 și au fost preluate copii atât după înregistrările originale cât și după cele prelucrate pe calculator.
+În timpul discuțiilor s-au făcut filmări de către ASFAN pe support Digital 8 și au fost preluate copii atât după înregistrările originale cât și după cele prelucrate pe calculator.
 
 ![ozn-rmvalcea-crop](/media/ozn-rmvalcea-crop.jpg)

@@ -30,9 +30,9 @@ Ces mêmes historiens ont aussi commandé une analyse aux rayons X (Röntgen) da
 
 Dans la partie III, nous présenterons le témoignage de témoins oculaires directement impliqués dans le parcours de la Pièce d'Aiud. Il s'agit bien sûr d'une nouvelle première absolue, bien que ces personnes fussent en vue et disposées à parler. Elles auraient dû être interviewées depuis longtemps, très longtemps. Mais, …
 
- **NB**. Lors d'une discussion privée avec M. Dan D. Farcaș, président de la FAN, avant la publication de la première partie de notre mini-série, celui-ci s'est montré contrarié par la formulation « Nous avons choisi de protéger l'identité de la source pour la préserver d'une certaine "faune" ».
+ **NB**. Lors d'une discussion privée avec M. Dan D. Farcaș, président de la ASFAN, avant la publication de la première partie de notre mini-série, celui-ci s'est montré contrarié par la formulation « Nous avons choisi de protéger l'identité de la source pour la préserver d'une certaine "faune" ».
 
- Peu après la publication du matériel sur FB FAN, un individu ignare a validé notre choix par un commentaire ridicule, provenant apparemment d'une incompréhension du contexte :
+ Peu après la publication du matériel sur FB ASFAN, un individu ignare a validé notre choix par un commentaire ridicule, provenant apparemment d'une incompréhension du contexte :
 
  « Marius Stan : *vous avez bien fait de protéger l'identité du concepteur, vous l'auriez ridiculisé* ».
 

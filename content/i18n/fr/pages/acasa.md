@@ -1,8 +1,8 @@
 ---
-title: Bienvenue sur le site de FAN
+title: Bienvenue sur le site de ASFAN
 ---
 
-Les articles les plus récents apparaissent ici. Pour l’ensemble des archives, utilisez le menu de gauche : *Histoire* pour les cas de 1517 à 2025, *Enquêtes de FAN* pour les dossiers de terrain, *Opinions et hypothèses* pour les textes théoriques (dont l’hypothèse des hypercivilisations de Dan D. Farcaș).
+Les articles les plus récents apparaissent ici. Pour l’ensemble des archives, utilisez le menu de gauche : *Histoire* pour les cas de 1517 à 2025, *Enquêtes de ASFAN* pour les dossiers de terrain, *Opinions et hypothèses* pour les textes théoriques (dont l’hypothèse des hypercivilisations de Dan D. Farcaș).
 
 ## Dernière nouvelle — Journée européenne des PAN/OVNI
 
@@ -16,7 +16,7 @@ Adressée au Parlement européen, au Conseil de l’UE et à la Commission europ
 
 ## Ce que contiennent les archives
 
-## Plateformes de FAN
+## Plateformes de ASFAN
 
 Ce fichier HTML est le document de référence statique. Le travail collaboratif — signalements, archives, cartes, bibliographies, agrégateurs d’actualités — se déroule sur les plateformes dédiées ci-dessous.
 
@@ -24,7 +24,7 @@ Ce fichier HTML est le document de référence statique. Le travail collaboratif
 
 - [arhiva.asfan.online](https://arhiva.asfan.online/) — Dossiers complets de cas, documents numérisés et photographies historiques.
 
-- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — Les plus de 650 volumes donnés par Călin N. Turcu et le fonds de FAN, indexés numériquement.
+- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — Les plus de 650 volumes donnés par Călin N. Turcu et le fonds de ASFAN, indexés numériquement.
 
 - [harta.asfan.online](https://harta.asfan.online/) — Points d’intérêt, itinéraires et observations marqués de manière collaborative.
 

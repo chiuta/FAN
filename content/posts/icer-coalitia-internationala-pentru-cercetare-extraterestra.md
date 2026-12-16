@@ -2,14 +2,14 @@
 title: ICER - Coaliția internațională pentru cercetare extraterestră
 date: 1900-01-01
 tags: Noutăți externe
-summary: S-a lansat o nouă organizație OZN globală - Coaliția internațională pentru cercetare extraterestră în care România și FAN sunt reprezentate.
+summary: S-a lansat o nouă organizație OZN globală - Coaliția internațională pentru cercetare extraterestră în care România și ASFAN sunt reprezentate.
 cover: 
 source: https://asfanufo.ro/index.php/noutati-externe/284-icer-coalitia-internationala-pentru-cercetare-extraterestra
 draft: false
 dated: false
 ---
 
-S-a lansat o nouă organizație OZN globală - **Coaliția internațională pentru cercetare extraterestră (*International Coalition for Extraterrestrial Research* - ICER) în care România și FAN sunt reprezentate.**
+S-a lansat o nouă organizație OZN globală - **Coaliția internațională pentru cercetare extraterestră (*International Coalition for Extraterrestrial Research* - ICER) în care România și ASFAN sunt reprezentate.**
 
  VEZI: [**[https://www.icerassociation.org](https://www.icerassociation.org/knowledge/contact-phenomenon)**](https://icer.network/)
  ICER este o organizație non-profit, alcătuită din oameni de știință, universitari și cercetători de vârf ai fenomenului OZN/FAN (Fenomene aerospațiale neidentificate) din 27 de țări de pe 5 continente, care sunt unanimi în recunoașterea faptului că nu suntem singuri în Cosmos.
@@ -24,7 +24,7 @@ S-a lansat o nouă organizație OZN globală - **Coaliția internațională pent
 
  Lansarea organizației are loc după evenimentele recente, autentificate:
 
- • Un articol din *New York Times* din 16 decembrie 2017 a dezvăluit un program, anterior secret, de cercetare cu privire la fenomenul OZN / FAN între 2007-2012, cu un buget de 22 milioane USD.
+ • Un articol din *New York Times* din 16 decembrie 2017 a dezvăluit un program, anterior secret, de cercetare cu privire la fenomenul OZN / ASFAN între 2007-2012, cu un buget de 22 milioane USD.
 
  • Acest articol a confirmat faptul că piloții aviației de vânătoare ai *US Navy* au înregistrat imagini extraordinare ale vehiculelor aeriene neidentificate care operau în spațiul aerian al Statelor Unite, printr-o serie de videoclipuri în infraroșu realizate în 2004 și 2015.
 
@@ -44,4 +44,4 @@ S-a lansat o nouă organizație OZN globală - **Coaliția internațională pent
 
  Gary Heseltine (Marea Britanie), vicepreședinte ICER Tel: 0044 7970 364368
 
- Reprezentant ICER pentru România și președinte FAN Dan D. Farcaș. Reprezentant adjunct ICER și Vicepreședinte FAN Adrian Urzică: 0727783893, 0721155560
+ Reprezentant ICER pentru România și președinte ASFAN Dan D. Farcaș. Reprezentant adjunct ICER și Vicepreședinte ASFAN Adrian Urzică: 0727783893, 0721155560

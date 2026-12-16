@@ -20,7 +20,7 @@ Un catalog cronologic al relatărilor despre ființe întâlnite în cazuri de U
 
 O înregistrare intră dacă martorul spune că a văzut o ființă, descrierea permite un portret, relatarea o plasează în afara lumii obișnuite și o leagă, chiar indirect, de UAP. Fiecare are patru etichete: legătura cu UAP, aspectul (non-uman, umanoid, asemănător omului), cadrul (ufologic, paranormal, religios, folcloric, ocult) și sursa (relatarea martorului, raport de epocă, povestit mai târziu, farsă recunoscută). Un index de documentare de la 1 la 5 măsoară cât de bine e susținut cazul (martori multipli, martor numit, raport din timpul faptelor, urme fizice, implicare oficială), nu dacă e adevărat. Relatările și explicațiile contrare sunt tratate ca afirmații, cu aceeași exigență.
 
-## Legătura cu FAN
+## Legătura cu ASFAN
 
 Cazurile din [Cazuri din lume](#/pagina/cazuri-din-lume) și din Enciclopedie pot fi comparate cu acest catalog, dar fără a presupune că descrierile coincid.
 

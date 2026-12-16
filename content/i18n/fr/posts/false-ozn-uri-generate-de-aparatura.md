@@ -23,7 +23,7 @@ Sur les photographies et les films apparaissent parfois des globes lumineux, opa
 
  Un autre film de ce type a été réalisé par V.N., de Brăila, en novembre 2015. Deux étranges taches lumineuses semblent flotter çà et là dans la cour de sa maison. [L’un des films a été mis sur YouTube](https://www.youtube.com/watch?feature=player_embedded&v=GDNBZN6x77I). Malheureusement, il s’agit là encore d’araignées. L’auteur remarque, tout à fait normalement, que bien qu’il ait un chien et quatre chats, aucun animal n’a eu de comportement étrange pendant les nuits des apparitions. Bien plus, deux passants apparaissent sur les images. Ils ne semblent pas non plus remarquer les sphères lumineuses. Ce qui nous paraît encore plus bizarre, c’est que le propriétaire affirme, [à la télévision KanalD](http://www.kanald.ro/aparitie-ciudata-la-braila--un-corp-foarte-luminat--care-la-un-moment--dat-se-divide-a-fost-surprins-de-camerele-de-supraveghere-ale-unui--localnic_58273.html#sthash.FsfpWe8Q.GzsoA5a0.dpuf), être sorti dans la cour pour essayer de chasser les petits OVNI avec un balai, mais que non seulement ils ne se sont pas éloignés, mais qu’ils étaient intouchables. Nous doutons aussi que le témoin les ait vus.
 
- Mentionnons en conclusion qu’au fil des ans, nous avons reçu à FAN plusieurs films semblables, tous dus à des araignées.
+ Mentionnons en conclusion qu’au fil des ans, nous avons reçu à ASFAN plusieurs films semblables, tous dus à des araignées.
 
   
 

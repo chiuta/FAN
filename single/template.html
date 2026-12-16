@@ -23,8 +23,8 @@
 <a class="skip" href="#app">Sari la conținut</a>
 <header class="top" role="banner">
   
-  <div class="ro-bar"><div class="ro-w"><span>FAN · Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate</span><time id="rodate"></time></div></div>
-  <div class="ro-ban"><div class="ro-w"><a class="ro-logo" href="#/" aria-label="ASFAN-România — acasă"></a><div class="ro-r"><p>Fenomene Aerospațiale Neidentificate</p><div class="ro-big" role="img" aria-label="FAN"></div></div></div></div>
+  <div class="ro-bar"><div class="ro-w"><span>ASFAN · Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate</span><time id="rodate"></time></div></div>
+  <div class="ro-ban"><div class="ro-w"><a class="ro-logo" href="#/" aria-label="ASFAN-România — acasă"></a><div class="ro-r"><p>Fenomene Aerospațiale Neidentificate</p><div class="ro-big" role="img" aria-label="ASFAN"></div></div></div></div>
   <div class="ro-nav"><a class="brand" href="#/" aria-label="ASFAN-România — acasă"><img class="logo" alt="" width="40" height="40"><span><b>ASFAN-România</b><small>Fenomene Aerospațiale Neidentificate</small></span></a><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Meniu principal: deschide sau închide">Meniu</button>
   <nav id="menu" aria-label="Principal"></nav>
   <button class="srch" id="srch" type="button" aria-keyshortcuts="/ Control+K Meta+K"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="srch-t">Caută</span></button>
@@ -51,7 +51,7 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const slugify = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-const NEXT_EVENT = 0; // fără cronometru: FAN nu are un eveniment programat în site
+const NEXT_EVENT = 0; // fără cronometru: ASFAN nu are un eveniment programat în site
 const fmt = d => new Date(d).toLocaleDateString(cfg.loc || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const pageSlugs = new Set(pages.map(p => p.s));
 const bySlug = new Map(posts.map(p => [p.s, p]));
@@ -83,7 +83,7 @@ const fix = h => h
 /* ---------- teme ---------- */
 const THEMES = [
   ['auto', _('Automată'), _('Urmează setările dispozitivului (luminos/întunecat, contrast)')],
-  ['asfan', _('FAN (documentar)'), _('Aspectul site-ului site.asfan.online: hârtie crem, cerneală, roșu-sânge, text cu serife, antet cu emblema FAN')],
+  ['asfan', _('ASFAN (documentar)'), _('Aspectul site-ului site.asfan.online: hârtie crem, cerneală, roșu-sânge, text cu serife, antet cu emblema ASFAN')],
   ['asfanufo', _('ASFANUFO (clasic)'), _('Aspectul clasic al site-ului asfanufo.ro: albastru corporativ, meniu orizontal, listă de articole cu imagine în stânga și bară laterală')],
   ['metamorfoza', _('Metamorfoză'), _('Tema cea mai animată: un câmp de particule care își schimbă forma (piramidă, corzi, galaxie, ADN, infinit, litere, planetă) odată cu derularea, plus forme proprii fiecărei secțiuni, culori care se transformă, litere care se recompun')],
   ['rezonanta', _('Radar'), _('Roșu și chihlimbar pe negru, fundal în mișcare')],
@@ -557,13 +557,13 @@ const views = {
     return `<section class="hero"><canvas id="orb" aria-hidden="true"></canvas><div class="hero-text">
       <img class="hero-logo" src="${LOGO}" alt="" width="88" height="88">
       <p class="eyebrow">${_('Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate')}</p><h1>ASFAN <em>România</em></h1><p class="lead">${esc(cfg.tagline)}</p>
-      <p><a class="btn" href="#/eticheta/${S.reports || 'raportari-recente'}">${_('Raportări recente')}</a> <a class="btn ghost" href="${VEGHE.url}" rel="noopener">${_('Raportează o observație')} ↗</a> <a class="btn ghost" href="#/pagina/despre">${_('Despre FAN')}</a></p>
+      <p><a class="btn" href="#/eticheta/${S.reports || 'raportari-recente'}">${_('Raportări recente')}</a> <a class="btn ghost" href="${VEGHE.url}" rel="noopener">${_('Raportează o observație')} ↗</a> <a class="btn ghost" href="#/pagina/despre">${_('Despre ASFAN')}</a></p>
       <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul>
       <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>${courseBand()}${(cfg.sec || {}).world ? `<div class="wrap">${globeBand(_('Globul cazurilor OZN'), _('Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul. Folosește cronologia pentru un an sau o perioadă; zoomul pe România arată cazurile românești pe hartă.'))}<p class="globe-more"><a class="btn ghost" href="#/eticheta/${cfg.sec.world}">${_('Cazuri OZN din lume')} →</a></p></div>` : ''}<div class="ro-cols"><div class="ro-main">
     ${band('media', `<h2 class="sect">${_('Secțiunile site-ului')}</h2><ul class="chips big">${SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => `<li><a href="#/eticheta/${sl}">${esc(nm)} <span>${tags.get(sl).p.length}</span></a></li>`).join('')}</ul>`)}
     ${acasa ? band('laborator', `<div class="prose">${fix(acasa.h)}</div>`) : ''}
     ${rep.length ? band('afise', `<h2 class="sect">${_('Raportări recente')}</h2><div class="grid">${rep.map(card).join('')}</div><p class="more"><a href="#/eticheta/${S.reports}">${_('Toate raportările →')}</a></p>`) : ''}
-    ${inv.length ? band('media', `<h2 class="sect">${_('Investigații FAN')}</h2><div class="grid">${inv.map(card).join('')}</div><p class="more"><a href="#/eticheta/${S.investigations}">${_('Toate investigațiile →')}</a></p>`) : ''}
+    ${inv.length ? band('media', `<h2 class="sect">${_('Investigații ASFAN')}</h2><div class="grid">${inv.map(card).join('')}</div><p class="more"><a href="#/eticheta/${S.investigations}">${_('Toate investigațiile →')}</a></p>`) : ''}
     ${ev.length ? band('afise', `<h2 class="sect">${_('Evenimente')}</h2><div class="grid">${ev.map(card).join('')}</div><p class="more"><a href="#/eticheta/${cfg.eventTag || 'evenimente'}">${_('Toate evenimentele →')}</a></p>`) : ''}
     ${band('articole', `<h2 class="sect">${_('Ultimele articole')}</h2><div class="grid">${latest.map(card).join('')}</div><p class="more"><a href="#/articole">${_('Toate articolele →')}</a></p>`)}
     ${posters.length ? band('afise', `<h2 class="sect">${_('Imagini din arhivă')}</h2><div class="strip">${posters.map(p => `<button type="button" class="pz" data-lb="${esc(orig(p.c))}" data-fb="${esc(alt0(p.c))}" data-cap="${esc(p.t)}" aria-label="${esc(_('Mărește imaginea: {0}', p.t))}">${img(p.c, '', p.t)}</button>`).join('')}</div><p class="more"><a href="#/afise">${_('Toate imaginile →')}</a></p>`) : ''}
@@ -851,7 +851,7 @@ function proseLb(root) {
   [...root.querySelectorAll('img')].forEach(im => {
     if (im.closest('.ss,.video,.pt,[data-lb]')) return;
     const a = im.closest('a'), href = a && a.getAttribute('href'), src = (href && /\.(jpe?g|png|webp|gif|avif)(\?|$)/i.test(href)) ? a.href : (im.currentSrc || im.src);
-    im.dataset.lb = src; im.dataset.cap = im.alt || document.title.replace(/ · FAN$/, ''); im.tabIndex = 0; im.setAttribute('role', 'button'); im.setAttribute('aria-label', _('Mărește imaginea: {0}', im.alt || im.dataset.cap)); im.classList.add('zoomable');
+    im.dataset.lb = src; im.dataset.cap = im.alt || document.title.replace(/ · ASFAN$/, ''); im.tabIndex = 0; im.setAttribute('role', 'button'); im.setAttribute('aria-label', _('Mărește imaginea: {0}', im.alt || im.dataset.cap)); im.classList.add('zoomable');
   });
 }
 function slideshows(root) {
@@ -1088,9 +1088,9 @@ const mfBoot = () => {
   let W = 0, H = 0, D = 1, raf = 0, running = false, px = -999, py = -999, frameNo = 0, cAcc = '#ff4a3d', cAcc2 = '#ffc16a', cFg = '#f4efe4';
   const P = Array.from({ length: N }, (_, i) => ({ u: i / N, v: Math.random(), r: Math.random(), g: Math.random() < .55 ? 0 : Math.random() < .7 ? 1 : 2, dx: 0, dy: 0 }));
   const SX = new Float32Array(N), SY = new Float32Array(N), SS = new Float32Array(N), SG = new Uint8Array(N);
-  // litere „FAN” eșantionate dintr-un canvas ascuns
+  // litere „ASFAN” eșantionate dintr-un canvas ascuns
   let TXT = [];
-  (() => { const o = document.createElement('canvas'); o.width = 900; o.height = 260; const g = o.getContext('2d'); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = 'italic bold 210px Georgia,"Times New Roman",serif'; g.fillText('FAN', 450, 140);
+  (() => { const o = document.createElement('canvas'); o.width = 900; o.height = 260; const g = o.getContext('2d'); g.fillStyle = '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = 'italic bold 170px Georgia,"Times New Roman",serif'; g.fillText('ASFAN', 450, 140);
     const d = g.getImageData(0, 0, 900, 260).data; for (let y = 0; y < 260; y += 3) for (let x = 0; x < 900; x += 3) if (d[(y * 900 + x) * 4 + 3] > 128) TXT.push([(x - 450) / 300, (y - 130) / 300]);
     for (let i = TXT.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [TXT[i], TXT[j]] = [TXT[j], TXT[i]]; } })();
   const PE = [[0, 1], [0, 2], [0, 3], [0, 4], [1, 2], [2, 3], [3, 4], [4, 1]], PV = [[0, -1.2, 0], [-1, .8, -1], [1, .8, -1], [1, .8, 1], [-1, .8, 1]];
@@ -1103,7 +1103,7 @@ const mfBoot = () => {
     (p, t, o) => { const arm = p.v < .5 ? 0 : Math.PI, r = Math.sqrt(p.u) * 1.55, a = r * 3.1 + arm + t * .25; return R(o, r * Math.cos(a) + (p.r - .5) * .14, (p.r - .5) * .08 * (1.6 - r), r * Math.sin(a) + (p.v - .5) * .1); },                // 2 galaxie
     (p, t, o) => { const s = p.v < .5 ? 0 : Math.PI, a = p.u * 7 * TAU + s + t * .8; if (p.r > .93) { const b = p.u * 7 * TAU + t * .8; return R(o, .55 * Math.cos(b) * (p.v * 2 - 1), (p.u * 2 - 1) * 1.35, .55 * Math.sin(b) * (p.v * 2 - 1)); } return R(o, .55 * Math.cos(a), (p.u * 2 - 1) * 1.35, .55 * Math.sin(a)); }, // 3 ADN
     (p, t, o) => { const th = p.u * TAU + t * .35, d = 1 + Math.sin(th) ** 2; return R(o, 1.55 * Math.cos(th) / d, 1.55 * Math.sin(th) * Math.cos(th) / d * 1.3, .4 * Math.sin(2 * th) + (p.v - .5) * .14); },                                    // 4 infinit
-    (p, t, o) => { const q = TXT[(p.u * TXT.length) | 0] || [0, 0]; return R(o, q[0] * 1.25, q[1] * 1.25, (p.v - .5) * .08); },                                                                                                                         // 5 FAN
+    (p, t, o) => { const q = TXT[(p.u * TXT.length) | 0] || [0, 0]; return R(o, q[0] * 1.25, q[1] * 1.25, (p.v - .5) * .08); },                                                                                                                         // 5 ASFAN
     (p, t, o) => { if (p.v < .62) { const y = 1 - 2 * p.u, r = Math.sqrt(1 - y * y), a = p.u * N * GOLD + t * .3; return R(o, .85 * r * Math.cos(a), .85 * y, .85 * r * Math.sin(a)); } const a = p.u * TAU * 9 + t * .5, RR = 1.25 + p.r * .4; return R(o, RR * Math.cos(a), (p.r - .5) * .04, RR * Math.sin(a)); }, // 6 planetă cu inele
     // ----- forme legate de secțiuni (apar când deschizi secțiunea) -----
     (p, t, o) => { if (p.r > .95) { const a = ((t * .7 + p.u * .4) % 1) * Math.PI; return R(o, Math.cos(a) * p.u * 1.3, (p.v - .5) * 1.6, Math.sin(a) * p.u * .8 + .1); } const s = p.v < .5 ? -1 : 1, a = p.u, row = Math.floor(p.r / .95 * 15) / 15; return R(o, s * (.05 + a * 1.3), (row - .5) * 1.7 + .1 * Math.sin(a * 2.5 + s), .32 * (1 - a) * (1 - a) - .08); },           // 7 carte deschisă (Literatura)

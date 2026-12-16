@@ -1,8 +1,8 @@
 ---
-title: Welcome to the FAN site
+title: Welcome to the ASFAN site
 ---
 
-The newest articles surface here. For the full archive, use the left menu: *History* for cases 1517–2025, *FAN investigations* for field dossiers, *Views & hypotheses* for the theoretical pieces (including Dan D. Farcaș's hyper-civilisations hypothesis).
+The newest articles surface here. For the full archive, use the left menu: *History* for cases 1517–2025, *ASFAN investigations* for field dossiers, *Views & hypotheses* for the theoretical pieces (including Dan D. Farcaș's hyper-civilisations hypothesis).
 
 ## Latest — European UAP/UFO Day
 
@@ -16,7 +16,7 @@ Addressed to the European Parliament, the Council of the EU, and the European Co
 
 ## What the archive contains
 
-## FAN platforms
+## ASFAN platforms
 
 This HTML file is the static reference document. The collaborative work — reports, archives, maps, bibliographies, news aggregators — happens on the dedicated platforms below.
 
@@ -24,7 +24,7 @@ This HTML file is the static reference document. The collaborative work — repo
 
 - [arhiva.asfan.online](https://arhiva.asfan.online/) — Complete case files, scanned documents, and historical photographs.
 
-- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — The 650+ volumes donated by Călin N. Turcu and the FAN collection, digitally indexed.
+- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — The 650+ volumes donated by Călin N. Turcu and the ASFAN collection, digitally indexed.
 
 - [harta.asfan.online](https://harta.asfan.online/) — Points of interest, routes, and sightings marked collaboratively.
 

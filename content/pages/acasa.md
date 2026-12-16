@@ -1,8 +1,8 @@
 ---
-title: Bun venit pe site-ul FAN
+title: Bun venit pe site-ul ASFAN
 ---
 
-Cele mai noi articole apar aici. Pentru arhiva integrală, folosește meniul din stânga: *Istorie* pentru cazuri 1517–2025, *Investigații FAN* pentru dosare de teren, *Opinii și ipoteze* pentru articolele teoretice (inclusiv ipoteza hipercivilizațiilor a lui Dan D. Farcaș).
+Cele mai noi articole apar aici. Pentru arhiva integrală, folosește meniul din stânga: *Istorie* pentru cazuri 1517–2025, *Investigații ASFAN* pentru dosare de teren, *Opinii și ipoteze* pentru articolele teoretice (inclusiv ipoteza hipercivilizațiilor a lui Dan D. Farcaș).
 
 ## Cel mai recent — Ziua europeană a UAP/OZN
 
@@ -16,7 +16,7 @@ Adresată Parlamentului European, Consiliului UE și Comisiei Europene. Cerere: 
 
 ## Ce găsești în arhiva noastră
 
-## Platformele FAN
+## Platformele ASFAN
 
 Acest fișier HTML este documentarea statică de referință. Lucrul colaborativ — raportări, arhive, hărți, bibliografii, agregatoare de știri — se desfășoară pe platformele dedicate de mai jos.
 
@@ -24,7 +24,7 @@ Acest fișier HTML este documentarea statică de referință. Lucrul colaborativ
 
 - [arhiva.asfan.online](https://arhiva.asfan.online/) — Dosare complete de caz, documente scanate și fotografii istorice.
 
-- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — Cele 650+ volume donate de Călin N. Turcu și fondul FAN, indexate digital.
+- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — Cele 650+ volume donate de Călin N. Turcu și fondul ASFAN, indexate digital.
 
 - [harta.asfan.online](https://harta.asfan.online/) — Locații de interes, trasee și observații marcate colaborativ.
 

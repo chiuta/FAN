@@ -2,13 +2,13 @@
 title: OZN. Documente ale Cenzurii din RSR
 date: 2021-02-26
 tags: Istorie
-summary: Colaboratorul FAN Ionuț Musceleanu a găsit în arhive documente excepționale privind cenzura din România față de fenomenul OZN și cele conexe. Iată articolul său în acest sens, însoțit de ilustrații —
+summary: Colaboratorul ASFAN Ionuț Musceleanu a găsit în arhive documente excepționale privind cenzura din România față de fenomenul OZN și cele conexe. Iată articolul său în acest sens, însoțit de ilustrații —
 cover: /media/sanic1.jpg
 source: https://asfanufo.ro/index.php/istorie/279-ozn-documente-ale-cenzurii-din-rsr
 draft: false
 ---
 
-Colaboratorul FAN **Ionuț Musceleanu** a găsit în arhive documente excepționale privind cenzura din România față de fenomenul OZN și cele conexe. Iată articolul său în acest sens, însoțit de ilustrații:
+Colaboratorul ASFAN **Ionuț Musceleanu** a găsit în arhive documente excepționale privind cenzura din România față de fenomenul OZN și cele conexe. Iată articolul său în acest sens, însoțit de ilustrații:
 
              Relația fostului regim cu tematica fenomenului OZN a fost ambiguă, fluidă și oportunistică. Suntem în măsură să prezentăm, **în premieră absolută**, documente de arhivă care probează cenzurarea informațiilor privitoare la OZN-uri în Republica Socialistă România.
 

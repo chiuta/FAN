@@ -1,9 +1,9 @@
 ---
-title: Demandes de FAN pour des données officielles — 2014
-summary: En 2014, FAN a adressé des demandes, conformément à la loi 544/2001, à 4 institutions roumaines —
+title: Demandes de ASFAN pour des données officielles — 2014
+summary: En 2014, ASFAN a adressé des demandes, conformément à la loi 544/2001, à 4 institutions roumaines —
 ---
 
-En 2014, FAN a adressé des demandes conformément à la **loi 544/2001** à 4 institutions roumaines :
+En 2014, ASFAN a adressé des demandes conformément à la **loi 544/2001** à 4 institutions roumaines :
 
 - **Autorité aéronautique roumaine** — Date de la demande : 5 mars 2014 — Réponse : renvoi vers le CIAS ; aucune réponse
 - **CN Aéroports Bucarest** — Date de la demande : 5 mars 2014 — Réponse : « Le volume important… » puis silence

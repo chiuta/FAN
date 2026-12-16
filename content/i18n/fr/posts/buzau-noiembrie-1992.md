@@ -21,7 +21,7 @@ Une nuit de novembre 1992, trois hélicoptères militaires ont rencontré un ph�
 
  *« Le matin, nous avons été convoqués au rapport dans le bureau du commandant, où le général Alexandru nous attendait aussi. Il nous a seulement dit : messieurs, faites attention à ce que vous dites, car cette nuit vous n'avez rien vu ! Vous m'avez compris ? Vous n'avez rien vu. Et il a fait un geste comme s'il tirait une fermeture éclair sur sa bouche. J'en ai déduit que nous devions nous taire, ce que nous avons fait jusqu'à présent »***,** a dit le commandant Smoleanu.
 
- L'ancien pilote de chasse a tenu à rompre le silence sur cette rencontre dans un entretien accordé en 2012 au journaliste Florin Mitu, de la publication *Știri de Buzău*, puis par les déclarations faites aux enquêteurs de la FAN.
+ L'ancien pilote de chasse a tenu à rompre le silence sur cette rencontre dans un entretien accordé en 2012 au journaliste Florin Mitu, de la publication *Știri de Buzău*, puis par les déclarations faites aux enquêteurs de la ASFAN.
 
  Habitué aux fausses sensations en vol et à toutes sortes d'illusions d'optique, le commandant Smoleanu ne peut s'expliquer le phénomène qu'il a vécu il y a deux décennies. Il est convaincu que, aujourd'hui encore, après plus de 20 ans, il a pris un risque en décidant de parler de cet incident. Après la parution dans la presse de ses premiers récits, il a reçu « quelques coups de téléphone ». Cela n'a pas été agréable, mais il refuse d'en discuter davantage. *Et il ajoute : « Je ne peux pas vous donner le nom de mes collègues, car je ne peux prendre aucun risque pour eux. J'ai choisi de parler parce que je ne comprends toujours pas pourquoi il y a eu autant de cachotteries à propos de cet incident. »*
 

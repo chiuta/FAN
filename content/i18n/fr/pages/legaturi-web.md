@@ -2,13 +2,13 @@
 title: Liens web — sites partenaires
 ---
 
-Les organisations partenaires et les ressources de FAN — celles avec lesquelles nous travaillons et celles vers lesquelles nous renvoyons les lecteurs pour les sources primaires et les méthodologies complémentaires.
+Les organisations partenaires et les ressources de ASFAN — celles avec lesquelles nous travaillons et celles vers lesquelles nous renvoyons les lecteurs pour les sources primaires et les méthodologies complémentaires.
 
 ## Nos plateformes
 
 - [raportare.asfan.online](https://raportare.asfan.online/) — VEGHE, la nouvelle plateforme de signalement d’observations
 - [arhiva.asfan.online](https://arhiva.asfan.online/) — archive électronique des dossiers de cas
-- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — bibliothèque virtuelle (fonds Turcu + FAN)
+- [biblioteca.asfan.online](https://biblioteca.asfan.online/) — bibliothèque virtuelle (fonds Turcu + ASFAN)
 - [harta.asfan.online](https://harta.asfan.online/) — carte interactive collaborative
 - [cronologia.asfan.online](https://cronologia.asfan.online/) — calendrier des événements (OpenWebCalendar)
 - [enciclopedia.asfan.online](https://enciclopedia.asfan.online/) — compendium rationnel-scientifique, plus de 200 entrées : cas historiques, institutions, concepts, chercheurs, méthodologie
@@ -35,7 +35,7 @@ Les organisations partenaires et les ressources de FAN — celles avec lesquelle
 
 - *European Journal of UFO and Abduction Studies* (Southampton, 1999–2003)
 - *Magazin Istoric* (article d’Arama de 1968)
-- *Flying Saucer Review* vol. 53/1, printemps 2008 (profil de FAN)
+- *Flying Saucer Review* vol. 53/1, printemps 2008 (profil de ASFAN)
 - *La Gazette Fortéenne* vol. I, 2002 (Ion Hobana)
 
 ## Nos canaux

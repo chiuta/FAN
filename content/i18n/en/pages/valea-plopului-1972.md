@@ -2,7 +2,7 @@
 title: Valea Plopului 1972 · UAP Explorer
 ---
 
-**Valea Plopului 1972 · UAP Explorer** is a web app by ASFAN-România (the FAN Encyclopedia) that reconstructs in 3D an alleged UAP landing in Romania in 1972. The page presents it as fiction or speculation: the claims have not been independently verified, and the names of real people are replaced by initials. For the case itself, see also the article [Valea Plopului – 2–6 September 1972](#/articol/valea-plopului-2-6-septembrie-1972).
+**Valea Plopului 1972 · UAP Explorer** is a web app by ASFAN-România (the ASFAN Encyclopedia) that reconstructs in 3D an alleged UAP landing in Romania in 1972. The page presents it as fiction or speculation: the claims have not been independently verified, and the names of real people are replaced by initials. For the case itself, see also the article [Valea Plopului – 2–6 September 1972](#/articol/valea-plopului-2-6-septembrie-1972).
 
 ## What it contains
 

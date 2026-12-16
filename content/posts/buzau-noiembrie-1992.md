@@ -27,7 +27,7 @@ Ajunși de urgență la unitate, piloții buzoieni au raportat incidentul comand
 
 *„De dimineața, am fost chemați la raport în biroul comandantului, unde ne aștepta și generalul Alexandru. Nu ne-a spus decât – domnilor, fiți atenți ce vorbiți pentru că azi noapte nu ați văzut nimic! M-ați înțeles? N-ați văzut nimic. Și a făcut un gest ca și cum și-ar trage fermoarul peste gura. Din asta am dedus că trebuie să ne ținem gura, lucru pe care l-am și făcut până acum***”**, a spus comandorul Smoleanu.
 
-Fostul pilot de vânătoare a ținut să rupa tăcerea despre aceasta întâlnire, într-un interviu acordat în 2012 jurnalistului Florin Mitu, de la publicația *Știri de Buzău* și apoi prin declarațiile făcute către investigatorii FAN.
+Fostul pilot de vânătoare a ținut să rupa tăcerea despre aceasta întâlnire, într-un interviu acordat în 2012 jurnalistului Florin Mitu, de la publicația *Știri de Buzău* și apoi prin declarațiile făcute către investigatorii ASFAN.
 
 Obișnuit cu senzațiile false în zbor și cu tot felul de iluzii optice, comandorul Smoleanu nu-și poate explica fenomenul pe care l-a trăit în urma cu două decenii. El este convins ca și acum, după mai bine de 20 de ani, și-a asumat un risc când a hotărât să vorbească despre acest incident. După ce au apărut în presa primele sale relatări, a primit „niște telefoane”. Nu a fost plăcut, dar refuza să discute mai mult despre acest subiect.*Și adăuga: „Nu pot să vă dau numele colegilor pentru că nu-mi pot asuma niciun risc pentru ei. Eu am ales să vorbesc pentru că nu înțeleg nici acum de ce a fost atâta secretomanie vizavi de acest incident”*.
 

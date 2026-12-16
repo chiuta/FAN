@@ -2,7 +2,7 @@
 title: Films and video material
 ---
 
-FAN has produced or taken part in **video material** available on YouTube ([youtube.com/asfanufo](https://www.youtube.com/asfanufo)). Listed in descending order of views.
+ASFAN has produced or taken part in **video material** available on YouTube ([youtube.com/asfanufo](https://www.youtube.com/asfanufo)). Listed in descending order of views.
 
 ## Videos on the YouTube channel
 

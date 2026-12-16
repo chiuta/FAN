@@ -157,9 +157,9 @@ Pour plusieurs raisons, notre association ne considère pas la recherche de ce c
 
 - il pourrait aussi exister un lien possible avec d’autres cas de la zone (Cerțești, zone de courbure des Carpates, etc.).
 
-L’association FAN se propose de poursuivre les investigations tant dans ce cas insolite, mystérieux, que dans d’autres cas roumains, sérieux, pour lesquels nous attendons des signalements même de votre part.
+L’association ASFAN se propose de poursuivre les investigations tant dans ce cas insolite, mystérieux, que dans d’autres cas roumains, sérieux, pour lesquels nous attendons des signalements même de votre part.
 
-Ce qui précède représente la conférence FAN tenue en décembre 2001 à la Maison de la culture des étudiants de Bucarest.
+Ce qui précède représente la conférence ASFAN tenue en décembre 2001 à la Maison de la culture des étudiants de Bucarest.
 
  
 

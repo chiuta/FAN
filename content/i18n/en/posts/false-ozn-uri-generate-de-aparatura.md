@@ -23,7 +23,7 @@ Photographs and film footage sometimes show luminous orbs, opaque or transparent
 
  Another film of this type was made by V.N. from Brăila, in November 2015. Two strange luminous spots seem to float to and fro through the yard of his house. [One of the recordings was put on YouTube](https://www.youtube.com/watch?feature=player_embedded&v=GDNBZN6x77I). Unfortunately, these too are spiders. The author observes, quite naturally, that although he had a dog and four cats, no animal behaved strangely on the nights of the apparitions. What is more, two passers-by appear in the images. They do not seem to notice the luminous spheres either. What seems stranger to us, however, is that the owner claims, [on the KanalD television channel](http://www.kanald.ro/aparitie-ciudata-la-braila--un-corp-foarte-luminat--care-la-un-moment--dat-se-divide-a-fost-surprins-de-camerele-de-supraveghere-ale-unui--localnic_58273.html#sthash.FsfpWe8Q.GzsoA5a0.dpuf), that he went out into the yard and tried to drive the little UFOs away with a broom, but not only did they not move away, they were untouchable. We also doubt that the witness saw them at all.
 
- We note in conclusion that, over the years, at FAN we have received several similar films, all due to spiders.
+ We note in conclusion that, over the years, at ASFAN we have received several similar films, all due to spiders.
 
   
 

@@ -157,9 +157,9 @@ For several reasons our association does not consider the investigation of this 
 
 - there could also be a possible link with other cases in the area (Certești, the Carpathian bend area, etc.).
 
-The FAN Association intends to continue its investigations both in this unusual, mysterious case and in other serious Romanian cases, for which we await reports, even from you.
+The ASFAN Association intends to continue its investigations both in this unusual, mysterious case and in other serious Romanian cases, for which we await reports, even from you.
 
-The above represents the FAN Conference held in December 2001 at the Bucharest Students’ Cultural Centre.
+The above represents the ASFAN Conference held in December 2001 at the Bucharest Students’ Cultural Centre.
 
  
 

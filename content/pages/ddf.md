@@ -32,4 +32,4 @@ Pentru prezentarea completă, vezi secțiunea [Opinii și ipoteze §05.3](#opini
 
 ## Comunicare
 
-Corespondența cu Dan D. Farcaș se poate face prin canalul oficial FAN: [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com).
+Corespondența cu Dan D. Farcaș se poate face prin canalul oficial ASFAN: [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com).

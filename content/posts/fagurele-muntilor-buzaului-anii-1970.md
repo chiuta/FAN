@@ -13,4 +13,4 @@ Autor articol: **Gheorghe Cohal**. Martor anonim (AV), anii 1970, a găsit un ob
 
 **Structură internă:** țevi mici pătrate cu pereți de ~1 mm, material aparent silicat. La microscop: *micro-sfere colorate* (alb, negru, auriu, roșu, verde, albastru, galben) integrate în „faguri”.
 
-**Investigația FAN (1999):** Gheorghe Cohal + Harald Alexandrescu. Consultări: Facultatea de Geologie, Muzeul Grigore Antipa, Institutul pentru Metale Rare — niciun rezultat.
+**Investigația ASFAN (1999):** Gheorghe Cohal + Harald Alexandrescu. Consultări: Facultatea de Geologie, Muzeul Grigore Antipa, Institutul pentru Metale Rare — niciun rezultat.

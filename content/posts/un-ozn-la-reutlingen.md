@@ -21,7 +21,7 @@ http://www.youtube.com/watch?v=yefcVOd5YHY
 
  
 
-Pe 25 august, Sorin Ghilea, de la Arad, afiliat FAN, a comentat, într-o emisiune difuzată de trei televiziuni din vestul României, filmele. A participat la discuții, prin telefon, și Dan Farcaș din București. Filmul emisiunii poate fi urmărit la adresa:
+Pe 25 august, Sorin Ghilea, de la Arad, afiliat ASFAN, a comentat, într-o emisiune difuzată de trei televiziuni din vestul României, filmele. A participat la discuții, prin telefon, și Dan Farcaș din București. Filmul emisiunii poate fi urmărit la adresa:
 
 http://www.baricada.ro/preview_arhiva_video.php?id=1184&keepThis=true&TB_iframe=true&height=550&width=760
 

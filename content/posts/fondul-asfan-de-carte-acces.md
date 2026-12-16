@@ -1,5 +1,5 @@
 ---
-title: Fondul FAN de carte — acces
+title: Fondul ASFAN de carte — acces
 date: 1900-01-01
 tags: Evenimente
 summary: Adresa bibliotecii publice — București, Sector 3, Bd. Octavian Goga nr. 6, Bl. M25. Transport — tramvai 19, 23, 27 (stația Octavian Goga); autobuz 104, 123, 124 (stația Bd. Mircea Vodă), 133 (stația Bd. Octavian Goga). Program — Luni 09 —00

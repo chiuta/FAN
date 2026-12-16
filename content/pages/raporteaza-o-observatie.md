@@ -2,7 +2,7 @@
 title: Raportați o observație
 ---
 
-Dacă ați fost martor al unui fenomen aerospațial pe care nu îl puteți explica, vă rugăm să ne contactați. Fiecare raport primește tratament confidențial. FAN nu publică identitatea martorilor fără acord scris.
+Dacă ați fost martor al unui fenomen aerospațial pe care nu îl puteți explica, vă rugăm să ne contactați. Fiecare raport primește tratament confidențial. ASFAN nu publică identitatea martorilor fără acord scris.
 
 - **[VEGHE — raportare.asfan.online](https://raportare.asfan.online/)** — platforma nouă de raportare ASFAN (cea veche nu mai funcționează): aplicație gratuită, open source și fără urmărire; lucrează offline, în browser sau pe telefon (Android/iOS), elimină datele EXIF/GPS din fotografii, exportă în CSV/JSON/HTML și permite raportarea anonimă.
 

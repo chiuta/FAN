@@ -36,9 +36,9 @@ Aceiași istorici au comandat și o analiză cu Raze X (Roentgen) într-un labor
 
 În partea a III-a vom prezenta mărturia unor martori oculari direct implicați în traseul Piesei de la Aiud. Desigur, este vorba de o nouă premieră absolută, deși persoanele erau la vedere și erau dispuse să vorbească. Ar fi trebuit să fie intervievați de mult, foarte mult timp. Dar, ...
 
- **NB**. Într-o discuție particulară avută cu Dl. Dan D. Farcaș, președintele FAN, înaintea publicării primei părți a mini-serialului nostru, acesta s-a arătat contrariat de formularea «Am ales să protejăm identitatea sursei pentru a o feri de o anumită ”fauna”».
+ **NB**. Într-o discuție particulară avută cu Dl. Dan D. Farcaș, președintele ASFAN, înaintea publicării primei părți a mini-serialului nostru, acesta s-a arătat contrariat de formularea «Am ales să protejăm identitatea sursei pentru a o feri de o anumită ”fauna”».
 
- La scurtă vreme după publicarea materialului pe FB FAN, un individ agramat ne-a validat alegerea printr-un comentariu ridicol, provenit aparent dintr-o neînțelegere a contextului:
+ La scurtă vreme după publicarea materialului pe FB ASFAN, un individ agramat ne-a validat alegerea printr-un comentariu ridicol, provenit aparent dintr-o neînțelegere a contextului:
 
  ”Marius Stan: *bine ați făcut ca protejați identitatea proiectantului, îl făceați de râs*”.
 

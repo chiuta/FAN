@@ -32,4 +32,4 @@ For the full treatment, see the [Views & hypotheses §05.3](#opinii) section. Ce
 
 ## Communication
 
-Correspondence with Dan D. Farcaș can be addressed via the official FAN channel: [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com).
+Correspondence with Dan D. Farcaș can be addressed via the official ASFAN channel: [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com).

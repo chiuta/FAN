@@ -2,11 +2,11 @@
 title: Contact
 ---
 
-If you would like to report a sighting or take part in FAN's activities, please use any of the channels below.
+If you would like to report a sighting or take part in ASFAN's activities, please use any of the channels below.
 
 ## Postal address
 
-„Admiral Vasile Urseanu” Astronomical Observatory Bd. Lascăr Catargiu 21 010662 Bucharest *attention line: "pentru FAN"*
+„Admiral Vasile Urseanu” Astronomical Observatory Bd. Lascăr Catargiu 21 010662 Bucharest *attention line: "pentru ASFAN"*
 
 ## Phones
 
@@ -18,4 +18,4 @@ Email: [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com) Facebook: [facebook.com/a
 
 ## International representation
 
-FAN is Romania's national representative within the **International Coalition for Extraterrestrial Research** ([icer.network](https://icer.network/)).
+ASFAN is Romania's national representative within the **International Coalition for Extraterrestrial Research** ([icer.network](https://icer.network/)).

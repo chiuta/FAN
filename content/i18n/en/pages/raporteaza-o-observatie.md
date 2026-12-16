@@ -2,7 +2,7 @@
 title: Report a sighting
 ---
 
-If you have witnessed an aerospace phenomenon you cannot explain, please get in touch. Every report is handled in confidence. FAN does not publish a witness's identity without written consent.
+If you have witnessed an aerospace phenomenon you cannot explain, please get in touch. Every report is handled in confidence. ASFAN does not publish a witness's identity without written consent.
 
 - **[VEGHE — raportare.asfan.online](https://raportare.asfan.online/)** — ASFAN's new reporting platform (the old one no longer works): a free, open-source, tracking-free app; works offline, in the browser or on a phone (Android/iOS), strips EXIF/GPS data from photos, exports to CSV/JSON/HTML and allows anonymous reporting.
 

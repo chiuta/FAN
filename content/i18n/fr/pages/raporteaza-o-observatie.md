@@ -2,7 +2,7 @@
 title: Signaler une observation
 ---
 
-Si vous avez été témoin d’un phénomène aérospatial que vous ne pouvez pas expliquer, contactez-nous. Chaque signalement est traité de manière confidentielle. FAN ne publie pas l’identité d’un témoin sans son consentement écrit.
+Si vous avez été témoin d’un phénomène aérospatial que vous ne pouvez pas expliquer, contactez-nous. Chaque signalement est traité de manière confidentielle. ASFAN ne publie pas l’identité d’un témoin sans son consentement écrit.
 
 - **[VEGHE — raportare.asfan.online](https://raportare.asfan.online/)** — la nouvelle plateforme de signalement d’ASFAN (l’ancienne ne fonctionne plus) : application gratuite, open source et sans traçage ; fonctionne hors ligne, dans le navigateur ou sur téléphone (Android/iOS), supprime les données EXIF/GPS des photos, exporte en CSV/JSON/HTML et permet le signalement anonyme.
 

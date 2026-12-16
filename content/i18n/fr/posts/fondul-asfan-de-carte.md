@@ -1,9 +1,9 @@
 ---
-title: Le fonds de livres de FAN
-summary: ASFAN-România met à la disposition du public un fonds à usage interne et la bibliothèque publique FAN, avec plus de 200 livres d’ufologie et de domaines connexes, au sein de la Bibliothèque métropolitaine de Bucarest, filiale Emil Gârleanu, horaire : lun…
+title: Le fonds de livres de ASFAN
+summary: ASFAN-România met à la disposition du public un fonds à usage interne et la bibliothèque publique ASFAN, avec plus de 200 livres d’ufologie et de domaines connexes, au sein de la Bibliothèque métropolitaine de Bucarest, filiale Emil Gârleanu, horaire : lun…
 ---
 
-ASFAN-România met à la disposition du public un **Fonds à usage interne** et la **Bibliothèque publique FAN**, avec plus de 200 livres d’ufologie et de domaines connexes, au sein de la Bibliothèque métropolitaine de Bucarest, filiale Emil Gârleanu, horaire : lundi 9 h 00-16 h 00 ; mardi - vendredi 9 h 00-19 h 00 ; samedi 9 h 00-13 h 00
+ASFAN-România met à la disposition du public un **Fonds à usage interne** et la **Bibliothèque publique ASFAN**, avec plus de 200 livres d’ufologie et de domaines connexes, au sein de la Bibliothèque métropolitaine de Bucarest, filiale Emil Gârleanu, horaire : lundi 9 h 00-16 h 00 ; mardi - vendredi 9 h 00-19 h 00 ; samedi 9 h 00-13 h 00
  Téléphone : + 4 021 539.65.22
  Adresse et moyens de transport : Bucarest, secteur 3 : Bd. Octavian Goga 6, Bl. M25 ; tramway : 19, 23, 27 – arrêt Octavian Goga ; autobus : 104, 123, 124 – arrêt Bulevardul Mircea Vodă ; 133 – arrêt Bulevardul Octavian Goga.
 Les livres de la bibliothèque publique sont les suivants :
@@ -1133,9 +1133,9 @@ Les livres de la bibliothèque publique sont les suivants :
  Conspiratia tacerii OZN  
  SAMIZDAT 
    
-**Le fonds de livres de FAN**, constitué à partir du don de Călin Turcu, mais aussi d’autres sources, peut être consulté par les personnes intéressées.
+**Le fonds de livres de ASFAN**, constitué à partir du don de Călin Turcu, mais aussi d’autres sources, peut être consulté par les personnes intéressées.
 Les conditions d’accès peuvent être obtenues par un message au 0722859591
-Pour le moment, cette bibliothèque contient les livres de la liste ci-dessous (plus de 650), par ordre alphabétique des auteurs. Le fonds de FAN comprend aussi un grand nombre de revues, de cassettes et de dossiers.
+Pour le moment, cette bibliothèque contient les livres de la liste ci-dessous (plus de 650), par ordre alphabétique des auteurs. Le fonds de ASFAN comprend aussi un grand nombre de revues, de cassettes et de dossiers.
 
 -
  Auteur 

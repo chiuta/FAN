@@ -5,7 +5,7 @@ summary: Les 29 et 30 novembre 2003, notre association s’est rendue dans le vi
 
 Les 29-30 novembre 2003 a eu lieu un déplacement de la part de notre association dans le village de Pupezeni (commune de Bălășești, département de Galați), situé à 20 km à l’est de la ville de Bârlad et à 10 km au nord de la localité de Cerțești. Le village de Pupezeni compte environ 50 maisons et 350 âmes isolées entre des collines en partie couvertes de forêts. Les gens sont très aimables et accueillants, simples descendants des paysans libres d’autrefois, aux visages sereins, tranquilles et purs, imperturbables dans la foi et les coutumes ancestrales, comme le paysage environnant, qui induit une détente particulière chez celui qui visite ces lieux pour la première fois.
 
-Suite aux signalements répétés faits par M. Ionel Constantinescu, employé à la télévision roumaine et originaire de Pupezeni, MM. Gheorghe Cohal et Ion Nutu, membres de FAN, se sont rendus les 29-30 novembre 2003 dans la localité mentionnée plus haut pour enquêter et éventuellement enregistrer des phénomènes lumineux observés par les habitants aux environs du village.
+Suite aux signalements répétés faits par M. Ionel Constantinescu, employé à la télévision roumaine et originaire de Pupezeni, MM. Gheorghe Cohal et Ion Nutu, membres de ASFAN, se sont rendus les 29-30 novembre 2003 dans la localité mentionnée plus haut pour enquêter et éventuellement enregistrer des phénomènes lumineux observés par les habitants aux environs du village.
 
 Le départ de Bucarest s’est fait vers 8 h le matin du 29 novembre, accompagnés de M. Ionel Constantinescu. Nous sommes arrivés au village à 15 h et, immédiatement après l’installation, nous avons effectué un déplacement dans la zone pour prendre contact avec les environs et avec les personnes qui, tout à fait par hasard, avaient vu des lumières nocturnes et n’avaient pu leur donner d’explication plausible sur le moment.
 
@@ -107,7 +107,7 @@ Le témoin suivant a été Mircea Manole, qui a remarqué presque chaque semaine
 
 Le temps prévu pour le premier déplacement au village de Pupezeni étant épuisé, nous avons pris congé et nous nous sommes dirigés vers Bucarest vers 18 h, non sans avoir présenté à nos hôtes les enregistrements vidéo réalisés.
 
-L’équipement technique de l’équipe FAN comprenait : caméra vidéo, dictaphone, boussole, détecteur de radiations, détecteur de métaux.
+L’équipement technique de l’équipe ASFAN comprenait : caméra vidéo, dictaphone, boussole, détecteur de radiations, détecteur de métaux.
 
  
 
@@ -141,4 +141,4 @@ Conclusions :
 
 Note
 
-Des phénomènes comme ceux ci-dessus ont été signalés aussi au cours des années suivantes, selon M. Ionel Constantinescu, qui a visité plusieurs fois le village, mais FAN n’a plus mené d’enquêtes. La cassette vidéo du déplacement se trouve au siège de FAN.
+Des phénomènes comme ceux ci-dessus ont été signalés aussi au cours des années suivantes, selon M. Ionel Constantinescu, qui a visité plusieurs fois le village, mais ASFAN n’a plus mené d’enquêtes. La cassette vidéo du déplacement se trouve au siège de ASFAN.

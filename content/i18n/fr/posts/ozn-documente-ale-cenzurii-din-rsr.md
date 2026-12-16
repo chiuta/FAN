@@ -1,9 +1,9 @@
 ---
 title: OVNI. Documents de la Censure de la RSR
-summary: Le collaborateur de FAN Ionuț Musceleanu a trouvé dans les archives des documents exceptionnels sur la censure en Roumanie du phénomène OVNI et des phénomènes connexes. Voici son article à ce sujet, accompagné d’illustrations —
+summary: Le collaborateur de ASFAN Ionuț Musceleanu a trouvé dans les archives des documents exceptionnels sur la censure en Roumanie du phénomène OVNI et des phénomènes connexes. Voici son article à ce sujet, accompagné d’illustrations —
 ---
 
-Le collaborateur de FAN **Ionuț Musceleanu** a trouvé dans les archives des documents exceptionnels sur la censure en Roumanie du phénomène OVNI et des phénomènes connexes. Voici son article à ce sujet, accompagné d’illustrations :
+Le collaborateur de ASFAN **Ionuț Musceleanu** a trouvé dans les archives des documents exceptionnels sur la censure en Roumanie du phénomène OVNI et des phénomènes connexes. Voici son article à ce sujet, accompagné d’illustrations :
 
              La relation de l’ancien régime avec la thématique du phénomène OVNI a été ambiguë, fluide et opportuniste. Nous sommes en mesure de présenter, **en première absolue**, des documents d’archives qui prouvent la censure des informations relatives aux OVNI dans la République socialiste de Roumanie.
 

@@ -1,7 +1,7 @@
 ---
 title: Investigatiiile A.S.F.A.N. din zona PUPEZENI, com. BALASESTI, jud. GALATI
 date: 2014-02-13
-tags: Investigații FAN
+tags: Investigații ASFAN
 summary: In zilele de 29-30 noiembrie 2003 a avut loc o deplasare din partea asociatiei noastre in satul Pupezeni , situat la 20 de km est de orasul Barlad si la 10 km nord de localitatea Certesti. Satul Pupezeni este alcatuit din aproxima
 cover: /media/pupezeni1.jpg
 source: https://asfanufo.ro/index.php/investigatii-asfan/118-investigatiiile-a-s-f-a-n-din-zona-pupezeni-com-balasesti-jud-galati
@@ -10,7 +10,7 @@ draft: false
 
 In zilele de 29-30 noiembrie 2003 a avut loc o deplasare din partea asociatiei noastre in satul Pupezeni ( com. Balasesti, jud Galati ), situat la 20 de km est de orasul Barlad si la 10 km nord de localitatea Certesti. Satul Pupezeni este alcatuit din aproximativ 50 de case si 350 de suflete izolate intre dealuri partial acoperite de paduri. Oamenii sunt foarte amabili si primitori, urmasi simpli ai razesilor de odinioara, cu fetele senine, linistite si pure, imperturbabili in credinta si obiceiurile strabune, la fel ca si peisajul din jur care induce o relaxare deosebita celui ce viziteaza pentru prima data aceste locuri.
 
-La sesizarile repetate facute de catre d-l Ionel Constantinescu, lucrator in cadrul televiziunii romane si originar din Pupezeni, domnii Gheorghe Cohal si Ion Nutu, membri FAN, s-au deplasat in zilele de 29-30 noiembrie 2003 in localitatea mai sus mentionata pentru a investiga si eventual inregistra fenomene luminoase observate de localnici in imprejurimile satului.
+La sesizarile repetate facute de catre d-l Ionel Constantinescu, lucrator in cadrul televiziunii romane si originar din Pupezeni, domnii Gheorghe Cohal si Ion Nutu, membri ASFAN, s-au deplasat in zilele de 29-30 noiembrie 2003 in localitatea mai sus mentionata pentru a investiga si eventual inregistra fenomene luminoase observate de localnici in imprejurimile satului.
 
 Plecarea din Bucuresti s-a facut in jurul orei 08 in dimineata zilei de 29 noiembrie fiind insotiti de d-l Ionel Constantinescu. Am sosit in sat la ora 15 si imediat dupa cazare, am efectuat o deplasare in zona pentru a lua contact cu imprejurimile si cu persoanele care in mod cu totul intamplator au vazut lumini nocturne si carora nu le-au putut da explicatii plauzibile in momentul respectiv.
 
@@ -112,7 +112,7 @@ Urmatorul martor a fost Mircea Manole care a sesizat aproape in fiecare saptaman
 
 Timpul planificat pentru prima deplasare in satul Pupezeni fiind epuizat, ne-am luat ramas bun si ne-am indreptat spre Bucuresti in jurul orei 18, nu inainte de a prezenta gazdelor noastre inregistrarile video realizate.
 
-Dotarea tehnica a echipei FAN a constat in: camera video, reportofon, busola, detector de radiatii, detector de metale.
+Dotarea tehnica a echipei ASFAN a constat in: camera video, reportofon, busola, detector de radiatii, detector de metale.
 
  
 
@@ -146,4 +146,4 @@ Concluzii:
 
 Nota
 
-Fenomene ca cele de mai sus au fost semnalate si in cursul anilor urmatori, conform d-lui Ionel Constantinescu, care a vizitat de mai multe ori satul, dar nu s-au mai facut investigatii din partea FAN. Caseta video a deplasarii se afla la sediul FAN.
+Fenomene ca cele de mai sus au fost semnalate si in cursul anilor urmatori, conform d-lui Ionel Constantinescu, care a vizitat de mai multe ori satul, dar nu s-au mai facut investigatii din partea ASFAN. Caseta video a deplasarii se afla la sediul ASFAN.

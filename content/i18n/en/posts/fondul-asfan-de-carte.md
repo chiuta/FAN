@@ -1,9 +1,9 @@
 ---
-title: The FAN book collection
-summary: ASFAN-România offers the public an internal-use collection and the FAN public library, with over 200 books on ufology and related fields, within the Bucharest Metropolitan Library, Emil Gârleanu branch, schedule: Mon…
+title: The ASFAN book collection
+summary: ASFAN-România offers the public an internal-use collection and the ASFAN public library, with over 200 books on ufology and related fields, within the Bucharest Metropolitan Library, Emil Gârleanu branch, schedule: Mon…
 ---
 
-ASFAN-România makes available to the public an **internal-use collection** and the **FAN public library**, with over 200 books on ufology and related fields, within the Bucharest Metropolitan Library, Emil Gârleanu branch, opening hours: Monday 09:00–16:00; Tuesday – Friday 09:00–19:00; Saturday 09:00–13:00
+ASFAN-România makes available to the public an **internal-use collection** and the **ASFAN public library**, with over 200 books on ufology and related fields, within the Bucharest Metropolitan Library, Emil Gârleanu branch, opening hours: Monday 09:00–16:00; Tuesday – Friday 09:00–19:00; Saturday 09:00–13:00
  Telephone: + 4 021 539.65.22
  Address and transport: Bucharest, Sector 3: Bd. Octavian Goga 6, Bl. M25; tram: 19, 23, 27 – Octavian Goga stop; bus: 104, 123, 124 – Bulevardul Mircea Vodă stop; 133 – Bulevardul Octavian Goga stop.
 The books in the public library are the following:
@@ -1133,9 +1133,9 @@ The books in the public library are the following:
  Conspiratia tacerii OZN  
  SAMIZDAT 
    
-**The FAN book collection**, created from the donation of Călin Turcu but also from other sources, can be consulted by those interested.
+**The ASFAN book collection**, created from the donation of Călin Turcu but also from other sources, can be consulted by those interested.
 The conditions of access can be learned by sending a message to 0722859591
-For the time being, this library holds the books in the list below (over 650), in alphabetical order of authors. The FAN collection also contains a large number of magazines, cassettes and files.
+For the time being, this library holds the books in the list below (over 650), in alphabetical order of authors. The ASFAN collection also contains a large number of magazines, cassettes and files.
 
 -
  Author 

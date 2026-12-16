@@ -1,9 +1,9 @@
 ---
 title: ICER – International Coalition for Extraterrestrial Research
-summary: A new global UFO organisation has been launched — the International Coalition for Extraterrestrial Research — in which Romania and FAN are represented.
+summary: A new global UFO organisation has been launched — the International Coalition for Extraterrestrial Research — in which Romania and ASFAN are represented.
 ---
 
-A new global UFO organisation has been launched - **the International Coalition for Extraterrestrial Research (ICER), in which Romania and FAN are represented.**
+A new global UFO organisation has been launched - **the International Coalition for Extraterrestrial Research (ICER), in which Romania and ASFAN are represented.**
 
  SEE: [**[https://www.icerassociation.org](https://www.icerassociation.org/knowledge/contact-phenomenon)**](https://icer.network/)
  ICER is a non-profit organisation made up of scientists, academics and leading researchers of the UFO/UAP phenomenon (Unidentified Aerospace Phenomena) from 27 countries on 5 continents, who are unanimous in recognising that we are not alone in the Cosmos.
@@ -38,4 +38,4 @@ A new global UFO organisation has been launched - **the International Coalition 
 
  Gary Heseltine (United Kingdom), ICER Vice-President Tel: 0044 7970 364368
 
- ICER Representative for Romania and FAN President Dan D. Farcaș. Deputy ICER Representative and FAN Vice-President Adrian Urzică: 0727783893, 0721155560
+ ICER Representative for Romania and ASFAN President Dan D. Farcaș. Deputy ICER Representative and ASFAN Vice-President Adrian Urzică: 0727783893, 0721155560
