@@ -1,0 +1,8 @@
+---
+title: Is there a link between the Sânziene and the UFO phenomenon? The myth of the ielele
+summary: Parallels between the ielele of Romanian folklore and the UFO phenomenon, with the Vasile Pricop case (1948) from the book "UFOs over Romania".
+---
+
+Romanian Christians celebrate Sânziene on 24 June; according to popular belief, on the night of 23 to 24 June the heavens open and the Sânziene dance. Closer to the UFO phenomenon, in folklore, are the ielele: supernatural female beings, nocturnal, who fly without wings, dance in a round, leave burnt circles in the grass, scorched trees, touch people with sleep, abductions and "madness". Victor Kernbach and Nicolae Densușianu recorded such beliefs. Dan D. Farcaș notes similarities with the UFO phenomenon: night apparitions, aerial origin, luminous rotation, the burnt circle, attraction to water, the affecting of trees, sounds, speed, abduction and the sexual and punitive component.
+
+Example investigated by Gabriel Tudor: in 1948 the young Vasile Pricop (17), returning on horseback from a dance with two friends, at dawn, in Valea Miului (near Prundu, 35 km south of Bucharest), saw "fiery" coils, heard a strange melody and, in a lit clearing, five tall women (~2 m), blonde, in white, dancing in a round. His two friends joined; Pricop resisted, fell asleep and woke in a field near Căscioarele, about 15 km away. His friends were found dead, with no traces of violence; Pricop was investigated and the file closed. For two years grass did not grow there again. Tudor also found a "plain of the ielele" at Valea Popii (Argeș), Nucet hill, with dozens of observations of lights and a circle in the grass of ~2.5 m that persisted two years. Source: "UFOs over Romania", Dan D. Farcaș, p. 227.
