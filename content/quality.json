@@ -1,17 +1,17 @@
 {
  "audit": {
-  "date": "2026-12-15",
-  "tool": "Lighthouse 12, emulare mobil, rețea 4G încetinită, CPU ×4",
+  "date": "2026-12-18",
+  "tool": "Lighthouse 12.8.2, emulare mobil, rețea 4G încetinită, CPU ×4",
   "scores": {
-   "performance": 97,
+   "performance": 31,
    "accessibility": 100,
-   "bestPractices": 100,
+   "bestPractices": 96,
    "seo": 100
   },
   "metrics": {
-   "fcp": 1.1,
-   "lcp": 2.0,
-   "tbt": 110,
+   "fcp": 28.3,
+   "lcp": 28.5,
+   "tbt": 1236,
    "cls": 0
   }
  },
