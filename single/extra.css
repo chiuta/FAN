@@ -420,7 +420,7 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
 [data-theme=asfan] .ro-tags a{display:block;border:1px solid rgba(0,0,0,.18);padding:8px 15px;margin:0 -1px -1px 0;color:#1b1714;text-decoration:none;font-size:16px}[data-theme=asfan] .ro-tags a:hover{background:#1b1714;color:#fff}
 [data-theme=asfan] .ro-soc{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 [data-theme=asfan] .ro-soc a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font:700 18px Arial,sans-serif}
-[data-theme=asfan] .ro-soc .fb{background:#1877f2}[data-theme=asfan] .ro-soc .fg{background:#0a5bc4}[data-theme=asfan] .ro-soc .yt{background:#f00}[data-theme=asfan] .ro-soc .ml{background:#1b1714}
+[data-theme=asfan] .ro-soc .fb{background:#1877f2}[data-theme=asfan] .ro-soc .fg{background:#0a5bc4}[data-theme=asfan] .ro-soc .yt{background:#f00}[data-theme=asfan] .ro-soc .ml{background:#1b1714}[data-theme=asfan] .ro-soc .tk{background:#010101}
 [data-theme=asfan] .ro-lg{display:flex;gap:.5rem;flex-wrap:wrap;margin:0}[data-theme=asfan] .ro-lg a{background:#ece4d2;border:1px solid #c9bfa6;padding:6px 14px;text-decoration:none;color:#1b1714}[data-theme=asfan] .ro-lg a[aria-current]{background:#1b1714;color:#fff}
 /* articol, formulare, subsol */
 [data-theme=asfan] .post,[data-theme=asfan] .page{color:#1b1714}[data-theme=asfan] .post a:not(.btn),[data-theme=asfan] .page a:not(.btn){color:#6b2a1c}
@@ -532,7 +532,7 @@ html[data-theme=metamorfoza]{animation:accmorph 56s linear infinite}
 [data-theme=asfanufo] .ro-tags a{display:block;border:1px solid rgba(0,0,0,.18);padding:8px 15px;margin:0 -1px -1px 0;color:#222;text-decoration:none;font-size:16px}[data-theme=asfanufo] .ro-tags a:hover{background:#173160;color:#fff}
 [data-theme=asfanufo] .ro-soc{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 [data-theme=asfanufo] .ro-soc a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;text-decoration:none;font:700 18px Arial,sans-serif}
-[data-theme=asfanufo] .ro-soc .fb{background:#1877f2}[data-theme=asfanufo] .ro-soc .fg{background:#0a5bc4}[data-theme=asfanufo] .ro-soc .yt{background:#f00}[data-theme=asfanufo] .ro-soc .ml{background:#222}
+[data-theme=asfanufo] .ro-soc .fb{background:#1877f2}[data-theme=asfanufo] .ro-soc .fg{background:#0a5bc4}[data-theme=asfanufo] .ro-soc .yt{background:#f00}[data-theme=asfanufo] .ro-soc .ml{background:#222}[data-theme=asfanufo] .ro-soc .tk{background:#010101}
 [data-theme=asfanufo] .ro-lg{display:flex;gap:.5rem;flex-wrap:wrap;margin:0}[data-theme=asfanufo] .ro-lg a{background:#f2f2f2;border:1px solid #b8c0d0;padding:6px 14px;text-decoration:none;color:#222}[data-theme=asfanufo] .ro-lg a[aria-current]{background:#173160;color:#fff}
 /* articol, formulare, subsol */
 [data-theme=asfanufo] .post,[data-theme=asfanufo] .page{color:#222}[data-theme=asfanufo] .post a:not(.btn),[data-theme=asfanufo] .page a:not(.btn){color:#173160}

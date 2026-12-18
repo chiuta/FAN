@@ -14,7 +14,7 @@ Observatoire astronomique « Amiral Vasile Urseanu » Bd. Lascăr Catargiu 21 01
 
 ## E-mail et canaux publics
 
-E-mail : [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com) Facebook : [facebook.com/asfanufo](https://www.facebook.com/asfanufo/) YouTube : [youtube.com/asfanufo](https://www.youtube.com/asfanufo) Blog : [asfan-ozn.blogspot.com](https://asfan-ozn.blogspot.com/)
+E-mail : [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com) Facebook : [facebook.com/asfanufo](https://www.facebook.com/asfanufo/) YouTube : [youtube.com/asfanufo](https://www.youtube.com/asfanufo) TikTok : [tiktok.com/@dandezideriufarcas](https://www.tiktok.com/@dandezideriufarcas) Blog : [asfan-ozn.blogspot.com](https://asfan-ozn.blogspot.com/)
 
 ## Représentation internationale
 

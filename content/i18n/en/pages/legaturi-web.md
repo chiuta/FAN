@@ -44,4 +44,5 @@ ASFAN's partner organisations and resources — those we work with, and those to
 - [asfanufo.ro](https://www.asfanufo.ro/) — main site (Joomla)
 - [facebook.com/asfanufo](https://www.facebook.com/asfanufo/)
 - [youtube.com/asfanufo](https://www.youtube.com/asfanufo)
+- [tiktok.com/@dandezideriufarcas](https://www.tiktok.com/@dandezideriufarcas) — ASFAN Romania on TikTok
 - [asfan-ozn.blogspot.com](https://asfan-ozn.blogspot.com/)

@@ -14,7 +14,7 @@ If you would like to report a sighting or take part in ASFAN's activities, pleas
 
 ## Email & public channels
 
-Email: [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com) Facebook: [facebook.com/asfanufo](https://www.facebook.com/asfanufo/) YouTube: [youtube.com/asfanufo](https://www.youtube.com/asfanufo) Blog: [asfan-ozn.blogspot.com](https://asfan-ozn.blogspot.com/)
+Email: [asfanufo@yahoo.com](mailto:asfanufo@yahoo.com) Facebook: [facebook.com/asfanufo](https://www.facebook.com/asfanufo/) YouTube: [youtube.com/asfanufo](https://www.youtube.com/asfanufo) TikTok: [tiktok.com/@dandezideriufarcas](https://www.tiktok.com/@dandezideriufarcas) Blog: [asfan-ozn.blogspot.com](https://asfan-ozn.blogspot.com/)
 
 ## International representation
 
