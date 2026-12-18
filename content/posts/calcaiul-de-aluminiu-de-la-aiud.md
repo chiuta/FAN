@@ -3,7 +3,7 @@ title: Călcâiul de aluminiu de la Aiud
 date: 1900-01-01
 tags: Opinii și ipoteze
 summary: În anul 1973, în centrul Transilvaniei, lângă orașul Aiud, niște muncitori care lucrau la extrasul nisipului dintr-o carieră aflată nu departe de râul Mureș, au găsit la baza malului excavat trei corpuri „ambalate” parcă în înveli
-cover: /media/calcai1.jpg
+cover: /media/calcaimusc1.jpg
 source: https://asfanufo.ro/index.php/opinii-si-ipoteze/119-calcaiul-de-aluminiu-de-la-aiud
 draft: false
 dated: false
@@ -14,7 +14,6 @@ Un specialist chemat de urgență la cariera de nisip a identificat în două di
 
 Îndepărtându-se cu grijă stratul de nisip pietrificat din jurul pieselor, specialiștii clujeni au găsit două fragmente din scheletul unui mastodont tânăr: o bucată din osul unui picior și o bucată de măsea, cât și un obiect cu totul necunoscut, care nu era în niciun caz un topor și nici nu era măcar din piatră: era din metal! Analiza sa detaliată avea să ofere însă surprize și mai interesante.
 
-![calcai1](/media/calcai1.jpg)
 
 Obiectul, lung de circa 20 de centimetri, lat de circa 12,5 cm și gros de 7 cm, prezenta două goluri cilindrice, de diametre diferite, practicate astfel încât golul cu secțiunea mai redusă penetra către baza celuilalt, perpendicular. Golul cu diametrul mai mare prezenta în plus o ovalizare a părții sale inferioare, efect ce părea a fi produs de un ax cu capul rotunjit, cu care s-ar fi asamblat. Pe suprafața sa inferioară cât și lateral, obiectul prezenta urme ale unor lovituri repetate, dintre care unele au fost puternice. Toate detaliile remarcate sugerau faptul că piesa a făcut parte cândva dintr-un ansamblu funcțional și că a fost pierdută dintr-un motiv oarecare, în albia de atunci a râului.
 Mastodonții, asemănători cu elefanții de azi, au trăit începând de acum 34 milioane de ani și au dispărut acum 11 000 de ani. Unele estimări acordau oaselor găsite vechimea de circa un milion de ani.
@@ -24,7 +23,6 @@ Repetatele analize metalografice aveau să ridice semne de întrebare și mai ma
 
  
 
-![calcai3](/media/calcai3.jpg)
 
 Un aspect cu totul neobișnuit era existența unui strat anormal de oxid de aluminiu pe întreaga suprafață a obiectului. Este știut faptul că acest metal se oxidează foarte greu în profunzime, în mod uzual acoperindu-se cu un strat superficial de oxid protector care limitează pătrunderea fenomenului de oxidare în masa metalului. Explicația cea mai plauzibilă pare a fi și din acest punct de vedere vechimea foarte mare a obiectului... Dar aluminiul a fost descoperit în laborator în anul 1825 de către Oersted, și producerea sa pe cale industrială a început abia în 1883... Într-un secol era practic imposibil să se producă un strat de oxid atât de gros.
 De altfel, un specialist din București care a participat la repetarea analizei metalografice scria: „este culmea, dar pare un aluminiu cu structură îmbătrânită, elementele aliate redobândindu-și în parte structurile proprii!”. Dintre persoanele calificate care au văzut piesa respectivă (arheologi, profesori din învățământul superior, ingineri), nimeni nu a putut să identifice obiectul sau să-i găsească vreo asemănare cu un produs al omului în decursul istoriei sale. Excepție a făcut un specialist în tehnica aviatică ce a sugerat că obiectul ar putea fi talpa unuia din suporții de aterizare, de la un aparat de zbor nu prea mare, care în coborâre se așază lent pe sol.
@@ -32,7 +30,6 @@ A zburat deci „cineva”, în timpuri preistorice, prin acele locuri transilva
 Textul de mai sus a fost preluat după cartea lui Florin Gheorghiță Enigme în Galaxie. O echipă, din care făceau parte membrii ASFAN: Ion Nuțu, primar în Roșiori de Vede, și George Cohal, ca și Cristian Pompei de la publicația Lumea Misterelor, a localizat obiectul în Muzeul Național de Istorie al Transilvaniei din Cluj și, în mai 2007, a reușit să aibă acces la fascinantul obiect de aluminiu. Directoarea muzeului: doamna dr. Viorica Crișan, împreună cu d-na Zoia Maxim, au oferit toate lămuririle necesare, copii din ziare și câteva comentarii printate de pe net. Din păcate, din cauze multiple, între care faptul că muzeul se afla în renovare, nu s-au putut prezenta nici actele originale, nici buletinele de analiză efectuate în anii 70.
 S-a mai arătat că obiectul a fost vedeta unei expoziții în muzeu, dar a fost retras după puțin timp de conducerea de atunci a muzeului. Aceeași conducere a refuzat cererea de prezentare a obiectului într-o expoziție din Germania, cerere făcută de renumitul autor și cercetător în paleoastronautică Erich von Däniken.
 
-![calcai2](/media/calcai2.jpg)
 
 S-a mai spus cu această ocazie că unii specialiști au estimat, prin evaluarea stratului de oxid de aluminiu gros de peste un milimetru, că obiectul descoperit la Aiud ar putea avea fantastica vârstă de 250 000 de ani!
 La insistențele echipei de cercetători, „călcâiul de aluminiu” a fost adus de către d-na Zoia Maxim la București, pe platforma Măgurele, pentru analize noi. S-au făcut două seturi de analize, prin două metode diferite. La Institutul Național de Cercetare-Dezvoltare pentru Fizică și Inginerie Nucleară, secția Arheometalurgie. Rezultatele au fost următoarele: aluminiu – 80,5%, staniu – 6,5%, cupru – 6%, siliciu – 4%, zinc – 2%, plumb – 0,5%, stibiu – 0,5%, în plus au fost puse în evidență urme de argint, nichel, mangan și fier. În cadrul Laboratorului de Metalografie al Facultății de Fizică, analiza nedistructivă a unui fragment din obiectul de la Aiud a relevat 97,6% aluminiu, 2,4% staniu și sub 1% alte elemente. Dar, stupoare! Aceasta este o imposibilitate metalurgică! Aluminiul nu aliază cu staniul! Cel puțin asta spun specialiștii.

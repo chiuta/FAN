@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ro" data-theme="metamorfoza">
 <head>
-<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://asfanufo.ro https://www.asfanufo.ro https://raw.githubusercontent.com; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -37,7 +37,7 @@
 
 <script>/*@QR*/</script>
 <!--@DATAURL--><script id="data" type="application/json">/*@DATA*/</script>
-<script>
+<script>if(window.top!==window.self){try{window.top.location=window.self.location}catch(e){document.documentElement.style.display="none"}}
 (async () => {
 'use strict';
 const D = await (async () => { const e = document.getElementById('data'), t = e.textContent.trim(); if (t) return JSON.parse(t); const l = document.querySelector('link[rel=preload][as=fetch]'); const r = await fetch(l ? l.href : 'd/ro/data.json'); return r.json(); })();

@@ -53,7 +53,7 @@ It was moving at a not very high speed, 50-60 km per hour.
 
 We thank Mr. Paul for kindly giving us a filmed interview.
 
-[#UFO](https://www.facebook.com/hashtag/ufo?__eep__=6&__cft__[0]=AZX2h8ygjfPueEMfrQyfLzPHsDnjbxNYwaA6KEBwk7BlSCEod3Kj1QJBXD3HRtwO-QiRcTldtz9OcMkkSQaRgXBvmzjv1q_M1ltxOKvScfi1EJ9bO8Tx5lj4fMgbFV__Itvrgk4pRWA5AjHLKNBi5qOUbQitkYlDMtQo5lvw8SgQFdjesPDxpDiLO3NusWc8Tlw&__tn__=*NK-R) [#OZN](https://www.facebook.com/hashtag/ozn?__eep__=6&__cft__[0]=AZX2h8ygjfPueEMfrQyfLzPHsDnjbxNYwaA6KEBwk7BlSCEod3Kj1QJBXD3HRtwO-QiRcTldtz9OcMkkSQaRgXBvmzjv1q_M1ltxOKvScfi1EJ9bO8Tx5lj4fMgbFV__Itvrgk4pRWA5AjHLKNBi5qOUbQitkYlDMtQo5lvw8SgQFdjesPDxpDiLO3NusWc8Tlw&__tn__=*NK-R) [#UAP](https://www.facebook.com/hashtag/uap?__eep__=6&__cft__[0]=AZX2h8ygjfPueEMfrQyfLzPHsDnjbxNYwaA6KEBwk7BlSCEod3Kj1QJBXD3HRtwO-QiRcTldtz9OcMkkSQaRgXBvmzjv1q_M1ltxOKvScfi1EJ9bO8Tx5lj4fMgbFV__Itvrgk4pRWA5AjHLKNBi5qOUbQitkYlDMtQo5lvw8SgQFdjesPDxpDiLO3NusWc8Tlw&__tn__=*NK-R) [#JURILOVCA](https://www.facebook.com/hashtag/jurilovca?__eep__=6&__cft__[0]=AZX2h8ygjfPueEMfrQyfLzPHsDnjbxNYwaA6KEBwk7BlSCEod3Kj1QJBXD3HRtwO-QiRcTldtz9OcMkkSQaRgXBvmzjv1q_M1ltxOKvScfi1EJ9bO8Tx5lj4fMgbFV__Itvrgk4pRWA5AjHLKNBi5qOUbQitkYlDMtQo5lvw8SgQFdjesPDxpDiLO3NusWc8Tlw&__tn__=*NK-R) [#ASFAN](https://www.facebook.com/hashtag/asfan?__eep__=6&__cft__[0]=AZX2h8ygjfPueEMfrQyfLzPHsDnjbxNYwaA6KEBwk7BlSCEod3Kj1QJBXD3HRtwO-QiRcTldtz9OcMkkSQaRgXBvmzjv1q_M1ltxOKvScfi1EJ9bO8Tx5lj4fMgbFV__Itvrgk4pRWA5AjHLKNBi5qOUbQitkYlDMtQo5lvw8SgQFdjesPDxpDiLO3NusWc8Tlw&__tn__=*NK-R)
+[#UFO](https://www.facebook.com/hashtag/ufo) [#OZN](https://www.facebook.com/hashtag/ozn) [#UAP](https://www.facebook.com/hashtag/uap) [#JURILOVCA](https://www.facebook.com/hashtag/jurilovca) [#ASFAN](https://www.facebook.com/hashtag/asfan)
 
 3,099
 
@@ -63,7 +63,6 @@ Reach - people
 
 Interactions
 
-[Boost post](https://www.facebook.com/ad_center/create/boostpost/?entry_point=new_timeline&page_id=792587184136591&target_id=4297050307023577&__cft__[0]=AZX2h8ygjfPueEMfrQyfLzPHsDnjbxNYwaA6KEBwk7BlSCEod3Kj1QJBXD3HRtwO-QiRcTldtz9OcMkkSQaRgXBvmzjv1q_M1ltxOKvScfi1EJ9bO8Tx5lj4fMgbFV__Itvrgk4pRWA5AjHLKNBi5qOUbQitkYlDMtQo5lvw8SgQFdjesPDxpDiLO3NusWc8Tlw&__tn__=*W-R)
 
 32You and 31 others
 

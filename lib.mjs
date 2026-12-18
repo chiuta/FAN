@@ -26,7 +26,7 @@ export function parseFront(raw) {
 function inline(t) {
   t = esc(t);
   t = t.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, '<img src="$2" alt="$1" loading="lazy">');
-  t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, h) => `<a href="${h}"${/^https?:/.test(h) ? ' rel="noopener" target="_blank"' : ''}>${a}${/^https?:/.test(h) ? '<span class="sr"> ' + LS.ext + '</span>' : ''}</a>`);
+  t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, h0) => { const h = /^(https?:|mailto:|tel:|#|\/(?!\/)|\.{0,2}\/|[a-z0-9_-]+(\/|\.|$))/i.test(h0) && !/^\s*(javascript|vbscript|data|file|blob):/i.test(h0) ? h0 : '#'; const ext = /^(https?:)?\/\//i.test(h); return `<a href="${h}"${ext ? ' rel="noopener noreferrer" target="_blank"' : ''}>${a}${ext ? '<span class="sr"> ' + LS.ext + '</span>' : ''}</a>`; });
   t = t.replace(/`([^`]+)`/g, '<code>$1</code>');
   t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(])\*([^*]+)\*/g, '$1<em>$2</em>');
   return t;

@@ -58,7 +58,7 @@ const server = http.createServer(async (req, res) => {
     }
     if (url.pathname === '/api/upload' && req.method === 'POST') {
       const name = (url.searchParams.get('name') || '').toLowerCase().replace(/[^a-z0-9._-]/g, '-');
-      if (!/\.(jpe?g|png|gif|webp|svg|avif|pdf|mp3|mp4)$/.test(name)) return json(res, 400, { error: 'tip de fișier neacceptat' });
+      if (!/\.(jpe?g|png|gif|webp|avif|pdf|mp3|mp4)$/.test(name)) return json(res, 400, { error: 'tip de fișier neacceptat' });
       await mkdir(MEDIA, { recursive: true }); await writeFile(join(MEDIA, name), await body(req));
       return json(res, 200, { url: '/media/' + name });
     }
