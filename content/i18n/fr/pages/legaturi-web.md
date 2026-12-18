@@ -19,6 +19,7 @@ Les organisations partenaires et les ressources de ASFAN — celles avec lesquel
 
 - [icer.network](https://icer.network/) — Coalition internationale pour la recherche extraterrestre
 - [icerassociation.org](https://www.icerassociation.org/) — Association ICER
+- [w26.it](https://www.w26.it/) — W26, The Global Disclosure Project, campagne internationale menée par Roberto Pinotti ([synthèse sur ce site](#/pagina/w26))
 - [world-conversation-day.info](https://www.world-conversation-day.info/) — Journée mondiale de la conversation
 
 ## Associations sœurs

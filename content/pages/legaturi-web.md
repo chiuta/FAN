@@ -19,6 +19,7 @@ Organizații și resurse partenere ale ASFAN, prin care lucrăm sau spre care tr
 
 - [icer.network](https://icer.network/) — International Coalition for Extraterrestrial Research
 - [icerassociation.org](https://www.icerassociation.org/) — ICER Association
+- [w26.it](https://www.w26.it/) — W26, The Global Disclosure Project, campanie internațională condusă de Roberto Pinotti ([sinteză pe acest site](#/pagina/w26))
 - [world-conversation-day.info](https://www.world-conversation-day.info/) — Ziua Conversației Mondiale
 
 ## Asociații-soră

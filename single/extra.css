@@ -739,6 +739,7 @@ svg.gc{background:transparent}
 .promos .cp-ozi{grid-column:1/-1}
 
 .promos .cp-cat{grid-column:1/-1}
+.promos .cp-w26{grid-column:1/-1}
 
 /* ---- mobil/atingere: ținte ≥44px, fără depășiri, tipografie fluidă ---- */
 @media(max-width:900px),(pointer:coarse){
