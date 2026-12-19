@@ -187,7 +187,7 @@ ${SITE_DIR && altPath !== null ? alts(altPath) + '\n' : ''}<link rel="alternate"
 <meta name="twitter:image" content="${e(image)}">
 ${extra}`;
   const indexMeta = (SITE_DIR ? `<link rel="preload" as="image" href="${up}bg/home.webp" type="image/webp">\n<link rel="preconnect" href="https://asfanufo.ro">\n` : '') + `<link rel="icon" href="${up}favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="${up}icon-192.png" sizes="192x192" type="image/png"><link rel="manifest" href="${up}manifest.webmanifest">\n<link rel="apple-touch-icon" href="${up}apple-touch-icon.png">\n` + metaTags({
-    title: SITE_NAME, desc, url: URL_ + base + '/', image: DEFAULT_IMG, altPath: '/',
+    title: (I && I.ui && I.ui['ASFAN-România']) || SITE_NAME, desc, url: URL_ + base + '/', image: DEFAULT_IMG, altPath: '/',
     extra: ld({ '@context': 'https://schema.org', '@type': 'Blog', name: SITE_NAME, url: URL_ + base + '/', inLanguage: LI[lang].bcp, description: desc, publisher: { '@type': 'Organization', name: 'ASFAN-România', url: 'https://asfanufo.ro' } })
   });
   const sref = (kind, p) => p.fb ? `${URL_}/${p.fb}/${kind}/${p.s}/` : `${kind}/${p.s}/`; // fără pagină-ghid proprie: trimite la limba de rezervă
