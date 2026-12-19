@@ -1,0 +1,382 @@
+{
+ "arnold": [
+  "Kenneth Arnold — hora Rainier",
+  ""
+ ],
+ "roswell": [
+  "Roswell",
+  "Roswell, Nové Mexiko (USA)"
+ ],
+ "mantell": [
+  "Mantell — Godman AFB",
+  "Madisonville, Kentucky (USA)"
+ ],
+ "washington-1952": [
+  "Vlna vo Washingtone, D.C.",
+  ""
+ ],
+ "lubbock": [
+  "Svetlá nad Lubbockom",
+  ""
+ ],
+ "levelland": [
+  "Levelland",
+  ""
+ ],
+ "hill": [
+  "Prípad Hillovcov — únos",
+  ""
+ ],
+ "socorro": [
+  "Socorro — Lonnie Zamora",
+  ""
+ ],
+ "exeter": [
+  "Exeter",
+  ""
+ ],
+ "tehran": [
+  "Teherán",
+  "Teherán (Irán)"
+ ],
+ "valentich": [
+  "Valentich — zmiznutie počas letu",
+  ""
+ ],
+ "walton": [
+  "Travis Walton — Snowflake, Arizona",
+  ""
+ ],
+ "rendlesham": [
+  "Rendleshamský les",
+  "Rendleshamský les, Suffolk (Spojené kráľovstvo)"
+ ],
+ "cash-landrum": [
+  "Cash-Landrum",
+  "Huffman / Dayton, Texas (USA)"
+ ],
+ "belgian-wave": [
+  "Belgická vlna",
+  "Belgicko (vlna 1989–1990)"
+ ],
+ "phoenix-lights": [
+  "Svetlá nad Phoenixom",
+  "Phoenix, Arizona (USA)"
+ ],
+ "valul-1968-ro": [
+  "Vlna z roku 1968 — Rumunsko",
+  ""
+ ],
+ "emil-barnea": [
+  "Emil Barnea — fotografie z Hoia-Baciu",
+  ""
+ ],
+ "malina-1985": [
+  "Mălina — Arad (marec 1985)",
+  "Strelnica Mălina, Arad (RO)"
+ ],
+ "kogalniceanu-1988": [
+  "Mihail Kogălniceanu",
+  "Mihail Kogălniceanu, Constanța (RO)"
+ ],
+ "otopeni-1997": [
+  "Otopeni — letisko Henri Coandă (14.–15. júla 1997)",
+  "Letisko Henri Coandă, Otopeni (RO)"
+ ],
+ "nanesti-2001": [
+  "Năneşti, Vrancea (30. júna 2001)",
+  "Năneşti, Vrancea (RO)"
+ ],
+ "pupezeni-2003": [
+  "Pupezeni, Vaslui",
+  "Pupezeni, Galați (RO)"
+ ],
+ "aiud-1973": [
+  "Hliníková päta z Aiudu",
+  ""
+ ],
+ "avioane-fantoma-1913": [
+  "Fantómové lietadlá nad Rumunskom (január 1913)",
+  "Focșani, Iași, Brăila, Târgoviște (RO)"
+ ],
+ "sec-xvi-romania": [
+  "Prvé záznamy o UFO — 16. storočie",
+  "Târgoviște + moldavská kronika (RO)"
+ ],
+ "valenii-de-munte-1974": [
+  "Vălenii de Munte (8. februára 1974)",
+  "Vălenii de Munte, Prahova (RO)"
+ ],
+ "valea-plopului-1972": [
+  "Valea Plopului — Prahova (2.–6. septembra 1972)",
+  "Valea Plopului, Prahova (RO)"
+ ],
+ "balea-lac-1978": [
+  "Bâlea Lac — pohorie Făgăraș (23.–25. septembra 1978)",
+  "Bâlea Lac, pohorie Făgăraș (RO)"
+ ],
+ "alexeni-1984": [
+  "Alexeni — Ialomița (23. augusta 1984)",
+  "Alexeni, Ialomița (RO)"
+ ],
+ "retezat-1991": [
+  "Retezat (1991) — svetelný úkaz a katastrofa TAROM",
+  "Vrch Custura, pohorie Retezat (RO)"
+ ],
+ "buzau-1992": [
+  "Buzău (november 1992)",
+  "Buzău (RO)"
+ ],
+ "arad-1994": [
+  "Arad (25. júna 1994)",
+  "Arad (RO)"
+ ],
+ "certesti-1996": [
+  "Cerțești — Galați",
+  "Cerțești, Galați (RO)"
+ ],
+ "rm-valcea-2004": [
+  "Râmnicu Vâlcea (5. mája 2004)",
+  "Râmnicu Vâlcea (RO)"
+ ],
+ "cenzura-rsr": [
+  "Cenzúra UFO v Rumunskej socialistickej republike",
+  "Bukurešť — archívy RSR"
+ ],
+ "tic-tac": [
+  "USS Nimitz — „Tic-Tac“",
+  "Pobrežie pri San Diegu, Kalifornia (USA)"
+ ],
+ "gimbal": [
+  "Gimbal",
+  "Atlantické pobrežie USA (operácie námorníctva)"
+ ],
+ "gofast": [
+  "GoFast",
+  "Atlantické pobrežie USA"
+ ],
+ "aguadilla": [
+  "Aguadilla, Portoriko",
+  ""
+ ],
+ "audiere-2023": [
+  "Vypočutie v Kongrese — júl 2023",
+  "Kapitol USA, Washington, D.C. (USA)"
+ ],
+ "audiere-2024": [
+  "Vypočutie v Kongrese — november 2024",
+  "Kapitol USA, Washington, D.C. (USA)"
+ ],
+ "historical-record": [
+  "AARO Historical Record — zv. I",
+  "AARO — Pentagon (USA)"
+ ],
+ "apel-ue-2024": [
+  "Výzva UAP Európskej únii",
+  "Haag, Holandsko — výzva EÚ 2024"
+ ],
+ "ziua-europeana-uap": [
+  "Európsky deň UAP/UFO — 20. marca",
+  "Európsky parlament — Brusel (EÚ)"
+ ],
+ "pursue": [
+  "PURSUE — Presidential Unsealing and Reporting System for UAP Encounters",
+  "war.gov/UFO — Pentagon, Arlington (USA)"
+ ],
+ "declaratie-asfan-mai-2026": [
+  "Vyhlásenie ASFAN k PURSUE (14. mája 2026)",
+  "Bukurešť — ASFAN"
+ ],
+ "foo-fighters": [
+  "<em>Foo fighters</em>",
+  "Európa a Tichomorie (druhá svetová vojna)"
+ ],
+ "ghost-rockets": [
+  "<em>Ghost rockets</em> — Škandinávia",
+  "Škandinávia (Švédsko)"
+ ],
+ "mcminnville-1950": [
+  "McMinnville — Trentove fotografie",
+  "McMinnville, Oregon (USA)"
+ ],
+ "lakenheath-1956": [
+  "Lakenheath–Bentwaters",
+  "RAF Lakenheath / Bentwaters (Spojené kráľovstvo)"
+ ],
+ "trindade-1958": [
+  "Trindade",
+  "Ostrov Trindade (Brazília)"
+ ],
+ "westall-1966": [
+  "Westall",
+  "Westall, Melbourne (Austrália)"
+ ],
+ "jal-1628": [
+  "Let JAL 1628",
+  "Nad Aljaškou"
+ ],
+ "ariel-school-1994": [
+  "Škola Ariel — Ruwa, Zimbabwe",
+  "Ruwa, Východný Mashonaland (Zimbabwe)"
+ ],
+ "stephenville-2008": [
+  "Stephenville",
+  "Stephenville, Texas (USA)"
+ ],
+ "skinwalker-ranch": [
+  "Skinwalker Ranch",
+  "Skinwalker Ranch, Utah (USA)"
+ ],
+ "cussac-1967": [
+  "Cussac",
+  "Cussac, Cantal (Francúzsko)"
+ ],
+ "halt-memorandum": [
+  "Haltovo memorandum",
+  "RAF Bentwaters, Suffolk (Spojené kráľovstvo)"
+ ],
+ "noaptea-fantastica-2026": [
+  "„Fantastická noc medzi inteligenciami“ (FTMB, máj 2026)",
+  "FTMB — Univerzita POLITEHNICA, Bukurešť"
+ ],
+ "socorro-1964": [
+  "Socorro, Nové Mexiko (24. apríla 1964)",
+  "Socorro, Nové Mexiko (USA)"
+ ],
+ "levelland-1957": [
+  "Levelland, Texas (2.–3. novembra 1957)",
+  "Levelland, Texas (USA)"
+ ],
+ "kecksburg-1965": [
+  "Kecksburg, Pensylvánia (9. decembra 1965)",
+  "Kecksburg, Pensylvánia (USA)"
+ ],
+ "ohare-2006": [
+  "Chicago O’Hare (7. novembra 2006)",
+  "Letisko O’Hare, Chicago (USA)"
+ ],
+ "travis-walton-1975": [
+  "Travis Walton — únos v Arizone (5. novembra 1975)",
+  "Apache-Sitgreaves NF, Arizona (USA)"
+ ],
+ "pascagoula-1973": [
+  "Pascagoula (11. októbra 1973)",
+  "Pascagoula, Mississippi (USA)"
+ ],
+ "pasul-borgo": [
+  "Priesmyk Borgo — Bistrița-Năsăud",
+  "Priesmyk Tihuța (Borgo), Bistrița-Năsăud (RO)"
+ ],
+ "aiud": [
+  "„Hliníková päta“ z Aiudu",
+  "Aiud, Alba (RO)"
+ ],
+ "otopeni-1994": [
+  "Letisko Otopeni",
+  "Letisko Henri Coandă (Otopeni), Ilfov (RO)"
+ ],
+ "rm-valcea-2004-b": [
+  "Râmnicu Vâlcea",
+  "Râmnicu Vâlcea (RO)"
+ ],
+ "timisoara-2007": [
+  "Timișoara (marec 2007)",
+  "Timișoara, Timiș (RO)"
+ ],
+ "iasi-2012": [
+  "Iași (august 2012)",
+  "Iași (RO) — vzdušný priestor"
+ ],
+ "cluj-2019": [
+  "Cluj-Napoca (september–október 2019)",
+  "Cluj-Napoca + Hoia-Baciu, Cluj (RO)"
+ ],
+ "hessdalen": [
+  "Hessdalen",
+  ""
+ ],
+ "shag-harbour": [
+  "Shag Harbour (4. októbra 1967)",
+  "Shag Harbour, Nové Škótsko (Kanada)"
+ ],
+ "kelly-hopkinsville": [
+  "Kelly-Hopkinsville (21.–22. augusta 1955)",
+  "Kelly, okres Christian, Kentucky (USA)"
+ ],
+ "aurora-1897": [
+  "Aurora, Texas (17. apríla 1897)",
+  "Aurora, okres Wise, Texas (USA)"
+ ],
+ "allagash-1976": [
+  "Únosy v Allagashi (26. augusta 1976)",
+  "Allagash Wilderness Waterway, Maine (USA)"
+ ],
+ "rb47-1957": [
+  "RB-47 (19. júla 1957)",
+  "Texas / Mississippi, vzdušný priestor USAF"
+ ],
+ "gorman-dogfight": [
+  "Gormanov vzdušný súboj (1. októbra 1948)",
+  "Fargo, Severná Dakota (USA)"
+ ],
+ "coyne-1973": [
+  "Coynov vrtuľník (18. októbra 1973)",
+  "Mansfield, Ohio (USA)"
+ ],
+ "malmstrom-1967": [
+  "Základňa Malmstrom — Echo Flight (24. marca 1967)",
+  "Malmstrom AFB, Great Falls, Montana (USA)"
+ ],
+ "hudson-valley": [
+  "Vlna v údolí Hudsonu",
+  "Údolie Hudsonu, New York / New Jersey / Connecticut (USA)"
+ ],
+ "portage-county": [
+  "Prenasledovanie v okrese Portage (17. apríla 1966)",
+  "Okres Portage, Ohio (USA)"
+ ],
+ "cahill-1996": [
+  "Kelly Cahill — Narre Warren (7. augusta 1996)",
+  "Narre Warren, Victoria (Austrália)"
+ ],
+ "colares-1977": [
+  "Colares / Operácia PRATO",
+  "Ostrov Colares, Pará (Brazília)"
+ ],
+ "minot-afb-1968": [
+  "Minot AFB (24. októbra 1968)",
+  ""
+ ],
+ "bethune-1951": [
+  "Prípad Bethune (10. februára 1951)",
+  "Atlantický oceán (medzi Islandom a Newfoundlandom)"
+ ],
+ "flatwoods": [
+  "Netvor z Flatwoods (12. septembra 1952)",
+  "Flatwoods, okres Braxton, Západná Virgínia (USA)"
+ ],
+ "trans-en-provence": [
+  "Trans-en-Provence (8. januára 1981)",
+  "Trans-en-Provence, Var (Francúzsko)"
+ ],
+ "kaikoura-1978": [
+  "Svetlá pri Kaikōure (21. decembra 1978)",
+  "Pobrežie Kaikōura, Južný ostrov (Nový Zéland)"
+ ],
+ "ubatuba-1957": [
+  "Úlomky z Ubatuby (14. septembra 1957)",
+  "Ubatuba, São Paulo (Brazília)"
+ ],
+ "pursue-transa-1": [
+  "PURSUE — Zverejnenie 1 (8. mája 2026)",
+  "Ministerstvo vojny, Washington, D.C. (USA)"
+ ],
+ "yemen-uap-2024": [
+  "UAP Jemen — zachytenie MQ-9 / Hellfire (30. októbra 2024)",
+  "Pobrežie Jemenu, Arabské more (americká operačná oblasť)"
+ ],
+ "artemis-2": [
+  "Artemis II — lunárna misia (1.–11. apríla 2026)",
+  "Kennedy Space Center, Florida → lunárna obežná dráha"
+ ]
+}

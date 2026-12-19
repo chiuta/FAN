@@ -306,7 +306,7 @@ function genCover(p) {
   else obj = saucer(cx, cy, 1) + `<path d="M${cx - 50} ${cy + 30}L${cx - 100} ${GY}H${cx + 100}L${cx + 50} ${cy + 30}Z" fill="currentColor" opacity=".05"/>`;
   const yr = dated(p) ? new Date(p.d).getUTCFullYear() : '';
   const lab = ((/lume/.test(gnorm(p.g[0])) && p.g[1]) ? p.g[1] : p.g[0] || '').toUpperCase();
-  return `<svg class="gc" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(p.t)}" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--bg)"/><stop offset=".72" stop-color="var(--bg2)"/><stop offset="1" stop-color="var(--acc)" stop-opacity=".3"/></linearGradient></defs>
+  return `<svg class="gc" direction="ltr" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(p.t)}" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="${uid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--bg)"/><stop offset=".72" stop-color="var(--bg2)"/><stop offset="1" stop-color="var(--acc)" stop-opacity=".3"/></linearGradient></defs>
   <rect width="${W}" height="${H}" fill="url(#${uid})"/><g fill="currentColor" opacity=".55">${stars}</g>${ground}${obj}
   <rect y="${H - 104}" width="${W}" height="104" fill="var(--bg)" opacity=".55"/>
   ${yr ? `<text x="32" y="${H - 38}" font-size="88" font-weight="700" fill="var(--acc)" font-family="Georgia,serif">${yr}</text>` : ''}

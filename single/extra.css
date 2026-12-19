@@ -203,6 +203,8 @@ img{-webkit-user-drag:none}
 .card .cover,.post-cover-wrap,.strip a,.posters figure button,.ss-stage{position:relative}
 .card .cover::after,.strip a::after,.posters .pz::after,.ss-stage::after{content:"";position:absolute;inset-inline-end:.5rem;bottom:.5rem;width:24px;height:28px;background:var(--logo) center/contain no-repeat;border-radius:3px;opacity:.9;pointer-events:none;box-shadow:0 1px 6px rgba(0,0,0,.5)}
 .pc{position:relative}.pc::after{content:"";position:absolute;inset-inline-end:.7rem;bottom:.7rem;width:32px;height:38px;background:var(--logo) center/contain no-repeat;border-radius:4px;opacity:.9;pointer-events:none;box-shadow:0 1px 6px rgba(0,0,0,.5)}
+/* coperta generată e fizic LTR (anul la stânga, eticheta la dreapta): sigla rămâne la dreapta și în limbile cu scriere de la dreapta la stânga */
+.pc.gcw::after{inset-inline-end:auto;right:.7rem}
 .lb::before{content:"";position:absolute;inset-inline-start:1rem;top:.8rem;width:30px;height:36px;background:var(--logo) center/contain no-repeat;border-radius:3px;opacity:.9}
 .flogo{display:inline-block;width:20px;height:24px;vertical-align:middle;margin-inline-end:.5rem;border-radius:3px;background:var(--logo) center/contain no-repeat}
 

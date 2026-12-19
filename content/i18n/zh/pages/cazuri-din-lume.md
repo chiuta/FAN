@@ -4,65 +4,65 @@ title: 世界各地的 UFO 案例 — 时间线
 
 按时间顺序列出历史上各国最著名的 UFO/UAP 案例，从 16 世纪的单页印刷品到 2023 年美国国会听证会。每个案例都有专门的文章，介绍背景和**已提出的解释**——“未确认”并不意味着“外星”：许多案例已得到令人信服的解释（行星、气球、流星、大气现象），另一些仍悬而未决。这份清单并不详尽（罗马尼亚的案例见*历史*栏目）；日期和细节来自飞碟学文献和官方文件，目击者的叙述按叙述本身呈现。
 
-- **1561** — [Nuremberg 1561 — the “battle” in the sky](/articol/nurnberg-1561-batalia-din-cer/) · 德国
-- **1566** — [Basel 1566 — black spheres before the Sun](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · 瑞士
-- **1878** — [Denison, Texas 1878 — the “flying saucer”](/articol/denison-texas-1878-farfuria-zburatoare/) · 美国
-- **1896** — [The “mystery airship” wave of 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · 美国
-- **1909** — [New Zealand ghost airships, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · 新西兰
-- **1913** — [The Great Meteor Procession of 1913](/articol/procesiunea-meteorilor-din-1913/) · 加拿大
-- **1933** — [Scandinavian “ghost flyers”, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · 瑞典
-- **1942** — [The Battle of Los Angeles, 1942](/articol/batalia-de-la-los-angeles-1942/) · 美国
-- **1944** — [“Foo fighters” — Allied pilots, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · 欧洲 / 太平洋
-- **1946** — [The “ghost rockets” of 1946](/articol/rachetele-fantoma-din-1946/) · 瑞典
-- **1947** — [Kenneth Arnold — Mount Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · 美国
-- **1947** — [Roswell, 1947](/articol/roswell-1947/) · 美国
-- **1948** — [The Mantell incident, 1948](/articol/incidentul-mantell-1948/) · 美国
-- **1948** — [Chiles–Whitted, 1948](/articol/chiles-whitted-1948/) · 美国
-- **1948** — [The Gorman dogfight, 1948](/articol/lupta-aeriana-gorman-1948/) · 美国
-- **1950** — [The McMinnville photographs, 1950](/articol/fotografiile-din-mcminnville-1950/) · 美国
-- **1950** — [The Great Falls film, 1950](/articol/filmul-din-great-falls-1950/) · 美国
-- **1951** — [The Lubbock Lights, 1951](/articol/luminile-din-lubbock-1951/) · 美国
-- **1952** — [The Washington D.C. flap, 1952](/articol/valul-de-la-washington-d-c-1952/) · 美国
-- **1952** — [The Flatwoods monster, 1952](/articol/monstrul-din-flatwoods-1952/) · 美国
-- **1954** — [The French wave of 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · 法国
-- **1955** — [Kelly–Hopkinsville, 1955](/articol/kelly-hopkinsville-1955/) · 美国
-- **1957** — [Antônio Vilas Boas, 1957](/articol/antonio-vilas-boas-1957/) · 巴西
-- **1957** — [Levelland, Texas, 1957](/articol/levelland-texas-1957/) · 美国
-- **1959** — [Boianai, 1959](/articol/boianai-1959/) · 巴布亚新几内亚
-- **1961** — [Betty and Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · 美国
-- **1964** — [Lonnie Zamora — Socorro, 1964](/articol/lonnie-zamora-socorro-1964/) · 美国
-- **1965** — [Kecksburg, 1965](/articol/kecksburg-1965/) · 美国
-- **1966** — [“Swamp gas” — Michigan, 1966](/articol/gazul-de-mlastina-michigan-1966/) · 美国
-- **1966** — [Westall, 1966](/articol/westall-1966/) · 澳大利亚
-- **1967** — [Falcon Lake, 1967](/articol/falcon-lake-1967/) · 加拿大
-- **1967** — [Shag Harbour, 1967](/articol/shag-harbour-1967/) · 加拿大
-- **1973** — [Pascagoula, 1973](/articol/pascagoula-1973/) · 美国
-- **1975** — [Travis Walton, 1975](/articol/travis-walton-1975/) · 美国
-- **1976** — [The Tehran incident, 1976](/articol/incidentul-din-teheran-1976/) · 伊朗
-- **1977** — [Operation Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · 巴西
-- **1977** — [The Petrozavodsk phenomenon, 1977](/articol/fenomenul-petrozavodsk-1977/) · 苏联
-- **1978** — [The disappearance of Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · 澳大利亚
-- **1978** — [The Kaikoura lights, 1978](/articol/luminile-din-kaikoura-1978/) · 新西兰
-- **1979** — [The Manises incident, 1979](/articol/incidentul-de-la-manises-1979/) · 西班牙
-- **1980** — [Su-22 at La Joya, 1980](/articol/su-22-la-la-joya-1980/) · 秘鲁
-- **1980** — [Rendlesham Forest, 1980](/articol/rendlesham-forest-1980/) · 英国
-- **1980** — [Cash–Landrum, 1980](/articol/cash-landrum-1980/) · 美国
-- **1981** — [Trans-en-Provence, 1981](/articol/trans-en-provence-1981/) · 法国
-- **1981** — [The Hessdalen lights, since 1981](/articol/luminile-din-hessdalen-din-1981/) · 挪威
-- **1986** — [The “Official Night of the UFOs”, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · 巴西
-- **1986** — [JAL Flight 1628, Alaska, 1986](/articol/zborul-jal-1628-alaska-1986/) · 美国
-- **1989** — [Voronezh, 1989](/articol/voronej-1989/) · 苏联
-- **1989** — [The Belgian wave, 1989–1990](/articol/valul-belgian-1989-1990/) · 比利时
-- **1994** — [Ariel School, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · 津巴布韦
-- **1996** — [Varginha, 1996](/articol/varginha-1996/) · 巴西
-- **1997** — [The Phoenix Lights, 1997](/articol/luminile-din-phoenix-1997/) · 美国
-- **2004** — [Campeche, 2004](/articol/campeche-2004/) · 墨西哥
-- **2004** — [USS Nimitz — “Tic Tac”, 2004](/articol/uss-nimitz-tic-tac-2004/) · 美国
-- **2006** — [O’Hare Airport, Chicago, 2006](/articol/aeroportul-o-hare-chicago-2006/) · 美国
-- **2007** — [Guernsey, 2007](/articol/guernsey-2007/) · 英国
-- **2008** — [Stephenville, Texas, 2008](/articol/stephenville-texas-2008/) · 美国
-- **2014** — [Chilean Navy helicopter, 2014](/articol/elicopterul-marinei-chiliene-2014/) · 智利
-- **2015** — [“GoFast” and “Gimbal”, 2015](/articol/gofast-si-gimbal-2015/) · 美国
-- **2017** — [The AATIP disclosures, 2017](/articol/dezvaluirile-aatip-2017/) · 美国
-- **2021** — [The ODNI UAP report, 2021](/articol/raportul-odni-privind-uap-2021/) · 美国
-- **2023** — [The Congressional hearing, 2023](/articol/audierea-din-congres-2023/) · 美国
+- **1561** — [纽伦堡 1561 年 — 天空中的“战斗”](/articol/nurnberg-1561-batalia-din-cer/) · 德国
+- **1566** — [巴塞尔 1566 年 — 太阳前的黑色球体](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · 瑞士
+- **1878** — [Denison，得克萨斯州 1878年 — “飞碟”](/articol/denison-texas-1878-farfuria-zburatoare/) · 美国
+- **1896** — [1896–1897 年的“神秘飞艇”浪潮](/articol/valul-aeronavelor-misterioase-1896-1897/) · 美国
+- **1909** — [新西兰幽灵飞艇（1909年）](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · 新西兰
+- **1913** — [1913 年大流星队列](/articol/procesiunea-meteorilor-din-1913/) · 加拿大
+- **1933** — [斯堪的纳维亚的“幽灵飞行员”（1933–1934 年）](/articol/avioanele-fantoma-scandinave-1933-1934/) · 瑞典
+- **1942** — [洛杉矶之战（1942年）](/articol/batalia-de-la-los-angeles-1942/) · 美国
+- **1944** — [“Foo fighters” — 盟军飞行员（1944–1945 年）](/articol/foo-fighters-pilotii-aliati-1944-1945/) · 欧洲 / 太平洋
+- **1946** — [1946 年的“幽灵火箭”](/articol/rachetele-fantoma-din-1946/) · 瑞典
+- **1947** — [Kenneth Arnold — 雷尼尔山（1947年）](/articol/kenneth-arnold-muntele-rainier-1947/) · 美国
+- **1947** — [Roswell（1947年）](/articol/roswell-1947/) · 美国
+- **1948** — [Mantell 事件（1948年）](/articol/incidentul-mantell-1948/) · 美国
+- **1948** — [Chiles–Whitted（1948年）](/articol/chiles-whitted-1948/) · 美国
+- **1948** — [Gorman 空战（1948年）](/articol/lupta-aeriana-gorman-1948/) · 美国
+- **1950** — [McMinnville 照片（1950年）](/articol/fotografiile-din-mcminnville-1950/) · 美国
+- **1950** — [Great Falls 影片（1950年）](/articol/filmul-din-great-falls-1950/) · 美国
+- **1951** — [Lubbock 之光（1951年）](/articol/luminile-din-lubbock-1951/) · 美国
+- **1952** — [华盛顿目击潮（1952年）](/articol/valul-de-la-washington-d-c-1952/) · 美国
+- **1952** — [Flatwoods 怪物（1952年）](/articol/monstrul-din-flatwoods-1952/) · 美国
+- **1954** — [1954 年法国浪潮 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · 法国
+- **1955** — [Kelly–Hopkinsville（1955年）](/articol/kelly-hopkinsville-1955/) · 美国
+- **1957** — [Antônio Vilas Boas（1957年）](/articol/antonio-vilas-boas-1957/) · 巴西
+- **1957** — [Levelland，得克萨斯州（1957年）](/articol/levelland-texas-1957/) · 美国
+- **1959** — [Boianai（1959年）](/articol/boianai-1959/) · 巴布亚新几内亚
+- **1961** — [Betty 和 Barney Hill（1961年）](/articol/betty-si-barney-hill-1961/) · 美国
+- **1964** — [Lonnie Zamora — Socorro（1964年）](/articol/lonnie-zamora-socorro-1964/) · 美国
+- **1965** — [Kecksburg（1965年）](/articol/kecksburg-1965/) · 美国
+- **1966** — [“沼气” — 密歇根州（1966年）](/articol/gazul-de-mlastina-michigan-1966/) · 美国
+- **1966** — [Westall（1966年）](/articol/westall-1966/) · 澳大利亚
+- **1967** — [Falcon Lake（1967年）](/articol/falcon-lake-1967/) · 加拿大
+- **1967** — [Shag Harbour（1967年）](/articol/shag-harbour-1967/) · 加拿大
+- **1973** — [Pascagoula（1973年）](/articol/pascagoula-1973/) · 美国
+- **1975** — [Travis Walton（1975年）](/articol/travis-walton-1975/) · 美国
+- **1976** — [德黑兰事件（1976年）](/articol/incidentul-din-teheran-1976/) · 伊朗
+- **1977** — [Colares，PRATO 行动（1977年）](/articol/operatiunea-prato-colares-1977/) · 巴西
+- **1977** — [彼得罗扎沃茨克现象（1977年）](/articol/fenomenul-petrozavodsk-1977/) · 苏联
+- **1978** — [Frederick Valentich 失踪事件（1978年）](/articol/disparitia-lui-frederick-valentich-1978/) · 澳大利亚
+- **1978** — [Kaikōura 之光（1978年）](/articol/luminile-din-kaikoura-1978/) · 新西兰
+- **1979** — [Manises 事件（1979年）](/articol/incidentul-de-la-manises-1979/) · 西班牙
+- **1980** — [La Joya 的 Su-22（1980年）](/articol/su-22-la-la-joya-1980/) · 秘鲁
+- **1980** — [Rendlesham 森林（1980年）](/articol/rendlesham-forest-1980/) · 英国
+- **1980** — [Cash–Landrum（1980年）](/articol/cash-landrum-1980/) · 美国
+- **1981** — [Trans-en-Provence（1981年）](/articol/trans-en-provence-1981/) · 法国
+- **1981** — [Hessdalen 之光（1981年起）](/articol/luminile-din-hessdalen-din-1981/) · 挪威
+- **1986** — [“官方 UFO 之夜”（1986年）](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · 巴西
+- **1986** — [JAL 1628 航班，阿拉斯加（1986年）](/articol/zborul-jal-1628-alaska-1986/) · 美国
+- **1989** — [沃罗涅日（1989年）](/articol/voronej-1989/) · 苏联
+- **1989** — [比利时浪潮（1989–1990 年）](/articol/valul-belgian-1989-1990/) · 比利时
+- **1994** — [Ariel 学校，Ruwa（1994年）](/articol/scoala-ariel-ruwa-1994/) · 津巴布韦
+- **1996** — [Varginha（1996年）](/articol/varginha-1996/) · 巴西
+- **1997** — [凤凰城之光（1997年）](/articol/luminile-din-phoenix-1997/) · 美国
+- **2004** — [坎佩切（2004年）](/articol/campeche-2004/) · 墨西哥
+- **2004** — [USS Nimitz — “Tic Tac”（2004年）](/articol/uss-nimitz-tic-tac-2004/) · 美国
+- **2006** — [芝加哥 O’Hare 机场（2006年）](/articol/aeroportul-o-hare-chicago-2006/) · 美国
+- **2007** — [根西岛（2007年）](/articol/guernsey-2007/) · 英国
+- **2008** — [Stephenville，得克萨斯州（2008年）](/articol/stephenville-texas-2008/) · 美国
+- **2014** — [智利海军直升机（2014年）](/articol/elicopterul-marinei-chiliene-2014/) · 智利
+- **2015** — [“GoFast” 与 “Gimbal”（2015年）](/articol/gofast-si-gimbal-2015/) · 美国
+- **2017** — [AATIP 披露事件（2017年）](/articol/dezvaluirile-aatip-2017/) · 美国
+- **2021** — [ODNI 关于 UAP 的报告（2021年）](/articol/raportul-odni-privind-uap-2021/) · 美国
+- **2023** — [国会听证会（2023年）](/articol/audierea-din-congres-2023/) · 美国

@@ -4,65 +4,65 @@ title: Casi UFO nel mondo — cronologia
 
 Elenco cronologico dei casi UFO/UAP più noti della storia, in vari paesi, dai fogli volanti del Cinquecento all’audizione del Congresso degli Stati Uniti del 2023. Ogni caso ha un proprio articolo con il contesto e le **spiegazioni proposte**: «non identificato» non significa «extraterrestre» — molti casi hanno ricevuto spiegazioni convincenti (pianeti, palloni, meteore, fenomeni atmosferici), altri restano aperti. L’elenco non è esaustivo (i casi rumeni si trovano nella sezione *Storia*); date e dettagli provengono dalla letteratura ufologica e da documenti ufficiali, e le testimonianze sono presentate come tali.
 
-- **1561** — [Nuremberg 1561 — the “battle” in the sky](/articol/nurnberg-1561-batalia-din-cer/) · Germania
-- **1566** — [Basel 1566 — black spheres before the Sun](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · Svizzera
-- **1878** — [Denison, Texas 1878 — the “flying saucer”](/articol/denison-texas-1878-farfuria-zburatoare/) · USA
-- **1896** — [The “mystery airship” wave of 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · USA
-- **1909** — [New Zealand ghost airships, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · Nuova Zelanda
-- **1913** — [The Great Meteor Procession of 1913](/articol/procesiunea-meteorilor-din-1913/) · Canada
-- **1933** — [Scandinavian “ghost flyers”, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · Svezia
-- **1942** — [The Battle of Los Angeles, 1942](/articol/batalia-de-la-los-angeles-1942/) · USA
-- **1944** — [“Foo fighters” — Allied pilots, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · Europa / Pacifico
-- **1946** — [The “ghost rockets” of 1946](/articol/rachetele-fantoma-din-1946/) · Svezia
-- **1947** — [Kenneth Arnold — Mount Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · USA
+- **1561** — [Norimberga 1561 — la “battaglia” nel cielo](/articol/nurnberg-1561-batalia-din-cer/) · Germania
+- **1566** — [Basilea 1566 — sfere nere davanti al Sole](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · Svizzera
+- **1878** — [Denison, Texas 1878 — il “disco volante”](/articol/denison-texas-1878-farfuria-zburatoare/) · USA
+- **1896** — [L’ondata dei “dirigibili misteriosi” del 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · USA
+- **1909** — [Dirigibili fantasma in Nuova Zelanda, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · Nuova Zelanda
+- **1913** — [La Grande processione di meteore del 1913](/articol/procesiunea-meteorilor-din-1913/) · Canada
+- **1933** — [I “piloti fantasma” scandinavi, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · Svezia
+- **1942** — [La battaglia di Los Angeles, 1942](/articol/batalia-de-la-los-angeles-1942/) · USA
+- **1944** — [I “foo fighters” — piloti alleati, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · Europa / Pacifico
+- **1946** — [I “razzi fantasma” del 1946](/articol/rachetele-fantoma-din-1946/) · Svezia
+- **1947** — [Kenneth Arnold — Monte Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · USA
 - **1947** — [Roswell, 1947](/articol/roswell-1947/) · USA
-- **1948** — [The Mantell incident, 1948](/articol/incidentul-mantell-1948/) · USA
+- **1948** — [L’incidente di Mantell, 1948](/articol/incidentul-mantell-1948/) · USA
 - **1948** — [Chiles–Whitted, 1948](/articol/chiles-whitted-1948/) · USA
-- **1948** — [The Gorman dogfight, 1948](/articol/lupta-aeriana-gorman-1948/) · USA
-- **1950** — [The McMinnville photographs, 1950](/articol/fotografiile-din-mcminnville-1950/) · USA
-- **1950** — [The Great Falls film, 1950](/articol/filmul-din-great-falls-1950/) · USA
-- **1951** — [The Lubbock Lights, 1951](/articol/luminile-din-lubbock-1951/) · USA
-- **1952** — [The Washington D.C. flap, 1952](/articol/valul-de-la-washington-d-c-1952/) · USA
-- **1952** — [The Flatwoods monster, 1952](/articol/monstrul-din-flatwoods-1952/) · USA
-- **1954** — [The French wave of 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · Francia
+- **1948** — [Il duello aereo di Gorman, 1948](/articol/lupta-aeriana-gorman-1948/) · USA
+- **1950** — [Le fotografie di McMinnville, 1950](/articol/fotografiile-din-mcminnville-1950/) · USA
+- **1950** — [Il filmato di Great Falls, 1950](/articol/filmul-din-great-falls-1950/) · USA
+- **1951** — [Le luci di Lubbock, 1951](/articol/luminile-din-lubbock-1951/) · USA
+- **1952** — [L’ondata di Washington D.C., 1952](/articol/valul-de-la-washington-d-c-1952/) · USA
+- **1952** — [Il mostro di Flatwoods, 1952](/articol/monstrul-din-flatwoods-1952/) · USA
+- **1954** — [L’ondata francese del 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · Francia
 - **1955** — [Kelly–Hopkinsville, 1955](/articol/kelly-hopkinsville-1955/) · USA
 - **1957** — [Antônio Vilas Boas, 1957](/articol/antonio-vilas-boas-1957/) · Brasile
 - **1957** — [Levelland, Texas, 1957](/articol/levelland-texas-1957/) · USA
 - **1959** — [Boianai, 1959](/articol/boianai-1959/) · Papua Nuova Guinea
-- **1961** — [Betty and Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · USA
+- **1961** — [Betty e Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · USA
 - **1964** — [Lonnie Zamora — Socorro, 1964](/articol/lonnie-zamora-socorro-1964/) · USA
 - **1965** — [Kecksburg, 1965](/articol/kecksburg-1965/) · USA
-- **1966** — [“Swamp gas” — Michigan, 1966](/articol/gazul-de-mlastina-michigan-1966/) · USA
+- **1966** — [Il “gas di palude” — Michigan, 1966](/articol/gazul-de-mlastina-michigan-1966/) · USA
 - **1966** — [Westall, 1966](/articol/westall-1966/) · Australia
 - **1967** — [Falcon Lake, 1967](/articol/falcon-lake-1967/) · Canada
 - **1967** — [Shag Harbour, 1967](/articol/shag-harbour-1967/) · Canada
 - **1973** — [Pascagoula, 1973](/articol/pascagoula-1973/) · USA
 - **1975** — [Travis Walton, 1975](/articol/travis-walton-1975/) · USA
-- **1976** — [The Tehran incident, 1976](/articol/incidentul-din-teheran-1976/) · Iran
-- **1977** — [Operation Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · Brasile
-- **1977** — [The Petrozavodsk phenomenon, 1977](/articol/fenomenul-petrozavodsk-1977/) · URSS
-- **1978** — [The disappearance of Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · Australia
-- **1978** — [The Kaikoura lights, 1978](/articol/luminile-din-kaikoura-1978/) · Nuova Zelanda
-- **1979** — [The Manises incident, 1979](/articol/incidentul-de-la-manises-1979/) · Spagna
-- **1980** — [Su-22 at La Joya, 1980](/articol/su-22-la-la-joya-1980/) · Perù
+- **1976** — [L’incidente di Teheran, 1976](/articol/incidentul-din-teheran-1976/) · Iran
+- **1977** — [Operazione Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · Brasile
+- **1977** — [Il fenomeno di Petrozavodsk, 1977](/articol/fenomenul-petrozavodsk-1977/) · URSS
+- **1978** — [La scomparsa di Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · Australia
+- **1978** — [Le luci di Kaikoura, 1978](/articol/luminile-din-kaikoura-1978/) · Nuova Zelanda
+- **1979** — [L’incidente di Manises, 1979](/articol/incidentul-de-la-manises-1979/) · Spagna
+- **1980** — [Su-22 a La Joya, 1980](/articol/su-22-la-la-joya-1980/) · Perù
 - **1980** — [Rendlesham Forest, 1980](/articol/rendlesham-forest-1980/) · Regno Unito
 - **1980** — [Cash–Landrum, 1980](/articol/cash-landrum-1980/) · USA
 - **1981** — [Trans-en-Provence, 1981](/articol/trans-en-provence-1981/) · Francia
-- **1981** — [The Hessdalen lights, since 1981](/articol/luminile-din-hessdalen-din-1981/) · Norvegia
-- **1986** — [The “Official Night of the UFOs”, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · Brasile
-- **1986** — [JAL Flight 1628, Alaska, 1986](/articol/zborul-jal-1628-alaska-1986/) · USA
-- **1989** — [Voronezh, 1989](/articol/voronej-1989/) · URSS
-- **1989** — [The Belgian wave, 1989–1990](/articol/valul-belgian-1989-1990/) · Belgio
+- **1981** — [Le luci di Hessdalen, dal 1981](/articol/luminile-din-hessdalen-din-1981/) · Norvegia
+- **1986** — [La “Notte ufficiale degli UFO”, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · Brasile
+- **1986** — [Volo JAL 1628, Alaska, 1986](/articol/zborul-jal-1628-alaska-1986/) · USA
+- **1989** — [Voronež, 1989](/articol/voronej-1989/) · URSS
+- **1989** — [L’ondata belga, 1989–1990](/articol/valul-belgian-1989-1990/) · Belgio
 - **1994** — [Ariel School, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · Zimbabwe
 - **1996** — [Varginha, 1996](/articol/varginha-1996/) · Brasile
-- **1997** — [The Phoenix Lights, 1997](/articol/luminile-din-phoenix-1997/) · USA
+- **1997** — [Le luci di Phoenix, 1997](/articol/luminile-din-phoenix-1997/) · USA
 - **2004** — [Campeche, 2004](/articol/campeche-2004/) · Messico
 - **2004** — [USS Nimitz — “Tic Tac”, 2004](/articol/uss-nimitz-tic-tac-2004/) · USA
-- **2006** — [O’Hare Airport, Chicago, 2006](/articol/aeroportul-o-hare-chicago-2006/) · USA
+- **2006** — [Aeroporto O’Hare, Chicago, 2006](/articol/aeroportul-o-hare-chicago-2006/) · USA
 - **2007** — [Guernsey, 2007](/articol/guernsey-2007/) · Regno Unito
 - **2008** — [Stephenville, Texas, 2008](/articol/stephenville-texas-2008/) · USA
-- **2014** — [Chilean Navy helicopter, 2014](/articol/elicopterul-marinei-chiliene-2014/) · Cile
-- **2015** — [“GoFast” and “Gimbal”, 2015](/articol/gofast-si-gimbal-2015/) · USA
-- **2017** — [The AATIP disclosures, 2017](/articol/dezvaluirile-aatip-2017/) · USA
-- **2021** — [The ODNI UAP report, 2021](/articol/raportul-odni-privind-uap-2021/) · USA
-- **2023** — [The Congressional hearing, 2023](/articol/audierea-din-congres-2023/) · USA
+- **2014** — [L’elicottero della Marina cilena, 2014](/articol/elicopterul-marinei-chiliene-2014/) · Cile
+- **2015** — [“GoFast” e “Gimbal”, 2015](/articol/gofast-si-gimbal-2015/) · USA
+- **2017** — [Le rivelazioni sull’AATIP, 2017](/articol/dezvaluirile-aatip-2017/) · USA
+- **2021** — [Il rapporto ODNI sugli UAP, 2021](/articol/raportul-odni-privind-uap-2021/) · USA
+- **2023** — [L’audizione al Congresso, 2023](/articol/audierea-din-congres-2023/) · USA

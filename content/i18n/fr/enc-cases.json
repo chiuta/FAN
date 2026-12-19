@@ -1,15 +1,67 @@
 {
+ "arnold": [
+  "Kenneth Arnold — mont Rainier",
+  ""
+ ],
+ "roswell": [
+  "Roswell",
+  "Roswell, Nouveau-Mexique (États-Unis)"
+ ],
+ "mantell": [
+  "Mantell — Godman AFB",
+  "Madisonville, Kentucky (États-Unis)"
+ ],
+ "washington-1952": [
+  "Vague de Washington D.C.",
+  ""
+ ],
+ "lubbock": [
+  "Lumières de Lubbock",
+  ""
+ ],
+ "levelland": [
+  "Levelland",
+  ""
+ ],
  "hill": [
   "Affaire Hill — enlèvement",
   ""
+ ],
+ "socorro": [
+  "Socorro — Lonnie Zamora",
+  ""
+ ],
+ "exeter": [
+  "Exeter",
+  ""
+ ],
+ "tehran": [
+  "Tehran",
+  "Tehran (Iran)"
  ],
  "valentich": [
   "Valentich — disparition en vol",
   ""
  ],
+ "walton": [
+  "Travis Walton — Snowflake, Arizona",
+  ""
+ ],
  "rendlesham": [
   "Forêt de Rendlesham",
   "Forêt de Rendlesham, Suffolk (Royaume-Uni)"
+ ],
+ "cash-landrum": [
+  "Cash-Landrum",
+  "Huffman / Dayton, Texas (États-Unis)"
+ ],
+ "belgian-wave": [
+  "Vague belge",
+  "Belgique (vague de 1989–1990)"
+ ],
+ "phoenix-lights": [
+  "Lumières de Phoenix",
+  "Phoenix, Arizona (États-Unis)"
  ],
  "valul-1968-ro": [
   "La vague de 1968 — Roumanie",
@@ -91,6 +143,10 @@
   "La censure des OVNI en R.S. de Roumanie",
   "Bucarest — archives de la R.S.R."
  ],
+ "tic-tac": [
+  "USS Nimitz — « Tic Tac »",
+  "Côte de San Diego, Californie (États-Unis)"
+ ],
  "gimbal": [
   "Gimbal",
   "Côte atlantique des États-Unis (opérations de la Navy)"
@@ -98,6 +154,22 @@
  "gofast": [
   "GoFast",
   "Côte atlantique des États-Unis"
+ ],
+ "aguadilla": [
+  "Aguadilla, Porto Rico",
+  ""
+ ],
+ "audiere-2023": [
+  "Audition du Congrès — juillet 2023",
+  "Capitole des États-Unis, Washington D.C. (États-Unis)"
+ ],
+ "audiere-2024": [
+  "Audition du Congrès — novembre 2024",
+  "Capitole des États-Unis, Washington D.C. (États-Unis)"
+ ],
+ "historical-record": [
+  "AARO Historical Record — vol. I",
+  "AARO — Pentagone (États-Unis)"
  ],
  "apel-ue-2024": [
   "L’appel UAP à l’Union européenne",
@@ -107,6 +179,10 @@
   "Journée européenne des UAP/OVNI — 20 mars",
   "Parlement européen — Bruxelles (UE)"
  ],
+ "pursue": [
+  "PURSUE — Presidential Unsealing and Reporting System for UAP Encounters",
+  "war.gov/UFO — Pentagone, Arlington (États-Unis)"
+ ],
  "declaratie-asfan-mai-2026": [
   "Déclaration d’ASFAN sur PURSUE (14 mai 2026)",
   "Bucarest — ASFAN"
@@ -115,17 +191,77 @@
   "<em>Foo fighters</em>",
   "Europe et Pacifique (Seconde Guerre mondiale)"
  ],
+ "ghost-rockets": [
+  "<em>Ghost rockets</em> — Scandinavie",
+  "Scandinavie (Suède)"
+ ],
+ "mcminnville-1950": [
+  "McMinnville — les photos de Trent",
+  "McMinnville, Oregon (États-Unis)"
+ ],
+ "lakenheath-1956": [
+  "Lakenheath–Bentwaters",
+  "RAF Lakenheath / Bentwaters (Royaume-Uni)"
+ ],
+ "trindade-1958": [
+  "Trindade",
+  "Île de Trindade (Brésil)"
+ ],
+ "westall-1966": [
+  "Westall",
+  "Westall, Melbourne (Australie)"
+ ],
+ "jal-1628": [
+  "Vol JAL 1628",
+  "Au-dessus de l’Alaska"
+ ],
+ "ariel-school-1994": [
+  "École Ariel — Ruwa, Zimbabwe",
+  "Ruwa, Mashonaland oriental (Zimbabwe)"
+ ],
+ "stephenville-2008": [
+  "Stephenville",
+  "Stephenville, Texas (États-Unis)"
+ ],
+ "skinwalker-ranch": [
+  "Skinwalker Ranch",
+  "Skinwalker Ranch, Utah (États-Unis)"
+ ],
  "cussac-1967": [
   "Cussac",
   "Cussac, Cantal (France)"
+ ],
+ "halt-memorandum": [
+  "Le mémorandum Halt",
+  "RAF Bentwaters, Suffolk (Royaume-Uni)"
  ],
  "noaptea-fantastica-2026": [
   "« Une nuit fantastique parmi les intelligences » (FTMB, mai 2026)",
   "FTMB — Université POLITEHNICA, Bucarest"
  ],
+ "socorro-1964": [
+  "Socorro, Nouveau-Mexique (24 avril 1964)",
+  "Socorro, Nouveau-Mexique (États-Unis)"
+ ],
+ "levelland-1957": [
+  "Levelland, Texas (2–3 novembre 1957)",
+  "Levelland, Texas (États-Unis)"
+ ],
+ "kecksburg-1965": [
+  "Kecksburg, Pennsylvanie (9 décembre 1965)",
+  "Kecksburg, Pennsylvanie (États-Unis)"
+ ],
+ "ohare-2006": [
+  "Chicago O’Hare (7 novembre 2006)",
+  "Aéroport O’Hare, Chicago (États-Unis)"
+ ],
  "travis-walton-1975": [
   "Travis Walton — l’enlèvement d’Arizona (5 novembre 1975)",
   "Apache-Sitgreaves NF, Arizona (États-Unis)"
+ ],
+ "pascagoula-1973": [
+  "Pascagoula (11 octobre 1973)",
+  "Pascagoula, Mississippi (États-Unis)"
  ],
  "pasul-borgo": [
   "Col de Borgo — Bistrița-Năsăud",
@@ -155,17 +291,65 @@
   "Cluj-Napoca (septembre–octobre 2019)",
   "Cluj-Napoca + Hoia-Baciu, Cluj (RO)"
  ],
+ "hessdalen": [
+  "Hessdalen",
+  ""
+ ],
+ "shag-harbour": [
+  "Shag Harbour (4 octobre 1967)",
+  "Shag Harbour, Nouvelle-Écosse (Canada)"
+ ],
+ "kelly-hopkinsville": [
+  "Kelly-Hopkinsville (21–22 août 1955)",
+  "Kelly, comté de Christian, Kentucky (États-Unis)"
+ ],
+ "aurora-1897": [
+  "Aurora, Texas (17 avril 1897)",
+  "Aurora, comté de Wise, Texas (États-Unis)"
+ ],
+ "allagash-1976": [
+  "Enlèvements d’Allagash (26 août 1976)",
+  "Allagash Wilderness Waterway, Maine (États-Unis)"
+ ],
  "rb47-1957": [
   "RB-47 (19 juillet 1957)",
   "Texas / Mississippi, espace aérien de l’USAF"
+ ],
+ "gorman-dogfight": [
+  "Combat aérien de Gorman (1er octobre 1948)",
+  "Fargo, Dakota du Nord (États-Unis)"
+ ],
+ "coyne-1973": [
+  "L’hélicoptère de Coyne (18 octobre 1973)",
+  "Mansfield, Ohio (États-Unis)"
+ ],
+ "malmstrom-1967": [
+  "Base de Malmstrom — Echo Flight (24 mars 1967)",
+  "Malmstrom AFB, Great Falls, Montana (États-Unis)"
+ ],
+ "hudson-valley": [
+  "Vague de la vallée de l’Hudson",
+  "Vallée de l’Hudson, New York / New Jersey / Connecticut (États-Unis)"
  ],
  "portage-county": [
   "La poursuite du comté de Portage (17 avril 1966)",
   "Comté de Portage, Ohio (États-Unis)"
  ],
+ "cahill-1996": [
+  "Kelly Cahill — Narre Warren (7 août 1996)",
+  "Narre Warren, Victoria (Australie)"
+ ],
  "colares-1977": [
   "Colares / Opération PRATO",
   "Île de Colares, Pará (Brésil)"
+ ],
+ "minot-afb-1968": [
+  "Minot AFB (24 octobre 1968)",
+  ""
+ ],
+ "bethune-1951": [
+  "L’affaire Bethune (10 février 1951)",
+  "Océan Atlantique (entre l’Islande et Terre-Neuve)"
  ],
  "flatwoods": [
   "Le monstre de Flatwoods (12 septembre 1952)",

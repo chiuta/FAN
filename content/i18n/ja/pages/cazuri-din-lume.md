@@ -4,65 +4,65 @@ title: 世界のUFO事例 — 年表
 
 各国で知られているUFO/UAP事例を年代順にまとめた一覧です。16世紀の一枚刷りの印刷物から、2023年の米国議会公聴会まで。各事例には、背景と**提案されている説明**を載せた専用の記事があります。「未確認」は「地球外」を意味しません。惑星、気球、流星、大気現象といった説得力のある説明が与えられた事例も多く、未解決のままの事例もあります。一覧がすべてを網羅しているわけではなく（ルーマニアの事例は*歴史*のセクションにあります）、日付や詳細はUFO学の文献と公的文書に基づいており、目撃者の証言は証言として提示しています。
 
-- **1561** — [Nuremberg 1561 — the “battle” in the sky](/articol/nurnberg-1561-batalia-din-cer/) · ドイツ
-- **1566** — [Basel 1566 — black spheres before the Sun](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · スイス
-- **1878** — [Denison, Texas 1878 — the “flying saucer”](/articol/denison-texas-1878-farfuria-zburatoare/) · アメリカ
-- **1896** — [The “mystery airship” wave of 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · アメリカ
-- **1909** — [New Zealand ghost airships, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · ニュージーランド
-- **1913** — [The Great Meteor Procession of 1913](/articol/procesiunea-meteorilor-din-1913/) · カナダ
-- **1933** — [Scandinavian “ghost flyers”, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · スウェーデン
-- **1942** — [The Battle of Los Angeles, 1942](/articol/batalia-de-la-los-angeles-1942/) · アメリカ
-- **1944** — [“Foo fighters” — Allied pilots, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · ヨーロッパ／太平洋
-- **1946** — [The “ghost rockets” of 1946](/articol/rachetele-fantoma-din-1946/) · スウェーデン
-- **1947** — [Kenneth Arnold — Mount Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · アメリカ
-- **1947** — [Roswell, 1947](/articol/roswell-1947/) · アメリカ
-- **1948** — [The Mantell incident, 1948](/articol/incidentul-mantell-1948/) · アメリカ
-- **1948** — [Chiles–Whitted, 1948](/articol/chiles-whitted-1948/) · アメリカ
-- **1948** — [The Gorman dogfight, 1948](/articol/lupta-aeriana-gorman-1948/) · アメリカ
-- **1950** — [The McMinnville photographs, 1950](/articol/fotografiile-din-mcminnville-1950/) · アメリカ
-- **1950** — [The Great Falls film, 1950](/articol/filmul-din-great-falls-1950/) · アメリカ
-- **1951** — [The Lubbock Lights, 1951](/articol/luminile-din-lubbock-1951/) · アメリカ
-- **1952** — [The Washington D.C. flap, 1952](/articol/valul-de-la-washington-d-c-1952/) · アメリカ
-- **1952** — [The Flatwoods monster, 1952](/articol/monstrul-din-flatwoods-1952/) · アメリカ
-- **1954** — [The French wave of 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · フランス
-- **1955** — [Kelly–Hopkinsville, 1955](/articol/kelly-hopkinsville-1955/) · アメリカ
-- **1957** — [Antônio Vilas Boas, 1957](/articol/antonio-vilas-boas-1957/) · ブラジル
-- **1957** — [Levelland, Texas, 1957](/articol/levelland-texas-1957/) · アメリカ
-- **1959** — [Boianai, 1959](/articol/boianai-1959/) · パプアニューギニア
-- **1961** — [Betty and Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · アメリカ
-- **1964** — [Lonnie Zamora — Socorro, 1964](/articol/lonnie-zamora-socorro-1964/) · アメリカ
-- **1965** — [Kecksburg, 1965](/articol/kecksburg-1965/) · アメリカ
-- **1966** — [“Swamp gas” — Michigan, 1966](/articol/gazul-de-mlastina-michigan-1966/) · アメリカ
-- **1966** — [Westall, 1966](/articol/westall-1966/) · オーストラリア
-- **1967** — [Falcon Lake, 1967](/articol/falcon-lake-1967/) · カナダ
-- **1967** — [Shag Harbour, 1967](/articol/shag-harbour-1967/) · カナダ
-- **1973** — [Pascagoula, 1973](/articol/pascagoula-1973/) · アメリカ
-- **1975** — [Travis Walton, 1975](/articol/travis-walton-1975/) · アメリカ
-- **1976** — [The Tehran incident, 1976](/articol/incidentul-din-teheran-1976/) · イラン
-- **1977** — [Operation Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · ブラジル
-- **1977** — [The Petrozavodsk phenomenon, 1977](/articol/fenomenul-petrozavodsk-1977/) · ソ連
-- **1978** — [The disappearance of Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · オーストラリア
-- **1978** — [The Kaikoura lights, 1978](/articol/luminile-din-kaikoura-1978/) · ニュージーランド
-- **1979** — [The Manises incident, 1979](/articol/incidentul-de-la-manises-1979/) · スペイン
-- **1980** — [Su-22 at La Joya, 1980](/articol/su-22-la-la-joya-1980/) · ペルー
-- **1980** — [Rendlesham Forest, 1980](/articol/rendlesham-forest-1980/) · イギリス
-- **1980** — [Cash–Landrum, 1980](/articol/cash-landrum-1980/) · アメリカ
-- **1981** — [Trans-en-Provence, 1981](/articol/trans-en-provence-1981/) · フランス
-- **1981** — [The Hessdalen lights, since 1981](/articol/luminile-din-hessdalen-din-1981/) · ノルウェー
-- **1986** — [The “Official Night of the UFOs”, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · ブラジル
-- **1986** — [JAL Flight 1628, Alaska, 1986](/articol/zborul-jal-1628-alaska-1986/) · アメリカ
-- **1989** — [Voronezh, 1989](/articol/voronej-1989/) · ソ連
-- **1989** — [The Belgian wave, 1989–1990](/articol/valul-belgian-1989-1990/) · ベルギー
-- **1994** — [Ariel School, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · ジンバブエ
-- **1996** — [Varginha, 1996](/articol/varginha-1996/) · ブラジル
-- **1997** — [The Phoenix Lights, 1997](/articol/luminile-din-phoenix-1997/) · アメリカ
-- **2004** — [Campeche, 2004](/articol/campeche-2004/) · メキシコ
-- **2004** — [USS Nimitz — “Tic Tac”, 2004](/articol/uss-nimitz-tic-tac-2004/) · アメリカ
-- **2006** — [O’Hare Airport, Chicago, 2006](/articol/aeroportul-o-hare-chicago-2006/) · アメリカ
-- **2007** — [Guernsey, 2007](/articol/guernsey-2007/) · イギリス
-- **2008** — [Stephenville, Texas, 2008](/articol/stephenville-texas-2008/) · アメリカ
-- **2014** — [Chilean Navy helicopter, 2014](/articol/elicopterul-marinei-chiliene-2014/) · チリ
-- **2015** — [“GoFast” and “Gimbal”, 2015](/articol/gofast-si-gimbal-2015/) · アメリカ
-- **2017** — [The AATIP disclosures, 2017](/articol/dezvaluirile-aatip-2017/) · アメリカ
-- **2021** — [The ODNI UAP report, 2021](/articol/raportul-odni-privind-uap-2021/) · アメリカ
-- **2023** — [The Congressional hearing, 2023](/articol/audierea-din-congres-2023/) · アメリカ
+- **1561** — [ニュルンベルク1561年 — 空の「戦い」](/articol/nurnberg-1561-batalia-din-cer/) · ドイツ
+- **1566** — [バーゼル1566年 — 太陽の前の黒い球体](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · スイス
+- **1878** — [Denison（テキサス州）1878年 — 「空飛ぶ円盤」](/articol/denison-texas-1878-farfuria-zburatoare/) · アメリカ
+- **1896** — [1896〜1897年の「謎の飛行船」の波](/articol/valul-aeronavelor-misterioase-1896-1897/) · アメリカ
+- **1909** — [ニュージーランドの幽霊飛行船（1909年）](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · ニュージーランド
+- **1913** — [1913年の大流星行列](/articol/procesiunea-meteorilor-din-1913/) · カナダ
+- **1933** — [スカンジナビアの「ゴーストフライヤー」（1933〜1934年）](/articol/avioanele-fantoma-scandinave-1933-1934/) · スウェーデン
+- **1942** — [ロサンゼルスの戦い（1942年）](/articol/batalia-de-la-los-angeles-1942/) · アメリカ
+- **1944** — [「Foo fighters」— 連合軍パイロット（1944〜1945年）](/articol/foo-fighters-pilotii-aliati-1944-1945/) · ヨーロッパ／太平洋
+- **1946** — [1946年の「ゴーストロケット」](/articol/rachetele-fantoma-din-1946/) · スウェーデン
+- **1947** — [Kenneth Arnold — レーニア山（1947年）](/articol/kenneth-arnold-muntele-rainier-1947/) · アメリカ
+- **1947** — [Roswell（1947年）](/articol/roswell-1947/) · アメリカ
+- **1948** — [Mantell事件（1948年）](/articol/incidentul-mantell-1948/) · アメリカ
+- **1948** — [Chiles–Whitted（1948年）](/articol/chiles-whitted-1948/) · アメリカ
+- **1948** — [Gorman空中戦（1948年）](/articol/lupta-aeriana-gorman-1948/) · アメリカ
+- **1950** — [McMinnvilleの写真（1950年）](/articol/fotografiile-din-mcminnville-1950/) · アメリカ
+- **1950** — [Great Fallsの映像（1950年）](/articol/filmul-din-great-falls-1950/) · アメリカ
+- **1951** — [Lubbockの光（1951年）](/articol/luminile-din-lubbock-1951/) · アメリカ
+- **1952** — [ワシントン上空の目撃多発（1952年）](/articol/valul-de-la-washington-d-c-1952/) · アメリカ
+- **1952** — [Flatwoodsの怪物（1952年）](/articol/monstrul-din-flatwoods-1952/) · アメリカ
+- **1954** — [1954年のフランスのウェーブ — Quarouble](/articol/valul-francez-din-1954-quarouble/) · フランス
+- **1955** — [Kelly–Hopkinsville（1955年）](/articol/kelly-hopkinsville-1955/) · アメリカ
+- **1957** — [Antônio Vilas Boas（1957年）](/articol/antonio-vilas-boas-1957/) · ブラジル
+- **1957** — [Levelland（テキサス州）1957年](/articol/levelland-texas-1957/) · アメリカ
+- **1959** — [Boianai（1959年）](/articol/boianai-1959/) · パプアニューギニア
+- **1961** — [BettyとBarney Hill（1961年）](/articol/betty-si-barney-hill-1961/) · アメリカ
+- **1964** — [Lonnie Zamora — Socorro（1964年）](/articol/lonnie-zamora-socorro-1964/) · アメリカ
+- **1965** — [Kecksburg（1965年）](/articol/kecksburg-1965/) · アメリカ
+- **1966** — [「沼のガス」— ミシガン州（1966年）](/articol/gazul-de-mlastina-michigan-1966/) · アメリカ
+- **1966** — [Westall（1966年）](/articol/westall-1966/) · オーストラリア
+- **1967** — [Falcon Lake（1967年）](/articol/falcon-lake-1967/) · カナダ
+- **1967** — [Shag Harbour（1967年）](/articol/shag-harbour-1967/) · カナダ
+- **1973** — [Pascagoula（1973年）](/articol/pascagoula-1973/) · アメリカ
+- **1975** — [Travis Walton（1975年）](/articol/travis-walton-1975/) · アメリカ
+- **1976** — [テヘラン事件（1976年）](/articol/incidentul-din-teheran-1976/) · イラン
+- **1977** — [Colares、PRATO作戦（1977年）](/articol/operatiunea-prato-colares-1977/) · ブラジル
+- **1977** — [ペトロザヴォーツクの現象（1977年）](/articol/fenomenul-petrozavodsk-1977/) · ソ連
+- **1978** — [Frederick Valentichの失踪（1978年）](/articol/disparitia-lui-frederick-valentich-1978/) · オーストラリア
+- **1978** — [Kaikōuraの光（1978年）](/articol/luminile-din-kaikoura-1978/) · ニュージーランド
+- **1979** — [Manises事件（1979年）](/articol/incidentul-de-la-manises-1979/) · スペイン
+- **1980** — [La JoyaのSu-22（1980年）](/articol/su-22-la-la-joya-1980/) · ペルー
+- **1980** — [Rendleshamの森（1980年）](/articol/rendlesham-forest-1980/) · イギリス
+- **1980** — [Cash–Landrum（1980年）](/articol/cash-landrum-1980/) · アメリカ
+- **1981** — [Trans-en-Provence（1981年）](/articol/trans-en-provence-1981/) · フランス
+- **1981** — [Hessdalenの光（1981年以降）](/articol/luminile-din-hessdalen-din-1981/) · ノルウェー
+- **1986** — [「UFOの公式の夜」（1986年）](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · ブラジル
+- **1986** — [JAL 1628便、アラスカ（1986年）](/articol/zborul-jal-1628-alaska-1986/) · アメリカ
+- **1989** — [ヴォロネジ（1989年）](/articol/voronej-1989/) · ソ連
+- **1989** — [ベルギー・ウェーブ（1989〜1990年）](/articol/valul-belgian-1989-1990/) · ベルギー
+- **1994** — [Ariel小学校、Ruwa（1994年）](/articol/scoala-ariel-ruwa-1994/) · ジンバブエ
+- **1996** — [Varginha（1996年）](/articol/varginha-1996/) · ブラジル
+- **1997** — [フェニックスの光（1997年）](/articol/luminile-din-phoenix-1997/) · アメリカ
+- **2004** — [カンペチェ（2004年）](/articol/campeche-2004/) · メキシコ
+- **2004** — [USS Nimitz — 「Tic Tac」（2004年）](/articol/uss-nimitz-tic-tac-2004/) · アメリカ
+- **2006** — [シカゴのO’Hare空港（2006年）](/articol/aeroportul-o-hare-chicago-2006/) · アメリカ
+- **2007** — [ガーンジー島（2007年）](/articol/guernsey-2007/) · イギリス
+- **2008** — [Stephenville（テキサス州）2008年](/articol/stephenville-texas-2008/) · アメリカ
+- **2014** — [チリ海軍のヘリコプター（2014年）](/articol/elicopterul-marinei-chiliene-2014/) · チリ
+- **2015** — [「GoFast」と「Gimbal」（2015年）](/articol/gofast-si-gimbal-2015/) · アメリカ
+- **2017** — [AATIPの暴露（2017年）](/articol/dezvaluirile-aatip-2017/) · アメリカ
+- **2021** — [ODNIのUAP報告書（2021年）](/articol/raportul-odni-privind-uap-2021/) · アメリカ
+- **2023** — [議会公聴会（2023年）](/articol/audierea-din-congres-2023/) · アメリカ

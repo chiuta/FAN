@@ -4,65 +4,65 @@ title: 전 세계의 UFO 사례 — 타임라인
 
 역사상 여러 나라에서 가장 잘 알려진 UFO/UAP 사례를 연대순으로 정리한 목록입니다. 16세기의 낱장 인쇄물부터 2023년 미국 의회 청문회까지 다룹니다. 각 사례에는 배경과 **제시된 설명**을 담은 별도의 기사가 있습니다. “미확인”은 “외계”를 뜻하지 않습니다. 많은 사례가 행성, 풍선, 유성, 대기 현상 같은 설득력 있는 설명을 얻었고, 일부는 여전히 열려 있습니다. 이 목록이 모든 것을 망라하는 것은 아니며(루마니아 사례는 *역사* 섹션에 있습니다), 날짜와 세부 사항은 UFO학 문헌과 공문서에서 가져왔고, 목격자의 진술은 진술로서 제시합니다.
 
-- **1561** — [Nuremberg 1561 — the “battle” in the sky](/articol/nurnberg-1561-batalia-din-cer/) · 독일
-- **1566** — [Basel 1566 — black spheres before the Sun](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · 스위스
-- **1878** — [Denison, Texas 1878 — the “flying saucer”](/articol/denison-texas-1878-farfuria-zburatoare/) · 미국
-- **1896** — [The “mystery airship” wave of 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · 미국
-- **1909** — [New Zealand ghost airships, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · 뉴질랜드
-- **1913** — [The Great Meteor Procession of 1913](/articol/procesiunea-meteorilor-din-1913/) · 캐나다
-- **1933** — [Scandinavian “ghost flyers”, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · 스웨덴
-- **1942** — [The Battle of Los Angeles, 1942](/articol/batalia-de-la-los-angeles-1942/) · 미국
-- **1944** — [“Foo fighters” — Allied pilots, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · 유럽 / 태평양
-- **1946** — [The “ghost rockets” of 1946](/articol/rachetele-fantoma-din-1946/) · 스웨덴
-- **1947** — [Kenneth Arnold — Mount Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · 미국
-- **1947** — [Roswell, 1947](/articol/roswell-1947/) · 미국
-- **1948** — [The Mantell incident, 1948](/articol/incidentul-mantell-1948/) · 미국
-- **1948** — [Chiles–Whitted, 1948](/articol/chiles-whitted-1948/) · 미국
-- **1948** — [The Gorman dogfight, 1948](/articol/lupta-aeriana-gorman-1948/) · 미국
-- **1950** — [The McMinnville photographs, 1950](/articol/fotografiile-din-mcminnville-1950/) · 미국
-- **1950** — [The Great Falls film, 1950](/articol/filmul-din-great-falls-1950/) · 미국
-- **1951** — [The Lubbock Lights, 1951](/articol/luminile-din-lubbock-1951/) · 미국
-- **1952** — [The Washington D.C. flap, 1952](/articol/valul-de-la-washington-d-c-1952/) · 미국
-- **1952** — [The Flatwoods monster, 1952](/articol/monstrul-din-flatwoods-1952/) · 미국
-- **1954** — [The French wave of 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · 프랑스
-- **1955** — [Kelly–Hopkinsville, 1955](/articol/kelly-hopkinsville-1955/) · 미국
-- **1957** — [Antônio Vilas Boas, 1957](/articol/antonio-vilas-boas-1957/) · 브라질
-- **1957** — [Levelland, Texas, 1957](/articol/levelland-texas-1957/) · 미국
-- **1959** — [Boianai, 1959](/articol/boianai-1959/) · 파푸아뉴기니
-- **1961** — [Betty and Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · 미국
-- **1964** — [Lonnie Zamora — Socorro, 1964](/articol/lonnie-zamora-socorro-1964/) · 미국
-- **1965** — [Kecksburg, 1965](/articol/kecksburg-1965/) · 미국
-- **1966** — [“Swamp gas” — Michigan, 1966](/articol/gazul-de-mlastina-michigan-1966/) · 미국
-- **1966** — [Westall, 1966](/articol/westall-1966/) · 호주
-- **1967** — [Falcon Lake, 1967](/articol/falcon-lake-1967/) · 캐나다
-- **1967** — [Shag Harbour, 1967](/articol/shag-harbour-1967/) · 캐나다
-- **1973** — [Pascagoula, 1973](/articol/pascagoula-1973/) · 미국
-- **1975** — [Travis Walton, 1975](/articol/travis-walton-1975/) · 미국
-- **1976** — [The Tehran incident, 1976](/articol/incidentul-din-teheran-1976/) · 이란
-- **1977** — [Operation Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · 브라질
-- **1977** — [The Petrozavodsk phenomenon, 1977](/articol/fenomenul-petrozavodsk-1977/) · 소련
-- **1978** — [The disappearance of Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · 호주
-- **1978** — [The Kaikoura lights, 1978](/articol/luminile-din-kaikoura-1978/) · 뉴질랜드
-- **1979** — [The Manises incident, 1979](/articol/incidentul-de-la-manises-1979/) · 스페인
-- **1980** — [Su-22 at La Joya, 1980](/articol/su-22-la-la-joya-1980/) · 페루
-- **1980** — [Rendlesham Forest, 1980](/articol/rendlesham-forest-1980/) · 영국
-- **1980** — [Cash–Landrum, 1980](/articol/cash-landrum-1980/) · 미국
-- **1981** — [Trans-en-Provence, 1981](/articol/trans-en-provence-1981/) · 프랑스
-- **1981** — [The Hessdalen lights, since 1981](/articol/luminile-din-hessdalen-din-1981/) · 노르웨이
-- **1986** — [The “Official Night of the UFOs”, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · 브라질
-- **1986** — [JAL Flight 1628, Alaska, 1986](/articol/zborul-jal-1628-alaska-1986/) · 미국
-- **1989** — [Voronezh, 1989](/articol/voronej-1989/) · 소련
-- **1989** — [The Belgian wave, 1989–1990](/articol/valul-belgian-1989-1990/) · 벨기에
-- **1994** — [Ariel School, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · 짐바브웨
-- **1996** — [Varginha, 1996](/articol/varginha-1996/) · 브라질
-- **1997** — [The Phoenix Lights, 1997](/articol/luminile-din-phoenix-1997/) · 미국
-- **2004** — [Campeche, 2004](/articol/campeche-2004/) · 멕시코
-- **2004** — [USS Nimitz — “Tic Tac”, 2004](/articol/uss-nimitz-tic-tac-2004/) · 미국
-- **2006** — [O’Hare Airport, Chicago, 2006](/articol/aeroportul-o-hare-chicago-2006/) · 미국
-- **2007** — [Guernsey, 2007](/articol/guernsey-2007/) · 영국
-- **2008** — [Stephenville, Texas, 2008](/articol/stephenville-texas-2008/) · 미국
-- **2014** — [Chilean Navy helicopter, 2014](/articol/elicopterul-marinei-chiliene-2014/) · 칠레
-- **2015** — [“GoFast” and “Gimbal”, 2015](/articol/gofast-si-gimbal-2015/) · 미국
-- **2017** — [The AATIP disclosures, 2017](/articol/dezvaluirile-aatip-2017/) · 미국
-- **2021** — [The ODNI UAP report, 2021](/articol/raportul-odni-privind-uap-2021/) · 미국
-- **2023** — [The Congressional hearing, 2023](/articol/audierea-din-congres-2023/) · 미국
+- **1561** — [뉘른베르크 1561년 — 하늘의 “전투”](/articol/nurnberg-1561-batalia-din-cer/) · 독일
+- **1566** — [바젤 1566년 — 태양 앞의 검은 구체](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · 스위스
+- **1878** — [Denison, 텍사스주 1878년 — “비행접시”](/articol/denison-texas-1878-farfuria-zburatoare/) · 미국
+- **1896** — [1896–1897년의 “미스터리 비행선” 물결](/articol/valul-aeronavelor-misterioase-1896-1897/) · 미국
+- **1909** — [뉴질랜드의 유령 비행선 (1909년)](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · 뉴질랜드
+- **1913** — [1913년의 대유성 행렬](/articol/procesiunea-meteorilor-din-1913/) · 캐나다
+- **1933** — [스칸디나비아의 “유령 비행사” (1933–1934년)](/articol/avioanele-fantoma-scandinave-1933-1934/) · 스웨덴
+- **1942** — [로스앤젤레스 전투 (1942년)](/articol/batalia-de-la-los-angeles-1942/) · 미국
+- **1944** — [“Foo fighters” — 연합군 조종사들 (1944–1945년)](/articol/foo-fighters-pilotii-aliati-1944-1945/) · 유럽 / 태평양
+- **1946** — [1946년의 “고스트 로켓”](/articol/rachetele-fantoma-din-1946/) · 스웨덴
+- **1947** — [Kenneth Arnold — 레이니어산 (1947년)](/articol/kenneth-arnold-muntele-rainier-1947/) · 미국
+- **1947** — [Roswell (1947년)](/articol/roswell-1947/) · 미국
+- **1948** — [Mantell 사건 (1948년)](/articol/incidentul-mantell-1948/) · 미국
+- **1948** — [Chiles–Whitted (1948년)](/articol/chiles-whitted-1948/) · 미국
+- **1948** — [Gorman 공중전 (1948년)](/articol/lupta-aeriana-gorman-1948/) · 미국
+- **1950** — [McMinnville 사진 (1950년)](/articol/fotografiile-din-mcminnville-1950/) · 미국
+- **1950** — [Great Falls 필름 (1950년)](/articol/filmul-din-great-falls-1950/) · 미국
+- **1951** — [Lubbock의 불빛 (1951년)](/articol/luminile-din-lubbock-1951/) · 미국
+- **1952** — [워싱턴 웨이브 (1952년)](/articol/valul-de-la-washington-d-c-1952/) · 미국
+- **1952** — [Flatwoods 괴물 (1952년)](/articol/monstrul-din-flatwoods-1952/) · 미국
+- **1954** — [1954년 프랑스 웨이브 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · 프랑스
+- **1955** — [Kelly–Hopkinsville (1955년)](/articol/kelly-hopkinsville-1955/) · 미국
+- **1957** — [Antônio Vilas Boas (1957년)](/articol/antonio-vilas-boas-1957/) · 브라질
+- **1957** — [Levelland, 텍사스주 (1957년)](/articol/levelland-texas-1957/) · 미국
+- **1959** — [Boianai (1959년)](/articol/boianai-1959/) · 파푸아뉴기니
+- **1961** — [Betty와 Barney Hill (1961년)](/articol/betty-si-barney-hill-1961/) · 미국
+- **1964** — [Lonnie Zamora — Socorro (1964년)](/articol/lonnie-zamora-socorro-1964/) · 미국
+- **1965** — [Kecksburg (1965년)](/articol/kecksburg-1965/) · 미국
+- **1966** — [“늪지 가스” — 미시간주 (1966년)](/articol/gazul-de-mlastina-michigan-1966/) · 미국
+- **1966** — [Westall (1966년)](/articol/westall-1966/) · 호주
+- **1967** — [Falcon Lake (1967년)](/articol/falcon-lake-1967/) · 캐나다
+- **1967** — [Shag Harbour (1967년)](/articol/shag-harbour-1967/) · 캐나다
+- **1973** — [Pascagoula (1973년)](/articol/pascagoula-1973/) · 미국
+- **1975** — [Travis Walton (1975년)](/articol/travis-walton-1975/) · 미국
+- **1976** — [테헤란 사건 (1976년)](/articol/incidentul-din-teheran-1976/) · 이란
+- **1977** — [Colares, PRATO 작전 (1977년)](/articol/operatiunea-prato-colares-1977/) · 브라질
+- **1977** — [페트로자보츠크 현상 (1977년)](/articol/fenomenul-petrozavodsk-1977/) · 소련
+- **1978** — [Frederick Valentich의 실종 (1978년)](/articol/disparitia-lui-frederick-valentich-1978/) · 호주
+- **1978** — [Kaikōura의 불빛 (1978년)](/articol/luminile-din-kaikoura-1978/) · 뉴질랜드
+- **1979** — [Manises 사건 (1979년)](/articol/incidentul-de-la-manises-1979/) · 스페인
+- **1980** — [La Joya의 Su-22 (1980년)](/articol/su-22-la-la-joya-1980/) · 페루
+- **1980** — [Rendlesham 숲 (1980년)](/articol/rendlesham-forest-1980/) · 영국
+- **1980** — [Cash–Landrum (1980년)](/articol/cash-landrum-1980/) · 미국
+- **1981** — [Trans-en-Provence (1981년)](/articol/trans-en-provence-1981/) · 프랑스
+- **1981** — [Hessdalen의 불빛 (1981년 이후)](/articol/luminile-din-hessdalen-din-1981/) · 노르웨이
+- **1986** — [“UFO의 공식 밤” (1986년)](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · 브라질
+- **1986** — [JAL 1628편, 알래스카 (1986년)](/articol/zborul-jal-1628-alaska-1986/) · 미국
+- **1989** — [보로네시 (1989년)](/articol/voronej-1989/) · 소련
+- **1989** — [벨기에 웨이브 (1989–1990년)](/articol/valul-belgian-1989-1990/) · 벨기에
+- **1994** — [Ariel 학교, Ruwa (1994년)](/articol/scoala-ariel-ruwa-1994/) · 짐바브웨
+- **1996** — [Varginha (1996년)](/articol/varginha-1996/) · 브라질
+- **1997** — [피닉스의 불빛 (1997년)](/articol/luminile-din-phoenix-1997/) · 미국
+- **2004** — [캄페체 (2004년)](/articol/campeche-2004/) · 멕시코
+- **2004** — [USS Nimitz — “Tic Tac” (2004년)](/articol/uss-nimitz-tic-tac-2004/) · 미국
+- **2006** — [시카고 O’Hare 공항 (2006년)](/articol/aeroportul-o-hare-chicago-2006/) · 미국
+- **2007** — [건지섬 (2007년)](/articol/guernsey-2007/) · 영국
+- **2008** — [Stephenville, 텍사스주 (2008년)](/articol/stephenville-texas-2008/) · 미국
+- **2014** — [칠레 해군 헬리콥터 (2014년)](/articol/elicopterul-marinei-chiliene-2014/) · 칠레
+- **2015** — [“GoFast”와 “Gimbal” (2015년)](/articol/gofast-si-gimbal-2015/) · 미국
+- **2017** — [AATIP 폭로 (2017년)](/articol/dezvaluirile-aatip-2017/) · 미국
+- **2021** — [ODNI UAP 보고서 (2021년)](/articol/raportul-odni-privind-uap-2021/) · 미국
+- **2023** — [의회 청문회 (2023년)](/articol/audierea-din-congres-2023/) · 미국

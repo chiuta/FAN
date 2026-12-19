@@ -4,65 +4,65 @@ title: Випадки НЛО зі світу — хронологія
 
 Хронологічний перелік найвідоміших випадків НЛО/UAP в історії з різних країн — від листків-летючок XVI століття до слухань у Конгресі США 2023 року. Кожен випадок має власну статтю з контекстом і **запропонованими поясненнями**: «неідентифікований» не означає «позаземний» — багато випадків отримали переконливі пояснення (планети, кулі-зонди, метеори, атмосферні явища), інші залишаються відкритими. Перелік не є вичерпним (румунські випадки — у розділі *Історія*); дати й подробиці походять з уфологічної літератури та офіційних документів, а свідчення очевидців подано як такі.
 
-- **1561** — [Nuremberg 1561 — the “battle” in the sky](/articol/nurnberg-1561-batalia-din-cer/) · Німеччина
-- **1566** — [Basel 1566 — black spheres before the Sun](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · Швейцарія
-- **1878** — [Denison, Texas 1878 — the “flying saucer”](/articol/denison-texas-1878-farfuria-zburatoare/) · США
-- **1896** — [The “mystery airship” wave of 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · США
-- **1909** — [New Zealand ghost airships, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · Нова Зеландія
-- **1913** — [The Great Meteor Procession of 1913](/articol/procesiunea-meteorilor-din-1913/) · Канада
-- **1933** — [Scandinavian “ghost flyers”, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · Швеція
-- **1942** — [The Battle of Los Angeles, 1942](/articol/batalia-de-la-los-angeles-1942/) · США
-- **1944** — [“Foo fighters” — Allied pilots, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · Європа / Тихий океан
-- **1946** — [The “ghost rockets” of 1946](/articol/rachetele-fantoma-din-1946/) · Швеція
-- **1947** — [Kenneth Arnold — Mount Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · США
+- **1561** — [Нюрнберг, 1561 — «битва» в небі](/articol/nurnberg-1561-batalia-din-cer/) · Німеччина
+- **1566** — [Базель, 1566 — чорні кулі перед Сонцем](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · Швейцарія
+- **1878** — [Denison, Техас, 1878 — «літаюча тарілка»](/articol/denison-texas-1878-farfuria-zburatoare/) · США
+- **1896** — [Хвиля «загадкових дирижаблів» 1896–1897 років](/articol/valul-aeronavelor-misterioase-1896-1897/) · США
+- **1909** — [«Примарні дирижаблі» над Новою Зеландією, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · Нова Зеландія
+- **1913** — [Велика метеорна процесія 1913 року](/articol/procesiunea-meteorilor-din-1913/) · Канада
+- **1933** — [Скандинавські «примарні льотчики», 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · Швеція
+- **1942** — [Битва за Лос-Анджелес, 1942](/articol/batalia-de-la-los-angeles-1942/) · США
+- **1944** — [«Foo fighters» — пілоти союзників, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · Європа / Тихий океан
+- **1946** — [«Примарні ракети» 1946 року](/articol/rachetele-fantoma-din-1946/) · Швеція
+- **1947** — [Kenneth Arnold — гора Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · США
 - **1947** — [Roswell, 1947](/articol/roswell-1947/) · США
-- **1948** — [The Mantell incident, 1948](/articol/incidentul-mantell-1948/) · США
+- **1948** — [Інцидент із Mantell, 1948](/articol/incidentul-mantell-1948/) · США
 - **1948** — [Chiles–Whitted, 1948](/articol/chiles-whitted-1948/) · США
-- **1948** — [The Gorman dogfight, 1948](/articol/lupta-aeriana-gorman-1948/) · США
-- **1950** — [The McMinnville photographs, 1950](/articol/fotografiile-din-mcminnville-1950/) · США
-- **1950** — [The Great Falls film, 1950](/articol/filmul-din-great-falls-1950/) · США
-- **1951** — [The Lubbock Lights, 1951](/articol/luminile-din-lubbock-1951/) · США
-- **1952** — [The Washington D.C. flap, 1952](/articol/valul-de-la-washington-d-c-1952/) · США
-- **1952** — [The Flatwoods monster, 1952](/articol/monstrul-din-flatwoods-1952/) · США
-- **1954** — [The French wave of 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · Франція
+- **1948** — [Повітряний бій Gorman, 1948](/articol/lupta-aeriana-gorman-1948/) · США
+- **1950** — [Фотографії з McMinnville, 1950](/articol/fotografiile-din-mcminnville-1950/) · США
+- **1950** — [Фільм із Great Falls, 1950](/articol/filmul-din-great-falls-1950/) · США
+- **1951** — [Вогні Lubbock, 1951](/articol/luminile-din-lubbock-1951/) · США
+- **1952** — [Вашингтонська хвиля, 1952](/articol/valul-de-la-washington-d-c-1952/) · США
+- **1952** — [Монстр із Flatwoods, 1952](/articol/monstrul-din-flatwoods-1952/) · США
+- **1954** — [Французька хвиля 1954 року — Quarouble](/articol/valul-francez-din-1954-quarouble/) · Франція
 - **1955** — [Kelly–Hopkinsville, 1955](/articol/kelly-hopkinsville-1955/) · США
 - **1957** — [Antônio Vilas Boas, 1957](/articol/antonio-vilas-boas-1957/) · Бразилія
-- **1957** — [Levelland, Texas, 1957](/articol/levelland-texas-1957/) · США
+- **1957** — [Levelland, Техас, 1957](/articol/levelland-texas-1957/) · США
 - **1959** — [Boianai, 1959](/articol/boianai-1959/) · Папуа — Нова Гвінея
-- **1961** — [Betty and Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · США
+- **1961** — [Betty і Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · США
 - **1964** — [Lonnie Zamora — Socorro, 1964](/articol/lonnie-zamora-socorro-1964/) · США
 - **1965** — [Kecksburg, 1965](/articol/kecksburg-1965/) · США
-- **1966** — [“Swamp gas” — Michigan, 1966](/articol/gazul-de-mlastina-michigan-1966/) · США
+- **1966** — [«Болотний газ» — Мічиган, 1966](/articol/gazul-de-mlastina-michigan-1966/) · США
 - **1966** — [Westall, 1966](/articol/westall-1966/) · Австралія
 - **1967** — [Falcon Lake, 1967](/articol/falcon-lake-1967/) · Канада
 - **1967** — [Shag Harbour, 1967](/articol/shag-harbour-1967/) · Канада
 - **1973** — [Pascagoula, 1973](/articol/pascagoula-1973/) · США
 - **1975** — [Travis Walton, 1975](/articol/travis-walton-1975/) · США
-- **1976** — [The Tehran incident, 1976](/articol/incidentul-din-teheran-1976/) · Іран
-- **1977** — [Operation Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · Бразилія
-- **1977** — [The Petrozavodsk phenomenon, 1977](/articol/fenomenul-petrozavodsk-1977/) · СРСР
-- **1978** — [The disappearance of Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · Австралія
-- **1978** — [The Kaikoura lights, 1978](/articol/luminile-din-kaikoura-1978/) · Нова Зеландія
-- **1979** — [The Manises incident, 1979](/articol/incidentul-de-la-manises-1979/) · Іспанія
-- **1980** — [Su-22 at La Joya, 1980](/articol/su-22-la-la-joya-1980/) · Перу
-- **1980** — [Rendlesham Forest, 1980](/articol/rendlesham-forest-1980/) · Велика Британія
+- **1976** — [Тегеранський інцидент, 1976](/articol/incidentul-din-teheran-1976/) · Іран
+- **1977** — [Операція Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · Бразилія
+- **1977** — [Петрозаводське явище, 1977](/articol/fenomenul-petrozavodsk-1977/) · СРСР
+- **1978** — [Зникнення Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · Австралія
+- **1978** — [Вогні Kaikōura, 1978](/articol/luminile-din-kaikoura-1978/) · Нова Зеландія
+- **1979** — [Інцидент у Manises, 1979](/articol/incidentul-de-la-manises-1979/) · Іспанія
+- **1980** — [Су-22 у La Joya, 1980](/articol/su-22-la-la-joya-1980/) · Перу
+- **1980** — [Ліс Rendlesham, 1980](/articol/rendlesham-forest-1980/) · Велика Британія
 - **1980** — [Cash–Landrum, 1980](/articol/cash-landrum-1980/) · США
 - **1981** — [Trans-en-Provence, 1981](/articol/trans-en-provence-1981/) · Франція
-- **1981** — [The Hessdalen lights, since 1981](/articol/luminile-din-hessdalen-din-1981/) · Норвегія
-- **1986** — [The “Official Night of the UFOs”, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · Бразилія
-- **1986** — [JAL Flight 1628, Alaska, 1986](/articol/zborul-jal-1628-alaska-1986/) · США
-- **1989** — [Voronezh, 1989](/articol/voronej-1989/) · СРСР
-- **1989** — [The Belgian wave, 1989–1990](/articol/valul-belgian-1989-1990/) · Бельгія
-- **1994** — [Ariel School, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · Зімбабве
+- **1981** — [Вогні Hessdalen, від 1981 року](/articol/luminile-din-hessdalen-din-1981/) · Норвегія
+- **1986** — [«Офіційна ніч НЛО», 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · Бразилія
+- **1986** — [Рейс JAL 1628, Аляска, 1986](/articol/zborul-jal-1628-alaska-1986/) · США
+- **1989** — [Воронеж, 1989](/articol/voronej-1989/) · СРСР
+- **1989** — [Бельгійська хвиля, 1989–1990](/articol/valul-belgian-1989-1990/) · Бельгія
+- **1994** — [Школа Ariel, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · Зімбабве
 - **1996** — [Varginha, 1996](/articol/varginha-1996/) · Бразилія
-- **1997** — [The Phoenix Lights, 1997](/articol/luminile-din-phoenix-1997/) · США
+- **1997** — [Вогні Фінікса, 1997](/articol/luminile-din-phoenix-1997/) · США
 - **2004** — [Campeche, 2004](/articol/campeche-2004/) · Мексика
-- **2004** — [USS Nimitz — “Tic Tac”, 2004](/articol/uss-nimitz-tic-tac-2004/) · США
-- **2006** — [O’Hare Airport, Chicago, 2006](/articol/aeroportul-o-hare-chicago-2006/) · США
+- **2004** — [USS Nimitz — «Tic Tac», 2004](/articol/uss-nimitz-tic-tac-2004/) · США
+- **2006** — [Аеропорт O’Hare, Чикаго, 2006](/articol/aeroportul-o-hare-chicago-2006/) · США
 - **2007** — [Guernsey, 2007](/articol/guernsey-2007/) · Велика Британія
-- **2008** — [Stephenville, Texas, 2008](/articol/stephenville-texas-2008/) · США
-- **2014** — [Chilean Navy helicopter, 2014](/articol/elicopterul-marinei-chiliene-2014/) · Чилі
-- **2015** — [“GoFast” and “Gimbal”, 2015](/articol/gofast-si-gimbal-2015/) · США
-- **2017** — [The AATIP disclosures, 2017](/articol/dezvaluirile-aatip-2017/) · США
-- **2021** — [The ODNI UAP report, 2021](/articol/raportul-odni-privind-uap-2021/) · США
-- **2023** — [The Congressional hearing, 2023](/articol/audierea-din-congres-2023/) · США
+- **2008** — [Stephenville, Техас, 2008](/articol/stephenville-texas-2008/) · США
+- **2014** — [Гелікоптер ВМС Чилі, 2014](/articol/elicopterul-marinei-chiliene-2014/) · Чилі
+- **2015** — [«GoFast» і «Gimbal», 2015](/articol/gofast-si-gimbal-2015/) · США
+- **2017** — [Викриття AATIP, 2017](/articol/dezvaluirile-aatip-2017/) · США
+- **2021** — [Звіт ODNI про UAP, 2021](/articol/raportul-odni-privind-uap-2021/) · США
+- **2023** — [Слухання в Конгресі, 2023](/articol/audierea-din-congres-2023/) · США

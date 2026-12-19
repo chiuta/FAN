@@ -4,65 +4,65 @@ title: UFO־פֿאַלן פֿון דער גאַנצער וועלט — צײַט�
 
 אַ כראָנאָלאָגישע ליסטע פֿון די באַקאַנטסטע UFO/UAP־פֿאַלן אין דער געשיכטע פֿון פֿאַרשידענע לענדער, פֿון געדרוקטע בלעטלעך פֿון 16טן יאָרהונדערט ביז דער הערונג אין דעם אַמעריקאַנער קאָנגרעס אין 2023. יעדער פֿאַל האָט זײַן אײגענעם אַרטיקל מיט קאָנטעקסט און **פֿאָרגעשלאָגענע דערקלערונגען** — „ניט־אידענטיפֿיצירט“ מיינט נישט „אויסערערדיש“: אַ סך פֿאַלן האָבן באַקומען איבערצײַגנדיקע דערקלערונגען (פּלאַנעטן, באַלאָנען, מעטעאָרן, אַטמאָספֿערישע דערשײַנונגען), אַנדערע בלײַבן אָפֿן. די ליסטע איז נישט פֿולשטענדיק (רומענישע פֿאַלן געפֿינען זיך אין דער סעקציע *געשיכטע*); די דאַטעס און פּרטים שטאַמען פֿון דער אופֿאָלאָגישער ליטעראַטור און פֿון אָפֿיציעלע דאָקומענטן, און די עדות־באַריכטן ווערן פֿאָרגעשטעלט ווי אַזעלכע.
 
-- **1561** — [Nuremberg 1561 — the “battle” in the sky](/articol/nurnberg-1561-batalia-din-cer/) · דײַטשלאַנד
-- **1566** — [Basel 1566 — black spheres before the Sun](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · שווייץ
-- **1878** — [Denison, Texas 1878 — the “flying saucer”](/articol/denison-texas-1878-farfuria-zburatoare/) · די פֿאַראייניקטע שטאַטן
-- **1896** — [The “mystery airship” wave of 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · די פֿאַראייניקטע שטאַטן
-- **1909** — [New Zealand ghost airships, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · ניו־זילאַנד
-- **1913** — [The Great Meteor Procession of 1913](/articol/procesiunea-meteorilor-din-1913/) · קאַנאַדע
-- **1933** — [Scandinavian “ghost flyers”, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · שוועדן
-- **1942** — [The Battle of Los Angeles, 1942](/articol/batalia-de-la-los-angeles-1942/) · די פֿאַראייניקטע שטאַטן
-- **1944** — [“Foo fighters” — Allied pilots, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · אײראָפּע / פּאַציפֿיק
-- **1946** — [The “ghost rockets” of 1946](/articol/rachetele-fantoma-din-1946/) · שוועדן
-- **1947** — [Kenneth Arnold — Mount Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · די פֿאַראייניקטע שטאַטן
+- **1561** — [נירנבערג 1561 — די „שלאַכט“ אויפֿן הימל](/articol/nurnberg-1561-batalia-din-cer/) · דײַטשלאַנד
+- **1566** — [Basel 1566 — שוואַרצע ספֿערעס פֿאַר דער זון](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · שווייץ
+- **1878** — [Denison, טעקסאַס 1878 — דער „פֿליענדיקער טעלער“](/articol/denison-texas-1878-farfuria-zburatoare/) · די פֿאַראייניקטע שטאַטן
+- **1896** — [די כוואַליע פֿון „מיסטעריעזע לופֿטשיפֿן“, 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · די פֿאַראייניקטע שטאַטן
+- **1909** — [די גײַסט־לופֿטשיפֿן פֿון ניו־זילאַנד, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · ניו־זילאַנד
+- **1913** — [די גרויסע מעטעאָר־פּראָצעסיע פֿון 1913](/articol/procesiunea-meteorilor-din-1913/) · קאַנאַדע
+- **1933** — [די סקאַנדינאַווישע „גײַסט־פֿליער“, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · שוועדן
+- **1942** — [די שלאַכט פֿון לאָס־אַנדזשעלעס, 1942](/articol/batalia-de-la-los-angeles-1942/) · די פֿאַראייניקטע שטאַטן
+- **1944** — [„Foo fighters“ — די אַליאירטע פּילאָטן, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · אײראָפּע / פּאַציפֿיק
+- **1946** — [די „גײַסט־ראַקעטן“ פֿון 1946](/articol/rachetele-fantoma-din-1946/) · שוועדן
+- **1947** — [Kenneth Arnold — באַרג Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · די פֿאַראייניקטע שטאַטן
 - **1947** — [Roswell, 1947](/articol/roswell-1947/) · די פֿאַראייניקטע שטאַטן
-- **1948** — [The Mantell incident, 1948](/articol/incidentul-mantell-1948/) · די פֿאַראייניקטע שטאַטן
+- **1948** — [דער Mantell־פֿאָרפֿאַל, 1948](/articol/incidentul-mantell-1948/) · די פֿאַראייניקטע שטאַטן
 - **1948** — [Chiles–Whitted, 1948](/articol/chiles-whitted-1948/) · די פֿאַראייניקטע שטאַטן
-- **1948** — [The Gorman dogfight, 1948](/articol/lupta-aeriana-gorman-1948/) · די פֿאַראייניקטע שטאַטן
-- **1950** — [The McMinnville photographs, 1950](/articol/fotografiile-din-mcminnville-1950/) · די פֿאַראייניקטע שטאַטן
-- **1950** — [The Great Falls film, 1950](/articol/filmul-din-great-falls-1950/) · די פֿאַראייניקטע שטאַטן
-- **1951** — [The Lubbock Lights, 1951](/articol/luminile-din-lubbock-1951/) · די פֿאַראייניקטע שטאַטן
-- **1952** — [The Washington D.C. flap, 1952](/articol/valul-de-la-washington-d-c-1952/) · די פֿאַראייניקטע שטאַטן
-- **1952** — [The Flatwoods monster, 1952](/articol/monstrul-din-flatwoods-1952/) · די פֿאַראייניקטע שטאַטן
-- **1954** — [The French wave of 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · פֿראַנקרײַך
+- **1948** — [דער לופֿט־קאַמף ביי Gorman, 1948](/articol/lupta-aeriana-gorman-1948/) · די פֿאַראייניקטע שטאַטן
+- **1950** — [די פֿאָטאָגראַפֿיעס פֿון McMinnville, 1950](/articol/fotografiile-din-mcminnville-1950/) · די פֿאַראייניקטע שטאַטן
+- **1950** — [דער Great Falls־פֿילם, 1950](/articol/filmul-din-great-falls-1950/) · די פֿאַראייניקטע שטאַטן
+- **1951** — [די ליכט פֿון Lubbock, 1951](/articol/luminile-din-lubbock-1951/) · די פֿאַראייניקטע שטאַטן
+- **1952** — [די וואַשינגטאָנער כוואַליע, 1952](/articol/valul-de-la-washington-d-c-1952/) · די פֿאַראייניקטע שטאַטן
+- **1952** — [דער Flatwoods־אונגעהייער, 1952](/articol/monstrul-din-flatwoods-1952/) · די פֿאַראייניקטע שטאַטן
+- **1954** — [די פֿראַנצויזישע כוואַליע פֿון 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · פֿראַנקרײַך
 - **1955** — [Kelly–Hopkinsville, 1955](/articol/kelly-hopkinsville-1955/) · די פֿאַראייניקטע שטאַטן
 - **1957** — [Antônio Vilas Boas, 1957](/articol/antonio-vilas-boas-1957/) · בראַזיל
-- **1957** — [Levelland, Texas, 1957](/articol/levelland-texas-1957/) · די פֿאַראייניקטע שטאַטן
+- **1957** — [Levelland, טעקסאַס, 1957](/articol/levelland-texas-1957/) · די פֿאַראייניקטע שטאַטן
 - **1959** — [Boianai, 1959](/articol/boianai-1959/) · פּאַפּואַ־ניו־גינע
-- **1961** — [Betty and Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · די פֿאַראייניקטע שטאַטן
+- **1961** — [Betty און Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · די פֿאַראייניקטע שטאַטן
 - **1964** — [Lonnie Zamora — Socorro, 1964](/articol/lonnie-zamora-socorro-1964/) · די פֿאַראייניקטע שטאַטן
 - **1965** — [Kecksburg, 1965](/articol/kecksburg-1965/) · די פֿאַראייניקטע שטאַטן
-- **1966** — [“Swamp gas” — Michigan, 1966](/articol/gazul-de-mlastina-michigan-1966/) · די פֿאַראייניקטע שטאַטן
+- **1966** — [„בלאָטע־גאַז“ — מישיגען, 1966](/articol/gazul-de-mlastina-michigan-1966/) · די פֿאַראייניקטע שטאַטן
 - **1966** — [Westall, 1966](/articol/westall-1966/) · אויסטראַליע
 - **1967** — [Falcon Lake, 1967](/articol/falcon-lake-1967/) · קאַנאַדע
 - **1967** — [Shag Harbour, 1967](/articol/shag-harbour-1967/) · קאַנאַדע
 - **1973** — [Pascagoula, 1973](/articol/pascagoula-1973/) · די פֿאַראייניקטע שטאַטן
 - **1975** — [Travis Walton, 1975](/articol/travis-walton-1975/) · די פֿאַראייניקטע שטאַטן
-- **1976** — [The Tehran incident, 1976](/articol/incidentul-din-teheran-1976/) · איראַן
-- **1977** — [Operation Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · בראַזיל
-- **1977** — [The Petrozavodsk phenomenon, 1977](/articol/fenomenul-petrozavodsk-1977/) · סאָוועטן־פֿאַרבאַנד
-- **1978** — [The disappearance of Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · אויסטראַליע
-- **1978** — [The Kaikoura lights, 1978](/articol/luminile-din-kaikoura-1978/) · ניו־זילאַנד
-- **1979** — [The Manises incident, 1979](/articol/incidentul-de-la-manises-1979/) · שפּאַניע
-- **1980** — [Su-22 at La Joya, 1980](/articol/su-22-la-la-joya-1980/) · פּערו
-- **1980** — [Rendlesham Forest, 1980](/articol/rendlesham-forest-1980/) · גרויסבריטאַניע
+- **1976** — [דער טעהעראַנער פֿאָרפֿאַל, 1976](/articol/incidentul-din-teheran-1976/) · איראַן
+- **1977** — [אָפּעראַציע PRATO, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · בראַזיל
+- **1977** — [די דערשײַנונג ביי פּעטראָזאַוואָדסק, 1977](/articol/fenomenul-petrozavodsk-1977/) · סאָוועטן־פֿאַרבאַנד
+- **1978** — [דאָס פֿאַרשווינדן פֿון Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · אויסטראַליע
+- **1978** — [די ליכט פֿון Kaikōura, 1978](/articol/luminile-din-kaikoura-1978/) · ניו־זילאַנד
+- **1979** — [דער Manises־פֿאָרפֿאַל, 1979](/articol/incidentul-de-la-manises-1979/) · שפּאַניע
+- **1980** — [Su-22 ביי La Joya, 1980](/articol/su-22-la-la-joya-1980/) · פּערו
+- **1980** — [Rendlesham־וואַלד, 1980](/articol/rendlesham-forest-1980/) · גרויסבריטאַניע
 - **1980** — [Cash–Landrum, 1980](/articol/cash-landrum-1980/) · די פֿאַראייניקטע שטאַטן
 - **1981** — [Trans-en-Provence, 1981](/articol/trans-en-provence-1981/) · פֿראַנקרײַך
-- **1981** — [The Hessdalen lights, since 1981](/articol/luminile-din-hessdalen-din-1981/) · נאָרווענגיע
-- **1986** — [The “Official Night of the UFOs”, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · בראַזיל
-- **1986** — [JAL Flight 1628, Alaska, 1986](/articol/zborul-jal-1628-alaska-1986/) · די פֿאַראייניקטע שטאַטן
-- **1989** — [Voronezh, 1989](/articol/voronej-1989/) · סאָוועטן־פֿאַרבאַנד
-- **1989** — [The Belgian wave, 1989–1990](/articol/valul-belgian-1989-1990/) · בעלגיע
-- **1994** — [Ariel School, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · זימבאַבווע
+- **1981** — [די ליכט פֿון Hessdalen, זינט 1981](/articol/luminile-din-hessdalen-din-1981/) · נאָרווענגיע
+- **1986** — [די „אָפֿיציעלע UFO־נאַכט“, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · בראַזיל
+- **1986** — [פֿלי JAL 1628, אַלאַסקאַ, 1986](/articol/zborul-jal-1628-alaska-1986/) · די פֿאַראייניקטע שטאַטן
+- **1989** — [וואָראָנעזש, 1989](/articol/voronej-1989/) · סאָוועטן־פֿאַרבאַנד
+- **1989** — [די בעלגישע כוואַליע, 1989–1990](/articol/valul-belgian-1989-1990/) · בעלגיע
+- **1994** — [Ariel־שולע, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · זימבאַבווע
 - **1996** — [Varginha, 1996](/articol/varginha-1996/) · בראַזיל
-- **1997** — [The Phoenix Lights, 1997](/articol/luminile-din-phoenix-1997/) · די פֿאַראייניקטע שטאַטן
+- **1997** — [די ליכט פֿון פֿיניקס, 1997](/articol/luminile-din-phoenix-1997/) · די פֿאַראייניקטע שטאַטן
 - **2004** — [Campeche, 2004](/articol/campeche-2004/) · מעקסיקע
-- **2004** — [USS Nimitz — “Tic Tac”, 2004](/articol/uss-nimitz-tic-tac-2004/) · די פֿאַראייניקטע שטאַטן
-- **2006** — [O’Hare Airport, Chicago, 2006](/articol/aeroportul-o-hare-chicago-2006/) · די פֿאַראייניקטע שטאַטן
+- **2004** — [USS Nimitz — „Tic Tac“, 2004](/articol/uss-nimitz-tic-tac-2004/) · די פֿאַראייניקטע שטאַטן
+- **2006** — [O’Hare־ערפּאָרט, שיקאַגאָ, 2006](/articol/aeroportul-o-hare-chicago-2006/) · די פֿאַראייניקטע שטאַטן
 - **2007** — [Guernsey, 2007](/articol/guernsey-2007/) · גרויסבריטאַניע
-- **2008** — [Stephenville, Texas, 2008](/articol/stephenville-texas-2008/) · די פֿאַראייניקטע שטאַטן
-- **2014** — [Chilean Navy helicopter, 2014](/articol/elicopterul-marinei-chiliene-2014/) · טשילע
-- **2015** — [“GoFast” and “Gimbal”, 2015](/articol/gofast-si-gimbal-2015/) · די פֿאַראייניקטע שטאַטן
-- **2017** — [The AATIP disclosures, 2017](/articol/dezvaluirile-aatip-2017/) · די פֿאַראייניקטע שטאַטן
-- **2021** — [The ODNI UAP report, 2021](/articol/raportul-odni-privind-uap-2021/) · די פֿאַראייניקטע שטאַטן
-- **2023** — [The Congressional hearing, 2023](/articol/audierea-din-congres-2023/) · די פֿאַראייניקטע שטאַטן
+- **2008** — [Stephenville, טעקסאַס, 2008](/articol/stephenville-texas-2008/) · די פֿאַראייניקטע שטאַטן
+- **2014** — [דער העליקאָפּטער פֿון דער טשילעאַנישער פֿלאָט, 2014](/articol/elicopterul-marinei-chiliene-2014/) · טשילע
+- **2015** — [„GoFast“ און „Gimbal“, 2015](/articol/gofast-si-gimbal-2015/) · די פֿאַראייניקטע שטאַטן
+- **2017** — [די AATIP־אַנטפּלעקונגען, 2017](/articol/dezvaluirile-aatip-2017/) · די פֿאַראייניקטע שטאַטן
+- **2021** — [דער ODNI־באַריכט וועגן UAP, 2021](/articol/raportul-odni-privind-uap-2021/) · די פֿאַראייניקטע שטאַטן
+- **2023** — [די הערונג אין קאָנגרעס, 2023](/articol/audierea-din-congres-2023/) · די פֿאַראייניקטע שטאַטן

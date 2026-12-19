@@ -3,7 +3,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 const ROOT = process.argv[2] || 'dist';
 const bad = []; let n = 0;
-async function* walk(d) { for (const e of await readdir(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) { if (!['media', 'bg', 'og', 'd'].includes(e.name)) yield* walk(p); } else if (e.name.endsWith('.html')) yield p; } }
+async function* walk(d) { for (const e of await readdir(d, { withFileTypes: true })) { const p = join(d, e.name); if (e.isDirectory()) { if (!['media', 'og', 'd'].includes(e.name)) yield* walk(p); /* „bg” nu se sare: e și folderul limbii bulgare */ } else if (e.name.endsWith('.html')) yield p; } }
 for await (const f of walk(ROOT)) {
   const h = await readFile(f, 'utf8'); n++;
   const csp = (h.match(/Content-Security-Policy" content="([^"]*)"/) || [])[1];
