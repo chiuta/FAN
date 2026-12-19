@@ -21,12 +21,13 @@
 .sp-r{position:relative;display:grid;gap:.2rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:12px;background:var(--bg2);overflow-wrap:anywhere}
 .sp-r:hover,.sp-r:focus-within{border-color:var(--acc)}
 .sp-t{font-weight:700;font-size:1.08rem;line-height:1.35;color:var(--fg);text-decoration:none}
+/* Linkul titlului se întinde peste tot cardul (::after). Copiii cardului nu au voie să-și facă strat propriu (opacity, transform, filter): ar ajunge peste suprapunere și atingerea pe text n-ar mai deschide rezultatul. */
 .sp-t::after{content:"";position:absolute;inset:0;border-radius:12px}
 .sp-t:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 .sp-t small{font-weight:400;color:var(--mut)}
 .sp-m{font-size:.85rem;color:var(--mut)}
 .sp-x{position:relative;z-index:1;color:var(--acc)}
-.sp-s{font-size:.95rem;line-height:1.55;color:var(--fg);opacity:.9}
+.sp-s{font-size:.95rem;line-height:1.55;color:var(--fg);color:color-mix(in srgb,var(--fg) 90%,transparent)}
 .sp-r mark{background:color-mix(in srgb,var(--acc) 38%,transparent);color:inherit;border-radius:3px;padding:0 .1em}
 .sp-none .sp-tips{padding-left:1.2rem;line-height:1.7}
 .sp-err{padding:.7rem 1rem;border:1px solid var(--acc);border-radius:12px}
