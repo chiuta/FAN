@@ -17,8 +17,8 @@ Starea se deduce din fișiere (nu există alt registru), deci o unitate întreru
 git clone --depth 1 --filter=blob:none --sparse <adresa din rezultatul add_repo> fan && cd fan
 git sparse-checkout set --no-cone '/*' '!/content/media/'
 git config user.email alexio@trom.tf && git config user.name Alexio
-node --version            # trebuie ≥ 24
-npm ci --ignore-scripts --no-fund      # doar pentru esbuild (minificare); opțional
+node --version            # ≥ 22 e suficient pentru aceste scripturi (CI-ul rulează pe cel mai recent)
+npm ci --ignore-scripts --no-fund      # esbuild: minimizare ca în CI; fără el construirea merge, dar mărimea estimată iese mai mare
 node scripts/traducere/traducere.mjs next --units 8
 ```
 
