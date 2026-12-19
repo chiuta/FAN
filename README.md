@@ -1,5 +1,7 @@
 # fan.fediverse.ro — ASFAN-România
 
+[English](README.en.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [中文](README.zh.md)
+
 Site static al **ASFAN** (Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate), care reunește conținutul `asfanufo.ro` (Joomla, ~210 articole) și `site.asfan.online` (documentare integrală RO/EN). Fără cookie-uri, fără urmărire, GitHub Pages. Generator propriu, fără dependențe; **Node.js 24+**. Modelul: `string.fediverse.ro`.
 
 - `content/posts`, `content/pages` — conținutul (RO); `content/i18n/en/` — traduceri EN preluate din site.asfan.online. Materialele fără dată cunoscută au `dated: false` (data nu se afișează).
