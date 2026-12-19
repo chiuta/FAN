@@ -195,7 +195,22 @@ ${extra}`;
   const noscript = `<noscript><div class="noscript-box"><h1>${e(SITE_NAME)}</h1><p>${e(ST.noscript)}</p>
 ${nsPosts.length ? `<ul>${nsPosts.map(p => `<li><a href="articol/${p.s}/">${e(p.t)}</a> <small>(${p.d})</small></li>`).join('')}</ul>\n` : ''}<p>${e(ST.pages)}: ${pages.map(p => `<a href="${sref('pagina', p)}">${e(p.t)}</a>`).join(' · ')}</p>
 <p>${langLinks().map(l => `<a href="${e(l.u)}" lang="${l.b}" hreflang="${l.b}"${l.d ? ` dir="${l.d}"` : ''}>${e(l.n)}</a>`).join(' · ')}</p></div></noscript>`;
-  const html = await minHtml(tpl.replace('<html lang="ro"', `<html lang="${LI[lang].bcp}"${dirAttr(lang)}`)
+  // textele statice din antet, în limba paginii încă de la prima afișare (fără sclipirea în română cât se încarcă datele); la rulare le rescrie oricum aceleași chei din dicționar
+  const UIS = data.T || {}, tt = x => e(UIS[x] || x), nmT = UIS['ASFAN-România'] || 'ASFAN-România', btS = nmT.indexOf('ASFAN') === 0 ? nmT.slice(5) : '-România';
+  const tplL = lang === 'ro' ? tpl : tpl
+    .replace('<title>ASFAN-România</title>', () => `<title>${e(nmT)}</title>`)
+    .replace('>Sari la conținut</a>', () => `>${tt('Sari la conținut')}</a>`)
+    .replace('<span>ASFAN · Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate</span>', () => `<span>ASFAN · ${tt('Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate')}</span>`)
+    .replaceAll('aria-label="ASFAN-România — acasă"', () => `aria-label="${tt('ASFAN-România — acasă')}"`)
+    .replaceAll('Fenomene Aerospațiale Neidentificate</', () => `${tt('Fenomene Aerospațiale Neidentificate')}</`)
+    .replace('<i class="bt">-România</i>', () => `<i class="bt">${e(btS)}</i>`)
+    .replace(' aria-label="Meniu principal: deschide sau închide">Meniu</button>', () => `>${tt('Meniu')}</button>`)
+    .replace('<nav id="menu" aria-label="Principal">', () => `<nav id="menu" aria-label="${tt('Principal')}">`)
+    .replace('<span class="srch-t">Caută</span>', () => `<span class="srch-t">${tt('Caută')}</span>`)
+    .replace('<span class="lb-c">RO</span>', () => `<span class="lb-c">${lang.toUpperCase()}</span>`)
+    .replace('aria-controls="ldlg"><svg', () => `aria-label="${tt('Alege limba')} (${lang.toUpperCase()})" aria-controls="ldlg"><svg`)
+    .replace('aria-haspopup="dialog">Aspect</button>', () => `aria-haspopup="dialog">${tt('Aspect')}</button>`);
+  const html = await minHtml(tplL.replace('<html lang="ro"', `<html lang="${LI[lang].bcp}"${dirAttr(lang)}`)
     .replace('/*@STYLE*/', () => css).replace('/*@QR*/', () => qr).replace('/*@ASTRO*/', () => astroSrc).replace('/*@DATA*/', () => SITE_DIR ? '' : json).replace('<!--@DATAURL-->', () => SITE_DIR ? `<link rel="preload" as="fetch" href="${up}d/${lang}/data.json" crossorigin>` : '')
     .replace('<!--@META-->', () => indexMeta).replace('<!--@NOSCRIPT-->', () => noscript));
   await mkdir(dirname(outFile(lang)), { recursive: true });

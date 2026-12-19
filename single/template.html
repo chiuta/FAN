@@ -178,6 +178,7 @@ function applyPrefs() {
   const p = readPrefs(), d = document.documentElement, s = d.style;
   s.setProperty('--fs', p.fs / 100); s.setProperty('--lh', p.lh / 100); s.setProperty('--ff', FONTS[p.ff] || FONTS.ro);
   d.dataset.calm = p.calm ? '1' : ''; d.dataset.nobg = p.nobg ? '1' : '';
+  fitHdrSoon();
 }
 const DEF = () => 'metamorfoza'; // implicit: Metamorfoză, indiferent de setările anterioare
 const chosen = () => { const t = LS('asfan-tema2'); return THEMES.some(x => x[0] === t) ? t : DEF(); };
@@ -191,7 +192,7 @@ const setTheme = (t, save = true) => {
   if (r === 'custom') applyCustom(readCustom()); else if (r === 'hartie' || r === 'asfan' || r === 'asfanufo' || r === 'piramida' || r === 'contrast2') d.dataset.lum = 'light';
   const m = $('meta[name=color-scheme]'); if (m) m.content = d.dataset.lum === 'light' ? 'light' : 'dark';
   const tc = $('meta[name=theme-color]'); if (tc) tc.content = getComputedStyle(d).getPropertyValue('--bg').trim();
-  MFsync();
+  MFsync(); fitHdrSoon();
 };
 applyPrefs(); setTheme(chosen(), false); { const d = new Date(), z = n => String(n).padStart(2, '0'); const e = $('#rodate'); if (e) e.textContent = `${z(d.getDate())}/${z(d.getMonth() + 1)}/${d.getFullYear()}`; }
 for (const q of ['(prefers-color-scheme: light)', '(prefers-contrast: more)']) matchMedia(q).addEventListener('change', () => { if (chosen() === 'auto') { setTheme('auto', false); if (cvs) paletteChanged(); } });
@@ -683,6 +684,7 @@ const LGS = cfg.langs || [], LCUR = LGS.find(l => l.c === cfg.lang) || { c: cfg.
 const GLOBE = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
 const LDN = (() => { try { return new Intl.DisplayNames([cfg.bcp || cfg.lang || 'ro'], { type: 'language' }); } catch { return null; } })();
 const lName = l => { try { const n = LDN && LDN.of(l.b); return n && n.toLowerCase() !== l.b.toLowerCase() ? n : (l.en || ''); } catch { return l.en || ''; } }; // numele limbii în limba interfeței, dacă browserul îl știe; altfel numele englezesc
+const lgNm = c => { const k = String(c).toLowerCase(), l = LGS.find(x => x.b.toLowerCase() === k || x.c === k) || LGS.find(x => x.c === k.split('-')[0] || x.b.toLowerCase().split('-')[0] === k.split('-')[0]); if (l) return l.n; try { return (LDN && LDN.of(c)) || c; } catch { return c; } }; // numele unei limbi într-o frază: autonimul din registru (nu amestecă alfabete), altfel numele dat de browser
 const lKeep = c => LS('asfan-lang', c); // alegerea rămâne doar în browserul tău, ca tema
 const lSync = () => $$('a[data-lg]').forEach(a => { a.href = a.dataset.u + location.hash; }); // legăturile de limbă păstrează pagina curentă
 const lLink = (l, cls) => `<a${cls ? ` class="${cls}"` : ''} href="${esc(l.u)}${esc(location.hash)}" data-lg="1" data-u="${esc(l.u)}" data-lc="${l.c}" lang="${esc(l.b)}" hreflang="${esc(l.b)}"${l.c === cfg.lang ? ' aria-current="true"' : ''}`;
@@ -713,7 +715,7 @@ function lOpen(from) {
   const q = $('#ls-q', ldlg); q.value = ''; q.dispatchEvent(new Event('input'));
   if (!ldlg.open) ldlg.showModal();
   document.documentElement.classList.add('ls-open'); const b = $('#lang'); if (b) b.setAttribute('aria-expanded', 'true');
-  $('.ls-b', ldlg).scrollTop = 0;
+  { const sb = $('.ls-b', ldlg); sb.scrollTop = 0; const cur = $('a.ls-a[aria-current]', ldlg); if (cur) { const d = cur.getBoundingClientRect().top - sb.getBoundingClientRect().top; if (d > sb.clientHeight - cur.offsetHeight) sb.scrollTop = d - (sb.clientHeight - cur.offsetHeight) / 2; } } // limba curentă rămâne la vedere
   if (matchMedia('(pointer:fine)').matches) q.focus();
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-lang-open]'); if (b) { e.preventDefault(); lOpen(b); } });
@@ -746,6 +748,19 @@ function fbApply(name, slug, app) {
 /* ---------- navigare ---------- */
 const SECTIONS = cfg.sections || [];
 const NAV = [['#/', _('Acasă')], ...SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => ['#/eticheta/' + sl, nm]), ['#/pagina/curs', _('Curs')], ['#/pagina/despre', _('Despre')], ['#/pagina/conducerea', _('Conducerea')], ['#/articole', _('Articole')], ['#/pagina/contact', _('Contact')]];
+// antet pe telefon: dacă etichetele din limba aleasă nu încap, ascunde întâi numele mărcii, apoi pune meniul (și, la nevoie, aspectul) ca pictograme
+function fitHdr() {
+  const t = $('.top'), br = $('.top .brand'), b = $('.top .brand b'), lg = $('.top .brand .logo'), bg = $('.burger');
+  if (!t || !br || !b || !lg || !bg) return;
+  t.classList.remove('nobt', 'ico', 'ico2');
+  if (!br.offsetParent || !bg.offsetParent) return; // desktop (fără buton de meniu) sau teme cu antet propriu
+  const sq = () => br.clientWidth + 1 < lg.offsetWidth;
+  if (b.offsetParent && b.scrollWidth > b.clientWidth + 1) t.classList.add('nobt');
+  if (sq()) { t.classList.add('nobt', 'ico'); if (sq()) t.classList.add('ico2'); }
+}
+var fhQ = 0; // var + declarație de funcție: apelat și din applyPrefs/setTheme, înainte de această linie (fără TDZ)
+function fitHdrSoon() { cancelAnimationFrame(fhQ); fhQ = requestAnimationFrame(fitHdr); }
+addEventListener('resize', fitHdrSoon);
 function chrome(cur) {
   $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('');
   const tb = $('#tema'); tb.setAttribute('aria-label', _('Aspect și lizibilitate: temă, culori, mărimea textului (acum: {0})', THEMES.find(x => x[0] === chosen())[1])); tb.onclick = aspect;
@@ -760,6 +775,7 @@ $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(c
   $('.skip').textContent = _('Sari la conținut'); const bgo = $('.brand .logo'); if (bgo && !bgo.getAttribute('src')) bgo.src = LOGO; const bg = $('.burger'); bg.textContent = _('Meniu'); bg.removeAttribute('aria-label'); bg.setAttribute('aria-describedby', 'menu');
   $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect'); $('#srch .srch-t').textContent = _('Caută'); $('#srch').setAttribute('aria-label', _('Caută în tot site-ul'));
   fxFill(); const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
+  fitHdr(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitHdrSoon);
 })();
 const BG = { home: 'home', articole: 'articole', etichete: 'etichete', eticheta: 'etichete', afise: 'afise', afis: 'afise', rufor: 'media', qr: 'qr', articol: 'articol', cauta: 'articole' };
 const BGP = { laborator: 'laborator', media: 'media', contact: 'contact' };
@@ -903,13 +919,13 @@ function ttsAttach(o) {
   const loadVoices = () => {
     const all = syn.getVoices(); used = lang; voices = [];
     for (const lg of (TTS_FB[lang] || [lang])) { const l2 = all.map(v => [v, ttsScore(v, lg)]).filter(x => x[1] >= 0).sort((a, b) => b[1] - a[1]).map(x => x[0]); if (l2.length) { voices = l2; used = lg; break; } }
-    const dn = c2 => { try { return new Intl.DisplayNames([lang], { type: 'language' }).of(c2); } catch { return c2; } };
+    const dn = lgNm;
     const keep = vsel.value; vsel.innerHTML = voices.map((v, i) => `<option value="${esc(v.voiceURI)}">${i === 0 ? '★ ' : ''}${esc(v.name)}${used !== lang ? ' (' + esc(v.lang) + ')' : ''}${v.localService ? '' : ' ☁'}</option>`).join('');
     fbMsg = voices.length && used !== lang ? _('Nu există o voce pentru limba {0} pe acest dispozitiv; se folosește cea mai apropiată: {1}.', dn(lang), dn(used)) : '';
     const want = keep || pref[lang]; if (want && voices.some(v => v.voiceURI === want)) vsel.value = want;
     const none = !voices.length; wrap.classList.toggle('none', none); vsel.hidden = none; play.disabled = none;
     note();
-    if (none) st.textContent = _('Nu există o voce pentru limba {0} pe acest dispozitiv. Instalează una în setările sistemului (de ex. voci „Natural”, „Premium” sau „Enhanced”).', (new Intl.DisplayNames([lang], { type: 'language' }).of(lang)));
+    if (none) st.textContent = _('Nu există o voce pentru limba {0} pe acest dispozitiv. Instalează una în setările sistemului (de ex. voci „Natural”, „Premium” sau „Enhanced”).', lgNm(lang));
   };
   const cur = () => voices.find(v => v.voiceURI === vsel.value) || voices[0];
   const note = () => { const v = cur(); if (v && !playing) st.textContent = [fbMsg, v.localService ? '' : _('Voce online (☁): textul poate fi trimis furnizorului vocii.')].filter(Boolean).join(' '); };

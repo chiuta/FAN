@@ -13,6 +13,16 @@ npm run admin          # administrare locală
 ```
 Publicare: push pe `main` → GitHub Actions. `CNAME`: `fan.fediverse.ro`. Commit-uri cu `alexio@trom.tf`. Licență: Apache-2.0.
 
+## Limbi (27)
+
+Site-ul există în 27 de limbi: ro, en, fr, it, es, pt, de, hu, uk, ru, bg, sr (chirilic), mk, pl, cs, sk, hr, sq, el, hy, tr, crh (tătară crimeeană, latin), rmy (romani vlax), rue (rusină), yi (idiș, de la dreapta la stânga), eo, la. Fiecare limbă are adresa ei (`/<cod>/`, româna rămâne la rădăcină), `hreflang` și sitemap. Selectorul de limbă e în antet (foaie de jos cu căutare pe telefon), în subsol și în bara laterală; prima vizită primește o sugestie discretă în limba telefonului, fără redirecționare automată, iar legăturile de limbă păstrează pagina curentă.
+
+- `single/i18n/langs.json` — registrul limbilor (cod, nume propriu, BCP 47, `og:locale`, `dir`, dacă datele se scriu numeric).
+- `single/i18n/<cod>.json` — interfața (≈500 texte, cheia este textul românesc), titlul, descrierea, etichetele și subsolul. Verificare: `node single/i18n/check.mjs` (chei lipsă sau în plus, substituiri `{0}`, litere amestecate între alfabete).
+- `content/i18n/<cod>/pages/*.md` și `content/i18n/<cod>/posts/*.md` — paginile și articolele traduse (aceleași nume de fișier ca în RO). Fără traducere proprie, textul apare în engleză (apoi în română), cu o notă și legătură spre originalul românesc; paginile-ghid, sitemap-ul și RSS-ul conțin doar ce e tradus cu adevărat.
+- Pentru o limbă nouă: adaugă intrarea în `langs.json`, dicționarul `<cod>.json` și (opțional) paginile; limbile cu dicționar sunt activate automat la build.
+- Traducerile din limbile adăugate ulterior sunt făcute cu ajutorul AI și nu au fost verificate de vorbitori nativi (nota apare în foaia de limbă); cele mai puțin sigure: rmy, rue, crh, yi, hy, sq, eo, la. Corecturile se fac direct în fișierele de mai sus.
+
 ## Calitate și securitate
 
 - Pagina are `Content-Security-Policy` cu `object-src 'none'`, `base-uri 'none'`, `form-action 'none'`; scripturile inline sunt permise doar prin hash SHA-256 (stilurile încă folosesc `'unsafe-inline'`).

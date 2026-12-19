@@ -860,3 +860,16 @@ dialog.ls[open]{animation:ls-up .22s ease-out}
   [data-theme=asfan] .ro-bar time,[data-theme=asfanufo] .ro-bar time{flex:none}
 }
 @media(max-width:380px){.top .brand b{display:none}}
+
+/* ---- antet pe telefon: se potrivește singur la orice limbă (fitHdr din template): întâi dispare numele mărcii, apoi butoanele devin pictograme ---- */
+.top .brand .logo{flex:0 0 auto;max-width:none}.top.nobt .brand b{display:none}
+.top.ico .burger,.top.ico2 #tema{font-size:0;min-width:44px;padding-inline:0;position:relative}
+.top.ico .burger::before{content:"";position:absolute;inset-inline:13px;top:50%;height:2px;margin-top:-1px;background:currentColor;border-radius:1px;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor}
+.top.ico2 #tema::before{content:"";position:absolute;top:50%;inset-inline-start:50%;width:18px;height:18px;margin-top:-9px;margin-inline-start:-9px;box-sizing:border-box;border-radius:50%;border:2px solid currentColor;background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
+[dir=rtl] .top.ico2 #tema::before{background:linear-gradient(270deg,currentColor 50%,transparent 50%)}
+
+/* ---- scripturi de la dreapta la stânga (idiș): fără spațiere între litere ---- */
+[dir=rtl] *{letter-spacing:normal!important}
+
+/* ---- armeana: majuscule late, spațierea mare din meniu ar ocupa un rând în plus ---- */
+html[lang=hy] nav#menu a{letter-spacing:0;text-transform:none;font-size:.74rem}
