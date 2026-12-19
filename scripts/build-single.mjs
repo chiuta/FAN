@@ -61,7 +61,7 @@ const AV = { posts: { ro: null }, pages: { ro: null } };
 for (const l of LANGS_ALL.slice(1)) for (const k of ['posts', 'pages']) AV[k][l] = new Set((await readdir(join(ROOT, 'content/i18n', l, k)).catch(() => [])).filter(f => f.endsWith('.md')).map(f => f.slice(0, -3)));
 const hasAlt = (c, path) => { const m = /^\/(articol|pagina)\/([^/]+)\/$/.exec(path); if (!m || c === 'ro') return true; return AV[m[1] === 'articol' ? 'posts' : 'pages'][c].has(m[2]); };
 const FULLSET = new Set(LANGS_ALL.filter(c => c === 'ro' || AV.posts[c].size > 0)); // limbi cu articole traduse (restul: interfață + pagini)
-const slugifyL = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const slugifyL = s => { const n = norm(s); return (/[\u0370-\u1dff\u2c00-\ud7ff]/.test(n) ? n.replace(/[^\p{L}\p{N}\p{M}]+/gu, '-') : n.replace(/[^a-z0-9]+/g, '-')).replace(/^-+|-+$/g, ''); }; // aceeași regulă ca slugify din template (chirilică, greacă, armeană, ebraică: literele rămân)
 const now = new Date();
 
 async function loadAll(dir, lang) {

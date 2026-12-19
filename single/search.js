@@ -83,7 +83,7 @@
 
   function mount(root, X) {
     const { _, esc, cfg } = X;
-    const loc = cfg.loc || 'ro-RO';
+    const loc = (() => { const l = cfg.loc === undefined ? 'ro-RO' : cfg.loc; try { return l && Intl.DateTimeFormat.supportedLocalesOf(l).length ? l : ''; } catch { return ''; } })(); // '' = fără date de limbă (crh, rmy, rue, la): format numeric
     const cleanups = []; let dead = false;
     const on = (t, ev, fn, o) => { t.addEventListener(ev, fn, o); cleanups.push(() => t.removeEventListener(ev, fn, o)); };
     const inp = root.querySelector('#sp-q'), form = root.querySelector('form'); let st = root.querySelector('[role=status]');
@@ -93,7 +93,7 @@
     root.insertAdjacentHTML('beforeend', `<p class="sp-count" id="sp-count" role="status" aria-live="polite" aria-atomic="true"></p><div class="sp-body" id="sp-body"></div>${coarse ? '' : `<p class="sp-hint muted">${esc(_('Scurtături: tasta / sau Ctrl+K deschid căutarea; Esc revine la pagina anterioară.'))}</p>`}`);
     const body = root.querySelector('#sp-body'), cnt = root.querySelector('#sp-count');
     let tok = 0, cur = null, debounce = 0, q0 = '';
-    const datef = d => new Date(d).toLocaleDateString(loc, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    const datef = d => loc ? new Date(d).toLocaleDateString(loc, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'UTC' }).format(new Date(d));
 
     /* ---------- indexuri rapide (lazy, în cache) ---------- */
     const getJSON = async u => { const r = await fetch(u); if (!r.ok) throw new Error(r.status); return r.json(); };
@@ -191,7 +191,7 @@
     /* ---------- RUFOR: la cerere, cu progres, anulabil; indexul se reutilizează ---------- */
     let rfAbort = null, rfTok = 0;
     const rfBase = () => (cfg.localBase ? cfg.localBase + '/' : '/') + 'media/rufor/';
-    const mb = n => (n / 1048576).toLocaleString(loc, { maximumFractionDigits: 1, minimumFractionDigits: 1 });
+    const mb = n => (n / 1048576).toLocaleString(loc || undefined, { maximumFractionDigits: 1, minimumFractionDigits: 1 });
     const rfTitle = it => { const m = /^RUFOR nr\.\s*(.+)$/.exec(it.title || ''); return m ? _('RUFOR nr. {0}', m[1]) : (it.title || it.id); };
     const loadRufor = () => window.__rufor ? Promise.resolve() : new Promise((ok, ko) => { const sc = document.createElement('script'); sc.src = cfg.rufor + '.js'; sc.onload = ok; sc.onerror = ko; document.head.append(sc); });
     function rfBlock(Q) {

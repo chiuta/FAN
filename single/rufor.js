@@ -456,7 +456,7 @@ ${cat.series.map(s => `<section class="rf-ser"><h2 class="sect">${esc(serTitle(s
         lb.hidden = false;
         const vsel = tp.querySelector('.tts-voice'), rsel = tp.querySelector('.tts-rate'), st = tp.querySelector('.tts-st'), play = tp.querySelector('.tts-play'), tl = tp.querySelector('.rf-tl');
         let pref = {}; try { pref = JSON.parse(T.LS('asfan-tts') || '{}'); } catch { } if (pref.rate) rsel.value = pref.rate;
-        const ulang = cfg.lang || 'ro', dn = c => { try { return new Intl.DisplayNames([ulang], { type: 'language' }).of(c); } catch { return c; } };
+        const ulang = cfg.bcp || cfg.lang || 'ro', dn = c => { try { return new Intl.DisplayNames([ulang], { type: 'language' }).of(c); } catch { return c; } };
         let voices = [], used = '', fb = '';
         const cur = () => voices.find(v => v.voiceURI === vsel.value) || voices[0];
         const note = () => { const v = cur(); if (!rd.on || !st.textContent) st.textContent = voices.length ? [fb, v && !v.localService ? _('Voce online (☁): textul poate fi trimis furnizorului vocii.') : ''].filter(Boolean).join(' ') : _('Nu există o voce pentru limba {0} pe acest dispozitiv. Instalează una în setările sistemului (de ex. voci „Natural”, „Premium” sau „Enhanced”).', dn(rd.lang)); };

@@ -1,7 +1,8 @@
 // Funcții comune (Markdown, front matter) pentru build.mjs și scripts/build-single.mjs
 /* ---------- utilitare ---------- */
 export const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-export const slugify = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const NONLATIN = /[\u0370-\u1dff\u2c00-\ud7ff]/; // greacă, chirilică, armeană, ebraică etc.: literele se păstrează în slug (aceeași regulă ca în template)
+export const slugify = s => { const n = s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); return (NONLATIN.test(n) ? n.replace(/[^\p{L}\p{N}\p{M}]+/gu, '-') : n.replace(/[^a-z0-9]+/g, '-')).replace(/^-+|-+$/g, ''); };
 export const fmtDate = d => new Date(d).toLocaleDateString('ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 export const isoDate = d => new Date(d).toISOString().slice(0, 10);
 
@@ -28,17 +29,14 @@ function inline(t) {
   t = t.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, '<img src="$2" alt="$1" loading="lazy">');
   t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, h0) => { const h = /^(https?:|mailto:|tel:|#|\/(?!\/)|\.{0,2}\/|[a-z0-9_-]+(\/|\.|$))/i.test(h0) && !/^\s*(javascript|vbscript|data|file|blob):/i.test(h0) ? h0 : '#'; const ext = /^(https?:)?\/\//i.test(h); return `<a href="${h}"${ext ? ' rel="noopener noreferrer" target="_blank"' : ''}>${a}${ext ? '<span class="sr"> ' + LS.ext + '</span>' : ''}</a>`; });
   t = t.replace(/`([^`]+)`/g, '<code>$1</code>');
-  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(])\*([^*]+)\*/g, '$1<em>$2</em>');
+  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(\[’‘«„“—–]|&#39;|&quot;)\*([^*]+)\*/g, '$1<em>$2</em>');
   return t;
 }
-const MD_T = {
-  ro: { ext: '(se deschide într-o filă nouă)', play: '▶ Redă videoclipul', playAria: 'Redă videoclipul YouTube (se încarcă la click)' },
-  en: { ext: '(opens in a new tab)', play: '▶ Play the video', playAria: 'Play the YouTube video (loads on click)' },
-  fr: { ext: '(s’ouvre dans un nouvel onglet)', play: '▶ Lire la vidéo', playAria: 'Lire la vidéo YouTube (se charge au clic)' }
-};
+import { readFileSync } from 'node:fs';
+const MD_T = JSON.parse(readFileSync(new URL('./single/i18n/md.json', import.meta.url), 'utf8')); // texte ascunse (cititoare de ecran, videoclipuri) pentru toate limbile
 let LS = MD_T.ro;
 export function md(src, lang = 'ro') {
-  LS = MD_T[lang] || MD_T.ro;
+  LS = MD_T[lang] || MD_T.en;
   const lines = src.replace(/\r/g, '').split('\n');
   const out = []; let i = 0;
   while (i < lines.length) {
