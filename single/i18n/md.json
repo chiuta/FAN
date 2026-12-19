@@ -25,5 +25,8 @@
   "rue": { "ext": "(отворить ся в новій карті)", "play": "▶ Пустити відео", "playAria": "Пустити відео з YouTube (заладує ся по кліку)" },
   "yi": { "ext": "(עפֿנט זיך אין אַ נײַעם טאַב)", "play": "▶ שפּילן דאָס ווידעאָ", "playAria": "שפּילן דאָס YouTube־ווידעאָ (לאָדט זיך נאָך אַ קליק)" },
   "eo": { "ext": "(malfermiĝas en nova langeto)", "play": "▶ Ludi la videon", "playAria": "Ludi la YouTube-videon (ŝargiĝas post klako)" },
-  "la": { "ext": "(in nova tabella aperitur)", "play": "▶ Videum age", "playAria": "Videum YouTube age (post pressum oneratur)" }
+  "la": { "ext": "(in nova tabella aperitur)", "play": "▶ Videum age", "playAria": "Videum YouTube age (post pressum oneratur)" },
+  "ja": { "ext": "（新しいタブで開きます）", "play": "▶ 動画を再生", "playAria": "YouTube動画を再生（クリックすると読み込まれます）" },
+  "ko": { "ext": "(새 탭에서 열림)", "play": "▶ 동영상 재생", "playAria": "YouTube 동영상 재생(클릭하면 로드됩니다)" },
+  "zh": { "ext": "（在新标签页中打开）", "play": "▶ 播放视频", "playAria": "播放 YouTube 视频（点击后加载）" }
 }

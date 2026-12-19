@@ -1,5 +1,5 @@
 ---
-title: Dan D. Farcaș *(ur. 1940)*
+title: Dan D. Farcaș (ur. 1940)
 ---
 
 Matematyk, specjalista IT, ufolog. Doktor matematyki. *Obecny prezes ASFAN-Rumunia.* Najpłodniejszy rumuński autor w dziedzinie współczesnych badań nad UFO. Przedstawiciel Rumunii w sieci EuroUfoNet. Członek rady redakcyjnej *European Journal of UFO and Abduction Studies* (EJUFOAS), Southampton, 2000–2003.

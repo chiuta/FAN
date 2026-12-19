@@ -1,0 +1,68 @@
+---
+title: Случаї UFO зо світа — хронолоґія
+---
+
+Хронолоґічный список найвеце знамых случаїв UFO/UAP в історії з розных країн, од листівок XVI столїтя по слуханя в Конґресї США в роцї 2023. Каждый случай має властну статю з контекстом і **запропонованыма поясненями**: «неідентіфікованый» не значіть «позаземськый» — барз много случаїв достали переконливы поясненя (планеты, балоны, метеоры, атмосферны явы), іншы остають отворены. Список не є вычерпный (румуньскы случаї суть в части *Історія*); датумы і подробности походять з уфолоґічной літературы і з офіціалных документів, а свідоцтва очевидцїв представлены як такы.
+
+- **1561** — [Nuremberg 1561 — the “battle” in the sky](/articol/nurnberg-1561-batalia-din-cer/) · Німеччіна
+- **1566** — [Basel 1566 — black spheres before the Sun](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · Швайцарія
+- **1878** — [Denison, Texas 1878 — the “flying saucer”](/articol/denison-texas-1878-farfuria-zburatoare/) · США
+- **1896** — [The “mystery airship” wave of 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · США
+- **1909** — [New Zealand ghost airships, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · Нова Зеландія
+- **1913** — [The Great Meteor Procession of 1913](/articol/procesiunea-meteorilor-din-1913/) · Канада
+- **1933** — [Scandinavian “ghost flyers”, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · Швеція
+- **1942** — [The Battle of Los Angeles, 1942](/articol/batalia-de-la-los-angeles-1942/) · США
+- **1944** — [“Foo fighters” — Allied pilots, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · Европа / Тихый океан
+- **1946** — [The “ghost rockets” of 1946](/articol/rachetele-fantoma-din-1946/) · Швеція
+- **1947** — [Kenneth Arnold — Mount Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · США
+- **1947** — [Roswell, 1947](/articol/roswell-1947/) · США
+- **1948** — [The Mantell incident, 1948](/articol/incidentul-mantell-1948/) · США
+- **1948** — [Chiles–Whitted, 1948](/articol/chiles-whitted-1948/) · США
+- **1948** — [The Gorman dogfight, 1948](/articol/lupta-aeriana-gorman-1948/) · США
+- **1950** — [The McMinnville photographs, 1950](/articol/fotografiile-din-mcminnville-1950/) · США
+- **1950** — [The Great Falls film, 1950](/articol/filmul-din-great-falls-1950/) · США
+- **1951** — [The Lubbock Lights, 1951](/articol/luminile-din-lubbock-1951/) · США
+- **1952** — [The Washington D.C. flap, 1952](/articol/valul-de-la-washington-d-c-1952/) · США
+- **1952** — [The Flatwoods monster, 1952](/articol/monstrul-din-flatwoods-1952/) · США
+- **1954** — [The French wave of 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · Франція
+- **1955** — [Kelly–Hopkinsville, 1955](/articol/kelly-hopkinsville-1955/) · США
+- **1957** — [Antônio Vilas Boas, 1957](/articol/antonio-vilas-boas-1957/) · Бразілія
+- **1957** — [Levelland, Texas, 1957](/articol/levelland-texas-1957/) · США
+- **1959** — [Boianai, 1959](/articol/boianai-1959/) · Папуа-Нова Ґвінея
+- **1961** — [Betty and Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · США
+- **1964** — [Lonnie Zamora — Socorro, 1964](/articol/lonnie-zamora-socorro-1964/) · США
+- **1965** — [Kecksburg, 1965](/articol/kecksburg-1965/) · США
+- **1966** — [“Swamp gas” — Michigan, 1966](/articol/gazul-de-mlastina-michigan-1966/) · США
+- **1966** — [Westall, 1966](/articol/westall-1966/) · Австралія
+- **1967** — [Falcon Lake, 1967](/articol/falcon-lake-1967/) · Канада
+- **1967** — [Shag Harbour, 1967](/articol/shag-harbour-1967/) · Канада
+- **1973** — [Pascagoula, 1973](/articol/pascagoula-1973/) · США
+- **1975** — [Travis Walton, 1975](/articol/travis-walton-1975/) · США
+- **1976** — [The Tehran incident, 1976](/articol/incidentul-din-teheran-1976/) · Іран
+- **1977** — [Operation Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · Бразілія
+- **1977** — [The Petrozavodsk phenomenon, 1977](/articol/fenomenul-petrozavodsk-1977/) · СССР
+- **1978** — [The disappearance of Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · Австралія
+- **1978** — [The Kaikoura lights, 1978](/articol/luminile-din-kaikoura-1978/) · Нова Зеландія
+- **1979** — [The Manises incident, 1979](/articol/incidentul-de-la-manises-1979/) · Іспанія
+- **1980** — [Su-22 at La Joya, 1980](/articol/su-22-la-la-joya-1980/) · Перу
+- **1980** — [Rendlesham Forest, 1980](/articol/rendlesham-forest-1980/) · Велика Брітанія
+- **1980** — [Cash–Landrum, 1980](/articol/cash-landrum-1980/) · США
+- **1981** — [Trans-en-Provence, 1981](/articol/trans-en-provence-1981/) · Франція
+- **1981** — [The Hessdalen lights, since 1981](/articol/luminile-din-hessdalen-din-1981/) · Норвеґія
+- **1986** — [The “Official Night of the UFOs”, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · Бразілія
+- **1986** — [JAL Flight 1628, Alaska, 1986](/articol/zborul-jal-1628-alaska-1986/) · США
+- **1989** — [Voronezh, 1989](/articol/voronej-1989/) · СССР
+- **1989** — [The Belgian wave, 1989–1990](/articol/valul-belgian-1989-1990/) · Бельґія
+- **1994** — [Ariel School, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · Зімбабве
+- **1996** — [Varginha, 1996](/articol/varginha-1996/) · Бразілія
+- **1997** — [The Phoenix Lights, 1997](/articol/luminile-din-phoenix-1997/) · США
+- **2004** — [Campeche, 2004](/articol/campeche-2004/) · Мексіко
+- **2004** — [USS Nimitz — “Tic Tac”, 2004](/articol/uss-nimitz-tic-tac-2004/) · США
+- **2006** — [O’Hare Airport, Chicago, 2006](/articol/aeroportul-o-hare-chicago-2006/) · США
+- **2007** — [Guernsey, 2007](/articol/guernsey-2007/) · Велика Брітанія
+- **2008** — [Stephenville, Texas, 2008](/articol/stephenville-texas-2008/) · США
+- **2014** — [Chilean Navy helicopter, 2014](/articol/elicopterul-marinei-chiliene-2014/) · Чіле
+- **2015** — [“GoFast” and “Gimbal”, 2015](/articol/gofast-si-gimbal-2015/) · США
+- **2017** — [The AATIP disclosures, 2017](/articol/dezvaluirile-aatip-2017/) · США
+- **2021** — [The ODNI UAP report, 2021](/articol/raportul-odni-privind-uap-2021/) · США
+- **2023** — [The Congressional hearing, 2023](/articol/audierea-din-congres-2023/) · США

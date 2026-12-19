@@ -1,0 +1,68 @@
+---
+title: Dünyadan UFO olayları — kronoloji
+---
+
+Tarihteki en bilinen UFO/UAP olaylarının çeşitli ülkelerden kronolojik listesi; 16. yüzyıl el ilanlarından 2023’teki ABD Kongresi oturumuna kadar. Her olayın bağlamı ve **önerilen açıklamaları** içeren kendi yazısı vardır — “kimliği belirsiz” “uzaylı” demek değildir: birçok olay inandırıcı açıklamalar buldu (gezegenler, balonlar, meteorlar, atmosfer olayları), bazıları açık kalıyor. Liste kapsamlı değildir (Romanya olayları *Tarih* bölümündedir); tarihler ve ayrıntılar ufoloji yazınından ve resmî belgelerden alınmıştır, görgü tanığı anlatıları da öyle sunulur.
+
+- **1561** — [Nuremberg 1561 — the “battle” in the sky](/articol/nurnberg-1561-batalia-din-cer/) · Almanya
+- **1566** — [Basel 1566 — black spheres before the Sun](/articol/basel-1566-sfere-negre-in-fata-soarelui/) · İsviçre
+- **1878** — [Denison, Texas 1878 — the “flying saucer”](/articol/denison-texas-1878-farfuria-zburatoare/) · ABD
+- **1896** — [The “mystery airship” wave of 1896–1897](/articol/valul-aeronavelor-misterioase-1896-1897/) · ABD
+- **1909** — [New Zealand ghost airships, 1909](/articol/aeronavele-fantoma-din-noua-zeelanda-1909/) · Yeni Zelanda
+- **1913** — [The Great Meteor Procession of 1913](/articol/procesiunea-meteorilor-din-1913/) · Kanada
+- **1933** — [Scandinavian “ghost flyers”, 1933–1934](/articol/avioanele-fantoma-scandinave-1933-1934/) · İsveç
+- **1942** — [The Battle of Los Angeles, 1942](/articol/batalia-de-la-los-angeles-1942/) · ABD
+- **1944** — [“Foo fighters” — Allied pilots, 1944–1945](/articol/foo-fighters-pilotii-aliati-1944-1945/) · Avrupa / Pasifik
+- **1946** — [The “ghost rockets” of 1946](/articol/rachetele-fantoma-din-1946/) · İsveç
+- **1947** — [Kenneth Arnold — Mount Rainier, 1947](/articol/kenneth-arnold-muntele-rainier-1947/) · ABD
+- **1947** — [Roswell, 1947](/articol/roswell-1947/) · ABD
+- **1948** — [The Mantell incident, 1948](/articol/incidentul-mantell-1948/) · ABD
+- **1948** — [Chiles–Whitted, 1948](/articol/chiles-whitted-1948/) · ABD
+- **1948** — [The Gorman dogfight, 1948](/articol/lupta-aeriana-gorman-1948/) · ABD
+- **1950** — [The McMinnville photographs, 1950](/articol/fotografiile-din-mcminnville-1950/) · ABD
+- **1950** — [The Great Falls film, 1950](/articol/filmul-din-great-falls-1950/) · ABD
+- **1951** — [The Lubbock Lights, 1951](/articol/luminile-din-lubbock-1951/) · ABD
+- **1952** — [The Washington D.C. flap, 1952](/articol/valul-de-la-washington-d-c-1952/) · ABD
+- **1952** — [The Flatwoods monster, 1952](/articol/monstrul-din-flatwoods-1952/) · ABD
+- **1954** — [The French wave of 1954 — Quarouble](/articol/valul-francez-din-1954-quarouble/) · Fransa
+- **1955** — [Kelly–Hopkinsville, 1955](/articol/kelly-hopkinsville-1955/) · ABD
+- **1957** — [Antônio Vilas Boas, 1957](/articol/antonio-vilas-boas-1957/) · Brezilya
+- **1957** — [Levelland, Texas, 1957](/articol/levelland-texas-1957/) · ABD
+- **1959** — [Boianai, 1959](/articol/boianai-1959/) · Papua Yeni Gine
+- **1961** — [Betty and Barney Hill, 1961](/articol/betty-si-barney-hill-1961/) · ABD
+- **1964** — [Lonnie Zamora — Socorro, 1964](/articol/lonnie-zamora-socorro-1964/) · ABD
+- **1965** — [Kecksburg, 1965](/articol/kecksburg-1965/) · ABD
+- **1966** — [“Swamp gas” — Michigan, 1966](/articol/gazul-de-mlastina-michigan-1966/) · ABD
+- **1966** — [Westall, 1966](/articol/westall-1966/) · Avustralya
+- **1967** — [Falcon Lake, 1967](/articol/falcon-lake-1967/) · Kanada
+- **1967** — [Shag Harbour, 1967](/articol/shag-harbour-1967/) · Kanada
+- **1973** — [Pascagoula, 1973](/articol/pascagoula-1973/) · ABD
+- **1975** — [Travis Walton, 1975](/articol/travis-walton-1975/) · ABD
+- **1976** — [The Tehran incident, 1976](/articol/incidentul-din-teheran-1976/) · İran
+- **1977** — [Operation Prato, Colares, 1977](/articol/operatiunea-prato-colares-1977/) · Brezilya
+- **1977** — [The Petrozavodsk phenomenon, 1977](/articol/fenomenul-petrozavodsk-1977/) · SSCB
+- **1978** — [The disappearance of Frederick Valentich, 1978](/articol/disparitia-lui-frederick-valentich-1978/) · Avustralya
+- **1978** — [The Kaikoura lights, 1978](/articol/luminile-din-kaikoura-1978/) · Yeni Zelanda
+- **1979** — [The Manises incident, 1979](/articol/incidentul-de-la-manises-1979/) · İspanya
+- **1980** — [Su-22 at La Joya, 1980](/articol/su-22-la-la-joya-1980/) · Peru
+- **1980** — [Rendlesham Forest, 1980](/articol/rendlesham-forest-1980/) · Birleşik Krallık
+- **1980** — [Cash–Landrum, 1980](/articol/cash-landrum-1980/) · ABD
+- **1981** — [Trans-en-Provence, 1981](/articol/trans-en-provence-1981/) · Fransa
+- **1981** — [The Hessdalen lights, since 1981](/articol/luminile-din-hessdalen-din-1981/) · Norveç
+- **1986** — [The “Official Night of the UFOs”, 1986](/articol/noaptea-oficiala-a-ozn-urilor-1986/) · Brezilya
+- **1986** — [JAL Flight 1628, Alaska, 1986](/articol/zborul-jal-1628-alaska-1986/) · ABD
+- **1989** — [Voronezh, 1989](/articol/voronej-1989/) · SSCB
+- **1989** — [The Belgian wave, 1989–1990](/articol/valul-belgian-1989-1990/) · Belçika
+- **1994** — [Ariel School, Ruwa, 1994](/articol/scoala-ariel-ruwa-1994/) · Zimbabve
+- **1996** — [Varginha, 1996](/articol/varginha-1996/) · Brezilya
+- **1997** — [The Phoenix Lights, 1997](/articol/luminile-din-phoenix-1997/) · ABD
+- **2004** — [Campeche, 2004](/articol/campeche-2004/) · Meksika
+- **2004** — [USS Nimitz — “Tic Tac”, 2004](/articol/uss-nimitz-tic-tac-2004/) · ABD
+- **2006** — [O’Hare Airport, Chicago, 2006](/articol/aeroportul-o-hare-chicago-2006/) · ABD
+- **2007** — [Guernsey, 2007](/articol/guernsey-2007/) · Birleşik Krallık
+- **2008** — [Stephenville, Texas, 2008](/articol/stephenville-texas-2008/) · ABD
+- **2014** — [Chilean Navy helicopter, 2014](/articol/elicopterul-marinei-chiliene-2014/) · Şili
+- **2015** — [“GoFast” and “Gimbal”, 2015](/articol/gofast-si-gimbal-2015/) · ABD
+- **2017** — [The AATIP disclosures, 2017](/articol/dezvaluirile-aatip-2017/) · ABD
+- **2021** — [The ODNI UAP report, 2021](/articol/raportul-odni-privind-uap-2021/) · ABD
+- **2023** — [The Congressional hearing, 2023](/articol/audierea-din-congres-2023/) · ABD

@@ -1,5 +1,5 @@
 ---
-title: Dan D. Farcaș *(1940 senesi doğğan)*
+title: Dan D. Farcaș (1940 senesi doğğan)
 ---
 
 Matematik, IT mutaassısı, ufolog. Matematika doktorı. *ASFAN-Romaniyanıñ cari reisi.* Zamanadaş UFO tedqiqatı boyunca eñ çoq yazğan romen müellifi. Romaniyanıñ EuroUfoNet şebekesindeki temsilcisi. *European Journal of UFO and Abduction Studies* (EJUFOAS) mecmuasınıñ tahrir heyeti azası, Southampton, 2000–2003.

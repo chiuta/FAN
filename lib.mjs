@@ -24,12 +24,13 @@ export function parseFront(raw) {
 }
 
 /* ---------- Markdown minimal ---------- */
+const CJKR = /[\u3040-\u30FF\u3400-\u4DBF\u4E00-\u9FFF\uAC00-\uD7AF]/; // kana, han, hangul
 function inline(t) {
   t = esc(t);
   t = t.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, '<img src="$2" alt="$1" loading="lazy">');
   t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, h0) => { const h = /^(https?:|mailto:|tel:|#|\/(?!\/)|\.{0,2}\/|[a-z0-9_-]+(\/|\.|$))/i.test(h0) && !/^\s*(javascript|vbscript|data|file|blob):/i.test(h0) ? h0 : '#'; const ext = /^(https?:)?\/\//i.test(h); return `<a href="${h}"${ext ? ' rel="noopener noreferrer" target="_blank"' : ''}>${a}${ext ? '<span class="sr"> ' + LS.ext + '</span>' : ''}</a>`; });
   t = t.replace(/`([^`]+)`/g, '<code>$1</code>');
-  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(\[’‘«„“—–]|&#39;|&quot;)\*([^*]+)\*/g, '$1<em>$2</em>');
+  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/(^|[\s(\[’‘«„“—–\u3000-\u30FF\u3400-\u4DBF\u4E00-\u9FFF\uAC00-\uD7AF\uFF00-\uFFEF]|&#39;|&quot;)\*([^*]+)\*/g, (m, a, b) => `${a}<em${CJKR.test(b) ? ' class="cj"' : ''}>${b}</em>`); // și după litere/semne CJK (fără spații între cuvinte); emfaza cu text CJK primește clasa „cj” (fără cursiv, vezi extra.css)
   return t;
 }
 import { readFileSync } from 'node:fs';

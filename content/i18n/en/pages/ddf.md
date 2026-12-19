@@ -1,5 +1,5 @@
 ---
-title: Dan D. Farcaș *(b. 1940)*
+title: Dan D. Farcaș (b. 1940)
 ---
 
 Mathematician, IT specialist, ufologist. Ph.D. in mathematics. *Current chair of ASFAN-Romania.* The most prolific Romanian author on contemporary UFO research. Romania's representative in the EuroUfoNet network. Member of the editorial board of the *European Journal of UFO and Abduction Studies* (EJUFOAS), Southampton, 2000–2003.

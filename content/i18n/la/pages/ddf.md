@@ -1,5 +1,5 @@
 ---
-title: Dan D. Farcaș *(natus anno 1940)*
+title: Dan D. Farcaș (natus anno 1940)
 ---
 
 Mathematicus, peritus informaticae, ufologus. Doctor mathematicae. *Praeses praesens ASFAN-Romania.* Auctor Romaniae fecundissimus de investigatione UFO hodierna. Repraesentans Romaniae in rete EuroUfoNet. Membrum consilii redactorum *European Journal of UFO and Abduction Studies* (EJUFOAS), Southampton, 2000–2003.

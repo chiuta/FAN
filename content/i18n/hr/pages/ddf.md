@@ -1,5 +1,5 @@
 ---
-title: Dan D. Farcaș *(rođ. 1940.)*
+title: Dan D. Farcaș (rođ. 1940.)
 ---
 
 Matematičar, stručnjak za informatiku, ufolog. Doktor matematike. *Sadašnji predsjednik ASFAN-a Rumunjska.* Najplodniji rumunjski autor u području suvremenih istraživanja NLO-a. Predstavnik Rumunjske u mreži EuroUfoNet. Član uredničkog odbora časopisa *European Journal of UFO and Abduction Studies* (EJUFOAS), Southampton, 2000.–2003.

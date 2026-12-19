@@ -4,14 +4,18 @@
 (() => {
   'use strict';
   const MARKS = /[̀-ͯ]/g;
+  const DIA = /[\u0300-\u036f]/;
+  /* scrieri fără spații între cuvinte: o potrivire poate începe oriunde (nu doar la început de „cuvânt”) */
+  const NOSP = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uff66-\uff9f]/;
   /* normalizare fără diacritice și majuscule, cu păstrarea lungimii (1:1): pozițiile din n corespund textului afișat din o */
   const prep = s => {
     const o = String(s ?? '').normalize('NFC').replace(MARKS, '');
-    let n = o.replace(/[\u0080-￿]/g, c => { const m = c.normalize('NFD')[0]; const l = m.toLowerCase(); return l.length === 1 ? l : m; }).toLowerCase();
+    /* diacriticele se pierd doar la scrierile cu semne combinate (U+0300–036F); silabele hangul și kana rămân întregi */
+    let n = o.replace(/[\u0080-￿]/g, c => { const d = c.normalize('NFD'); if (d.length < 2 || !DIA.test(d[1])) return c.toLowerCase().length === 1 ? c.toLowerCase() : c; const m = d[0]; const l = m.toLowerCase(); return l.length === 1 ? l : m; }).toLowerCase();
     if (n.length !== o.length) n = o.length === o.toLowerCase().length ? o.toLowerCase() : o;
     return { o, n };
   };
-  const isW = c => !!c && ((c >= '0' && c <= '9') || (c >= 'a' && c <= 'z') || c > '\u007f');
+  const isW = c => !!c && ((c >= '0' && c <= '9') || (c >= 'a' && c <= 'z') || (c > '\u007f' && !NOSP.test(c)));
   const LSK = 'asfan-search-recent', ENC = 'https://enciclopedia.asfan.online/#e-';
   const LSG = () => { try { return JSON.parse(localStorage.getItem(LSK) || '[]').filter(x => typeof x === 'string').slice(0, 8); } catch { return []; } };
   const LSS = a => { try { a.length ? localStorage.setItem(LSK, JSON.stringify(a)) : localStorage.removeItem(LSK); } catch { } };
@@ -24,7 +28,7 @@
     const phrases = [], words = [];
     const rest = String(raw || '').replace(/["„“”«»]([^"„“”«»]+)["„“”«»]?/g, (m, p) => { const n = prep(p).n.replace(/\s+/g, ' ').trim(); if (n.replace(/[^\p{L}\p{N}]/gu, '').length > 1) phrases.push(n); return ' '; });
     for (const w of prep(rest).n.split(/[^\p{L}\p{N}]+/u)) if (w) words.push(w);
-    const terms = [...new Set(words.filter(w => w.length > 1 || /\d/.test(w)))];
+    const terms = [...new Set(words.filter(w => w.length > 1 || /[\d\u30a0-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af]/.test(w)))];
     const lone = words.length && !terms.length && !phrases.length;
     return { terms, phrases, lone, empty: !terms.length && !phrases.length, key: terms.join(' ') + '|' + phrases.join('|') };
   }

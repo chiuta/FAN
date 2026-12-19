@@ -1,5 +1,5 @@
 ---
-title: Dan D. Farcaș *(d. 1940)*
+title: Dan D. Farcaș (d. 1940)
 ---
 
 Matematikçi, BT uzmanı, ufolog. Matematik doktoru. *ASFAN-Romanya’nın güncel başkanı.* Çağdaş UFO araştırmalarında en üretken Romen yazar. Romanya’nın EuroUfoNet ağındaki temsilcisi. *European Journal of UFO and Abduction Studies* (EJUFOAS) dergisinin yayın kurulu üyesi, Southampton, 2000–2003.

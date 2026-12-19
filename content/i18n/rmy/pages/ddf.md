@@ -1,5 +1,5 @@
 ---
-title: Dan D. Farcaș *(bijandilo ando 1940)*
+title: Dan D. Farcaș (bijandilo ando 1940)
 ---
 
 Matematiko, IT specialisto, ufologo. Doktor e matematikako. *Akanutno prezidento e ASFAN-Rumuniako.* O maj but ramomen rumunikano autoro pa akanutno UFO cercetare. Reprezentanto e Rumuniako ando reteaua EuroUfoNet. Membro e redaktoriko konsiliosko e *European Journal of UFO and Abduction Studies* (EJUFOAS), Southampton, 2000–2003.

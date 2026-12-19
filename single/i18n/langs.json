@@ -25,5 +25,8 @@
  {"c":"rue","n":"Русиньскый","en":"Rusyn","bcp":"rue","og":"rue_SK","loc":"","numd":1},
  {"c":"yi","n":"ייִדיש","en":"Yiddish","bcp":"yi","og":"yi_DE","loc":"yi","dir":"rtl"},
  {"c":"eo","n":"Esperanto","en":"Esperanto","bcp":"eo","og":"eo_EO","loc":"eo"},
- {"c":"la","n":"Latina","en":"Latin","bcp":"la","og":"la_VA","loc":"","numd":1}
+ {"c":"la","n":"Latina","en":"Latin","bcp":"la","og":"la_VA","loc":"","numd":1},
+ {"c":"ja","n":"日本語","en":"Japanese","bcp":"ja","og":"ja_JP","loc":"ja-JP"},
+ {"c":"ko","n":"한국어","en":"Korean","bcp":"ko","og":"ko_KR","loc":"ko-KR"},
+ {"c":"zh","n":"中文","en":"Chinese","bcp":"zh-Hans","og":"zh_CN","loc":"zh-CN"}
 ]
