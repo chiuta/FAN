@@ -25,9 +25,10 @@
   
   <div class="ro-bar"><div class="ro-w"><span>ASFAN · Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate</span><time id="rodate"></time></div></div>
   <div class="ro-ban"><div class="ro-w"><a class="ro-logo" href="#/" aria-label="ASFAN-România — acasă"></a><div class="ro-r"><p>Fenomene Aerospațiale Neidentificate</p><div class="ro-big" role="img" aria-label="ASFAN"></div></div></div></div>
-  <div class="ro-nav"><a class="brand" href="#/" aria-label="ASFAN-România — acasă"><img class="logo" alt="" width="40" height="40"><span><b>ASFAN-România</b><small>Fenomene Aerospațiale Neidentificate</small></span></a><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Meniu principal: deschide sau închide">Meniu</button>
+  <div class="ro-nav"><a class="brand" href="#/" aria-label="ASFAN-România — acasă"><img class="logo" alt="" width="40" height="40"><span><b>ASFAN<i class="bt">-România</i></b><small>Fenomene Aerospațiale Neidentificate</small></span></a><button class="burger" aria-expanded="false" aria-controls="menu" aria-label="Meniu principal: deschide sau închide">Meniu</button>
   <nav id="menu" aria-label="Principal"></nav>
   <button class="srch" id="srch" type="button" aria-keyshortcuts="/ Control+K Meta+K"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span class="srch-t">Caută</span></button>
+  <button class="lang-btn" id="lang" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="ldlg"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span class="lb-c">RO</span></button>
   <button class="theme" id="tema" type="button" aria-haspopup="dialog">Aspect</button></div>
 </header>
 <main id="app" tabindex="-1"></main>
@@ -50,9 +51,11 @@ const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
-const slugify = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const slugify = s => { const n = norm(s); return (/[\u0370-\u1dff\u2c00-\ud7ff]/.test(n) ? n.replace(/[^\p{L}\p{N}\p{M}]+/gu, '-') : n.replace(/[^a-z0-9]+/g, '-')).replace(/^-+|-+$/g, ''); }; // chirilică, greacă, armeană, ebraică: litere păstrate (altfel slugul ar fi gol)
 const NEXT_EVENT = 0; // fără cronometru: ASFAN nu are un eveniment programat în site
-const fmt = d => new Date(d).toLocaleDateString(cfg.loc || 'ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const LOC = (() => { const l = cfg.loc === undefined ? 'ro-RO' : cfg.loc; try { return l && Intl.DateTimeFormat.supportedLocalesOf(l).length ? l : ''; } catch { return ''; } })(); // '' = fără date de limbă (crh, rmy, rue, la): format numeric
+const dnum = (d, tz) => new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit', timeZone: tz || 'UTC' }).format(new Date(d)); // 2026-12-19
+const fmt = d => LOC ? new Date(d).toLocaleDateString(LOC, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : dnum(d);
 const pageSlugs = new Set(pages.map(p => p.s));
 const bySlug = new Map(posts.map(p => [p.s, p]));
 const tags = new Map();
@@ -325,7 +328,7 @@ const wrap = (inner, cls = 'wrap page') => `<section class="${cls}">${inner}</se
 
 const ASTRO = (() => { /*@ASTRO*/ })();
 const xBase = () => (cfg.base || '') + '/propuneri.html';
-const xDate = (d, o) => new Date(d).toLocaleDateString(cfg.loc || 'ro-RO', Object.assign({ day: 'numeric', month: 'short', timeZone: 'Europe/Bucharest' }, o || {}));
+const xDate = (d, o) => LOC ? new Date(d).toLocaleDateString(LOC, Object.assign({ day: 'numeric', month: 'short', timeZone: 'Europe/Bucharest' }, o || {})) : dnum(d, 'Europe/Bucharest');
 const xDir = az => ['nord', 'nord-est', 'est', 'sud-est', 'sud', 'sud-vest', 'vest', 'nord-vest'][Math.round(az / 45) % 8];
 const xSky = () => {
   try {
@@ -334,16 +337,16 @@ const xSky = () => {
     const sk = ASTRO.skyAt(t, 45.9, 25), m = sk.Luna;
     const pl = Object.values(sk).filter(o => !['Soare', 'Luna'].includes(o.name) && o.alt > 8 && o.mag < 3).sort((a, b) => a.mag - b.mag);
     return `<p class="xw-s">${night ? _('Acum') : _('Diseară, ora 22:00')} · ${_('România (centru)')}</p><ul class="xw-l">
-      <li>🌙 <b>${esc(ASTRO.phaseName(m.elong))}</b>, ${Math.round(m.illum * 100)}% ${_('luminată')}${m.alt > 0 ? ` · ${_('sus')} ${Math.round(m.alt)}°, ${_(xDir(m.az))}` : ` · ${_('sub orizont')}`}</li>
-      ${pl.length ? pl.map(o => `<li>★ <b>${esc(o.name)}</b> · ${_('magnitudine')} ${o.mag.toFixed(1)} · ${Math.round(o.alt)}° ${_('spre')} ${_(xDir(o.az))}</li>`).join('') : `<li>${_('Nicio planetă strălucitoare peste 8° deasupra orizontului.')}</li>`}</ul>
+      <li>🌙 <b>${esc(_(ASTRO.phaseName(m.elong)))}</b>, ${Math.round(m.illum * 100)}% ${_('luminată')}${m.alt > 0 ? ` · ${_('sus')} ${Math.round(m.alt)}°, ${_(xDir(m.az))}` : ` · ${_('sub orizont')}`}</li>
+      ${pl.length ? pl.map(o => `<li>★ <b>${esc(_(o.name))}</b> · ${_('magnitudine')} ${o.mag.toFixed(1)} · ${Math.round(o.alt)}° ${_('spre')} ${_(xDir(o.az))}</li>`).join('') : `<li>${_('Nicio planetă strălucitoare peste 8° deasupra orizontului.')}</li>`}</ul>
       <p class="xw-s">${_('O planetă strălucitoare este cea mai frecventă explicație pentru o „lumină ciudată”.')}</p><a class="xw-b alt" href="${xBase()}#/cer">${_('Planetariu complet →')}</a>`;
   } catch (er) { return ''; }
 };
 const xSoon = () => {
   try {
     const now = new Date(), y = now.getUTCFullYear(), ev = [];
-    for (let k = 0; k < 4; k++) { const d = new Date(Date.UTC(y, now.getUTCMonth() + k, 1)); ASTRO.moonPhases(d.getUTCFullYear(), d.getUTCMonth()).forEach(p => ev.push([p.t, '🌙 ' + p.name])); }
-    for (const yy of [y, y + 1]) { ASTRO.equinoxes(yy).forEach(e => ev.push([e.t, '☀ ' + e.name])); ASTRO.METEORS.forEach(m => ev.push([new Date(Date.UTC(yy, m[1], m[2], 12)), '☄ ' + _('Maxim') + ' ' + m[0] + ' (' + m[4] + ')'])); }
+    for (let k = 0; k < 4; k++) { const d = new Date(Date.UTC(y, now.getUTCMonth() + k, 1)); ASTRO.moonPhases(d.getUTCFullYear(), d.getUTCMonth()).forEach(p => ev.push([p.t, '🌙 ' + _(p.name)])); }
+    for (const yy of [y, y + 1]) { ASTRO.equinoxes(yy).forEach(e => ev.push([e.t, '☀ ' + _(e.name)])); ASTRO.METEORS.forEach(m => ev.push([new Date(Date.UTC(yy, m[1], m[2], 12)), '☄ ' + _('Maxim') + ' ' + _(m[0]) + ' (' + _(m[4]) + ')'])); }
     const L = ev.filter(e => e[0] > now).sort((a, b) => a[0] - b[0]).slice(0, 6);
     return `<ul class="xw-l">${L.map(([d, n]) => `<li><b>${esc(xDate(d))}</b> · ${esc(n)}<br><span class="xw-s">${_('peste {0} zile', Math.max(1, Math.round((d - now) / 864e5)))}</span></li>`).join('')}</ul><a class="xw-b alt" href="${xBase()}#/calendar">${_('Calendar complet + export în telefon →')}</a>`;
   } catch (er) { return ''; }
@@ -359,7 +362,7 @@ const sideW = () => {
   const top = [...tags].sort((a, b) => b[1].p.length - a[1].p.length).slice(0, 30);
   const W = (t, i) => `<section class="ro-w2"><div class="ro-wl"><h2 class="ro-wt">${t}</h2></div>${i}</section>`;
   return `<aside class="ro-side" aria-label="${esc(_('Bară laterală'))}">
-  ${cfg.langs && cfg.langs.length > 1 ? W(_('Traducere'), `<p class="ro-lg">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''}>${esc(l.n)}</a>`).join('')}</p>`) : ''}
+  ${cfg.langs && cfg.langs.length > 1 ? W(_('Traducere'), `<p class="ro-lg">${[LCUR, ...cfg.langs.filter(l => l.f && l.c !== LCUR.c)].map(l => `${lLink(l)}>${esc(l.n)}</a>`).join('')}<button type="button" class="ro-lgm" data-lang-open>${esc(_('Toate limbile'))} (${cfg.langs.length})</button></p>`) : ''}
   ${W(_('Social'), `<p class="ro-soc"><a class="fb" href="https://www.facebook.com/asfanufo" rel="noopener" aria-label="Facebook">f</a><a class="yt" href="https://www.youtube.com/asfanufo" rel="noopener" aria-label="YouTube">▶</a><a class="tk" href="https://www.tiktok.com/@dandezideriufarcas" rel="noopener noreferrer" aria-label="TikTok">♪</a><a class="fg" href="https://asfan-ozn.blogspot.com" rel="noopener" aria-label="Blog">b</a><a class="ml" href="mailto:${esc(cfg.email)}" aria-label="E-mail">@</a></p>`)}
   ${W(_('Ai văzut ceva pe cer?'), `<p class="xw-s">${_('Notează imediat ora, direcția și înălțimea unghiulară (un pumn la capătul brațului ≈ 10°). Apoi verifică ce era pe cer și trimite observația.')}</p><a class="xw-b" href="${xBase()}#/raportare">${_('Raportează în 60 de secunde →')}</a><a class="xw-b alt" href="${xBase()}#/diagnoza">${_('Ce am văzut? Verifică explicațiile obișnuite →')}</a>`)}
   ${(() => { const h = xSky(); return h ? W(_('Cerul în seara aceasta'), h) : ''; })()}
@@ -400,7 +403,7 @@ const qualityView = p => {
   return `<article class="wrap post quality"><h1>${esc(p.t)}</h1><div class="prose">${fix(p.h)}</div>
   <section aria-labelledby="q1"><h2 id="q1">${_('Scoruri Lighthouse')}</h2>
     <div class="qms">${meter(S.performance ?? 0, _('Performanță'))}${meter(S.accessibility ?? 0, _('Accesibilitate'))}${meter(S.bestPractices ?? 0, _('Bune practici'))}${meter(S.seo ?? 0, 'SEO')}</div>
-    <p class="muted">${_('Măsurat la')} ${esc(A.date || Q.built || '')} · ${esc(_(A.tool || ''))} · FCP ${M.fcp ?? '–'} s · LCP ${M.lcp ?? '–'} s · TBT ${M.tbt ?? '–'} ms · CLS ${M.cls ?? '–'}</p></section>
+    <p class="muted">${_('Măsurat la')} ${esc(A.date || Q.built || '')} · ${esc((A.tool || '').replace(/^(Lighthouse [\d.]+), (.+)$/, (m, a, b) => a + ', ' + _(b)))} · FCP ${M.fcp ?? '–'} s · LCP ${M.lcp ?? '–'} s · TBT ${M.tbt ?? '–'} ms · CLS ${M.cls ?? '–'}</p></section>
   <section aria-labelledby="q2"><h2 id="q2">${_('Performanță în direct (această vizită)')}</h2>
     <ul class="qlist">${row('qp-ttfb', _('Timp până la primul octet'))}${row('qp-fcp', _('Prima afișare (FCP)'))}${row('qp-lcp', _('Cel mai mare element (LCP)'))}${row('qp-cls', _('Salturi de aspect (CLS)'))}${row('qp-load', _('Încărcare completă'))}${row('qp-size', _('Date transferate'))}${row('qp-req', _('Cereri de rețea'))}</ul></section>
   <section aria-labelledby="q3"><h2 id="q3">${_('Securitate verificată acum, în browserul tău')}</h2>
@@ -615,7 +618,7 @@ const views = {
     return wrap(`<h1>${_('Căutare în tot site-ul')}</h1><div id="srch-root"><form class="sp-form" role="search" action="#"><label for="sp-q" class="sr">${_('Ce cauți?')}</label><input id="sp-q" type="search" name="q" value="${esc(q)}" placeholder="${esc(_('Caută articole, pagini, cazuri, RUFOR…'))}" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button class="btn" type="submit">${_('Caută')}</button></form><p class="muted" role="status">${_('Se încarcă…')}</p></div>`, 'wrap page srchpage');
   },
   etichete() {
-    return wrap(`<h1>${_('Etichete')}</h1><ul class="chips big">${[...tags].sort((a, b) => a[1].n.localeCompare(b[1].n, cfg.lang || 'ro')).map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`);
+    return wrap(`<h1>${_('Etichete')}</h1><ul class="chips big">${[...tags].sort((a, b) => a[1].n.localeCompare(b[1].n, cfg.bcp || cfg.lang || 'ro')).map(([s, t]) => `<li><a href="#/eticheta/${s}">#${esc(t.n)} <span>${t.p.length}</span></a></li>`).join('')}</ul>`);
   },
   eticheta(s) {
     const t = tags.get(s); if (!t) return notFound();
@@ -627,7 +630,7 @@ const views = {
     const i = posts.indexOf(p), prev = posts[i + 1], next = posts[i - 1];
     const toc = [...p.h.matchAll(/<h2 id="([^"]+)">(.*?)<\/h2>/g)];
     document.title = `${p.t} · ASFAN`;
-    return `<article class="wrap post"${p.rl ? ' lang="ro"' : ''}><p class="meta">${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('← Evenimente')}</a>` : `<a href="#/articole">${_('← Articole')}</a>`} · ${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min de citit', p.m)}</p>
+    return `<article class="wrap post"><p class="meta">${p.g.some(g => slugify(g) === (cfg.eventTag || 'eveniment')) ? `<a href="#/eticheta/${cfg.eventTag || 'eveniment'}">${_('← Evenimente')}</a>` : `<a href="#/articole">${_('← Articole')}</a>`} · ${dated(p) ? `<time>${fmt(p.d)}</time> · ` : ''}${_('{0} min de citit', p.m)}</p>
       <h1>${esc(p.t)}</h1>
       ${p.c ? (p.h.includes(p.c) ? '' : `<div class="pc">${img(p.c, 'post-cover', '', p.s)}</div>`) : (p.h.includes('<img') ? '' : `<div class="pc gcw">${genCover(p)}</div>`)}
       ${toc.length > 2 ? `<details class="toc" open><summary>${_('Cuprins')}</summary><ol>${toc.map(t => `<li><a href="#" data-goto="${t[1]}">${t[2]}</a></li>`).join('')}</ol></details>` : ''}
@@ -671,19 +674,85 @@ const views = {
 const mapBox = () => `<section class="mapbox" aria-label="${esc(_('Harta stației Voyager I'))}"><div class="map" id="map"><button type="button" class="btn" data-map="1">${_('Încarcă harta')}</button><p class="muted">${_('Harta se încarcă de pe openstreetmap.org doar la click; până atunci nu se trimite nimic.')}</p></div><p><a href="https://maps.app.goo.gl/LP9DrL561wJSvMaz6" rel="noopener" target="_blank">${_('Deschide în Google Maps')}</a> · <a href="https://www.openstreetmap.org/?mlat=44.450867&mlon=26.0899579#map=17/44.450867/26.0899579" rel="noopener" target="_blank">${_('Deschide în OpenStreetMap')}</a></p></section>`;
 const notFound = () => wrap(`<h1>404</h1><p>${_('Pagina căutată nu există.')} <a href="#/">${_('Înapoi acasă')}</a>.</p>`);
 
+/* ---------- limbi: buton în antet, foaie de jos cu căutare, sugestie discretă, rând în subsol ---------- */
+const LGS = cfg.langs || [], LCUR = LGS.find(l => l.c === cfg.lang) || { c: cfg.lang || 'ro', n: cfg.lang || 'ro', b: cfg.lang || 'ro', u: '#' };
+const GLOBE = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
+const LDN = (() => { try { return new Intl.DisplayNames([cfg.bcp || cfg.lang || 'ro'], { type: 'language' }); } catch { return null; } })();
+const lName = l => { try { const n = LDN && LDN.of(l.b); return n && n.toLowerCase() !== l.b.toLowerCase() ? n : (l.en || ''); } catch { return l.en || ''; } }; // numele limbii în limba interfeței, dacă browserul îl știe; altfel numele englezesc
+const lKeep = c => LS('asfan-lang', c); // alegerea rămâne doar în browserul tău, ca tema
+const lSync = () => $$('a[data-lg]').forEach(a => { a.href = a.dataset.u + location.hash; }); // legăturile de limbă păstrează pagina curentă
+const lLink = (l, cls) => `<a${cls ? ` class="${cls}"` : ''} href="${esc(l.u)}${esc(location.hash)}" data-lg="1" data-u="${esc(l.u)}" data-lc="${l.c}" lang="${esc(l.b)}" hreflang="${esc(l.b)}"${l.c === cfg.lang ? ' aria-current="true"' : ''}`;
+let ldlg = null, lopener = null;
+const lItem = l => { const sub = lName(l), cur = l.c === cfg.lang; return `<li>${lLink(l, 'ls-a')} data-q="${esc(norm([l.n, sub, l.en || '', l.c, l.b].join(' ')))}"><span class="ls-n"${l.d ? ` dir="${l.d}"` : ''}>${esc(l.n)}</span>${sub && norm(sub) !== norm(l.n) ? `<span class="ls-s">${esc(sub)}</span>` : ''}<span class="ls-k" aria-hidden="true">${cur ? '✓' : ''}</span></a></li>`; };
+function lBuild() {
+  const full = LGS.filter(l => l.f), part = LGS.filter(l => !l.f);
+  ldlg = document.createElement('dialog'); ldlg.id = 'ldlg'; ldlg.className = 'ls'; ldlg.setAttribute('aria-labelledby', 'ls-t');
+  ldlg.innerHTML = `<div class="ls-w"><div class="ls-h"><h2 id="ls-t">${esc(_('Alege limba'))}</h2><button type="button" class="ls-x" aria-label="${esc(_('Închide'))}">×</button></div>
+<div class="ls-f"><input id="ls-q" type="search" inputmode="search" enterkeyhint="go" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${esc(_('Caută o limbă…'))}" aria-label="${esc(_('Caută o limbă…'))}" aria-controls="ls-b"></div>
+<div class="ls-b" id="ls-b"><p class="sr" id="ls-st" role="status" aria-live="polite" aria-atomic="true"></p>
+<section class="ls-g"><h3>${esc(_('Tradus integral'))}</h3><ul class="ls-l">${full.map(lItem).join('')}</ul></section>
+<section class="ls-g"><h3>${esc(_('Interfață și pagini traduse'))}</h3><p class="ls-i">${esc(_('Articolele apar în engleză, cu legătură spre originalul românesc, până când sunt traduse.'))}</p><ul class="ls-l">${part.map(lItem).join('')}</ul></section>
+<p class="ls-none" hidden>${esc(_('Nicio limbă găsită.'))}</p>
+<p class="ls-ai">${esc(_('Traducerile sunt făcute cu ajutorul AI și nu au fost verificate de vorbitori nativi. Dacă observi greșeli, scrie-ne.'))} <a href="mailto:${esc(cfg.email)}">${esc(cfg.email)}</a></p></div></div>`;
+  document.body.appendChild(ldlg);
+  const q = $('#ls-q', ldlg), st = $('#ls-st', ldlg), none = $('.ls-none', ldlg);
+  const filt = () => { const k = norm(q.value.trim()); let n = 0; $$('.ls-g', ldlg).forEach(g => { let m = 0; $$('li', g).forEach(li => { const hit = !k || li.firstElementChild.dataset.q.includes(k); li.hidden = !hit; if (hit) m++; }); g.hidden = !m; n += m; }); none.hidden = n > 0; st.textContent = _('Limbi găsite: {0}', n); };
+  q.addEventListener('input', filt);
+  q.addEventListener('keydown', e => { if (e.key === 'Enter') { const a = $$('.ls-a', ldlg).find(x => !x.closest('li').hidden); if (a) { e.preventDefault(); lKeep(a.dataset.lc); location.href = a.href; } } });
+  ldlg.addEventListener('click', e => { if (e.target === ldlg || e.target.closest('.ls-x')) { ldlg.close(); return; } const a = e.target.closest('a.ls-a'); if (a) lKeep(a.dataset.lc); });
+  ldlg.addEventListener('close', () => { const b = $('#lang'); if (b) b.setAttribute('aria-expanded', 'false'); document.documentElement.classList.remove('ls-open'); if (lopener && lopener.isConnected) lopener.focus(); });
+}
+function lOpen(from) {
+  if (typeof HTMLDialogElement === 'undefined' || !document.createElement('dialog').showModal) { const o = LGS.find(l => l.c !== cfg.lang); if (o) location.href = o.u + location.hash; return; } // rezervă pentru browsere foarte vechi
+  if (!ldlg) lBuild();
+  lopener = from || $('#lang'); lSync();
+  const q = $('#ls-q', ldlg); q.value = ''; q.dispatchEvent(new Event('input'));
+  if (!ldlg.open) ldlg.showModal();
+  document.documentElement.classList.add('ls-open'); const b = $('#lang'); if (b) b.setAttribute('aria-expanded', 'true');
+  $('.ls-b', ldlg).scrollTop = 0;
+  if (matchMedia('(pointer:fine)').matches) q.focus();
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-lang-open]'); if (b) { e.preventDefault(); lOpen(b); } });
+addEventListener('hashchange', lSync);
+{ const b = $('#lang'); if (b) { if (LGS.length > 1) { $('.lb-c', b).textContent = LCUR.c.toUpperCase(); b.setAttribute('aria-label', `${_('Alege limba')} (${LCUR.c.toUpperCase()})`); b.title = _('Alege limba'); b.addEventListener('click', () => lOpen(b)); } else b.hidden = true; } }
+/* sugestie discretă: o singură dată, în limba telefonului sau în ultima limbă aleasă (fără redirecționare automată) */
+(() => {
+  if (LGS.length < 2 || LS('asfan-lang-hint')) return;
+  const saved = LS('asfan-lang'), pref = [...(navigator.languages || []), navigator.language || ''].map(x => String(x).toLowerCase()).filter(Boolean);
+  const find = c => LGS.find(l => l.c === c || l.b.toLowerCase() === c) || LGS.find(l => l.c === c.split('-')[0] || l.b.toLowerCase().split('-')[0] === c.split('-')[0]);
+  let tgt = saved ? LGS.find(l => l.c === saved) : null;
+  if (!tgt) for (const c of pref) { const l = find(c); if (l) { tgt = l; break; } }
+  if (!tgt || tgt.c === cfg.lang) return;
+  setTimeout(() => {
+    if (document.getElementById('lhint') || (ldlg && ldlg.open)) return;
+    const d = document.createElement('div'); d.id = 'lhint'; d.className = 'lhint noprint'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', _('Alege limba'));
+    d.innerHTML = `${lLink(tgt)} aria-label="${esc(_('Schimbă limba: {0}', tgt.n))}">${GLOBE}<b${tgt.d ? ` dir="${tgt.d}"` : ''}>${esc(tgt.n)}</b><span aria-hidden="true">→</span></a><button type="button" aria-label="${esc(_('Închide sugestia'))}">×</button>`;
+    document.body.appendChild(d);
+    d.addEventListener('click', e => { if (e.target.closest('a')) { lKeep(tgt.c); return; } if (e.target.closest('button')) { LS('asfan-lang-hint', '1'); d.remove(); } });
+  }, 1800);
+})();
+/* text netradus în limba aleasă: se arată varianta de rezervă (engleză, apoi română), marcată cu lang și cu o notă */
+function fbApply(name, slug, app) {
+  const it = name === 'articol' ? bySlug.get(slug) : name === 'pagina' ? pages.find(x => x.s === slug) : null;
+  if (!it || !(it.fb || it.rl)) return;
+  const code = it.fb || 'ro', l = LGS.find(x => x.c === code) || { n: code, b: code }, ro = LGS.find(x => x.c === 'ro'), art = $('article', app) || app, h1 = $('h1', art);
+  $$('h1, .prose', art).forEach(el => { el.lang = l.b; });
+  if (h1) h1.insertAdjacentHTML('afterend', `<p class="fbn" role="note">${esc(_('Acest text nu este încă tradus în limba aleasă. Limba afișată: {0}.', l.n))}${code !== 'ro' && ro ? ` <a href="${esc(ro.u)}#/${name}/${esc(slug)}" lang="ro" hreflang="ro">${esc(_('Originalul în română'))}</a>` : ''}</p>`);
+}
 /* ---------- navigare ---------- */
 const SECTIONS = cfg.sections || [];
 const NAV = [['#/', _('Acasă')], ...SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => ['#/eticheta/' + sl, nm]), ['#/pagina/curs', _('Curs')], ['#/pagina/despre', _('Despre')], ['#/pagina/conducerea', _('Conducerea')], ['#/articole', _('Articole')], ['#/pagina/contact', _('Contact')]];
 function chrome(cur) {
-  $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('') +
-    (cfg.langs && cfg.langs.length > 1 ? `<span class="langs" role="group" aria-label="${esc(_('Limba'))}">${cfg.langs.map(l => `<a href="${esc(l.u)}${location.hash}" lang="${l.c}" hreflang="${l.c}"${l.c === cfg.lang ? ' aria-current="true"' : ''} title="${esc(l.n)}" aria-label="${esc(l.n)}">${l.c.toUpperCase()}</a>`).join('')}</span>` : '');
+  $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('');
   const tb = $('#tema'); tb.setAttribute('aria-label', _('Aspect și lizibilitate: temă, culori, mărimea textului (acum: {0})', THEMES.find(x => x[0] === chosen())[1])); tb.onclick = aspect;
 }
 $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
   <p class="muted">${cfg.footerPages.map(([s, l]) => `<a href="#/pagina/${s}">${esc(l)}</a>`).join(' · ')}</p>
+  ${cfg.langs && cfg.langs.length > 1 ? `<nav class="flang" aria-label="${esc(_('Limba'))}"><button type="button" class="flb" data-lang-open>${GLOBE}<span>${esc(_('Alege limba'))}</span></button>${cfg.langs.map(l => `${lLink(l)}${l.d ? ` dir="${l.d}"` : ''}>${esc(l.n)}</a>`).join('')}</nav>` : ''}
   <p class="muted">${_('Fără cookie-uri, fără statistici, fără urmărire; alegerea temei rămâne doar în browserul tău.')} ${cfg.support ? ` · <a href="${esc(cfg.support)}" rel="noopener">${_('Susține site-ul')}</a>` : ''} · <a href="mailto:${esc(cfg.email)}">${_('Contact')}</a></p>`;
 (() => {
-  document.documentElement.lang = cfg.lang || 'ro';
+  document.documentElement.lang = cfg.bcp || cfg.lang || 'ro'; if (cfg.dir) document.documentElement.dir = cfg.dir;
+  { const sp = $('.ro-bar span'); if (sp) sp.textContent = 'ASFAN · ' + _('Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate'); const sub = _('Fenomene Aerospațiale Neidentificate'); $$('.ro-r p, .brand small').forEach(x => { x.textContent = sub; }); const home = _('ASFAN-România — acasă'); $$('.ro-logo, .brand').forEach(x => x.setAttribute('aria-label', home)); } // textele statice din antet
   $('.skip').textContent = _('Sari la conținut'); const bgo = $('.brand .logo'); if (bgo && !bgo.getAttribute('src')) bgo.src = LOGO; const bg = $('.burger'); bg.textContent = _('Meniu'); bg.removeAttribute('aria-label'); bg.setAttribute('aria-describedby', 'menu');
   $('#menu').setAttribute('aria-label', _('Principal')); $('#tema').textContent = _('Aspect'); $('#srch .srch-t').textContent = _('Caută'); $('#srch').setAttribute('aria-label', _('Caută în tot site-ul'));
   fxFill(); const lb = $('#lb'); lb.setAttribute('aria-label', _('Imagine mărită')); $('.lb-x').setAttribute('aria-label', _('Închide imaginea')); $('.lb-prev').setAttribute('aria-label', _('Imaginea anterioară')); $('.lb-next').setAttribute('aria-label', _('Imaginea următoare')); $('.lb-play').setAttribute('aria-label', _('Pornește prezentarea automată')); $('.lb-zout').setAttribute('aria-label', _('Micșorează')); $('.lb-zin').setAttribute('aria-label', _('Mărește')); $('.lb-zreset').setAttribute('aria-label', _('Dimensiune inițială'));
@@ -771,9 +840,9 @@ function route() {
   if (stop) { stop(); stop = null; cvs = null; }
   if (name === 'articol') { const q = bySlug.get(dec(b)); if (q && q.hx && !q.h) { // corpul articolului vine la cerere (un fișier mic), nu în documentul principal
     app.innerHTML = `<article class="wrap post" aria-busy="true"><h1>${esc(q.t)}</h1><p class="muted">${_('Se încarcă…')}</p></article>`;
-    fetch(cfg.dataBase + q.s + '.html').then(r => { if (!r.ok) throw 0; return r.text(); }).then(t => { q.h = t; q.hx = 0; if (location.hash.indexOf('#/articol/') === 0) route(); }).catch(() => { app.innerHTML = `<article class="wrap post"><h1>${esc(q.t)}</h1><p>${_('Articolul nu a putut fi încărcat.')} <a href="${cfg.url}${cfg.base || ''}/articol/${q.s}/">${_('Deschide versiunea statică')}</a>.</p></article>`; });
+    fetch((q.fb ? cfg.dataBase.replace(/[^/]+\/$/, q.fb + '/') : cfg.dataBase) + q.s + '.html').then(r => { if (!r.ok) throw 0; return r.text(); }).then(t => { q.h = t; q.hx = 0; if (location.hash.indexOf('#/articol/') === 0) route(); }).catch(() => { app.innerHTML = `<article class="wrap post"><h1>${esc(q.t)}</h1><p>${_('Articolul nu a putut fi încărcat.')} <a href="${cfg.url}${cfg.base || ''}/articol/${q.s}/">${_('Deschide versiunea statică')}</a>.</p></article>`; });
     chrome('#/articole'); return; } }
-  const v = views[name]; app.innerHTML = v ? v(dec(b)) : notFound();
+  const v = views[name]; app.innerHTML = v ? v(dec(b)) : notFound(); fbApply(name, dec(b), app);
   setBg(name, b);
   if (name !== 'home' && !$('.ro-side', app)) app.insertAdjacentHTML('beforeend', `<div class="wrap ro-footw">${sideW().replace('class="ro-side"', 'class="ro-side ro-foot"')}</div>`);
   chrome(name === 'home' ? '#/' : '#/' + name + (b && (name === 'pagina' || name === 'eticheta') ? '/' + b : ''));
@@ -1230,7 +1299,7 @@ const mfBoot = () => {
 function cdBar() { return;
   if (Date.now() >= NEXT_EVENT) return; // închiderea ține doar până la reîncărcarea paginii (nu se salvează nimic)
   const bar = document.createElement('div'); bar.id = 'cdbar'; bar.className = 'cdbar noprint'; bar.setAttribute('role', 'timer'); bar.setAttribute('aria-label', _('Timp rămas până la următorul eveniment'));
-  const when = new Date(NEXT_EVENT).toLocaleString(cfg.loc || 'ro-RO', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Bucharest' });
+  const when = new Date(NEXT_EVENT).toLocaleString(LOC || 'en-GB', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Bucharest' });
   bar.innerHTML = `<p class="cdb-t">${_('Următorul eveniment')} · <a href="#/pagina/rezervari">${esc(when)}</a></p><p class="cdb-n"><span><b data-u="d">0</b> ${_('zile')}</span><span><b data-u="h">0</b> ${_('ore')}</span><span><b data-u="m">0</b> ${_('minute')}</span><span><b data-u="s">0</b> ${_('secunde')}</span></p><button type="button" class="cdb-x" aria-label="${esc(_('Închide cronometrul'))}">×</button>`;
   document.body.append(bar); document.body.classList.add('has-cd');
   let iv = 0; const off = () => { clearInterval(iv); bar.remove(); document.body.classList.remove('has-cd'); };
