@@ -1,0 +1,920 @@
+{
+ "waves": [
+  {
+   "k": 1,
+   "words": 6827,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "orsova-2011",
+    "piata-obor-bucuresti-2015",
+    "cluj-taximetrist-anonim-2016",
+    "resita-str-horia-etaj-10-2014",
+    "cheile-rasnoavei-herghelia-diana-2012",
+    "buzau-intrare-2012",
+    "sabaoani-nt-2017",
+    "satu-mare-2011",
+    "glina-bucuresti-soseaua-de-centura-2013",
+    "sighetu-marmatiei-mm-2015",
+    "fb-alien-con-2016-california",
+    "fb-2014-12-16-galati-observatie",
+    "fb-fenomenul-gloria-spectrul-brocken",
+    "fb-reactiile-dupa-raportul-pentagonului-tanase-gheorghe",
+    "fb-tabel-mufon-forme-de-ozn",
+    "fb-observatii-ozn-inregistrate-la-asfan-in-2019",
+    "fb-o-z-n-paranormal-mihaela-muraru-mandrea-dan-farcas-6tv",
+    "060700-mihail-kogalniceanu",
+    "130615-sarmisegetuza",
+    "fb-bbc-autoritatea-aviatiei-irlandeze-investigheaza-lumini-neidentificate",
+    "fb-asfan-dupa-douazeci-de-ani-bucuresti-tv",
+    "fb-icer-cursuri-de-constientizare",
+    "fb-caz-unic-in-romania-gravida-cu-o-entitate-presupus-extraterestra",
+    "fb-1994-ozn-discoidal-manastirea-bizere-arad",
+    "bucuresti-calea-mosilor-2017",
+    "fb-2016-10-13-ozn-deasupra-comunei-schela-gorj",
+    "fb-fenomen-misterios-pe-cerul-din-japonia-nor-sferic",
+    "110423-ponoare",
+    "120700-siutghiol",
+    "100404-bucuresti",
+    "080815-bran",
+    "padurea-raioasa-if-2015",
+    "110700-mamaia",
+    "fb-posibil-ozn-in-arad-sat-vasoaia",
+    "fb-targul-de-carte-gaudeamus-2018",
+    "poiana-bt-2015",
+    "fb-2022-06-28-posibil-ozn-deasupra-iabalcea",
+    "160427-ozn-budesti-ramnicu-valcea",
+    "fb-2017-10-02-fenomene-inexplicabile-bratul-sulina",
+    "fb-sunete-ciudate-in-zona-bucurestii-noi",
+    "091225-suceava",
+    "fb-hyper-civilizations-bucuresti-tv-28-septembrie",
+    "101114-sibiu",
+    "chirales-lechinta-bn-2019",
+    "fb-nor-ciudat-spirala-campia-salisbury-anglia",
+    "icbm-rs-12-topol-2017",
+    "120831-baia-mare",
+    "fb-apel-persoane-implicate-in-observatiile-din-2016-nicoresti",
+    "parlamentul-romaniei-casa-poporului-2013",
+    "160609-cretzulescu",
+    "fb-harvard-oumuamua-posibila-nava-extraterestra",
+    "120100-lumini-la-ramnicu-valcea",
+    "120510-bucuresti",
+    "fb-2016-ozn-in-tennessee-knoxville-filmat-de-copii",
+    "fb-cercuri-si-urme-pe-iarba-langa-brasov",
+    "fb-2008-12-fenomen-ozn-lacul-cincis-hunedoara",
+    "160713-cluj",
+    "fb-ufodata-detectare-si-urmarire-de-ozn-uri",
+    "fb-ozn-ul-din-parcul-tineretului-bucuresti",
+    "060821-eforie-nord",
+    "fb-aparitie-ciudata-la-braila-kanal-d",
+    "fb-2019-04-20-corp-ciudat-nakskov-danemarca",
+    "fb-album-ufo-richard-brunswick-bufor",
+    "fb-mlastini-si-ozn-uri",
+    "fb-nava-spatiala-juno-ajunge-pe-orbita-lui-jupiter-4-iulie-2016",
+    "fb-rugaminte-cum-trimiteti-observatii-si-fotografii",
+    "130609-pantelimon",
+    "fb-2022-01-31-ozn-triunghiular-tulcea",
+    "fb-observatie-targu-mures-ii-2022-03-28",
+    "fb-2016-03-19-las-vegas-ozn-care-se-divide",
+    "fb-emisiune-antena-3-voi-cu-voicu-dan-farcas-ozn-azi",
+    "fb-moreni-dambovita-cer-luminat-rosu-caramiziu",
+    "fb-obama-despre-ozn-uri-la-james-corden-show-2021",
+    "fb-explicatii-venus-si-starlink-observatii-repetate",
+    "fb-emisiune-tv-calin-turcu",
+    "fb-teleportarea-sau-accesul-la-alta-realitate-allagash",
+    "fb-lumina-pulsanta-saceni-teleorman-2021-07-01",
+    "100626-pitesti",
+    "fb-2015-09-14-obiect-luminos-baia-mare",
+    "fb-dronele-noul-dusman-al-observatiilor-ozn",
+    "060824-dragos-corciova",
+    "070320-otopeni",
+    "110919-transalpina",
+    "fb-1989-12-20-caz-din-croatia-makarska",
+    "fb-2016-10-21-obiect-neidentificat-brasov-calea-feldioarei",
+    "fb-cazuri-adunate-de-asociatie-in-2018",
+    "fb-fizic-sau-spiritual-articol-dan-d-farcas-magazin",
+    "fb-ozn-deasupra-padurii-baciului-cluj",
+    "13-02-04-parlamentul-romaniei",
+    "fb-2019-lumina-alba-la-joasa-inaltime-codlea-brasov",
+    "fb-biserica-sighisoara-ozn-aiud-1973-tvr",
+    "fb-ozn-si-obe-experienta-extracorporala",
+    "fb-lumina-filmata-la-joasa-inaltime-brasov-2019",
+    "fb-ozn-uri-pe-cerul-siciliei-2022",
+    "fb-sedinta-festiva-diplome-curs-ufologie",
+    "fb-2017-10-03-ozn-in-delta-dunarii-ii-cardon",
+    "un-ozn-inselator"
+   ]
+  },
+  {
+   "k": 2,
+   "words": 6867,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "fb-2016-11-28-observatie-nicoresti-galati",
+    "fb-2017-04-29-observatie-aeriana-sudul-londrei",
+    "fb-de-ce-extraterestrii-ar-fi-bipezi",
+    "fb-serialul-fenomene-aerospatiale-neidentificate-bucuresti-tv",
+    "fb-bubuitura-puternica-braila-galati-macin",
+    "fb-extraterestrul-din-cartier-santa-cruz-argentina-2016",
+    "fb-2016-10-19-ozn-bucurestii-noi-disc-luminos",
+    "120628-cheile-rasnoavei",
+    "120429-manastirea-prislop",
+    "120506-buzau",
+    "fb-2011-trei-discuri-zgomotoase-bacau",
+    "fb-richard-haines-interviu-cufon",
+    "fb-spatiu-si-timp",
+    "130608-galesu",
+    "130706-otopeni",
+    "060414-moreni-iasi",
+    "161120-moreni",
+    "fb-nasa-studiaza-fan-anamaria-berea",
+    "fb-1996-02-29-caz-cu-copil-contact-in-vis",
+    "fb-2014-09-29-ozn-in-muntii-bucegi-sfera-pe-fotografie",
+    "fb-2008-ozn-vrea-sa-aterizeze-in-curte-marghita-bihor",
+    "fb-observatii-almas-neamt-1992-2018",
+    "fb-raspuns-pentru-gabriel-obiect-la-viteza-mare-in-filmare",
+    "fb-enigmele-din-muntii-buzaului-vibratii-ii",
+    "fb-fenomen-fotografiat-din-avion-singapore-2019",
+    "fb-2016-observatie-zalau-obiect-luminos",
+    "fb-mumiile-cu-trei-degete-nazca-palpa-ica-peru",
+    "120719-gurahont",
+    "150928-lumina-in-bucuresti-obor",
+    "fb-2016-11-29-val-de-ozn-uri-la-nicoresti",
+    "fb-2023-01-08-lumina-puternica-cluj-napoca-faget",
+    "fb-de-ce-tac-civilizatiile-extraterestre-editia-a-ii-a",
+    "fb-hibrizi-extraterestri-printre-noi-copiii-din-stele",
+    "fb-1996-raport-ozn-baza-mihail-kogalniceanu",
+    "fb-2010-obiect-luminos-cu-viteza-mislea-prahova",
+    "fb-o-vizita-la-federatia-galactica-decorporare",
+    "fb-2023-01-03-lumina-intre-sibiu-si-agnita",
+    "130526-bucuresti",
+    "171003-delta-dunarii",
+    "fb-fotografii-la-apus-reflexii-in-obiectiv-nu-sunt-ozn",
+    "120806-geoagiu",
+    "090918-arcul-de-triumf",
+    "fb-icer-doi-ani-de-la-lansare-2023",
+    "fb-lumi-galactice-doru-davidovici",
+    "fb-poza-primita-de-la-o-romanca-din-austria-2020",
+    "fb-cazuri-ozn-celebre-zborul-jal-1628-alaska-1986",
+    "fb-ieri-ne-am-intalnit-pentru-un-eveniment-stelar",
+    "070411-grecia",
+    "fb-1994-06-15-cupolele-de-lumina-somova-tulcea",
+    "fb-ozn-imens-2001-cluj-napoca",
+    "fb-ziua-mondiala-a-obiectelor-zburatoare-neidentificate-2-iulie",
+    "fb-2022-04-29-triunghi-cu-lumini-bacau",
+    "fb-patru-cercuri-de-foc-deasupra-bacaului-2017",
+    "fb-observatii-certesti-galati-1996",
+    "fb-planeta-marte-luata-cu-asalt-de-roboti-2021",
+    "fb-1996-malamuc-prahova-farurile-salvatoare",
+    "fb-2017-ozn-de-la-liziera-padurii-harau-hunedoara"
+   ]
+  },
+  {
+   "k": 3,
+   "words": 6751,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "fb-2023-01-06-stea-incadrata-de-avioane-lopatari",
+    "fb-care-este-natura-inteligentei-din-spatele-fenomenului-ozn",
+    "fb-2018-11-12-obiect-rotitor-timisoara",
+    "fb-observatii-inregistrate-de-asociatie-in-2020",
+    "020500-lavinia-chiriac",
+    "fb-2019-11-28-observatie-oceanul-indian-capitan-victor-d",
+    "fb-2022-01-lumini-dreptunghiulare-husi-vaslui",
+    "fb-2023-12-30-observatie-timisoara-cinci-sfere",
+    "fb-intalnire-de-gradul-iii-lan-de-porumb-gaesti",
+    "fb-natura-insalatoare-a-fenomenului-ozn",
+    "fb-obiecte-neidentificate-la-medias-2018-07-03",
+    "130808-cheile-turzii",
+    "170831-sabaoani-neamt",
+    "fb-sonda-insight-ajunge-pe-marte-26-noiembrie-2018",
+    "fb-1997-tentativa-de-rapire-autostrada-bucuresti-pitesti",
+    "fb-2018-04-06-disc-de-lumina-targu-mures",
+    "fb-observatie-civitanova-marche-italia-2014",
+    "171226-aparitie-luminoasa-misterioasa",
+    "fb-rogozin-viata-extraterestra-2022",
+    "fb-observatie-ozn-stockholm-2021-12-21",
+    "fb-curs-instruire-ozn-capitolul-1-lumini-discuri-intalniri-apropiate",
+    "100927-resita",
+    "fb-1994-obiect-sferic-rosu-timisoara",
+    "fb-ozn-uri-si-sfere-luminoase-in-muntii-retezat-1962",
+    "fb-rapirile-ozn-un-experiment-genetic-john-mack",
+    "fb-2020-01-29-observatie-java-sea-capitan-victor-d",
+    "fb-ares-alianta-pentru-rezilienta-exopolitica-stranietati",
+    "130707-bucuresti",
+    "110600-giulesti",
+    "fb-2021-05-02-sfera-portocalie-lopatari-buzau",
+    "fb-glob-luminos-si-raze-de-lumina-in-interiorul-locuintei",
+    "fb-2016-09-11-intalnire-cu-trei-entitati-bucuresti-drumul-taberei",
+    "130616-cluj-napoca",
+    "fb-2022-06-02-lumini-aliniate-care-se-divid-voluntari",
+    "fb-triunghiul-si-cercul-luminos-husi",
+    "130518-cluj-napoca",
+    "150403-1-decembrie-ilfov",
+    "131223-aricesti-zeletin",
+    "141102-resita",
+    "fb-misiunea-martiana-mars-2020-perseverance-jezero",
+    "140325-pajura",
+    "130519-bucuresti"
+   ]
+  },
+  {
+   "k": 4,
+   "words": 6706,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "fb-declaratia-icer-dupa-raportul-dni-25-iunie-2021",
+    "intalnirea-de-gradul-iii-chirales-lechinta",
+    "ozn-uri-produse-de-reflectii-in-obiectivul-aparatului",
+    "150719-brasov",
+    "fb-jurilovca-2018-martorul-gheorghe-t",
+    "fb-ozn-ul-sub-forma-de-ou-de-la-tecuci-1981",
+    "fb-conferinta-srpac-barlad-2021",
+    "fb-un-alt-caz-straniu",
+    "fb-lumini-si-minge-de-foc-lacenii-teleorman-2020",
+    "fb-tabara-asfan-romania-runcu-crucea-eroilor",
+    "fb-istoric-asfan-infiintare-1998",
+    "fb-2023-09-02-obiect-stationar-almasu-mic-hunedoara",
+    "fb-ozn-imens-la-zece-metri-de-terasa-blocului-bucuresti-2005",
+    "130302-cluj-napoca",
+    "070717-muntele-rosu",
+    "130119-baia-de-arama",
+    "150607-rahova",
+    "fb-2010-cub-transparent-sebes",
+    "090720-ziua-aviatiei",
+    "fb-1988-ozn-triunghiular-oltenita",
+    "fb-soferul-de-duminica-reptilian-bucuresti-2010",
+    "161128-nicoresti",
+    "blog-cateva-observatii-primite-din-ialomita-iii",
+    "fb-stranietatea-fenomenului-ozn",
+    "smeeni-trei-stele-cassiopeia-2026",
+    "120413-ploiesti",
+    "fb-anunt-important",
+    "sfera-albastra-pe-cer-podu-iloaiei-2025",
+    "110629-satu-mare",
+    "obiect-rotund-pe-cer-resita-2025",
+    "fb-1997-posibila-rapire-craiova",
+    "2015-cercuri-in-iarba"
+   ]
+  },
+  {
+   "k": 5,
+   "words": 6806,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "fb-disc-rombul-si-luminite-observatiile-lui-toader-u",
+    "sfera-neagra-pe-cer-timisoara-2025",
+    "131108-bucuresti",
+    "fb-2011-10-11-ozn-uri-jucause-targoviste",
+    "fb-anomalie-camp-electric-greci-macin-tulcea",
+    "140929-bucegi",
+    "150900-piata-presei",
+    "blog-fenomen-ozn-in-gorj-comuna-musetesti",
+    "fb-2025-01-15-obiect-de-forma-rotunda-pe-cer",
+    "fb-2024-08-09-obs-rosiori-de-vede-tr",
+    "fb-ozn-ul-piramidal-cluj-napoca-1968",
+    "fb-enigmele-din-muntii-buzaului-vibratii-subpamantene",
+    "fb-intalnire-world-ufo-day",
+    "161019-bucurestii-noi",
+    "071014-magura-uroiului-simeria",
+    "lumina-pe-cer-la-joasa-inaltime-iasi-suceava-2024",
+    "observatie-bucuresti-cartier-baicului-2026",
+    "130924-m-d",
+    "fb-jurilovca-2018-partea-ii-martorul-victor-m",
+    "fb-rapit-si-transportat-prin-aer-pana-la-ozn-ul-din-padure-ratel-2001",
+    "fb-2023-12-11-obiect-luminos-vertical-hunedoara",
+    "fb-ozn-uri-in-delta-investigatie-jurilovca-partea-i",
+    "150605-sighetu-marmatiei",
+    "fb-sanzienele-si-fenomenul-ozn-ielele",
+    "110715-orsova",
+    "fb-observatii-ozn-inregistrate-la-asociatie-in-2021"
+   ]
+  },
+  {
+   "k": 6,
+   "words": 6603,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "170713-obiect-zburator-luminos-langa-iasi",
+    "fb-prefata-fenomene-aerospatiale-neidentificate-ghid-esential-ozn",
+    "151004-satu-mare",
+    "fb-chris-mellon-intrebari-pentru-congres-despre-raportul-fan",
+    "fb-raportul-preliminar-odni-despre-uap-25-iunie-2021-rezumat",
+    "fb-1990-10-20-ozn-cilindric-de-15-m-cluj-manastur",
+    "161021-brasov",
+    "fb-1968-07-20-umanoizii-de-la-marginea-padurii-cluj",
+    "fb-corabia-cu-panouri-solare-baicoi-prahova-2009",
+    "fb-1993-08-13-ecran-de-lumina-langa-campina-si-nava-in-forma-de-ou",
+    "150914-baia-mare",
+    "fb-cbs-60-minutes-ozn-uri-2021-rezumat",
+    "fb-obiect-cu-lumini-deasupra-blocurilor",
+    "160914-zamca",
+    "blog-cateva-observatii-primite-din-ialomita-ii",
+    "fb-intamplari-ciudate-1",
+    "fb-observatiile-domnului-radu-tulcea-constanta",
+    "fb-ozn-ul-din-tren",
+    "fb-formatie-de-obiecte-pe-cer-ce-seamana-cu-o",
+    "fb-alte-doua-intamplari-ciudate-de-la-laurentiu-u-din"
+   ]
+  },
+  {
+   "k": 7,
+   "words": 6397,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "blog-lumini-stranii-in-noapte-pe-cerul-galatiului",
+    "fb-intalnire-intre-persoanele-care-considera-ca-au-fost-rapite",
+    "anomalie-camp-electric-greci-macin-2025",
+    "fb-1993-08-16-observatie-ozn-gradinari-olt",
+    "blog-obiect-de-forma-piramidala-la-bucuresti",
+    "fb-masuratori-si-teste-trovantii-de-la-ulmet",
+    "lumini-pe-cer-la-brasov-2025",
+    "161123-cluj",
+    "ascultand-vibratiile-pamantului-lopatari",
+    "120525-mamaia-sat",
+    "agheasma-si-entitatea-cu-pelerina-rosie-suceava",
+    "blog-obiect-sub-forma-de-disc-cu-lumini-multicolore-si-diametru-de-30-m",
+    "fb-fenomenul-ozn-uap-in-romania",
+    "fb-intamplari-bizare-2",
+    "blog-cerc-de-lumini-albe-pe-cer",
+    "blog-fenomene-aerospatiale-neidentificate-observate-la-valea-popii-sat-chei"
+   ]
+  },
+  {
+   "k": 8,
+   "words": 6658,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "120400-vaslui",
+    "blog-ozn-ul-de-staniol",
+    "blog-despre-asfan-romania",
+    "blog-obiect-rotund-proiecteaza-lumini-colorate-peste-casa-si-curte",
+    "100730-brad",
+    "fb-intamplari-bizare-laurentiu-u-targoviste",
+    "o-intalnire-dramatica-pe-lacul-cincis",
+    "blog-entitati",
+    "fb-1972-doi-copii-ciudati-ciocarlia-constanta",
+    "171209-bucuresti",
+    "blog-doua-ozn-uri-dintr-o-lovitura",
+    "blog-ozn-sub-forma-de-clopot"
+   ]
+  },
+  {
+   "k": 9,
+   "words": 6745,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "blog-o-observatie-interesanta-din-marea-britanie",
+    "blog-o-lumina-pe-cer-care-ma-urmarea",
+    "blog-doua-intamplari-din-buzau",
+    "blog-obiect-luminos-in-com-tiream-jud-satu-mare",
+    "substanta-misterioasa-mixomicet-2026",
+    "071030-mig-lovit-de-un-obiect-neidentificat",
+    "blog-intamplari-stranii-pe-valea-dornei-iii",
+    "blog-intamplari-stranii-pe-valea-dornei-ii",
+    "fb-umbre-spirite-sau-oameni-in-negru",
+    "blog-cateva-observatii-primite-din-ialomita-i"
+   ]
+  },
+  {
+   "k": 10,
+   "words": 6017,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "fb-tinutul-anei",
+    "blog-observatii-fara-explicatie",
+    "151228-padurea-raioasa",
+    "blog-investigatie-asfan-ro-la-jurilovca-observatiile-martorului-ii-paul-i",
+    "blog-automobil-facut-sa-leviteze-de-un-ozn",
+    "blog-bicicleta-raza-laser-si-ozn-ul"
+   ]
+  },
+  {
+   "k": 11,
+   "words": 3064,
+   "sectiune": "Raportări recente",
+   "rank": 0,
+   "slugs": [
+    "blog-intamplari-stranii-pe-valea-dornei-i",
+    "blog-doi-tineri-vasluieni-sustin-ca-au-vazut-cu-ochii-lor-cum-o-farfurie-zb"
+   ]
+  },
+  {
+   "k": 12,
+   "words": 5829,
+   "sectiune": "Investigații ASFAN",
+   "rank": 1,
+   "slugs": [
+    "desecretizarea-12-tari-raport-2014",
+    "cazul-ramnicu-valcea-5-mai-2004",
+    "cereri-asfan-pentru-date-oficiale-2014",
+    "cazul-nanesti-vrancea-30-iunie-2001",
+    "investigatia-chirales-lechinta-22-27-octombrie-2019",
+    "cazul-pupezeni-balasesti-galati-29-30-noiembrie-2003",
+    "cazul-ramnicu-valcea",
+    "cereri-pentru-date-oficiale-ozn-in-2014",
+    "investigatiiile-a-s-f-a-n-din-zona-pupezeni-com-balasesti-jud-galati",
+    "misteriosul-caz-de-la-nanesti-vrancea"
+   ]
+  },
+  {
+   "k": 13,
+   "words": 4211,
+   "sectiune": "Investigații ASFAN",
+   "rank": 1,
+   "slugs": [
+    "situatia-desecretizarii-incidentelor-ozn-ale-aviatiilor-militare"
+   ]
+  },
+  {
+   "k": 14,
+   "words": 5599,
+   "sectiune": "Contacte E.T.",
+   "rank": 2,
+   "slugs": [
+    "cazul-s-c-tulcea-1968",
+    "cazul-c-n-1988-2006-dubla-rapire",
+    "cazul-alina-mangalia-rapirea-din-1978",
+    "maramures-fata-padurii-coborand-dintr-un-ozn",
+    "pattern-ul-universal-budd-hopkins",
+    "posibile-contacte-extraterestre-in-romania",
+    "rapire-cu-anomalie-de-timp-in-1978",
+    "cazul-c-n",
+    "cazul-s-c"
+   ]
+  },
+  {
+   "k": 15,
+   "words": 5955,
+   "sectiune": "Contacte E.T.",
+   "rank": 2,
+   "slugs": [
+    "intalniri-cu-fata-padurii"
+   ]
+  },
+  {
+   "k": 16,
+   "words": 5316,
+   "sectiune": "Evenimente",
+   "rank": 3,
+   "slugs": [
+    "ozn-azi-pentagonul-recunoaste",
+    "carti",
+    "carte-despre-hipercivilizatii",
+    "conferinte",
+    "autori-internationali-in-biblioteca",
+    "fondul-asfan-de-carte-acces",
+    "conferinta-cristinei-aldea-2009",
+    "conferinta-de-ufologie-la-roma-2016",
+    "carte-enigma-lumilor-paralele",
+    "carte-alecu-marciuc-la-hotarele-posibilului",
+    "carti-farcas-strainu-ozn-extraterestrii-pregatesc-invazia",
+    "carte-hipercivilizatii-dan-d-farcas",
+    "autori-romani-majori-selectie",
+    "carte-ozn-uri-deasupra-romaniei",
+    "conferinte-publice-2000-2003",
+    "conferinta-ozn-romania-2014",
+    "conferinta-de-ufologie-la-florenta-2017"
+   ]
+  },
+  {
+   "k": 17,
+   "words": 3740,
+   "sectiune": "Evenimente",
+   "rank": 3,
+   "slugs": [
+    "conferinta-dumitru-prunariu-2009",
+    "conferinta-roberto-pinotti-2007"
+   ]
+  },
+  {
+   "k": 18,
+   "words": 11890,
+   "sectiune": "Evenimente",
+   "rank": 3,
+   "slugs": [
+    "fondul-asfan-de-carte"
+   ]
+  },
+  {
+   "k": 19,
+   "words": 6559,
+   "sectiune": "Istorie",
+   "rank": 4,
+   "slugs": [
+    "otopeni-2-ore-de-observare-radar-video",
+    "mihail-kogalniceanu-piloti-de-vanatoare",
+    "certesti-prima-intalnire-de-gradul-iii",
+    "buzau-3-elicoptere-militare",
+    "arad-cercuri-in-lanuri",
+    "nanesti-vrancea-50-de-martori",
+    "cernauti-dr-josip-plemelj",
+    "targoviste-mihai-viteazul",
+    "balea-lac-12-20-conscripti-martori",
+    "oradea-7600-m-il-18-tarom",
+    "mig-21-lancer-campia-turzii",
+    "alexeni-emil-strainu",
+    "padurea-hoia-baciu-cluj-emil-barnea",
+    "moldova-cronica-lui-grigore-ureche",
+    "accidentul-il-18-yr-imh-custura-retezat",
+    "avioanele-fantoma-deasupra-romaniei",
+    "ramnicu-valcea-5-mai-2004",
+    "avioane-fantoma-deasupra-romaniei-ianuarie-1913",
+    "un-ozn-pe-o-pictura-murala-din-sighisoara",
+    "primele-semnalari-ozn-romanesti",
+    "ce-activitati-desfasoara-asfan",
+    "otopeni-14-15-iulie-1997",
+    "mihail-kogalniceanu-octombrie-1988",
+    "valea-plopului-2-6-septembrie-1972",
+    "alexeni-23-august-1984",
+    "valenii-de-munte-februarie-1974"
+   ]
+  },
+  {
+   "k": 20,
+   "words": 6280,
+   "sectiune": "Istorie",
+   "rank": 4,
+   "slugs": [
+    "ozn-documente-ale-cenzurii-din-rsr",
+    "doua-cazuri-ozn-de-la-inceputul-secolului-xx",
+    "arad-25-iunie-1994",
+    "ozn-documente-ale-cenzurii-din-rsr-ii",
+    "fenomen-deosebit-observat-cu-aparatura-radar-in-romania",
+    "malina-martie-1985",
+    "balea-lac-23-25-septembrie-1978"
+   ]
+  },
+  {
+   "k": 21,
+   "words": 5818,
+   "sectiune": "Istorie",
+   "rank": 4,
+   "slugs": [
+    "mihail-kogalniceanu-martie-1989",
+    "padurea-baciu-cluj-napoca-18-august-1968",
+    "din-istoria-investigatiilor-ozn-in-romania",
+    "buzau-noiembrie-1992"
+   ]
+  },
+  {
+   "k": 22,
+   "words": 4823,
+   "sectiune": "Istorie",
+   "rank": 4,
+   "slugs": [
+    "autori-si-colaboratori-asfan-prezentari",
+    "certesti-8-9-iulie-1996"
+   ]
+  },
+  {
+   "k": 23,
+   "words": 3732,
+   "sectiune": "Istorie",
+   "rank": 4,
+   "slugs": [
+    "intalniri-ale-unui-pilot-militar-cu-obiecte-neidentificate"
+   ]
+  },
+  {
+   "k": 24,
+   "words": 7450,
+   "sectiune": "Istorie",
+   "rank": 4,
+   "slugs": [
+    "muntele-retezat-4-august-1991"
+   ]
+  },
+  {
+   "k": 25,
+   "words": 5857,
+   "sectiune": "Opinii și ipoteze",
+   "rank": 5,
+   "slugs": [
+    "alte-articole",
+    "de-ce-tac-civilizatiile-extraterestre",
+    "fagurele-muntilor-buzaului-anii-1970",
+    "opinii-diverse-sumar",
+    "ipoteza-hipercivilizatiilor-dan-d-farcas",
+    "piesa-de-aluminiu-de-la-aiud-1973-analiza-completa",
+    "obiect-ciudat-descoperit-in-romania",
+    "piesa-calcaiul-de-la-aiud-vechile-noutati-ii",
+    "piesa-calcaiul-de-la-aiud-vechile-noutati-i",
+    "noi-articole-adaugate-in-decembrie-2016",
+    "ufologia-si-religia-un-dublu-standard",
+    "la-7-km-de-hoia-baciu-padurea-misterioasa-de-la-suceagu-aparitii-de-ti"
+   ]
+  },
+  {
+   "k": 26,
+   "words": 6656,
+   "sectiune": "Opinii și ipoteze",
+   "rank": 5,
+   "slugs": [
+    "calcaiul-de-aluminiu-de-la-aiud",
+    "de-ce-sunt-tinute-secrete-observatiile-ozn",
+    "cautarea-inteligentei-extraterestre",
+    "imagini-reale-confuzii-falsuri"
+   ]
+  },
+  {
+   "k": 27,
+   "words": 4815,
+   "sectiune": "Opinii și ipoteze",
+   "rank": 5,
+   "slugs": [
+    "cum-trebuie-gandit-fenomenul-ozn",
+    "intalniri-de-gradul-ii"
+   ]
+  },
+  {
+   "k": 28,
+   "words": 5950,
+   "sectiune": "Opinii și ipoteze",
+   "rank": 5,
+   "slugs": [
+    "imagini-mai-convingatoare-decat-o-mie-de-cuvinte",
+    "circa-450-de-articole-din-revista-magazin"
+   ]
+  },
+  {
+   "k": 29,
+   "words": 4069,
+   "sectiune": "Opinii și ipoteze",
+   "rank": 5,
+   "slugs": [
+    "rapirile-ozn-argumente-pro"
+   ]
+  },
+  {
+   "k": 30,
+   "words": 5647,
+   "sectiune": "Opinii și ipoteze",
+   "rank": 5,
+   "slugs": [
+    "supercivilizatiile-si-ipoteza-extraterestra"
+   ]
+  },
+  {
+   "k": 31,
+   "words": 6811,
+   "sectiune": "Opinii și ipoteze",
+   "rank": 5,
+   "slugs": [
+    "propulsia-ozn"
+   ]
+  },
+  {
+   "k": 32,
+   "words": 6815,
+   "sectiune": "Opinii și ipoteze",
+   "rank": 5,
+   "slugs": [
+    "spre-un-cadru-mai-cuprinzator-al-stiintei"
+   ]
+  },
+  {
+   "k": 33,
+   "words": 5418,
+   "sectiune": "Instruire OZN",
+   "rank": 6,
+   "slugs": [
+    "curs-video-6tv-26-episoade",
+    "lectia-3-militarii-si-politicienii",
+    "lectia-4-mitologia-si-religia",
+    "lectia-2-pamantul-ca-rezervatie",
+    "lectia-5-ipotezele-extraterestre",
+    "lectia-6-metodologia-investigatiilor",
+    "lectia-1-lumini-discuri-intalniri",
+    "instruire-privind-fenomenul-ozn",
+    "curs-fenomene-aerospatiale-neidentificate",
+    "metodologia-investigarii-fenomenelor-aerospatiale-neidentificate",
+    "false-ozn-uri-generate-de-aparatura",
+    "6-note-privind-metodologia-investigatiilor-ozn"
+   ]
+  },
+  {
+   "k": 34,
+   "words": 4754,
+   "sectiune": "Instruire OZN",
+   "rank": 6,
+   "slugs": [
+    "1-lumini-discuri-intalniri-apropiate"
+   ]
+  },
+  {
+   "k": 35,
+   "words": 5660,
+   "sectiune": "Instruire OZN",
+   "rank": 6,
+   "slugs": [
+    "2-este-pamantul-o-rezervatie-a-extraterestrilor"
+   ]
+  },
+  {
+   "k": 36,
+   "words": 5696,
+   "sectiune": "Instruire OZN",
+   "rank": 6,
+   "slugs": [
+    "4-fenomenul-ozn-mitologia-si-religia"
+   ]
+  },
+  {
+   "k": 37,
+   "words": 6198,
+   "sectiune": "Instruire OZN",
+   "rank": 6,
+   "slugs": [
+    "5-cele-doua-ipoteze-extraterestre"
+   ]
+  },
+  {
+   "k": 38,
+   "words": 9831,
+   "sectiune": "Instruire OZN",
+   "rank": 6,
+   "slugs": [
+    "3-militarii-si-politicienii-in-fata-fenomenului-ozn"
+   ]
+  },
+  {
+   "k": 39,
+   "words": 6758,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "icer-coalitia-internationala",
+    "apelul-istoric-ue-25-noiembrie-2024",
+    "cronologia-desecretizarii-tabel",
+    "aparitie-misterioasa-la-hessdalen",
+    "pentagonul-recunoaste-existenta-ozn-urilor-2017-2020",
+    "wikileaks-nu-confirma-conspiratia-ozn",
+    "alte-articole-2010-2024-selectie",
+    "un-ozn-la-reutlingen",
+    "un-astronom-chinez-despre-fenomenul-ozn-si-extraterestrii",
+    "bolidul-de-la-celiabinsk-dezmembrat-de-un-ozn",
+    "icer-coalitia-internationala-pentru-cercetare-extraterestra",
+    "alt-lot-de-documente-militare-britanice-ozn-desecretizate",
+    "12-10-16-un-ozn-cilindric-deasupra-statului-kentucky",
+    "ozn-urile-au-blocat-rachete-nucleare",
+    "parintele-avioanelor-stealth-despre-prezenta-extraterestra",
+    "de-ale-dezinformarilor-rusesti-ozn",
+    "memoriul-fbi-despre-ozn-uri"
+   ]
+  },
+  {
+   "k": 40,
+   "words": 6377,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "rusii-cauta-obiecte-pierdute-de-extraterestri",
+    "121119-ozn-uri-la-granita-dintre-india-si-china",
+    "politica-oficiala-de-discreditare-si-ridiculizare-a-studierii-fenomenu",
+    "misterioasa-camera-albastra-ascunzand-resturile-ozn-ului-prabusit",
+    "astronauti-si-cosmonauti-despre-fenomenul-ozn",
+    "chinezii-interesati-de-rapirile-ozn",
+    "un-ozn-la-bremen",
+    "o-celebra-fotografie-ozn-este-de-fapt-falsa"
+   ]
+  },
+  {
+   "k": 41,
+   "words": 6443,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "comunicat-de-presa",
+    "regulamentele-air-force-si-ozn-urile",
+    "aeroportul-oslo-inchis-din-cauza-unui-ozn",
+    "retroingineria-unui-aliaj-recuperat-la-roswell",
+    "budd-hopkins-1931-2011",
+    "121108-ozn-uri-stranii-la-denver-colorado",
+    "ozn-urile-au-fost-avioane-spion-ale-cia"
+   ]
+  },
+  {
+   "k": 42,
+   "words": 6393,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "o-noua-intoxicare-incidentul-roswell-ar-fi-fost-provocat-de-stalin-si-",
+    "de-ce-nu-vom-ajunge-la-o-dezvaluire-ozn",
+    "de-ce-armata-britanica-nu-a-investigat-rapoartele-ozn",
+    "nsa-interesat-de-fenomenul-ozn",
+    "caipan-o-importanta-reuniune-ufologica"
+   ]
+  },
+  {
+   "k": 43,
+   "words": 5810,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "incident-ozn-deasupra-statului-oregon",
+    "un-colonel-american-cere-amnistie-pentru-martorii-militari-ozn",
+    "catre-o-stiinta-post-materialista",
+    "un-document-oficial-privind-aria-51"
+   ]
+  },
+  {
+   "k": 44,
+   "words": 6573,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "mumia-unui-mic-extraterestru-in-atacama",
+    "casa-alba-si-prezenta-extraterestra",
+    "diapozitive-cu-un-extraterestru-de-la-roswell",
+    "ozn-prabusit-in-rusia-in-1968"
+   ]
+  },
+  {
+   "k": 45,
+   "words": 6496,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "un-fost-ministru-brazilian-al-aviatiei-vorbeste-despre-ozn-uri",
+    "ziua-europeana-a-uap-ozn",
+    "121118-alte-marturii-privind-conexiunea-ozn-arme-nucleare"
+   ]
+  },
+  {
+   "k": 46,
+   "words": 5620,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "12-12-07-premierul-medvedev-si-extraterestrii",
+    "audiere-privind-prezenta-extraterestra-pe-pamant"
+   ]
+  },
+  {
+   "k": 47,
+   "words": 6377,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "a-noua-transa-de-documente-ozn-desecretizate-in-regatul-unit",
+    "pentagonul-recunoaste-existenta-ozn-urilor"
+   ]
+  },
+  {
+   "k": 48,
+   "words": 4287,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "documentele-militare-britanice-ozn-sunt-complet-desecretizate"
+   ]
+  },
+  {
+   "k": 49,
+   "words": 4652,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "militarii-sunt-interesati-de-fenomenul-ozn"
+   ]
+  },
+  {
+   "k": 50,
+   "words": 4854,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "metode-de-intoxicare-pentru-a-deruta-ufologia"
+   ]
+  },
+  {
+   "k": 51,
+   "words": 7768,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "scrisoare-catre-ue"
+   ]
+  },
+  {
+   "k": 52,
+   "words": 8293,
+   "sectiune": "Noutăți externe",
+   "rank": 7,
+   "slugs": [
+    "clarvazatorii-militari-si-extraterestrii"
+   ]
+  }
+ ]
+}
