@@ -138,7 +138,7 @@
         return `<li class="sp-r"><a class="sp-t" href="${esc(d.href)}" data-sp="1">${T}</a><span class="sp-m">${esc(meta)}</span><span class="sp-s">${snippet(esc, d, Q) ?? (d.so ? hl(esc, d.so, d.sn, Q) : esc((d.xo || '').slice(0, 160)))}</span></li>`;
       }
       if (d.k === 'p') return `<li class="sp-r"><a class="sp-t" href="${esc(d.href)}" data-sp="1">${T}</a><span class="sp-s">${snippet(esc, d, Q) ?? esc((d.xo || '').slice(0, 160))}</span></li>`;
-      if (d.k === 'c') return `<li class="sp-r"><a class="sp-t" href="${esc(d.href)}" data-sp="1"${d.ext ? ' target="_blank" rel="noopener"' : ''}>${T}${d.ext ? ' ↗' : ''}</a><span class="sp-m">${esc([d.year, d.place].filter(Boolean).join(' · '))}${d.globe ? ` · <a class="sp-x" href="${esc(d.globe)}" data-sp="1">${esc(_('Pe glob și în cronologie'))}</a>` : ''}</span></li>`;
+      if (d.k === 'c') return `<li class="sp-r"><a class="sp-t" href="${esc(d.href)}" data-sp="1"${d.ext ? ' target="_blank" rel="noopener"' : ''}>${T}${d.ext ? (cfg.dir === 'rtl' ? ' ↖' : ' ↗') : ''}</a><span class="sp-m">${esc([d.year, d.place].filter(Boolean).join(' · '))}${d.globe ? ` · <a class="sp-x" href="${esc(d.globe)}" data-sp="1">${esc(_('Pe glob și în cronologie'))}</a>` : ''}</span></li>`;
       return `<li class="sp-r"><a class="sp-t" href="${esc(d.href)}" data-sp="1">#${T}</a><span class="sp-m">${esc(_('{0} articole', d.n))}</span></li>`;
     };
     function renderGroups(res, Q) {

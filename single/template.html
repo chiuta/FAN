@@ -45,7 +45,11 @@ const D = await (async () => { const e = document.getElementById('data'), t = e.
 const OGS = new Set(D.OG || []);
 const { cfg, posts, pages, IM } = D;
 const T = D.T || {};
-const _ = (s, ...a) => (T[s] ?? s).replace(/\{(\d)\}/g, (m, i) => a[+i] ?? '');
+const RTL = cfg.dir === 'rtl';
+const FLIP = { '←': '→', '→': '←', '↗': '↖' };
+const _n = (s, ...a) => (T[s] ?? s).replace(/\{(\d)\}/g, (m, i) => a[+i] ?? ''); // fără oglindirea săgeților (zone cu aspect LTR forțat, ex. cititorul RUFOR)
+const _ = RTL ? (s, ...a) => (T[s] ?? s).replace(/[←→↗]/g, c => FLIP[c]).replace(/\{(\d)\}/g, (m, i) => a[+i] ?? '') : _n; // în limbile RTL săgețile direcționale se oglindesc; ‹ › sunt oglindite de algoritmul bidi
+const AR = RTL ? '←' : '→', AX = RTL ? '↖' : '↗'; // săgeată „înainte” și săgeată „link extern”
 const FB = cfg.fallbackBase; const alt0 = l => IM[l] || FB + l; // copii la 1400px, în repo, dacă originalul nu se încarcă
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -376,7 +380,7 @@ const sideW = () => {
 const COURSE = { url: 'https://curs.asfan.online/' }, VEGHE = { url: 'https://raportare.asfan.online/' }, BIB = { url: 'https://biblioteca.asfan.online/' }, ENCY = { url: 'https://enciclopedia.asfan.online/' }, TAB = { url: 'https://tabara.asfan.online/' };
 const promo = (cls, id, eyebrow, title, lead, url, label, extra = '') => `<section class="band course-promo ${cls}" aria-labelledby="${id}"><div class="wrap cp-grid one">
   <div class="cp-body"><p class="eyebrow">${eyebrow}</p><h2 id="${id}">${title}</h2><p class="lead">${lead}</p>
-  <p class="cp-act"><a class="btn" href="${url}" rel="noopener">${label} ${url[0] === "#" ? "→" : "↗"}</a>${extra}</p></div></div></section>`;
+  <p class="cp-act"><a class="btn" href="${url}" rel="noopener">${label} ${url[0] === "#" ? AR : AX}</a>${extra}</p></div></div></section>`;
 const courseBand = () => '<div class="promos">'+ promo('cp-curs', 'cp-h', _('Curs ASFAN · seria a patra'), `${_('Introducere în <em>ufologie</em>')}`, _('Curs online și gratuit, coordonat de Dan D. Farcaș, între noiembrie 2026 și mai 2027. Programul, înscrierea și calendarul sunt pe site-ul cursului.'), COURSE.url, _('Mergi la site-ul cursului'), ` <a class="btn ghost" href="#/pagina/curs">${_('Despre curs')}</a>`)
   + promo('cp-rap', 'cp-r', _('Platforma nouă de raportare'), `<em>VEGHE</em> — ${_('raportează o observație')}`, _('Aplicație gratuită, open source și fără urmărire, pentru a nota o observație (data, locul, descrierea, fotografiile) și a o trimite ASFAN-România. Funcționează offline, în browser sau pe telefon, poate elimina datele EXIF/GPS din fotografii și permite raportarea anonimă.'), VEGHE.url, _('Raportează acum'), ` <a class="btn ghost" href="#/pagina/raporteaza-o-observatie">${_('Cum raportezi')}</a>`) + '</div><div class="promos">'
   + promo('cp-w26', 'cp-w', _('Inițiativă internațională · arhive ufologice'), `<em>W26</em> — The Global Disclosure Project`, _('Campanie internațională de finanțare participativă condusă de Roberto Pinotti (CUN, ICER): salvarea arhivelor ufologice, o bază de date comună și două centre de cercetare. Consiliul Custozilor are 33 de membri, între ei Adrian Urzică (ASFAN România). Sinteză cu bugetul, recompensele, sursele și punctele de verificat.'), '#/pagina/w26', _('Citește sinteza'), ` <a class="btn ghost" href="https://www.w26.it/" rel="noopener">w26.it ↗</a>`)
@@ -529,7 +533,7 @@ function globeInit() {
       if (mx >= 0 && o.a > .5) { const d = Math.hypot(q[0] - mx, q[1] - my); if (d < bd) { bd = d; best = o; } }
     }
     ctx.globalAlpha = 1;
-    if (best !== hov) { hov = best; tip.textContent = hov ? `${hov.c.y} · ${hov.c.t}${hov.c.e ? ' ↗' : ''}` : ''; tip.classList.toggle('on', !!hov); cv.style.cursor = hov ? 'pointer' : zt > .5 ? 'default' : drag ? 'grabbing' : 'grab'; }
+    if (best !== hov) { hov = best; tip.textContent = hov ? `${hov.c.y} · ${hov.c.t}${hov.c.e ? ' ' + AX : ''}` : ''; tip.classList.toggle('on', !!hov); cv.style.cursor = hov ? 'pointer' : zt > .5 ? 'default' : drag ? 'grabbing' : 'grab'; }
     if (hov && hov.q) { tip.style.left = Math.max(80, Math.min(W - 80, hov.q[0])) + 'px'; tip.style.top = hov.q[1] + 'px'; }
   };
   const pos = e => { const r = cv.getBoundingClientRect(); mx = e.clientX - r.left; my = e.clientY - r.top; };
@@ -599,7 +603,7 @@ const views = {
       <p class="eyebrow">${_('Asociația pentru Studiul Fenomenelor Aerospațiale Neidentificate')}</p><h1>ASFAN <em>România</em></h1><p class="lead">${esc(cfg.tagline)}</p>
       <p><a class="btn" href="#/eticheta/${S.reports || 'raportari-recente'}">${_('Raportări recente')}</a> <a class="btn ghost" href="${VEGHE.url}" rel="noopener">${_('Raportează o observație')} ↗</a> <a class="btn ghost" href="#/pagina/despre">${_('Despre ASFAN')}</a></p>
       <ul class="facts"><li><strong>${posts.length}</strong> ${_('articole')}</li><li><strong>${tags.size}</strong> ${_('etichete')}</li><li><strong>0</strong> ${_('cookie-uri')}</li></ul>
-      <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>${courseBand()}${(cfg.sec || {}).world ? `<div class="wrap">${globeBand(_('Globul cazurilor OZN'), _('Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul. Folosește cronologia pentru un an sau o perioadă; zoomul pe România arată cazurile românești pe hartă.'))}<p class="globe-more"><a class="btn ghost" href="#/eticheta/${cfg.sec.world}">${_('Cazuri OZN din lume')} →</a></p></div>` : ''}<div class="ro-cols"><div class="ro-main">
+      <p class="hero-fx"><button type="button" class="btn ghost orb-snd" aria-pressed="false" hidden>♪ ${_('Sunet cosmic')}</button> <button type="button" class="vib" aria-pressed="false" hidden>≋ ${_('Vibrații')}</button></p></div></section>${courseBand()}${(cfg.sec || {}).world ? `<div class="wrap">${globeBand(_('Globul cazurilor OZN'), _('Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul. Folosește cronologia pentru un an sau o perioadă; zoomul pe România arată cazurile românești pe hartă.'))}<p class="globe-more"><a class="btn ghost" href="#/eticheta/${cfg.sec.world}">${_('Cazuri OZN din lume')} ${AR}</a></p></div>` : ''}<div class="ro-cols"><div class="ro-main">
     ${band('media', `<h2 class="sect">${_('Secțiunile site-ului')}</h2><ul class="chips big">${SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => `<li><a href="#/eticheta/${sl}">${esc(nm)} <span>${tags.get(sl).p.length}</span></a></li>`).join('')}</ul>`)}
     ${acasa ? band('laborator', `<div class="prose">${fix(acasa.h)}</div>`) : ''}
     ${rep.length ? band('afise', `<h2 class="sect">${_('Raportări recente')}</h2><div class="grid">${rep.map(card).join('')}</div><p class="more"><a href="#/eticheta/${S.reports}">${_('Toate raportările →')}</a></p>`) : ''}
@@ -726,7 +730,7 @@ addEventListener('hashchange', lSync);
   setTimeout(() => {
     if (document.getElementById('lhint') || (ldlg && ldlg.open)) return;
     const d = document.createElement('div'); d.id = 'lhint'; d.className = 'lhint noprint'; d.setAttribute('role', 'region'); d.setAttribute('aria-label', _('Alege limba'));
-    d.innerHTML = `${lLink(tgt)} aria-label="${esc(_('Schimbă limba: {0}', tgt.n))}">${GLOBE}<b${tgt.d ? ` dir="${tgt.d}"` : ''}>${esc(tgt.n)}</b><span aria-hidden="true">→</span></a><button type="button" aria-label="${esc(_('Închide sugestia'))}">×</button>`;
+    d.innerHTML = `${lLink(tgt)} aria-label="${esc(_('Schimbă limba: {0}', tgt.n))}">${GLOBE}<b${tgt.d ? ` dir="${tgt.d}"` : ''}>${esc(tgt.n)}</b><span aria-hidden="true">${AR}</span></a><button type="button" aria-label="${esc(_('Închide sugestia'))}">×</button>`;
     document.body.appendChild(d);
     d.addEventListener('click', e => { if (e.target.closest('a')) { lKeep(tgt.c); return; } if (e.target.closest('button')) { LS('asfan-lang-hint', '1'); d.remove(); } });
   }, 1800);
@@ -785,7 +789,7 @@ function timeline(t) {
     <span class="tl-dot" aria-hidden="true"></span>
     <article class="tl-card"><p class="tl-y">${yr(p)}</p><p class="tl-c">${esc(p.g[1] || '')}</p>
     <h2><a href="#/articol/${p.s}">${esc(p.t)}</a></h2><p>${esc(p.u)}</p>
-    <a class="tl-more" href="#/articol/${p.s}">${_('Citește cazul')} →</a></article></li>`).join('');
+    <a class="tl-more" href="#/articol/${p.s}">${_('Citește cazul')} ${AR}</a></article></li>`).join('');
   return wrap(`<p class="meta"><a href="#/etichete">${_('← Etichete')}</a></p>
     <header class="tl-head"><h1>${_('Cazuri OZN din lume')}</h1><p class="tl-lead">${_('{0} cazuri, din {1} până în {2}', items.length, yr(items[0]), yr(items[items.length - 1]))} · ${_('{0} țări și regiuni', ctry.length)}</p></header>
     ${globeBand(_('Globul cazurilor OZN'), _('Trage globul ca să-l rotești; apasă un punct luminos ca să deschizi cazul. Folosește cronologia pentru un an sau o perioadă; zoomul pe România arată cazurile românești pe hartă.'))}
@@ -806,7 +810,7 @@ function tlInit() {
 }
 function ruforLoad(b) { // cititorul RUFOR (JS+CSS separate) se încarcă doar aici, la prima vizită
   const root = $('#rf-root'); if (!root) return;
-  const run = () => { if ($('#rf-root') === root && location.hash.indexOf('#/rufor') === 0) addStop(window.__rufor.mount(root, { _, esc, cfg, b })); };
+  const run = () => { if ($('#rf-root') === root && location.hash.indexOf('#/rufor') === 0) addStop(window.__rufor.mount(root, { _, _n, esc, cfg, b })); };
   if (!document.querySelector('link[data-rf]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = cfg.rufor + '.css'; l.dataset.rf = '1'; document.head.append(l); } // și când rufor.js a fost adus deja de căutare
   if (window.__rufor) return run();
   const sc = document.createElement('script'); sc.src = cfg.rufor + '.js'; sc.onload = run;
