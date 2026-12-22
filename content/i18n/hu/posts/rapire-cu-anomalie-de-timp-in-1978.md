@@ -1,0 +1,15 @@
+---
+title: Elrablás időanomáliával 1978-ban?
+summary: 1978 nyarán Lucian Iordănescu pszichológus volt, egy mangaliai rendelőben fogadott pácienseket. Mellette volt egy unokatestvére — nőgyógyász —, akivel beszélgetett, amikor nem voltak betegeik. Egyszer…
+---
+
+1978 nyarán Lucian Iordănescu pszichológus volt, egy mangaliai rendelőben fogadott pácienseket. Mellette volt egy unokatestvére – foglalkozására nőgyógyász –, akivel beszélgetett, amikor nem voltak betegeik. Egyszer egy herkulesfürdői közös barátjuk telefonon közölte velük, hogy a lánya – akit nevezzünk Alinának –, bölcsészdiplomás, néhány napos nyaralásra érkezik a tengerpartra.
+
+Egy rutinvizsgálat után Vama Vechére megy, ahol egyedül napozik. Megjelenik egy férfi, akibe beleszeret, és aki egy csodálatos országba viszi. Itt 9 hónap múlva gyermeket szül, akit elvesznek tőle. Elalszik, és éjszaka a tengerparton ébred. Rosszul érzi magát, és másnap elmegy a mangaliai rendelőbe. Ott a nőgyógyász azt mondja, hogy Alinán megvan minden jele annak, hogy 24 órával korábban szült.
+
+Az eset gyökeresen megváltoztatta mindhármuk életét. A pszichológus az ezoterika tanulmányozásába kezdett, a nőgyógyász az egészet isteni csodának tulajdonította. Alina pedig bejárta a nagyvilágot, hogy választ találjon. Elment Tibetbe, a szibériai sámánokhoz, az afrikaiakhoz és a mexikóiakhoz. Jelenleg
+
+úgy tűnik, Kanadában él. Nem ment férjhez, és nincs gyermeke. Ifjúkori barátai valóban úgy vélik, hogy a '78-as eset után soha többé nem volt kapcsolata férfiakkal. Konkrét bizonyíték arról, mi történt a 2 Mai-i tengerparton 35 évvel ezelőtt – iratok, fényképek, jegyzetek – nem létezik. Úgy tűnik, az esetet jelentették a Securitaténak, amely állítólag azt követelte, hogy végleg temessék el. A románok aligha voltak hangulatban földönkívüliekhez...
+
+Alina esete nagyon hasonlít más, a kutatók által vizsgált negyedik típusú közeli találkozásokhoz. 1992 júniusában a Massachusettsi Műszaki Egyetemen (MIT) 5 napos konferenciát tartottak kizárólag az elrablási jelenségnek szentelve. A konferenciaasztalon több mint 2000 eset iratai feküdtek. Tudósok vizsgálták át őket. Az esetek nagy száma és a köztük lévő hasonlóságok miatt a pszichiátriai szakemberek, John Mack pszichiáter, a Harvard Orvosi Egyetem pszichiátriai tanszékének professzora és volt vezetője vezetésével, egy új szindróma megjelenésének lehetőségét is fontolóra vették. Maga a tanulmány és mindenekelőtt a levont következtetések mindenkit sokkoltak. Az összes elrabolt kiválóan teljesítette a rájuk alkalmazott pszichológiai és pszichiátriai teszteket: normálisak voltak, munkájukban hatékonyak és a társadalomban megbecsültek. Eltérő képzettségük volt, különböző háttérből jöttek, mégis ugyanazokat a részleteket mesélték el az elrablásokról. A részletek egy részét hipnotikus regresszióval idézték fel, de legalább 30%-ukra tudatosan emlékeztek. Bár az esetek időközben tovább szaporodtak, a mai napig senki sem tudja, pontosan mi történik.
+A történet egy Elena Lasconi által készített televíziós műsorban is nyomon követhető, Lucian Iordănescu pszichológus és Dan Farcaș kommentárjaival.

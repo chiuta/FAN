@@ -1,0 +1,15 @@
+---
+title: Rrëmbim me anomali kohore në 1978?
+summary: Në verën e 1978, Lucian Iordănescu ishte psikolog dhe jepte konsultime në një kabinet në Mangalia. Me të ishte një kushëri — gjinekolog me profesion — me të cilin bisedonte kur nuk kishin pacientë. Në një çast…
+---
+
+Në verën e 1978, Lucian Iordănescu ishte psikolog dhe jepte konsultime në një kabinet në Mangalia. Me të ishte një kushëri – gjinekolog me profesion – me të cilin bisedonte kur nuk kishin pacientë. Në një çast, një mik i përbashkët nga Herculane u telefonoi për t’u thënë se e bija – që do ta quajmë Alina – e diplomuar në Arte, do të vinte në bregdet për një pushim disaditor.
+
+Pas një konsultimi rutinë, ajo shkon në Vama Veche, ku zhytet në diell vetëm. Shfaqet një burrë, me të cilin dashurohet dhe që e çon në një tokë të mrekullueshme. Këtu, pas 9 muajsh, lind një fëmijë, që i merret. Ajo e zë gjumi dhe zgjohet në plazh, natën. Ndihet keq dhe të nesërmen shkon në kabinetin në Mangalia. Atje gjinekologu thotë se Alina ka të gjitha shenjat e dikujt që ka lindur 24 orë më parë.
+
+Incidenti ndryshoi rrënjësisht jetën e të tre vetave. Psikologu iu fut studimit të ezoterizmit, gjinekologu ia vuri gjithçka një mrekullie hyjnore. Alina, përkundrazi, u rrotullua nëpër botën e gjerë për të gjetur përgjigje. Shkoi në Tibet, te shamanët e Siberisë, te ata të Afrikës dhe te ata të Meksikës. Aktualisht jeton,
+
+duket, në Kanada. Është e pamartuar dhe pa fëmijë. Madje, miqtë e saj të rinisë besojnë se pas incidentit të ’78-s nuk pati më kurrë marrëdhënie me burra. Prova konkrete për çfarë ndodhi në plazhin e 2 Mai-t, 35 vjet më parë – dosje, fotografi, shënime – nuk ekzistojnë. Duket se episodi iu raportua Securitatesë, e cila thuhet se kërkoi që të varrosej përgjithmonë. Rumunët vështirë se ishin në humor për jashtëtokësorë...
+
+Rasti i Alinës i ngjan shumë takimeve të tjera të llojit të katërt të studiuara nga studiuesit. Në qershor 1992, në Institutin e Teknologjisë të Massachusetts-it u mbajt një konferencë 5-ditore kushtuar ekskluzivisht fenomenit të rrëmbimit. Mbi tryezën e konferencës ishin dosjet e mbi 2000 rasteve. Ato u shqyrtuan nga shkencëtarët. Duke pasur parasysh numrin e madh të rasteve dhe ngjashmëritë mes tyre, specialistë të psikiatrisë, të udhëhequr nga psikiatri John Mack, profesor dhe ish-kreu i departamentit të psikiatrisë në Shkollën Mjekësore të Harvardit, shqyrtuan edhe mundësinë e shfaqjes së një sindromi të ri. Vetë studimi dhe, mbi të gjitha, përfundimet e nxjerra ishin një tronditje për të gjithë. Të gjithë të rrëmbyerit i kaluan me sukses të plotë testet psikologjike dhe psikiatrike të cilave iu nënshtruan, duke qenë normalë, efikasë në punë dhe të respektuar në shoqëri. Kishin formim të ndryshëm, vinin nga mjedise të ndryshme, por tregonin të njëjtat hollësi të rrëmbimeve. Disa nga hollësitë u rikuperuan përmes regresionit hipnotik, por të paktën 30% u kujtuan me vetëdije. Edhe pse rastet kanë vazhduar të shumëzohen ndërkohë, askush nuk e di, as sot e kësaj dite, çfarë ndodh saktësisht.
+Historia mund të ndiqej edhe në një emision televiziv të Elena Lasconi, me komente nga psikologu Lucian Iordănescu dhe nga Dan Farcaș.

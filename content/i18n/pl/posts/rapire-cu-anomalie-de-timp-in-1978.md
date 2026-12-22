@@ -1,0 +1,15 @@
+---
+title: Uprowadzenie z anomalią czasu w 1978 roku?
+summary: Latem 1978 roku Lucian Iordănescu był psychologiem przyjmującym w gabinecie w Mangalii. Był z nim kuzyn — z zawodu ginekolog — z którym rozmawiał, gdy nie mieli pacjentów. W pewnej chwili…
+---
+
+Latem 1978 roku Lucian Iordănescu był psychologiem przyjmującym w gabinecie w Mangalii. Był z nim kuzyn — z zawodu ginekolog — z którym rozmawiał, gdy nie mieli pacjentów. W pewnej chwili wspólny przyjaciel z Herkulanu zadzwonił, by powiedzieć im, że jego córka — którą nazwiemy Aliną — absolwentka filologii, przyjedzie nad morze na kilkudniowy urlop.
+
+Po rutynowej wizycie idzie do Vama Veche, gdzie opala się sama. Pojawia się mężczyzna, w którym się zakochuje i który zabiera ją do cudownej krainy. Tam po 9 miesiącach rodzi dziecko, które jej zabrano. Zasypia i budzi się na plaży, w nocy. Źle się czuje, a następnego dnia idzie do gabinetu w Mangalii. Tam ginekolog mówi, że Alina ma wszystkie oznaki tego, że urodziła 24 godziny wcześniej.
+
+Incydent radykalnie zmienił życie całej trójki. Psycholog zajął się studiowaniem ezoteryki, ginekolog przypisał wszystko boskiemu cudowi. Alina natomiast przemierzała szeroki świat w poszukiwaniu odpowiedzi. Pojechała do Tybetu, do szamanów Syberii, do szamanów Afryki i Meksyku. Obecnie mieszka,
+
+jak się wydaje, w Kanadzie. Jest niezamężna i bezdzietna. Przyjaciele z młodości uważają zresztą, że po incydencie z 1978 roku nigdy więcej nie miała związków z mężczyznami. Konkretnych dowodów na to, co się stało na plaży w 2 Mai 35 lat temu — akt, zdjęć, notatek — nie ma. Wydaje się, że o epizodzie powiadomiono Securitate, która rzekomo zażądała, by został pogrzebany raz na zawsze. Rumuni nie mieli wtedy nastroju na kosmitów...
+
+Przypadek Aliny jest bardzo podobny do innych bliskich spotkań czwartego stopnia badanych przez naukowców. W czerwcu 1992 roku w Massachusetts Institute of Technology odbyła się pięciodniowa konferencja poświęcona wyłącznie zjawisku uprowadzeń. Na stole konferencyjnym leżały akta ponad 2000 przypadków. Przeanalizowali je naukowcy. Wobec dużej liczby przypadków i podobieństw między nimi specjaliści od psychiatrii pod kierunkiem psychiatry Johna Macka, profesora i byłego szefa wydziału psychiatrii Harvard Medical School, rozważali także możliwość pojawienia się nowego syndromu. Samo badanie, a przede wszystkim wyciągnięte wnioski, były dla wszystkich szokiem. Wszyscy uprowadzeni zdali z najwyższymi notami testy psychologiczne i psychiatryczne, którym ich poddano, będąc normalnymi, wydajnymi w pracy i szanowanymi w społeczeństwie. Mieli różne wykształcenie, pochodzili z różnych środowisk, lecz opowiadali te same szczegóły uprowadzeń. Niektóre szczegóły odzyskano przez regresję hipnotyczną, ale co najmniej 30% przypomniano sobie świadomie. Choć przypadków w międzyczasie wciąż przybywa, nikt nawet do dziś nie wie, co dokładnie się dzieje.
+Historię można było też prześledzić w programie telewizyjnym Eleny Lasconi, z komentarzami psychologa Luciana Iordănescu i Dana Farcașa.

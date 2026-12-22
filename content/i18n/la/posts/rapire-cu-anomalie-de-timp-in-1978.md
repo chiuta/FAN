@@ -1,0 +1,15 @@
+---
+title: Raptio cum anomalia temporis anno 1978?
+summary: Aestate anni 1978, Lucian Iordănescu psychologus erat qui in ambulatorio Mangaliae consultationes dabat. Cum eo erat consobrinus — gynaecologus professione — cum quo colloquebatur cum aegros non habebant. Quodam tempore…
+---
+
+Aestate anni 1978, Lucian Iordănescu psychologus erat qui in ambulatorio Mangaliae consultationes dabat. Cum eo erat consobrinus – gynaecologus professione – cum quo colloquebatur cum aegros non habebant. Quodam tempore, amicus communis ex Herculane telephonavit ut diceret filiam suam – quam Alinam appellabimus – in Litteris graduatam, ad litus maris ad ferias paucorum dierum venturam esse.
+
+Post consultationem consuetam, Vama Veche it, ubi sola se sole fovet. Vir apparet, quem adamat et qui eam in terram miraculosam ducit. Hic, post 9 menses, infantem parit, qui ei eripitur. Obdormit et in litore expergiscitur, nocte. Male se habet et postridie ad ambulatorium Mangaliae it. Ibi gynaecologus dicit Alinam omnia signa habere se ante 24 horas peperisse.
+
+Incidens vitas trium radicitus mutavit. Psychologus studium esoterismi suscepit, gynaecologus totum miraculo divino adscripsit. Alina autem per latum orbem vagata est ut responsa inveniret. Ivit in Tibetam, ad shamanos Siberiae, ad eos Africae et eos Mexici. Nunc vivit,
+
+ut videtur, in Canada. Innupta est et sine liberis. Sane amici eius ex iuventute credunt eam post incidentem anni ’78 numquam iterum cum viris relationes habuisse. Probationes concretae de eo quod in litore apud 2 Mai, ante 35 annos, accidit – fasciculi, photographiae, notae – non exstant. Videtur episodium Securitati nuntiatum esse, quae, ut dicitur, postulavit ut in perpetuum sepeliretur. Romani vix in animo erant de extraterrestribus cogitandi...
+
+Casus Alinae aliis congressibus propinquis quarti generis ab investigatoribus studiatis valde similis est. Mense Iunio 1992, conferentia quinque dierum soli phaenomeno raptionum dedicata in Massachusetts Institute of Technology habita est. In mensa conferentiae iacebant fasciculi plus quam 2000 casuum. A scientiae viris perscrutati sunt. Ob magnum numerum casuum et similitudines inter eos, periti psychiatriae, a psychiatra John Mack, professore et quondam capite departimenti psychiatriae in Harvard Medical School, ducti, etiam possibilitatem novi syndromatis apparentis consideraverunt. Ipsum studium et, praesertim, conclusiones inde ductae omnibus offensionem fuerunt. Omnes raptati probationes psychologicas et psychiatricas quibus subiecti sunt cum laude superaverunt, normales, in opere suo efficaces et in societate aestimati. Diversam institutionem habebant, ex diversis ambitibus veniebant, sed eadem singula raptionum narrabant. Quaedam singula per regressionem hypnoticam recuperata sunt, sed saltem 30% conscie recordata sunt. Quamvis casus interim multiplicati sint, nemo, etiam hodie, scit quid accurate fiat.
+Historia etiam in programmate televisifico ab Elena Lasconi, cum commentariis psychologi Lucian Iordănescu et Dan Farcaș, sequi potuit.

@@ -1,0 +1,15 @@
+---
+title: 1978’de zaman anomalisiyle bir kaçırılma mı?
+summary: 1978 yazında Lucian Iordănescu, Mangalia’daki bir muayenehanede hasta kabul eden bir psikologdu. Yanında, mesleği jinekolog olan bir kuzeni vardı; hastaları olmadığında onunla sohbet ederlerdi. Bir ara…
+---
+
+1978 yazında Lucian Iordănescu, Mangalia’daki bir muayenehanede hasta kabul eden bir psikologdu. Yanında, mesleği jinekolog olan bir kuzeni vardı; hastaları olmadığında onunla sohbet ederlerdi. Bir ara, Herculane’den ortak bir arkadaşları telefon ederek, kızının —ona Alina diyelim— bir Edebiyat mezununun, birkaç günlük tatil için deniz kıyısına geleceğini söyledi.
+
+Olağan bir muayeneden sonra Vama Veche’ye gidiyor ve orada tek başına güneşleniyor. Bir adam beliriyor; âşık oluyor ve adam onu mucizevi bir diyara götürüyor. Orada 9 ay sonra bir çocuk doğuruyor ve çocuk elinden alınıyor. Uykuya dalıyor ve geceleyin plajda uyanıyor. Kendini kötü hissediyor ve ertesi gün Mangalia’daki muayenehaneye gidiyor. Orada jinekolog, Alina’da 24 saat önce doğum yapmış olmanın tüm belirtilerinin bulunduğunu söylüyor.
+
+Olay üçünün de hayatını kökten değiştirdi. Psikolog ezoterizm incelemeye koyuldu, jinekolog her şeyi ilahi bir mucizeye bağladı. Alina ise cevap bulmak için koca dünyayı dolaştı. Tibet’e, Sibirya şamanlarına, Afrika’dakilere ve Meksika’dakilere gitti. Şu anda
+
+görünüşe göre Kanada’da yaşıyor. Evli değil, çocuğu da yok. Gençlik arkadaşları, hatta, ’78 olayından sonra bir daha hiç erkeklerle ilişkisi olmadığına inanıyor. 35 yıl önce 2 Mai’deki plajda olanlara dair somut kanıt —dosyalar, fotoğraflar, notlar— yok. Olayın Securitate’ye bildirildiği, onun da ilelebet gömülmesini istediği söyleniyor. Romenlerin dünya dışı varlıklarla uğraşacak havası hiç yoktu...
+
+Alina’nın vakası, araştırmacıların incelediği diğer dördüncü türden yakın karşılaşmalara çok benziyor. Haziran 1992’de Massachusetts Teknoloji Enstitüsü’nde yalnızca kaçırılma olgusuna ayrılmış 5 günlük bir konferans yapıldı. Konferans masasında 2000’den fazla vakanın dosyası vardı. Bilim insanlarınca etraflıca incelendiler. Vakaların çokluğu ve aralarındaki benzerlikler karşısında, Harvard Tıp Fakültesi psikiyatri bölümünün profesörü ve eski başkanı psikiyatrist John Mack’in yönettiği psikiyatri uzmanları, yeni bir sendromun ortaya çıkması olasılığını da değerlendirdi. Çalışmanın kendisi ve her şeyden önce varılan sonuçlar herkes için bir şok oldu. Tüm kaçırılanlar, tabi tutuldukları psikolojik ve psikiyatrik testlerden başarıyla geçti; normaldiler, işlerinde verimliydiler ve toplumda saygı görüyorlardı. Farklı eğitimleri vardı, farklı kökenlerden geliyorlardı, ama kaçırılmaların aynı ayrıntılarını anlattılar. Ayrıntıların bir kısmı hipnotik regresyonla geri getirildi, ancak en az %30’u bilinçli olarak hatırlandı. Vakalar bu arada çoğalmaya devam etse de, tam olarak neler olup bittiğini bugüne dek kimse bilmiyor.
+Hikâye, Elena Lasconi’nin bir televizyon programında, psikolog Lucian Iordănescu ve Dan Farcaș’ın yorumlarıyla da izlenebilir.

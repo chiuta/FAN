@@ -1,0 +1,15 @@
+---
+title: Rapire le anomaliya e vremesko ande 1978?
+summary: Ande e chhon e bershesko 1978, o Lucian Iordănescu sas psihologo thaj dinas konsultacie ande jek kabineto ando Mangalia. Lesa sas jek kuzino — ginekologo pe profesia — le savesa vakerelas kana na sas pacienti. Jek data…
+---
+
+Ande e chhon e bershesko 1978, o Lucian Iordănescu sas psihologo thaj dinas konsultacie ande jek kabineto ando Mangalia. Lesa sas jek kuzino – ginekologo pe profesia – le savesa vakerelas kana na sas pacienti. Jek data, jek maladino amal andar o Herculane telefonisardas te phenel lenge kaj lakiri shey – savi ka akharas la Alina – sikavni e šukarimaske, ka avel pe e mariya pe jek vakacia katar nesave dyesa.
+
+Palal jek rutinako konsultacia, geli ando Vama Veche, kaj chhivel pes e khamesko korkori. Avilas jek murš, le savesa kamli pes thaj savo lija la ande jek čudutni phuv. Odoy, palal 9 chhon, biyandili jek shavo, savo sas lelo katar late. Sovli thaj ushtili pe plaja, ande rat. Phiravelas pes na-shukares thaj ando aver dyes geli ando kabineto ando Mangalia. Odoy o ginekologo phendas kaj e Alina sas len sa e semni kaj biyandili 24 chhasura maj anglal.
+
+O incidento paluvardas radikalno o trajo e trinengo. O psihologo lelas te sikavel e ezoterika, o ginekologo chhivelas sa pe jek devlikano čudo. E Alina, pale, phirdas e bari lumia te arakhel iribena. Geli ando Tibet, la shamanenge ande Sibiriya, la afrikane thaj la meksikane. Akana bešel,
+
+si dikhlo, ande Kanada. Si bi rom thaj bi shave. Chachimos, lakire amala katar e terni kaj, palal o incidento katar '78, nikana na maj ele lake relaciye murshenca. Konkretno dokazi vash so ghelas pe plaja ando 2 Mai, maj anglal 35 berša – dosiyi, fotografiye, notiti – na si. Si dikhlo kaj o episodo sas phendo la Securitatake, savi mangle te garuvel pes sar maj bun. E Romaniya sas ni data ande kondicia vash extraterestrura...
+
+O cazo la Alinako si but sar aver arakhibena e shtarto sorto rodine katar e rodna. Ande iunio 1992, jek konferenca katar 5 dyes dedikime numa e abdukciyake fenomenoske sas ande Massachusetts Institute of Technology. Pe e konferencako astal sas e dosiyi buteder sar 2000 cazurenge. Von sas dikhle katar sikamne. Dindoj e bari numaro e cazurengo thaj e jekhimata mashkar lende, e psihiatriyake specialisti, tele e direkcia le psihiatroske John Mack, profesoro thaj anglutno shefo e psihiatriyako departamento ando Harvard Medical School, gindisardas vi e šaj-avimos jekhe neve sindromoski. O studio korkoro thaj, maj opral, e ankaline ankalibena sas shoko vash sa. Sa e rapine nikhlile ande but šukar e psihologikane thaj psihiatriyake teste save sas dine lenge, ašindoj normalne, efikasne ande lengiri buti thaj respektime ando khetanipe. Sas len aver pregatibe, avile katar aver than, ela phende e jekhe detalie vash e rapire. Nesave detalie sas irisarde prin hipnotikani regresia, ela sa pashe o 30% sas yakhade shukares. Vi te e cazuri bute maj but dži akana, khonik na džanel, vi dži ando adjes, so chachimos kerel pes.
+E love šaj te dikhel pes vi ande jek TV emisia le Elena Lasconi, le komentariya le psihologoske Lucian Iordănescu thaj le Dan Farcaș.

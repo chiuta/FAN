@@ -1,0 +1,15 @@
+---
+title: Rabo kun tempa anomalio en 1978?
+summary: En la somero de 1978 Lucian Iordănescu estis psikologo, kiu donis konsultojn en kabineto en Mangalia. Kun li estis kuzo — ginekologo laŭ profesio — kun kiu li babilis, kiam ili ne havis pacientojn. Iam…
+---
+
+En la somero de 1978 Lucian Iordănescu estis psikologo, kiu donis konsultojn en kabineto en Mangalia. Kun li estis kuzo – ginekologo laŭ profesio – kun kiu li babilis, kiam ili ne havis pacientojn. Iam komuna amiko el Herculane telefonis por diri al ili, ke lia filino – kiun ni nomu Alina – diplomiĝinta pri Literaturo, venos al la marbordo por ferio de kelkaj tagoj.
+
+Post rutina konsulto ŝi iras al Vama Veche, kie ŝi sunbanas sin sola. Aperas viro, kiun ŝi ekamas kaj kiu kondukas ŝin al mirakla lando. Tie, post 9 monatoj, ŝi naskas infanon, kiu estas forprenita de ŝi. Ŝi ekdormas kaj vekiĝas sur la plaĝo, nokte. Ŝi sentas sin malbone kaj la sekvan tagon iras al la kabineto en Mangalia. Tie la ginekologo diras, ke Alina havas ĉiujn signojn de naskinto antaŭ 24 horoj.
+
+La incidento radikale ŝanĝis la vivojn de la tri. La psikologo komencis studi esoterikon, la ginekologo atribuis ĉion al dia miraklo. Alina, kontraŭe, vagis tra la vasta mondo por trovi respondojn. Ŝi iris al Tibeto, al la ŝamanoj de Siberio, al tiuj de Afriko kaj tiuj de Meksiko. Nuntempe ŝi loĝas,
+
+ŝajne, en Kanado. Ŝi estas fraŭlino kaj sen infanoj. Efektive, ŝiaj amikoj de juneco kredas, ke post la incidento de '78 ŝi neniam plu havis rilatojn kun viroj. Konkretaj pruvoj pri tio, kio okazis sur la plaĝo en 2 Mai, antaŭ 35 jaroj – dosieroj, fotoj, notoj – ne ekzistas. Ŝajnas, ke la epizodo estis raportita al la Securitate, kiu supozeble postulis, ke ĝi estu entombigita por ĉiam. La rumanoj apenaŭ havis humoron por eksterteranoj...
+
+La kazo de Alina forte similas aliajn proksimajn renkontojn de la kvara speco studitajn de esploristoj. En junio 1992 dum 5 tagoj okazis konferenco dediĉita ekskluzive al la rabo-fenomeno ĉe la Masaĉuseca Instituto pri Teknologio. Sur la konferenca tablo kuŝis la dosieroj de pli ol 2000 kazoj. Ili estis zorge ekzamenataj de sciencistoj. Pro la granda nombro de kazoj kaj la similecoj inter ili, fakuloj pri psikiatrio, gviditaj de la psikiatro John Mack, profesoro kaj iama estro de la psikiatria fako de la Harvard Medical School, konsideris ankaŭ la eblon de apero de nova sindromo. La studo mem kaj, antaŭ ĉio, la konkludoj estis ŝoko por ĉiuj. Ĉiuj rabitoj brile trapasis la psikologiajn kaj psikiatriajn testojn, al kiuj ili estis submetitaj, estante normalaj, efikaj en sia laboro kaj bone taksataj en la socio. Ili havis diversan formadon, venis el diversaj medioj, sed rakontis la samajn detalojn de raboj. Kelkajn el la detaloj oni reakiris per hipnota regreso, sed almenaŭ 30% estis konscie rememoritaj. Kvankam la kazoj intertempe plimultiĝis, neniu scias, ĝis hodiaŭ, kio ĝuste okazas.
+La historio povis esti sekvata ankaŭ en televida programo de Elena Lasconi, kun komentoj de la psikologo Lucian Iordănescu kaj de Dan Farcaș.
