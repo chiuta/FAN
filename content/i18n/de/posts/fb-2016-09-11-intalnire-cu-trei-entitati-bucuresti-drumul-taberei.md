@@ -1,0 +1,6 @@
+---
+title: 11.09.2016 – Begegnung mit drei Wesen, Bukarest (Drumul Taberei)
+summary: Ein 40-jähriger Mann, von Autoalarmanlagen geweckt, sah hinter dem Vorhang drei Gestalten in weiß-blauem Licht, die als Lichter wieder verschwanden.
+---
+
+Zeuge: M. Costin, 40. 11. September 2016, 4:33 Uhr, klarer Himmel, kein Mond. Plötzlich von Autoalarmanlagen geweckt (selbst durch geschlossene Fenster zu hören), sah er hinter dem Vorhang ein strahlend weißes Licht mit blauen Ausstrahlungen und drei „Wesen“: ein kleines, dunkelbraun mit Gelb an den Händen, mit großen glänzenden Augen, das schwankte und ihn ansah; ein zweites, schwarzes und größeres, wie in einem schwarzen Anzug, das sich an den Heizkörper und das Fenster drückte; ein drittes, schlecht zu sehen, das beim Gehen „lachte“. Sie wirkten friedlich. Beim Weggehen verwandelten sie sich in drei weißlich-grüne Lichter und schrumpften. Später bemerkte er dünne weiße Schnitte an seiner Hand und eine Taubheit unter der Haut der rechten Hand; er fragt sich, ob er ein Implantat hat. Er erinnert sich nicht, an Bord eines Fluggeräts gebracht worden zu sein. Während eines Telefonats hörte er außerdem seltsame Geräusche (fließendes Wasser und undeutliche Stimmen).
