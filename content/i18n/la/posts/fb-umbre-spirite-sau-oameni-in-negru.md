@@ -1,0 +1,18 @@
+---
+title: Umbrae, spiritus an homines in nigro?
+summary: Quattuor observationes ex Romania entitatum umbratilium – Ialomița, Vrancea, insula habitationum cum pensionaria et vicus in Olt.
+---
+
+Infra quattuor observationes interessantes exhibentur quae in Romania acciderunt, sed tales observationes multae sunt et per totum orbem nuntiantur. Data personalia hominum quorum intererat ad protectionem mutata sunt.
+
+**Casus 1.** Ex Ialomița a domino N. Vasile (nomen fictum) acceptus. Accidit cum 13–14 annos natus esset, ex vinea, ex agro redeuns, crepusculo, versus autumnum. Campus apertus erat, sine arboribus. In manu clavam habebat ad se defendendum contra canes vel alia animalia vaga. Festinabat domum pervenire cum directe ante eum entitas circiter 3 metra alta apparuit, forma humanoidea sed aspectu umbrae valde densae, nigrae. Ex nihilo apparuit, ut dicit, quasi “hologramma”. Terribiliter territus clava fortiter percussit, sed nihil materiale erat, tantum “aerem” sensit; ex ictu stupore equilibrium amisit, vertigine correptus est et cecidit. Cum celerrime surrexit, entitas evanuerat. Non desiit currere donec domum pervenit. Ex illo momento avus eum solum in agros ire non permisit.
+
+**Casus 2.** Accidit in Vrancea, cum pater cum matre esset, ambo iuvenes, ex visitatione ad patrinos redeuntes. Sero noctu erat, via non illuminata. In Via Principali, prope compitum cum via in qua habitabant, “apparitio” humanoidea ad eos veniebat, circiter 1 metrum alta fluitans: formam capitis et colli animadverterunt, reliquum corpus cylindricum, griseum, “ut volumen fili saepti”. Entitas progrediebatur rotans, et post eam turba canum currebat et latrabat. Cum ad eos pervenit, pater manum ad eam extendit; circa eum ivit et pergit, canibus post eam.
+
+**Casus 3.** Pensionaria in tabulato tertio narravit se una nocte, post mediam noctem, excitatam esse ut ad latrinam iret, lumen in vestibulo accendisse et in vestibulo domus suae entitatem fere 3 metra altam, ut umbram densam, valde nigram, in pariete delineatam vidisse. Umbra sua propria esse non poterat, quia lampas ante eam erat. Omnino non territa erat; curiosa, accessit et leniter parietem permulsit, et umbra recessit “quasi velum traheretur”, paulatim evanescens.
+
+**Casus 4.** In vico in Olt, a Badea I. (nomen fictum) narratus: “Lumen exstinxi, post quod omnes obdormivimus. Quodam tempore noctis filius meus valde alte flere et se iactare coepit. Excitatus sum et cum oculos aperui, ad aequalitatem pueri, ad pedes eius, ad distantiam brevissimam, umbra super eum inclinata erat: silhouetta humana obscura, in cubiculo tenebrae densissimae erant. Nigrior erat quam tenebrae cubiculi. Unicum singulum animadversum erat id quod videbatur pileus ut ii ex quibus illusionistae circi varia animalia extrahunt. Neque oculi, neque nasus, neque os, neque pedes videri poterant. Cum eo quod manus videbantur, aliquid ei in regione crurum faciebat. Nullum sensum habebam me somniare. Eam pedibus a lecto repellere conatus sum, sed in stragulo implicatus sum. E lecto exsilii et eam pugnis ferire conatus sum. Hoc dum fiebat silhouetta dorsum erexit et minui coepit et, simul, ad parietem lecto oppositum se movere, sine tergum vertendo, ut imago in televisione vetere se claudit. Totum brevissime duravit, quamvis in animo meo tempus dilataretur. Dicere non possum eam per parietem exiisse, tantum in illa directione, in aerem evanuisse.”
+
+Est cantilena quam pueri et adulescentes in castris cantabant: “Hora prima venit, homo niger advenit”, post quam clamabant et territi se contrahebant. Videtur hoc ex aliquo vero profectum esse; in fabulis Romanicis exstat.
+
+Quid putatis? Num tales experientias habuistis? Narrationem vestram in commentariis narrare potestis.

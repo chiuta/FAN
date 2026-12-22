@@ -1,0 +1,18 @@
+---
+title: Sjene, duhovi ili ljudi u crnom?
+summary: Četiri opažanja iz Rumunjske o sjenovitim entitetima – Ialomița, Vrancea, zgrada sa umirovljenicom i selo u Oltu.
+---
+
+U nastavku su četiri zanimljiva opažanja koja su se dogodila u Rumunjskoj, ali takvih je opažanja mnogo i prijavljuju se diljem svijeta. Osobni podaci uključenih osoba izmijenjeni su radi zaštite.
+
+**Slučaj 1.** Primljen iz Ialomițe od gospodina N. Vasilea (izmišljeno ime). Dogodilo se kad mu je bilo 13–14 godina, vraćao se iz vinograda, s polja, u sumrak, pred jesen. Bila je otvorena zemlja, bez stabala. U ruci je imao toljagu za obranu od pasa ili drugih lutalica. Žurio je kući kad se točno pred njim pojavio entitet visok oko 3 metra, humanoidnog oblika, ali izgleda vrlo guste, crne sjene. Pojavio se niotkuda, kako kaže, kao „hologram“. Užasno se prestrašio i snažno udario toljagom, ali nije bilo ničega materijalnog, osjetio je samo „zrak“; od šoka udarca izgubio je ravnotežu, zavrtjelo mu se u glavi i pao je. Kad je vrlo brzo ustao, entitet je nestao. Nije prestao trčati do kuće. Od tog ga trenutka djed više nije puštao samog u polje.
+
+**Slučaj 2.** Dogodilo se u Vranceai, kad je otac bio s majkom, oboje mladi, vraćajući se s posjeta kumovima. Bilo je kasno u noć, ulica je bila neosvijetljena. Na Glavnoj ulici, blizu raskrižja s ulicom u kojoj su živjeli, prema njima je dolazila humanoidna „prikaza“, lebdeći na oko 1 metar visine: primijetili su oblik glave i vrata, a ostalo je bilo valjkasto tijelo, sivo, „poput koluta ogradne žice“. Entitet je napredovao okrećući se, a za njim je trčala i lajala banda pasa. Kad im se približio, otac je ispružio ruku prema njemu; obišao ga je i otišao dalje, a psi za njim.
+
+**Slučaj 3.** Jedna umirovljenica s 3. kata ispričala je da se jedne noći, nakon ponoći, probudila da ode u kupaonicu, upalila svjetlo u hodniku i vidjela u hodniku vlastitog doma entitet visok gotovo 3 metra, poput guste, vrlo crne sjene, ocrtan na zidu. Nije mogla biti njezina vlastita sjena, jer je žarulja bila ispred nje. Uopće se nije uplašila; radoznala, prišla je i nježno pogladila zid, a sjena se povukla „kao da se navlači zavjesa“, postupno blijedeći.
+
+**Slučaj 4.** U selu u Oltu, ispričao Badea I. (izmišljeno ime): „Ugasio sam svjetlo nakon čega smo svi zaspali. U određeno doba noći moj je sin počeo vrlo glasno plakati i batrgati se. Probudio sam se i kad sam otvorio oči, u razini djeteta, kod njegovih nogu, na vrlo maloj udaljenosti, bila je sjena nagnuta nad njim: tamna ljudska silueta, u sobi je vladao potpuni mrak. Bila je crnja od tame sobe. Jedina primijećena pojedinost bilo je nešto što je izgledalo kao šešir poput onih iz kojih cirkuski iluzionisti izvlače razne životinje. Nisu se vidjeli ni oči, ni nos, ni usta, ni stopala. Nečim što su izgledale kao ruke radilo je nešto njemu u području nogu. Nisam imao nikakav osjećaj da sanjam. Pokušao sam je nogama odgurnuti od kreveta, ali sam se zapleo u deku. Iskočio sam iz kreveta i pokušao je udariti šakama. Za to vrijeme silueta je ispravila leđa i počela se smanjivati i istodobno odmicati prema zidu nasuprot krevetu, ne okrećući leđa, onako kako se zatvara slika na starom televizoru. Sve je trajalo vrlo kratko, iako se u mojoj glavi vrijeme rastegnulo. Ne bih mogao reći da je izašla kroz zid, samo da je nestala u tom smjeru, u zraku.“
+
+Postoji pjesmica koju su djeca i tinejdžeri pjevali u kampovima: „Došla je jedna ura, stigao je crni čovjek“, nakon čega su vrištali i skvrčili se od straha. Čini se da je to krenulo od nečeg istinitog; postoji u rumunjskim pričama.
+
+Što mislite? Jeste li imali takva iskustva? Svoju priču možete ispričati u komentarima.

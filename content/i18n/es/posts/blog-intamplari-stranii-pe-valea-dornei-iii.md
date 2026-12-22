@@ -1,0 +1,18 @@
+---
+title: Sucesos extraños en Valea Dornei (III)
+summary: Relato número (III)
+---
+
+## Relato número (III)
+
+## El OVNI sobre el bosque
+
+A principios de noviembre iba a ocurrir otro suceso extraño. Toader S. había ido al bosque temprano por la mañana para traer una carretada de leña. Hacia las 11 dejó de trabajar y, tras darle algo de comer al caballo, se sentó a comer él. “De repente sentí una brisita cálida que venía de algún lugar de arriba y, cuando alcé los ojos, ¡qué me dices!: un objeto gris, con forma de sombrero, flotaba en el cielo sobre el bosque. Pensé que era alguna cometa, pero cuando bajó más, me di cuenta de que en realidad era una máquina extraña. Era de color plateado y por debajo brillaban unas lucecitas amarillas y rojas. Se movía balanceándose lentamente, ahora hacia un lado, ahora hacia el otro, como una hoja zarandeada por el viento. Tras unos minutos empezó a ganar velocidad y a acercarse al suelo. Temí que se estrellara, por lo rápido que venía. Corrí hacia ella, curioso por ver qué pasaría, pero en un momento dado ya no la veía, porque había desaparecido tras los árboles. Esperaba de un momento a otro oír un estruendo, pero no fue así..... Pasado un buen rato la vi en un claro, justo al lado del manantial donde yo solía beber agua, suspendida inmóvil sobre el suelo, a unos tres metros de altura. No hacía ruido y me sorprendí: «¿Hombre, esta cosa no tiene motor, que no se oye nada?». Pero no tuve tiempo de reflexionar mucho, porque salió disparado de ella un vapor denso que la envolvió en pocos instantes. Me quedé allí mudo, mirando hacia allá....... Y mientras miraba, ¡veo salir de entre las volutas de vapor a mi abuelo, que había muerto muchos años antes! Era él de verdad, con su sumă y sus gruesos pantalones, tal como lo recordaba de cuando era niño. Se acercó sonriendo y me dijo: «¡Todiraș, querido, no bebas más agua de este manantial, porque está contaminada! ¡Morirás si sigues bebiendo, hazme caso!». Eso fue todo lo que dijo y se desvaneció, pero detrás de él, también del vapor, apareció un anciano robusto de barba blanca y con un gorro de piel en la cabeza, como los que llevaban antaño los dacios. Y a mí también me gritó, pero con severidad: « ¡Dile a la gente que deje de destruir el bosque y la montaña, que es un pecado! ¡Y esta agua ha sido envenenada solo por culpa de su imprudencia, porque empezaron a horadar la montaña, buscando su propia ruina!». Apenas había terminado de hablar cuando el vapor lo envolvió por completo.... Me pareció que soñaba, pero estaba despierto, ¡todo ojos y oídos! No tuve alucinaciones. No sé cuánto tiempo estuve así, rígido, sin pensar en nada, sin mover un dedo. Desperté del entumecimiento cuando ese “sombrero” empezó a elevarse. Se inclinó hacia un lado y de un solo impulso se disparó hacia el cielo, de modo que ya no lo vi más”.
+
+## Desde ese día las visitas cesaron por completo.
+
+“Me devané los sesos de todas las maneras y no encontré explicación. Se lo conté a mis amigos, ¡pero no me creyeron! Más tarde supe que unos investigadores habían hecho mediciones en el bosque y varios manantiales tenían trazas de radiactividad en el agua, y aconsejaron a la gente que no bebiera más agua de allí. Entonces caí en la cuenta y comprendí el propósito de aquellas visitas, y ya me guardo de beber agua de montaña. ¡No me atrevo a decir quiénes podrían haber sido esos seres, lo único que hicieron fue salvarme la vida!”
+
+![blog-intamplari-stranii-pe-valea-dornei-iii 1](/media/blog-intamplari-stranii-pe-valea-dornei-iii-1.jpg)
+
+*Fuente: [Sucesos extraños en Valea Dornei (III)](https://asfan-ozn.blogspot.com/2019/03/intamplari-stranii-pe-valea-dornei-iii.html) — el blog OVNI-OZN.*

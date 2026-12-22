@@ -1,0 +1,12 @@
+---
+title: 16.08.1993 – UFO-Sichtung bei Grădinari (Olt): der „Feuerball“ und die sechs Zeugen
+summary: Das Ehepaar Enache floh vor einem bläulichen Licht; danach sahen sechs Zeugen drei in einer Reihe stehende Lichter und Lichter über dem Stausee.
+---
+
+Ein Fall aus dem Kreis Olt, vorgestellt in der „Enzyklopädie der Sichtungen in Rumänien“ von Călin N. Turcu.
+
+Um 22:45 Uhr am 16. August 1993 sahen die Eheleute Marian und Iuliana Enache auf dem Feld, etwa 1 km vom Rand von Satu-Nou (Gemeinde Grădinari) entfernt, in völliger Stille und ohne Wind ein lebhaftes, starkes Licht aus dem Nichts auftauchen. Aus dem Gehölz von Voicești „rollte“ ein riesiger, furchteinflößender „Feuerball“ auf sie zu, hüpfte leicht wie eine Feder und breitete ein starkes bläuliches Licht über das Tal aus, während er sich langsam aus Norden näherte. Marian baute hastig den Bewässerungsmotor ab, und sie rannten zum Dorf, wobei sie ihr Geländefahrzeug mit offenen Türen vergaßen.
+
+Am Dorfrand beobachteten drei 16-Jährige – Ilie Liviu Dumitru, Daniela Cepăreanu und Adina-Elena Zâmbroianu – den im Radio angekündigten „Meteorschauer“ und lachten zunächst über ihre Geschichte. Der Lehrer Nicolae Cepăreanu holte sein Auto heraus, und alle sechs fuhren ins Tal. Der nördliche Horizont war hell erleuchtet, mit Lichtern wie „Scheinwerfern“ und kleinen Lichtern dort, wo es keine Stromleitung gab. Prof. Cepăreanu blinkte dreimal mit den Scheinwerfern, und in der Ferne erschienen drei Lichter, eines rot darüber, die sich über den Mais auf sie zubewegten: ein Objekt ohne sichtbaren Umriss, mit einem großen hellroten Leuchtfeuer oben und zwei Seitenlichtern, die sich beim Näherkommen einschalteten; bei den Lichtsignalen der Scheinwerfer beschleunigte es auf sie zu. Später stiegen drei in einer Linie stehende Lichter (blau, gelb, grün) hinter einer Anhöhe auf, 400–500 m entfernt, und begannen, sich geradlinig direkt auf die Zeugen zuzubewegen. Alle sprangen ins Auto und flohen, hielten am ersten Haus im Dorf, wo sie auf den Brunnen stiegen.
+
+Von dort sahen sie in Richtung des Gehölzes von Voicești drei Lichter (weiß, grün, rot), die größer und kleiner wurden, auf dem Staudamm des Stausees, und über dem See erschienen spontan starke neonartige Lichter, als kämen sie aus dem Wasser. Sie beobachteten etwa anderthalb Stunden lang, bis 01:15 Uhr in der Nacht vom 16. auf den 17. August, als die Lichter noch immer über dem See „tanzten“ und ihre Position wechselten.

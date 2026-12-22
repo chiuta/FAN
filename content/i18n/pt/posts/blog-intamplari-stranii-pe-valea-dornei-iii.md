@@ -1,0 +1,18 @@
+---
+title: Acontecimentos estranhos em Valea Dornei (III)
+summary: Relato número (III)
+---
+
+## Relato número (III)
+
+## O OVNI por cima da floresta
+
+No início de novembro, ia ter lugar outro acontecimento estranho. Toader S. tinha ido à floresta de manhã cedo para trazer uma carroça de lenha. Por volta das 11 horas parou de trabalhar e, depois de dar de comer ao cavalo, sentou-se a comer ele próprio. «De repente senti uma brisa quente a vir de algum lugar por cima e, quando levantei os olhos, o que vejo: um objeto cinzento, em forma de chapéu, a flutuar no céu por cima da floresta. Pensei que fosse algum papagaio de papel, mas quando desceu mais, percebi que era na verdade uma máquina estranha. Era de cor prateada e por baixo cintilavam umas luzinhas amarelas e vermelhas. Movia-se balançando lentamente, ora para um lado, ora para o outro, como uma folha batida pelo vento. Passados alguns minutos começou a ganhar velocidade e a aproximar-se do chão. Tive medo de que se despenhasse, do jeito como vinha tão depressa. Corri na sua direção, curioso do que ia acontecer, mas a certa altura já não o via, porque tinha desaparecido atrás das árvores. Esperava a qualquer momento ouvir um estrondo, mas não foi assim.....Passado muito tempo vi-o numa clareira, mesmo ao lado da nascente onde eu costumava beber água, a pairar imóvel acima do solo, a uns três metros de altura. Não fazia ruído e fiquei admirado: “Homem, esta coisa não tem motor, que não se ouve nada?” Mas não tive tempo de pensar muito, porque um vapor denso saiu dele e o envolveu em poucos instantes. Fiquei ali especado, a olhar para lá.......E enquanto olhava, vejo o meu avô a sair de entre as nuvens de vapor, que tinha morrido muitos anos antes! Era mesmo ele, com a sua sumă e as calças grossas, tal como me lembrava dele de quando era criança. Aproximou-se a sorrir e disse-me: “Todiraș, querido, não bebas mais água desta nascente, porque está estragada! Vais morrer se beberes mais, ouve-me!” Foi tudo o que disse e desapareceu, mas atrás dele, também do vapor, surgiu um velho robusto de barba branca e gorro de pele na cabeça, como os dácios usavam antigamente. E gritou-me também, mas com severidade: “Diz às pessoas que parem de destruir a floresta e a montanha, pois é pecado! E esta água foi envenenada tudo por causa da irresponsabilidade deles, porque começaram a escavar a montanha, procurando a sua própria ruína!” E mal tinha acabado de falar quando o vapor o envolveu por completo.... Parecia-me que sonhava, mas estava acordado, todo olhos e ouvidos! Não tive alucinações. Não sei quanto tempo fiquei assim, hirto, sem pensar em nada, sem mexer um dedo. Despertei do torpor quando aquele «chapéu» começou a subir. Inclinou-se para um lado e de uma vez disparou para o céu, de modo que já não o vi!»
+
+## A partir desse dia as visitas cessaram por completo.
+
+«Estive a dar voltas à cabeça de todas as maneiras e não consegui encontrar explicação. Contei aos meus amigos, mas não acreditaram em mim! Mais tarde soube que uns investigadores tinham feito medições na floresta e várias nascentes tinham vestígios de radioatividade na água, e aconselharam as pessoas a não beber mais água de lá. Então caiu-me a ficha e percebi o propósito daquelas visitas, e deixei de beber água da montanha. Não me atrevo a dizer quem poderiam ser aqueles seres, tudo o que fizeram foi salvar-me a vida!»
+
+![blog-intamplari-stranii-pe-valea-dornei-iii 1](/media/blog-intamplari-stranii-pe-valea-dornei-iii-1.jpg)
+
+*Fonte: [Întâmplări stranii pe Valea Dornei (III)](https://asfan-ozn.blogspot.com/2019/03/intamplari-stranii-pe-valea-dornei-iii.html) — o blogue UFO-OZN.*

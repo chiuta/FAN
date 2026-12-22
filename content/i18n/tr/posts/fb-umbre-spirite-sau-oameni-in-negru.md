@@ -1,0 +1,18 @@
+---
+title: Gölgeler, ruhlar mı, yoksa siyahlı adamlar mı?
+summary: "Romanya’dan gölgemsi varlıklara ilişkin dört gözlem – Ialomița, Vrancea, bir emekli kadının oturduğu apartman ve Olt’ta bir köy."
+---
+
+Aşağıda Romanya’da yaşanmış dört ilginç gözlem var, ama bu tür gözlemler çok sayıdadır ve dünyanın her yerinden bildirilir. İlgili kişilerin kişisel verileri korunmak üzere değiştirilmiştir.
+
+**1. Vaka.** Ialomița’dan Bay N. Vasile’den (uydurma ad) alındı. 13-14 yaşındayken, bağdan, tarladan dönerken, alacakaranlıkta, sonbahara doğru oldu. Ağaçsız, açık bir araziydi. Elinde köpeklere ya da başıboş diğer hayvanlara karşı kendini savunmak için bir sopa vardı. Eve varmak için acele ediyordu ki tam önünde yaklaşık 3 metre boyunda, insansı biçimli ama çok yoğun, siyah bir gölge görünümünde bir varlık belirdi. Dediği gibi bir yerden çıkıvermişti, bir “hologram” gibi. Çok korktu ve sopayla sert vurdu, ama maddi bir şey yoktu, yalnızca “hava” hissetti; darbenin şokuyla dengesini kaybetti, başı döndü ve düştü. Çok çabuk kalktığında varlık kaybolmuştu. Eve varana kadar koşmaktan vazgeçmedi. O andan sonra dedesi onu tarlalara artık yalnız göndermedi.
+
+**2. Vaka.** Vrancea’da, baba ile anne, ikisi de gençken, vaftiz ebeveynlerini ziyaretten dönerken oldu. Gecenin geç saatiydi, sokak aydınlatılmamıştı. Ana caddede, oturdukları sokakla kesişmeye yakın bir yerde, bir metre kadar yükseklikte süzülen insansı bir “hayalet” onlara doğru geldi: bir baş ve boyun biçimi fark ettiler, gövdenin geri kalanı gri, silindirik, “bir tel çit rulosu gibi”ydi. Varlık dönerek ilerliyordu ve arkasından bir köpek sürüsü koşuyor ve havlıyordu. Onlara ulaştığında baba eliyle ona doğru uzandı; o çevresinden dolaşıp ilerledi, köpekler de arkasından.
+
+**3. Vaka.** 3. katta oturan bir emekli kadın, bir gece, gece yarısından sonra tuvalete gitmek için uyandığını, koridorun ışığını yaktığını ve kendi evinin koridorunda duvara düşmüş, yoğun, simsiyah bir gölge gibi, neredeyse 3 metre boyunda bir varlık gördüğünü anlattı. Kendi gölgesi olamazdı, çünkü ampul önündeydi. Hiç korkmadı; merakla yaklaştı ve duvarı nazikçe okşadı; gölge “bir perde çekiliyormuş gibi” geri çekildi ve giderek soldu.
+
+**4. Vaka.** Olt’ta bir köyde, Badea I. (uydurma ad) tarafından anlatıldı: “Işığı söndürdüm, ardından hepimiz uyuduk. Gecenin bir vakti oğlum çok yüksek sesle ağlamaya ve çırpınmaya başladı. Uyandım ve gözlerimi açtığımda, çocukla aynı hizada, ayaklarının dibinde, çok kısa bir mesafede, üzerine eğilmiş bir gölge vardı: karanlık bir insan silueti; odada zifiri karanlıktı. Odanın karanlığından daha siyahtı. Fark edilen tek ayrıntı, sirk hokkabazlarının içinden çeşitli hayvanlar çıkardığı şapkalara benzeyen bir şeydi. Ne göz, ne burun, ne ağız, ne de ayak görülüyordu. Elleri gibi görünen şeylerle bacaklarının bölgesinde ona bir şey yapıyordu. Rüya gördüğüme dair hiçbir his yoktu. Onu ayaklarımla yataktan itmeye çalıştım, ama battaniyeye dolandım. Yataktan fırladım ve yumruklarımla ona vurmaya çalıştım. Bu sırada siluet sırtını dikleştirdi ve küçülmeye, aynı zamanda yatağın karşısındaki duvara doğru, arkasını dönmeden, eski bir televizyonda görüntünün kapandığı gibi uzaklaşmaya başladı. Hepsi çok kısa sürdü, ama zihnimde zaman genişledi. Duvardan çıkıp gittiğini söyleyemem, yalnızca o yönde, havada kaybolduğunu söyleyebilirim.”
+
+Çocukların ve gençlerin kamplarda söylediği bir şarkı var: “Saat bir oldu, kara adam geldi”; ardından çığlık atıp korkudan büzülürlerdi. Bunun gerçek bir şeyden çıktığı anlaşılıyor; Romanya hikâyelerinde var.
+
+Siz ne düşünüyorsunuz? Siz de böyle deneyimler yaşadınız mı? Kendi hikâyenizi yorumlarda anlatabilirsiniz.

@@ -1,0 +1,18 @@
+---
+title: Kölgeler, ruhlar yaki qara kiyimli adamlar?
+summary: Romaniyadan kölgeli mahlûqlarnıñ dört közetüvi – Ialomița, Vrancea, emekli ile apartman binası ve Olt’taki bir köy.
+---
+
+Aşağıda Romaniyada olğan dört meraqlı közetüv bar, amma bu türlü közetüvler çoq ve bütün dünyada bildirile. Alâqadar insanlarnıñ şahsiy malümatları qorçalamaq içün deñiştirildi.
+
+**1 numaralı vaqia.** Ialomița’dan N. Vasile beyden (hayalî isim) alındı. Bu o 13-14 yaşında, üzüm bağından, tarladan, akşam qaranğısında, küzge yaqın qaytqanda oldı. Açıq saha edi, ağaçsız. Elinde itlerden yaki diger başı boş hayvanlardan qorunmaq içün bir topuz bar edi. Evge yetmek içün acele ete edi ki, tam ögünde taqriben 3 metre boyunda, humanoid şeklinde, amma pek qoyuq, qara kölge körünişli bir mahlûq peyda oldı. O, özü aytqanı kibi, hiçbir yerden, “golografiya” kibi peyda oldı. Pek qorqtı ve topuznen küçlü urdı, amma maddiy bir şey yoq edi, yalıñız “ava” sezdi; urğan soqunçtan muvazenetini yoğaltıp, başı aylanıp yıqıldı. Pek tez qalqqanda, mahlûq yoq olğan edi. Eve qadar toqtamadan cügürdi. O andan başlap büyük babası onı tarlalarğa yalıñız ketmege qoymadı.
+
+**2 numaralı vaqia.** Bu Vrancea’da, babası anası ile, ekisi de yaş, vaftiz ata-analarına ziyaretten qaytqanda oldı. Keç gece edi, soqaq yaruqsız edi. Baş soqaqta, olar yaşağan soqaq ile keşişken yerge yaqın, olarğa doğru taqriben 1 metre yüksekliktede suzülip, humanoid bir “hayalet” kele edi: baş ve boyun şeklini añladılar, qalğanı silindrik, kül renkli beden, “çit telinden bir rulon kibi”. Mahlûq aylana olıp ilerley edi, ve onıñ artından bir it sürüsi cügürip havlay edi. Olarğa yetkende, babası ona qolunı uzattı; o onı aylanıp keçti ve devam etti, itler onıñ artından.
+
+**3 numaralı vaqia.** 3 qattaki bir emekli añlattı ki, bir gece, yarım geceden soñ, hacet yerge barmaq içün uyandı, koridorda yaruqnı yaqtı ve öz evindeki koridorda divarda ana çizgileri körüngen, qoyuq, pek qara kölge kibi, taqriben 3 metre boyunda bir mahlûqnı kördi. Bu onıñ kendi kölgesi ola bilmey edi, çünki lâmba onıñ ögünde edi. O hiç qorqmadı; meraqlanıp yaqınlaştı ve divarnı yavaşça sıypap aldı, ve kölge “sanki perde çekilgen kibi” yavaş-yavaş solıp çekildi.
+
+**4 numaralı vaqia.** Olt’taki bir köyde, Badea I. (hayalî isim) añlattı: “Yaruqnı söndürdim, soñra hepimiz uyuduq. Gecede belli bir vaqıtta oğlum pek yüksek sesnen ağlamağa ve çırpınmağa başladı. Uyandım ve közlerimni açqanımda, çocuqnıñ yanında, ayaqları yanında, pek qısqa mesafede, onıñ üzerine eğilgen bir kölge bar edi: qaranğı insan siluet, odada tamamen qaranğı edi. Odanıñ qaranğılığından da qarağa edi. Diqqat etilgen yalıñız teferrüat, sirk illüzionistleri türlü hayvanlarnı çıqarğan şlyapalarğa beñzegen bir börük kibi körüngen edi. Köz, burun, ağız ve ayaq körünmey edi. Eller kibi körüngen şeyler ile onıñ ayaqları yeri tarafında bir şey yapa edi. Tüş körem degen sezgim hiç yoq edi. Onı ayaqlarım ile yatqtan itmege tırıştım, amma yorğanğa şaşıp qaldım. Yatqtan atıldım ve yumruqlarım ile urmağa tırıştım. Bu sırada siluet arqasını doğrultıp kiçilmege ve aynı vaqıtta, eski televizorda körünüş qapanğanı kibi, arqasını çevirmeden, yatqnıñ qarşısındaki divarğa doğru uzaqlaşmağa başladı. Hepsi pek qısqa devam etti, ama fikrimde vaqıt kenişlendi. Divar arqalı çıqtı dep ayta olmayman, yalıñız o tarafqa, avağa yoq oldı.”
+
+Çocuqlar ve yaş-yetmeler lagerlerde oqıycı bir şarqı bar: “Saat bir keldi, qara adam keldi”, soñra çığırıp qorqup büzüşe edi. Bu belki aqiqiy bir şeyden başlanğan kibi; Romaniya ikâyelerinde bar.
+
+Siz ne oylaysıñız? Bu türlü tecribeñiz olğanmı? Öz ikâyeñizni yorumlarda añlata bilesiñiz.
