@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Arama
+summary: Ando Baia de Aramă, pe 19 januarie 2013, paše katar 20:30, o ekonomisto A.P. thaj aver martura dikhle, prekal o fereastra le salonosko, jek bishuzhi lumina so ašalelas. Putardea o fereastra thaj dikhlea o obiekto le binoklenca…
+---
+
+Ando Baia de Aramă (Mehedinți), pe 19 januarie 2013, paše katar 20:30, o ekonomisto A.P. dikhlea, khetane le averen martursa, prekal o fereastra le salonosko, jek bishuzhi lumina so ašalelas. Putardea o fereastra, dikhlea o obiekto le binoklenca, pale filmisardea les jek aparatosa Sony CDR-X190B. O obiekto sas les jek nenormalo lumina thaj ašaldea but sigurno o rang ko kalo-nilo, lalo, parno, zeleno, rozo thaj galbeno, but nuansurjenca, thaj prekal e lentila, le zoomosa ko maximo, dikhelas pe ando forma jek tikno parašuta vaj jek gljiva. Phirelas katar est ko vest le sigurnipesa so nas mindig o isto. Varekana dikhelas pe kaj našti ando dubino thaj pale irisajlas, mekhindoj peski forma, hem te nas ašaldo o zoomo. Jek pindžardo profesori katar chimia phenda kaj o vazduho pašal o obiekto sas but zuralo ionizime, so shaj avel numa le but baro energiasa, pal o shaipe e akanutne tehnologiengo. Sa i observacia lasto paše katar 50 minute. [O film sas thodo pe YouTube](http://www.youtube.com/watch?v=1lS_2nZceBI), kaj shaj dikhel pe.

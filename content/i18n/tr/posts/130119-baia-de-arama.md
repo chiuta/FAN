@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Aramă
+summary: 19 Ocak 2013’te, saat 20.30 sıralarında Baia de Aramă’da iktisatçı A.P. ve diğer tanıklar oturma odası penceresinden tuhaf, titreşen bir ışık gördü. Pencereyi açıp nesneyi dürbünle izledi…
+---
+
+19 Ocak 2013’te, saat 20.30 sıralarında Baia de Aramă’da (Mehedinți) iktisatçı A.P., başka tanıklarla birlikte oturma odası penceresinden tuhaf, titreşen bir ışık gördü. Pencereyi açtı, nesneyi dürbünle izledi, ardından Sony CDR-X190B kamerayla filme aldı. Nesnenin ışığı doğal değildi; çok hızlı biçimde maviye, kırmızıya, beyaza, yeşile, pembeye ve sarıya, birçok tonda renk değiştiriyordu; zum sonuna kadar açıkken mercekten küçük bir paraşüt ya da bir mantar biçiminde görünüyordu. Doğudan batıya, sabit olmayan bir hızla ilerledi. Bazen görünüşe göre derinliklerde kayboluyor, sonra geri dönüyordu; zum değiştirilmediği hâlde biçimini yitiriyordu. Saygın bir kimya profesörü, nesnenin çevresindeki atmosferin son derece yüksek düzeyde iyonize olduğunu, bunun ise ancak günümüz teknolojilerinin erişemeyeceği çok yüksek enerjilerle sağlanabileceğini belirtti. Gözlemin tamamı yaklaşık 50 dakika sürdü. [Film YouTube’a yüklendi](http://www.youtube.com/watch?v=1lS_2nZceBI); izlenebilir.

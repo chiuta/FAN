@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Arama
+summary: Baia de Aramában, 2013. január 19-én, 20:30 körül A.P. közgazdász és más tanúk a nappali ablakán át különös, villódzó fényt láttak. Kinyitotta az ablakot, és távcsővel követte a tárgyat…
+---
+
+Baia de Aramában (Mehedinți megye), 2013. január 19-én, 20:30 körül A.P. közgazdász más tanúkkal együtt a nappali ablakán át különös, villódzó fényt látott. Kinyitotta az ablakot, távcsővel követte a tárgyat, majd egy Sony CDR-X190B kamerával filmezte. A tárgy fénye természetellenes volt, és gyorsan változtatta a színét kékre, vörösre, fehérre, zöldre, rózsaszínre és sárgára, sok árnyalattal, a lencsén át pedig, maximális nagyítással, egy kis ejtőernyő vagy egy gomba alakjában jelent meg. Keletről nyugat felé haladt, nem állandó sebességgel. Néha látszólag eltűnt a mélységben, majd visszatért, elveszítve az alakját, bár a nagyításon nem változtattak. Egy elismert kémiaprofesszor úgy vélte, hogy a tárgy körüli légkör nagyon erősen ionizált volt, ami csak nagyon nagy energiákkal érhető el, a mai technológiák számára elérhetetlenekkel. A teljes megfigyelés körülbelül 50 percig tartott. [A filmet feltették a YouTube-ra](http://www.youtube.com/watch?v=1lS_2nZceBI), ahol megtekinthető.

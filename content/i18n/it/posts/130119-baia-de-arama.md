@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Arama
+summary: A Baia de Aramă, il 19 gennaio 2013, verso le 20:30, l’economista A.P. e altri testimoni videro, dalla finestra del soggiorno, una strana luce tremolante. Aprì la finestra e seguì l’oggetto con il binocolo…
+---
+
+A Baia de Aramă (Mehedinți), il 19 gennaio 2013, verso le 20:30, l’economista A.P. vide, insieme ad altri testimoni, dalla finestra del soggiorno, una strana luce tremolante. Aprì la finestra, seguì l’oggetto con il binocolo, poi lo filmò con una videocamera Sony CDR-X190B. L’oggetto aveva una luce innaturale e cambiava rapidamente colore in blu, rosso, bianco, verde, rosa e giallo, con molte sfumature, e attraverso l’obiettivo, con lo zoom al massimo, appariva con la forma di un piccolo paracadute o di un fungo. Si spostava da est a ovest a una velocità non costante. A volte apparentemente spariva nelle profondità e poi tornava, perdendo la forma, benché lo zoom non fosse stato modificato. Un rinomato professore di chimica ritenne che l’atmosfera intorno all’oggetto fosse ionizzata in modo elevatissimo, cosa ottenibile solo con energie molto alte, fuori dalla portata delle tecnologie attuali. L’intera osservazione durò circa 50 minuti. [Il filmato è stato messo su YouTube](http://www.youtube.com/watch?v=1lS_2nZceBI), dove si può vedere.

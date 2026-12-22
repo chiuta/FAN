@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Arama
+summary: Baia de Aramă’da, 2013 senesi yanvarniñ 19’unda, saat 20:30 etrafında, iqtisatçı A.P. ve diger şahitler oturma odasınıñ penceresinden acayip yalpıldağan bir yışıq kördiler. O pencereni açıp, cisimni dürbün ile qovaladı…
+---
+
+Baia de Aramă’da (Mehedinți), 2013 senesi yanvarniñ 19’unda, saat 20:30 etrafında, iqtisatçı A.P. diger şahitler ile birlikte oturma odasınıñ penceresinden acayip yalpıldağan bir yışıq kördi. O pencereni açıp, cisimni dürbün ile qovaladı, soñra Sony CDR-X190B kamerası ile filmge aldı. Cisimniñ tabiiy olmağan bir yışığı bar edi ve rengini tez deñiştirip mavi, qırmızı, aq, yeşil, pembe ve sarı olıp, çoq tüsler ile, linza arqalı, zoom maksimumda iken, kiçkene bir parașüt yahut bir mantar şeklinde körüne edi. O şarqtan ğarpqa doğru, daimiy olmağan bir çabuqlıq ile areket etti. Bazı vaqıt görünüşte derinlikke yoq olıp, soñra qaytıp kele edi, şeklini yoğaltıp, zoom deñiştirilmegen olsa da. İtibarlı bir kimya professorı cisim etrafındaki atmosferanıñ pek yüksek derecede ionlaşqanını, bunıñ tek pek yüksek enerjiler ile mümkün olğanını, şimdiki teknologiyalarnıñ yetişemegen derecede olğanını bildirdi. Bütün közetüv taxminen 50 daqiqa devam etti. [Film YouTube’ğa qoyuldı](http://www.youtube.com/watch?v=1lS_2nZceBI), orada baqmaq mümkün.

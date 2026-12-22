@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Arama
+summary: Në Baia de Aramă, më 19 janar 2013, rreth orës 20:30, ekonomisti A.P. dhe dëshmitarë të tjerë panë, përmes dritares së sallonit, një dritë të çuditshme që dridhej. Ai e hapi dritaren dhe e ndoqi objektin me dylbi…
+---
+
+Në Baia de Aramă (Mehedinți), më 19 janar 2013, rreth orës 20:30, ekonomisti A.P. pa, së bashku me dëshmitarë të tjerë, përmes dritares së sallonit, një dritë të çuditshme që dridhej. Ai e hapi dritaren, e ndoqi objektin me dylbi, pastaj e filmoi me një kamerë Sony CDR-X190B. Objekti kishte një dritë të panatyrshme dhe ndryshonte shpejt ngjyrën në blu, të kuqe, të bardhë, jeshile, rozë dhe të verdhë, me shumë nuanca, dhe përmes lentes, me zoom-in në maksimum, shfaqej në formën e një parashute të vogël ose të një kërpudhe. Lëvizte nga lindja drejt perëndimit me një shpejtësi jo të qëndrueshme. Ndonjëherë dukej se zhdukej në thellësi dhe pastaj kthehej, duke humbur formën, ndonëse zoom-i nuk ishte ndryshuar. Një profesor i njohur i kimisë mendoi se atmosfera rreth objektit ishte jonizuar shumë fort, gjë që mund të arrihet vetëm me energji shumë të larta, përtej mundësive të teknologjive të sotme. I gjithë vëzhgimi zgjati rreth 50 minuta. [Filmi u vendos në YouTube](http://www.youtube.com/watch?v=1lS_2nZceBI), ku mund të shikohet.

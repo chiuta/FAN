@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Arama
+summary: Em Baia de Aramă, a 19 de janeiro de 2013, por volta das 20:30, o economista A.P. e outras testemunhas viram, pela janela da sala, uma estranha luz cintilante. Abriu a janela e seguiu o objeto através de binóculos…
+---
+
+Em Baia de Aramă (Mehedinți), a 19 de janeiro de 2013, por volta das 20:30, o economista A.P. viu, juntamente com outras testemunhas, pela janela da sala, uma estranha luz cintilante. Abriu a janela, seguiu o objeto através de binóculos e depois filmou-o com uma câmara Sony CDR-X190B. O objeto tinha uma luz pouco natural e mudava rapidamente de cor para azul, vermelho, branco, verde, rosa e amarelo, com muitos matizes, e através da lente, com o zoom no máximo, apresentava-se com a forma de um pequeno paraquedas ou de um cogumelo. Deslocava-se de leste para oeste a uma velocidade que não era constante. Por vezes parecia desaparecer na profundidade e depois regressava, perdendo a forma, embora o zoom não tivesse sido alterado. Um conceituado professor de química opinou que a atmosfera em redor do objeto estava altamente ionizada, o que só se consegue com energias muito elevadas, fora do alcance das tecnologias atuais. A observação inteira durou cerca de 50 minutos. [O filme foi colocado no YouTube](http://www.youtube.com/watch?v=1lS_2nZceBI), onde pode ser visto.

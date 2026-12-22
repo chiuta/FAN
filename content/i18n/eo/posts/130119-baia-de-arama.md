@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Arama
+summary: En Baia de Aramă, la 19-an de januaro 2013, ĉirkaŭ la 20:30, la ekonomikisto A.P. kaj aliaj atestantoj vidis tra la fenestro de la salono strangan ekbrilantan lumon. Li malfermis la fenestron kaj sekvis la objekton tra binoklo…
+---
+
+En Baia de Aramă (departemento Mehedinți), la 19-an de januaro 2013, ĉirkaŭ la 20:30, la ekonomikisto A.P. vidis, kune kun aliaj atestantoj, tra la fenestro de la salono, strangan ekbrilantan lumon. Li malfermis la fenestron, sekvis la objekton tra binoklo, poste filmis ĝin per fotilo Sony CDR-X190B. La objekto havis nenaturan lumon kaj rapide ŝanĝis koloron al blua, ruĝa, blanka, verda, rozkolora kaj flava, kun multaj nuancoj, kaj tra la lenso, kun la zomo ĉe maksimumo, ĝi aperis kun la formo de malgranda paraŝuto aŭ fungo. Ĝi moviĝis de oriento al okcidento kun rapideco, kiu ne estis konstanta. Foje ĝi ŝajne malaperis en la profundon kaj poste revenis, perdante sian formon, kvankam la zomo ne estis ŝanĝita. Fama profesoro pri kemio opiniis, ke la atmosfero ĉirkaŭ la objekto estis tre forte jonigita, kio povas esti atingita nur per tre altaj energioj, preter la atingo de la nunaj teknologioj. La tuta observo daŭris ĉirkaŭ 50 minutojn. [La filmo estis metita en YouTube](http://www.youtube.com/watch?v=1lS_2nZceBI), kie oni povas spekti ĝin.

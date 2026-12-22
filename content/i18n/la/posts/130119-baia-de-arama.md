@@ -1,0 +1,6 @@
+---
+title: 130119 Baia de Arama
+summary: In oppido Baia de Aramă, die 19 Ianuarii 2013, circiter horam 20:30, oeconomista A.P. et alii testes per fenestram conclavis lumen mirum micans viderunt. Fenestram aperuit et obiectum per binoculares secutus est…
+---
+
+In oppido Baia de Aramă (Mehedinți), die 19 Ianuarii 2013, circiter horam 20:30, oeconomista A.P. una cum aliis testibus per fenestram conclavis lumen mirum micans vidit. Fenestram aperuit, obiectum per binoculares secutus est, deinde camera Sony CDR-X190B pellicula cepit. Obiectum lucem non naturalem habebat et celeriter colorem mutabat in caeruleum, rubrum, album, viride, roseum et flavum, cum multis umbris, et per lentem, zoom maximo, formam parvi parachuti vel fungi praebebat. Ab oriente ad occidentem movebatur celeritate non constanti. Interdum in profundum evanescere videbatur, deinde redibat, formam amittens, quamquam zoom non mutatum erat. Professor chemiae celebris opinatus est atmosphaeram circa obiectum valde ionizatam esse, quod nonnisi energiis altissimis effici potest, quae technologias hodiernas excedunt. Tota observatio circiter quinquaginta minuta duravit. [Pellicula in YouTube posita est](http://www.youtube.com/watch?v=1lS_2nZceBI), ubi spectari potest.
