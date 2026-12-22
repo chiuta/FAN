@@ -1,0 +1,35 @@
+---
+title: Dorna Vadisinde acayip vaqialar (I)
+summary: Bu vaqia ASFAN arhivinden alındı.
+---
+
+Bu vaqia ASFAN arhivinden alındı.
+
+## İkâye (I)
+
+Aşağıdaki vaqialarnıñ qaramanları, ahlâqiy qaideleri yalan aytmaqnı qatiyen yasaq etken bir hristian mezhebine mensuplar. Olardan hiç biriniñ dinî mahiyette haberlerden bahs etmegeni ve körgen mahlûqlarğa mahsus dinî kimlik (melek, şeytan ve ilâh.) bermegeni, şaatlarnıñ öz hayallerini hakiqatqa çevirmege qabiliyetli dinî fanatiklernen degil ve hayalğa sebep olğan aqıl meselelerine de malik olmağanınıñ, bilâkis tamamen adetten taşqarı vaqialarnıñ şaatı olıp çıqqan oddi, namuslı insanlar olğanınıñ yene bir isbatıdır.
+
+Toader S.-nıñ ailesi, Bârgău dağlarınıñ etegindeki Teșna köyünüñ kenarında yapılğan eki qatlı güzel bir evde yaşay. Üç balanıñ babası olğan o, Dorna Vadisiniñ eñ mahir dülger üstalarından biridir. Evindeki bütün ağaç işleriniñ, köydeşleriniñ çoğunıñ evlerindeki kibi, öz işten qatılğan qolları ile yapılğanını iftiharnen aytıp çıqa.
+O, şimdi yaşı olğan 42 yaşına qadar hiç añlaşılmaz vaqialar yaşamağanını ve “işi olmağan, pek çoq sıqılğanından bunday saçmalıqlarnı uydurğan insanlarnıñ uydurması” dep saybağan paranormalğa inanmağanını ikrar ete. Lâkin o ve ailesi yaşağan şeylerniñ hakiqiy olğanına şübesi yoq ve aksini aytqan er kes ile boğazı qurığunça tartışa. Evinde yapqanımız söhbetlerden, Toader’niñ bu küz tekrar-tekrar ziyaret etken yabancılarnıñ aslında kim olğanını bugün de bilmegeni añlaşıldı.
+Yavaş sesnen “olar yerden taşqarı mahlûqlar ola bilir” dep ayta, lâkin bu, belki onıñ öz fikri degil, medeniyetke daha açıq olğan köydeş dostları ile yapqan söhbetlerniñ neticesidır. Çünki ayta bilemiz ki, Toader zayıf tahsilli (sadece sekiz sınıf bitirgen) bir adamdır; gazetalar oqumay, televizor baqmay ve umumen tış dünya ile pek ilgilenmey, ecdadları kibi, hayatını iş, aile ve kilise arasında bölüşmeni tercih ete. Şu qadar ki, tahsilsiz olsa da, bu adam bizge tuvma zekâsı ve dağ köylülerine has olğan o sağlam aqılnı köstere, o aqıl ona “maña olıp keçken şey ne şeytan işi, ne de hayal. Bular başqa dünyadan olğan şeylerdir” dep inandıra.
+
+## Ormandaki zuhur
+
+İlk acayip vaqia, eylül ortalarında bir çarşenbe künü oldı. Toader S. ormanda odun kesip edi ve kesilecek ağaçlarnı baltası ile belgilemek içün, kesilgen kütüklerni paylaştırmağa taşlap kelgen iş arqadaşlarından bir az uzaqlaşqan edi.
+“Digerleri artımda, eki yüz metr qadar uzaqta qalğan edi, ne sözlegenlerini ve motorlı bıçqılar ile kütüklerni nasıl kesikleğenlerini işitip tura edim, dep hatırlay o. Amma birdenbire bütün sesler sihirnen kibi toqtadı ve ne olğanını añlamay, şaşıp közlerimni kötterdim. Ölü sükût bar edi, hatta quşlarnıñ çırıldağanı da işitilmey edi, ve bir qaç adım atqanımda, tökülgen quru yapraqlar ve quru butaq kütüklerine basa-basa, olarnıñ da hiç ses çıqarmağanını hayretnen añladım!
+Eñ az bir çatırdı da işitilmey edi, halbuki adetince, ağaç parçaları botlarım altında yüksek sesnen çatırdamağa tiyişli edi..... Soñra eki ağaç arasında qara bir kölge peyda oldı, evvelâ onı ayı dep zannettim. Baltanı qollarımda qısıp olğan yerimde turdım ve beklendim. Kölge, menden on metr qadar uzaqtaki bir ardıç ağacınıñ gövdesi arqasından çıqtı, onıñ menen arasındaki mesafe şu edi. Onıñ adamğa beñzegen, amma çoq daha uzun, eki metr ve bir az bolğan bir mahlûq olğanını kördim. Qalın, küçlü ayaqları ve qolları, bedenge doğrudan-doğru kirgen kibi körüngen büyük bir başı bar edi, çünki hiç boynu yoq edi. Lâkin bedeni acayip edi, çünki derisi yaki yünü yoq kibi, amma omuzlarından aşağı sıq, kül rengi bir buğ kibi, aniq şekilli bulutlar kibi edi. Burunı yakiağzı olğanını körmedim, közleri maña pek büyük tesir etti....... Küçük, yuvarlaq, parlaq közler, porsuqnıñ közleri kibi. Bir an da onıñ, bazıları soñradan meni inandırmağa çalışqanı kibi, bir şeytan yaki başqa bir fena mahlûq olabilecegini oylamadım.... Maña evvelce hiç körülmegen bir hayvan kibi keldi, maña bergen intibaa şu edi! Bu acayip mahlûq yaqınlaşmağa başlağanda, özümni qorçalamaq içün baltanı kötterdim. Ve o zaman uzun bir inilti kibi bir ses çıqarıp yürmekni toqtattı....
+Aslında nasıl yürigenini bilmeyim, çünki ot sebebinden onı körmey edim, sadece tizlerinden yuqarını. Bir az daha toqtap turdı ve ne yapacağımnı körmek içün beklegen kibi doğrudan-doğru maña baqtı. Zannımca menden qorqtı, çünki baltam bar edi ve oña zarar bere bilecegimni añladı. Meniñ ona qarşı hiç bir şeyim yoq edi, amma, eger kelse, eger maña hücüm etse, eki kere oylamağan olur edim ve onı körünmez derecede urğan olur edim.....Bu fikrimni daa bitirmegen edim ki, bütün bedenimden acı bir sançı keçti ve baltanı derhal qolumdan taşladım. Balta meni elektrikke çarpqan kibi edi, amma, günahlarım içün, tutqası ağaçtan olğan bir şey meni nasıl elektrikke çarpa bilir, çünki bıçağına hatta dokunmağan edim. Ve bu daa hiç bir şey degil edi, çünki derhal, onı alıp almaqçı olğanımda, balta öz-özünden qımıldadı, havada kötterildi ve közlerimniñ evvelinde yavaşça yüzgenden soñra, üç metr qadar ilerideki otta toqtadı! O zaman añlañız ki, ben hakiqiy bir qorqunçta edim. Adamlarım tarafına çuvmaq istedim, amma ayaqlarım topraqqa çaqılğan kibi edi, maña hiç bir türlü itaat etmey, qatıp qalğan edi. Ve soñra mahlûq maña tekrar baqtı ve o saniyede meni qapağan bütün dehşetniñ ketkenini hıs ettim ve yüzgenim kibi bir tesir aldım. Tatlı bir uyuşıqlıq meni qapladı ve özüm aqqında hiç bir şey bilmedim......”
+
+## Zaman toqtap qaldı
+
+“Çoq, pek çoq uzaqtan, topraqnıñ derinliginden kelgen kibi körüngen bağırışlarnı işitip uyandım. Közlerimni açtım ve otnıñ içine yığılıp qalğanımnı kördim. Digerleri meni çağıra edi ve özüme biraz daha kelgende, bu yerde olğanımnı cevaplandım.... Olar keldiler ve közlerine inanalmadılar, bu yerden sadece bir qaç daqqa evvel keçkenlerine ant ettiler ve meniñ hiç bir izim yoq edi, men qayerden çıqqan edim? Meni eñ az üç saat qadar aradıqlarını ayttılar, köyge qayttığımızda aqşam edi. Odun keskende sınmasın dep saqlağan kombinezonımnıñ ciybinden saatnı çıqardım ve ne desiñiz? Saat yedi yerine dört köstere edi - üç saat yoq edi, digerleriniñ meni aradığı vaqıt mende toqtap qalğan kibi edi”.
+
+## Añlaşılmaz hastalıq tutuları
+
+Müteakip künlerde, tabiatınen hastalıqqa pek dayanıqlı olğanını ayttı Toader, baş ağırısından, baş aylanmasından ve añlatılğan yorğunlıqtan şikâyet etti. “Men tembel adam degilim, amma daima yatmaq isteyim, hiç bir şey yapqım kelmey edi. Hanımım meni bilgenince, çaylar ve merhemler ile davalağa çalıştı, amma beyhude. Soñunda Bistrița’daki hastaneğe bardım. Doktorlar meni teşkerdiler, tahlillerni yaptılar ve hiç bir hastalığım olmağanını, sadece bir az qansızlıq olğanını tapqanlar, amma onıñ yerine ışınlanmanıñ yeñil alâmetlerini kösterdim! Bunıñ qayerden olğanını bilmey edim ve olar da maña aytalmadılar”.
+
+Ekli fotoğraf, bu vaqialarnıñ olğan yerniñ haritasıdır. Yerleşim kırmızı çizgi ile belgilengen.
+
+![blog-intamplari-stranii-pe-valea-dornei-i 1](/media/blog-intamplari-stranii-pe-valea-dornei-i-1.jpg)
+
+*Menba: [Întâmplări stranii pe Valea Dornei (I)](https://asfan-ozn.blogspot.com/2019/03/intampari-stranii-pe-valea-dornei-i.html) — UFO-OZN blogı.*

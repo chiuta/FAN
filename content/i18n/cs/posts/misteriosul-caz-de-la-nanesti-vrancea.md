@@ -1,0 +1,54 @@
+---
+title: Záhadný případ Nănești–Vrancea
+summary: Večer v sobotu 30. června 2001 se v obci Nănești v okrese Vrancea, asi 40 km od Focșani na silnici spojující Focșani s Galați, objevil neidentifikovaný vzdušný jev typu…
+---
+
+Večer v sobotu 30. června 2001 se v obci Nănești v okrese Vrancea, asi 40 km od Focșani na silnici spojující město Focșani s Galați, objevil neidentifikovaný vzdušný jev neobvyklého typu.
+
+Případ oznámili tisku někteří Bukurešťané, kteří cestovali autem po silnici spojující město Tecuci s Galați, v úrovni obce Liești, asi 8 km daleko, odkud viděli světla nad vesnicí Nănești.
+
+Novináři z „Monitorul de Vrancea“ provedli první šetření následujícího dne společně s místní televizní stanicí a zpráva se objevila v místních novinách, později ji převzal celostátní tisk. Poté na místo odcestoval tým ASFAN ve složení Gheorghe Cohal a Cătălin Bănică. Promluvili si s těmito přímými svědky: Tănăsache Agafiței, důchodce a bývalý učitel rumunštiny ve vsi, jeho žena Elena Agafiței, Costel Stoian, jeho žena Elena Stoian, Dumitru Jujău, obyvatel jiné části vsi, a Ștefan Stoian, otec Costela Stoiana. Odhadovalo se však, že celkový počet svědků mohl být nejméně 50.
+
+Z vedených rozhovorů i z jiných zdrojů vyplynul tento sled událostí: byl sobotní večer, většina vesničanů sledovala velmi oblíbený pořad vysílaný na celostátním kanálu TVR1. Obloha byla zatažená; přes den pršelo a na jihu měl být po fázi úplňku vidět couvající Měsíc. Kolem 22:30 byla přerušena dodávka elektřiny a celá vesnice se ponořila do tmy.
+
+Podle vesničanů byly v předchozím období výpadky proudu velmi vzácné a na velmi krátké doby. Po několika minutách čekání lidé, stále neklidnější, vyšli ven, aby zjistili, zda jsou bez elektřiny i sousední vesnice. Kolem nich bylo všechno v normálu; jen v Nănești nebylo „světlo“, což se těžko vysvětlovalo, protože vesnice je zásobována elektřinou dvěma různými vedeními vysokého napětí přes tři transformátory: dva na vedení od Vulturu a jeden na vedení od Tătărani.
+
+Po vyjití z domů pozorovali svědci nad vesnicí světelný jev spočívající v přítomnosti červené skvrny kulatého tvaru, nepřesně ohraničené, mírně rozptýlené, která se pomalu pohybovala, zastavila se, začala se otáčet kolem své osy a proměnila se v článkovaný prstenec světle žlutého světla; tento prstenec se během otáčení spouštěl k zemi a zvětšoval průměr. Po dosažení blízkosti země, o poloměru 200–300 metrů (podle některých i více), se prstenec začal znovu zvedat, při zachování rotace se zmenšoval, až dosáhl místa, odkud vyšel, a znovu se proměnil v červenou skvrnu nebo objekt. Ten se trochu posunul (nebo, podle některých, zmizel), chvíli setrval, znovu zahájil rotaci, proměnil se v článkovaný prstenec, který klesal, rostl, přiblížil se k zemi a znovu stoupal. Tento cyklus sledovali někteří svědci asi 8–9krát za 45 minut, jiní téměř 20krát. Někteří ze svědků uvádějí, že objekt při rotaci také kolébavě pohyboval, jako loď houpaná vlnami.
+
+Z jiných míst vesnice se jev jevil poněkud odlišně v tom smyslu, že původní objekt byl jako skvrna, jako zevnitř osvětlený mrak, tmavě červené barvy, který se rozprostřel v kruhu do množství čtverců světla, jako oken, sahajících až k zemi, poté se tyto znovu zvedly a shromáždily v místě, odkud vyšly. Když čtverce světla dosáhly úrovně země, měli svědci pocit, že vesnice je obklopena rozptýleným, mlžným světlem, jako mléko. Manželé Agafiței viděli červenou kruhovou skvrnu mizet na obzoru a poté se vracet při každém cyklu klesání a stoupání prstence světla.
+
+Většina svědků se po době pozorování 30–45 minut začala nudit a stáhla se do domů, kolem 23:00–23:30. Jev pokračoval až do půlnoci (podle svědka Ștefana Stoiana, který byl noční hlídač v soukromé olejárně v bezprostřední blízkosti vsi), poté náhle ustal.
+
+Toho večera se v kulturním domě obce konala svatba syna vesničana Ștefana Neculy. Po přerušení elektřiny ve 22:30 všichni čekali, že to dlouho nepotrvá. Ale kolem půlnoci, když se svatebčané chystali jít domů, se kmotr rozhodl jet na rozvodnu do Vulturu s pečenou slepicí a vínem. Tam mu však řekli, že u nich je všechno v pořádku a porucha je pravděpodobně ve Focșani, takže ať jedou tam.
+
+Dodávka elektřiny se vrátila kolem 2. hodiny ráno, spontánně, bez jakéhokoli dalšího zásahu. Za těchto okolností svatba pokračovala a hosté se už příčinou výpadku proudu nezajímali.
+
+Při následném kontaktování společnosti Renel, distributora elektřiny, se ukázalo, že v jejích úředních záznamech nejsou pro onu noc v oblasti Nănești zaznamenány žádné poruchy ani zásahy. Místní však říkají, že lidé z Renelu prý druhý den transformátory zkontrolovali a u jednoho našli zuhelnatělého čápa a vinili jej, ale pokud je známo, čápi v noci nelétají, a otázka zní, proč selhaly všechny tři transformátory? A proč se všechny samy zotavily po přerušení trvajícím tři a půl hodiny?
+
+Celkový pocit byl pocit dojetí a úžasu, ale zároveň zvědavosti; svědci se nezdráhali vyprávět ostatním, včetně týmu ASFAN, o zážitcích, které prožili. Nebyly žádné pocity strachu ani zdrženlivosti, jeden ze svědků se dokonce pokoušel baterkou signalizovat k obloze. Nebyly pořízeny žádné fotografie ani videozáznamy. Později se někteří svědci snažili najít podobné snímky v odborné literatuře, dokonce na internetu, aby je mohli porovnat, najít shody nebo vysvětlení.
+
+Je třeba také poznamenat, že v tomto případě neexistuje prototyp jevu v tom smyslu, že nemůže být řeč o hromadné nákaze nebo psychóze; každý svědek nebo skupina svědků viděli jev nezávisle, s určitými rozdíly v detailech, a každý vysvětluje, co viděl, mírně odlišně, čímž dokazují, že se předem nedomluvili a zároveň jednají v dobré víře.
+
+Z několika důvodů nebylo vyšetřování z roku 2001 považováno za uzavřené: nebyli identifikováni a vyslechnuti všichni svědci, kteří jev sledovali; stále existují nezodpovězené otázky a věci k objasnění týkající se výskytu podobných jevů v oblasti Nănești před lety, které však dosud nebyly zkoumány; není známo stanovisko místních úřadů k události. Může existovat i možná souvislost s dalšími případy v oblasti (Cerțești, oblast Karpatského oblouku apod.). Elena Agafiței zmínila, že podivné světelné jevy byly viděny i v jiných vesnicích okresu Vrancea. V Tulnici-Coza je vidět pravidelně a lidé si sednou jako na představení, když „světla“ proplouvají.
+
+Případ byl znovu otevřen v roce 2012, když se společnost „Pioneer Productions“ ze Spojeného království rozhodla zařadit tento incident do seriálu nazvaného „UFO Europe: Untold Stories“ (v rumunské verzi „Extratereștrii în Europa“), který byl skutečně odvysílán v letech 2012 a 2013 na kanálu National Geographic. Za tím účelem podnikl tým „Pioneer Productions“ spolu se čtyřmi lidmi z ASFAN dne 17. června 2012 výjezd do Nănești.
+
+Po setkání se starostou obce byly vedeny rozhovory s některými ze svědků.
+
+Profesor Tănăsache Agafiței se nechal vyslechnout jen s obtížemi a říkal, že nechce, aby lidé ve vsi říkali, že se o takové jevy zajímá. Nakonec souhlasil, protože chápal, že propagace Nănești a implicitně Rumunska v zahraničí je dobrá věc, z níž budeme mít všichni něco získat. Jeho žena se divila, jak se můžeme o ten jev po téměř 11 letech ještě zajímat, během nichž se jich nikdo na neobvyklý jev UFO neptal.
+
+Tănăsache Agafiței si připomněl, že jev trval velmi dlouho, začal kolem 22:30 a pokračoval až hluboko po 1. hodině ráno. Jev nebyl doprovázen žádným hlukem a ten „obláček“ neboli „koule“ ve výšce asi 500–700 metrů vytvářel světelný kruh o průměru asi 200–300 metrů, který se otáčel velmi vysokou rychlostí. Když se ho ten světelný kruh dotkl, užaslý se rozhodl probudit i svou ženu, aby jev mohli vidět společně. Vyděšená v první chvíli ho chytila za paži ze strachu, že by světlo mohlo unést jejího muže. Kruh světla vytvářený „koulí“ měl cyklus klesání k Zemi a zpět asi 10–15–20 minut.
+
+Profesor si vzpomíná, že nedávno viděl na obloze s trochou mlhy či oblačnosti jev jako diskotékový reflektor, ale ten se žádným způsobem nepodobal jevu pozorovanému 30. června 2001. Mnohé mu není jasné ani po 11 letech a vyjadřuje lítost, že nikdo z místních neměl větší iniciativu vyslechnout co nejvíce lidí, aby výpovědi mohly být co nejlépe zachovány, když byly tehdy čerstvé.
+
+Steluța Necula, nevěsta, jejíž svatba byla narušena, spolu s matkou vyprávěla, že zprvu si mysleli, že výpadek proudu je žert nebo něčí zlomyslnost, ale když tma trvala a spatřili i světelný jev, uvědomili si, že jde o něco jiného.
+
+Je možné, že svatebčané jev viděli, ale nikdo nedal najevo, že by měl co vyprávět, kromě sousedů Ștefana Costela a Florenții. Paní Florența litovala, že tehdy nemohli natáčet ani fotografovat; na své fotoaparáty si vzpomněli příliš pozdě. Oba manželé se shodují, že světelný projev trval od asi 22:30 do asi 24:00–24:15. Podali podobný popis: kruh světla o průměru 200–300 metrů byl velmi jasný, nacházel se v ne příliš velké výšce, ale když klesal, nedotýkal se země. Ten kruh světla se opakovaně rozevíral a stahoval, poté odešel a vrátil se. Světlo se zdálo článkované, jako malé čtverečky. Úplný cyklus rozevření a stažení tohoto světelného kruhu trval asi 5–10 minut.
+
+Ștefan Costel odhadoval, že zářící objekt – podle jeho názoru stříbřitě bílé barvy – byl pozorován více než 1 hodinu 30 minut, během nichž proběhlo několik cyklů objektu a článkovaného kruhu světla. Oba manželé si také pamatují, že před 3 měsíci pozorovali jednoho večera na obloze světlo, které se pohybovalo poblíž vsi, pak se vzdálilo k jiné vesnici a poté se vrátilo, v naprostém tichu.
+
+Dumitru Jujău řekl těm, kdo přijeli natáčet, že když vypadl proud, byl v herně stolního tenisu ve vsi. Když odtud odcházel na kole, dorazil domů asi ve 23:00. Pozoroval „červenou kouli“ v elevaci asi 45 stupňů, která stále rostla, jak se blížila, obalená mrakem, a přiblížila se k jeho domu. Z „koule“ se rozevřely stovky svislých oken světla ve tvaru obdélníků, šikmo k zemi. Později se okna světla stáhla a po několika minutách se znovu rozevřela. Jev pozoroval Jujău téměř 2 hodiny, během nichž se stále ptal, co to může být a zda to opravdu potrvá celou noc.
+
+Pan Jujău pozoroval jev z blízkosti středu vsi, ve směru S–SZ. Z místa, odkud se díval, se okna světla nedotýkala země, neotáčela se, ale měla cyklus stahování a rozevírání asi několik minut. „Koule“ byla téměř červená s nádechem do žluta a paprsky světla měly světle červenožlutou barvu. Podle jeho názoru se okna světla rozevírala ve tvaru vějíře, a ne kolem dokola „koule“, jak je pozorovali jiní vesničané, a celý cyklus rozevření a stažení trval asi 30 minut, přičemž byl svědkem asi 4–5 cyklů. Když se okna světla rozevřela, „koule“ zmizela, pak když se okna stáhla, „koule“ se znovu objevila. Na požádání nakreslil výkres, který je ve spisu ASFAN. Výšku „koule“ odhadl na více než 1 000 metrů a popsaný vějíř mohl dosahovat i do 1 000 metrů.
+
+ Materiál připravili George Cohal, Cătălin Bănică a Dan Farcaș
