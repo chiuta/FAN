@@ -1,0 +1,46 @@
+---
+title: Dois jovens de Vaslui afirmam ter visto com os próprios olhos um disco voador afundar-se nas águas do Prut
+summary: Muitas vezes, as visitas à Terra dos misteriosos OVNIs passam despercebidas, pois os extraterrestres escolhem caminhos tortuosos, lugares não pisados, e parecem não querer encontrar-se com os terrestres. Mostram-se de noite, nos arredores das aldeias ou sobre lagoas e lagos…
+---
+
+Muitas vezes, as visitas à Terra dos misteriosos OVNIs passam despercebidas, pois os extraterrestres escolhem caminhos tortuosos, lugares não pisados, e parecem não querer encontrar-se com os terrestres. Mostram-se de noite, nos arredores das aldeias ou sobre lagoas e lagos, voando suavemente pelo ar, tal como diziam os velhos que faziam as ielele. Muitas vezes, não se podem apresentar provas, pois quem poderia provar que uma bola de fogo vista a cruzar o céu durante alguns segundos era, de facto, um OVNI. Há, porém, casos em que essas provas existem, sendo os efeitos produzidos pela visita dos discos voadores impossíveis de atribuir a causas naturais ou à tecnologia terrestre. O caso ocorrido na Moldávia oriental, em que dois jovens viram um desses objetos voadores não identificados afundar-se nas águas plácidas do Prut, é, cremos, revelador a este respeito.
+
+O caso que se segue consta do arquivo da ASFAN, num dossiê (2001), recebido do professor Calin Turcu.
+
+A observação teve lugar em setembro de 2001, antes do início das aulas.
+Vădeni é uma aldeia isolada, a cerca de 50 km a leste de Bârlad. Numa das noites de setembro, Gabi Ionescu e Dan Simion, ambos alunos de um liceu de Bârlad, passavam o último fim de semana antes do início das aulas ocupados com a sua paixão, a pesca. «Havia lua cheia, que nos deixava ver o Prut como na palma da mão, tanto mais que o luar se refletia na água!», diz Gabi Ionescu. Os dois lançaram as canas à água, esperando pacientemente que algo mordesse. A certa altura, Simion, aborrecido por não apanhar nada, foi umas dezenas de metros rio acima, para uma reentrância que a água fazia na margem, rodeada de salgueiros, que ele sabia ser um bom local de pesca.
+
+## O sol da meia-noite
+
+«Vi-o partir, até me ri dele, dizendo-lhe para não tirar todo o peixe do Prut, para deixar alguns também para mim, e ele acendeu um cigarro e foi-se embora. Começaram a juntar-se nuvens no céu e depressa a Lua deixou de se ver, engolida pela escuridão. Era já uma escuridão que se cortava à faca, não há outra maneira de o dizer. Já não via o Dan de todo, embora ele não estivesse a mais de 30 metros de mim.
+A pesca ia mesmo bastante mal e levantara-se um pouco de vento que me dava arrepios. Agachei-me como pude junto a um salgueiro e fiquei à espera de que a cana puxasse. Então vi aparecer uma luz avermelhada do outro lado do Prut, na margem da Bessarábia. Levantei-me para ver melhor e, por um momento, tive a impressão de que o sol estava a nascer, embora fosse meia-noite!
+Chamei o Dan, também ele a tinha visto e perguntava-se o que podia ser. Veio ter comigo, deixando os aparelhos de pesca na água, e trocámos opiniões sobre o que diabo seria aquilo.»
+«Por cima era redondo, como a cúpula de um circo!»
+«Parecia redondo, avermelhado, e deslocava-se pelo céu segundo uma curva, como um arco-íris, explicou Dan Simion. Só quando se aproximou de nós, isto é, a cerca de um quilómetro, percebemos que era um objeto voador, em forma de disco. Por cima era redondo, como a cúpula de uma tenda de circo, e parecia girar em torno do seu eixo enquanto se movia. Digo isto porque o objeto tinha uma faixa de luzes laranja, amarelas e verdes à volta da borda, que rodavam, isto é, via-se que desapareciam umas após outras, como num carrossel». Quanto ao tamanho, os jovens afirmam que o disco tinha dimensões consideráveis.
+«Acho que era maior do que um camião TIR, quer dizer, em comprimento, em altura não parecia ter mais de cinco ou seis metros», estima Gabi Ionescu.
+
+## O disco inclinou-se para um lado e caiu no rio
+
+Chegado a um ponto sobre o Prut a menos de 300 metros das duas testemunhas, o disco voador parou o seu movimento pelo céu, mas continuou a rodar. «Não sei porquê, mas deu-me a impressão de que essa rotação lhe assegurava a propulsão. Depois vi-o tão bem quanto era possível e creio que nunca esquecerei aquela visão enquanto viver. Na altura tive muito medo e o Dan também não se sentia à vontade, embora fizesse de corajoso, mas agora quase desejava poder viver esse medo outra vez....Era algo de aterrador e, ao mesmo tempo, fascinante».
+Quanto à constituição do misterioso engenho, eis a descrição de Dan Simion: «Parecia feito de um metal brilhante, como o aço inoxidável, e estava coberto ao longo das bordas por uma espécie de refletores coloridos, como lhe disse, laranja, amarelos e verdes. No momento em que esses refletores pararam e ele deixou de girar, o disco voador inclinou-se para um lado e, com um silvo como o da nortada de inverno, dirigiu-se a toda a velocidade para o rio, mergulhando nas ondas!»
+
+## Das profundezas, a água fervia
+
+Ficando sem fala perante este desenrolar alucinante dos factos, os jovens permaneceram na margem do Prut, para ver o que mais iria acontecer. «No início, não se ouviu nada, mas, passados alguns segundos, no meio do rio a água começou a borbulhar, como se fervesse. O ruído ouvia-se muito alto, dir-se-ia que havia ali uma panela enorme, sob pressão.....O Dan teve coragem e meteu a mão na água: estava morna......<<Olha, homem, a água aqueceu! Aquilo deve ter explodido lá dentro!>>, lembro-me de ele dizer, e perguntou-me o que devíamos fazer. Eu era da opinião de que devíamos voltar para casa e não contar a ninguém o que tínhamos visto. Ficámos ainda mais alguns minutos, na esperança de que acontecesse alguma coisa, mas não houve mais nada....
+A água deixou de borbulhar e fez-se silêncio, mas um silêncio estranho, já nem o canto de um grilo se ouvia. Assustados, juntámos as nossas coisas e partimos para casa, dizendo que, se ficássemos mais tempo, quem sabe o que nos poderia acontecer, porque o que se passava ali não era limpo....»
+Os cães foram tomados por uma agitação invulgar
+«quando entrámos na aldeia, para nossa surpresa, todos os cães estavam agitados e ladravam freneticamente, dir-se-ia que vinham aí lobos em pleno inverno, diz Dan Simion. Separámo-nos no caminho e entrei no quintal. O nosso cão, o Rex, esforçava-se por partir a corrente, saltava, e a minha presença não parecia acalmá-lo. Fui ter com ele, fiz-lhe festas e reparei que tremia como varas verdes. Provavelmente, pensei, os cães tinham sentido a aproximação daquele objeto estranho como um perigo e tentavam alertar as pessoas, que continuavam a dormir tranquilamente.»
+
+## «Os peixes estavam cozidos a tal ponto que a carne se desprendia dos ossos!»
+
+No dia seguinte, domingo, encontraram-se e, como se tivessem combinado de antemão, propuseram ir ao Prut, para ver o que mais tinha acontecido.
+«Chegámos exatamente ao sítio onde tínhamos estado na noite anterior, ainda se viam as nossas pegadas na areia molhada, sinal de que ninguém passara por ali desde então. O rio corria calmamente e só um sopro de vento encrespava a água de vez em quando. Tudo parecia em ordem, mas a certa altura reparei, diz Gabi Ionescu, num cão vadio que comia avidamente alguma coisa mesmo na margem, a uns 50 metros rio abaixo. Fomos lá e não foi pequeno o nosso espanto ao ver, ao longo de vários metros, uma multidão de peixes mortos, trazidos para a margem pelas ondas. Estavam brancos, completamente brancos, e quando peguei num com um pau e o arrastei pela areia, percebemos que estava cozido de tal maneira que a carne se desprendia dos ossos. O Dan queria provar um bocado da carne de um peixe, para ver como era, mas eu impedi-o, dizendo-lhe que podia estar envenenado! Observámos, no entanto, o cão vadio que tinha comido e que continuava a rondar-nos. Estava bem, embora creia que comeu daqueles peixes mortos até quase rebentar!»
+
+## Acidente ou ato deliberado?
+
+«Tenho a certeza de que o fenómeno se deveu ao misterioso engenho que se afundou no Prut, mas gostaria muito de saber o que aconteceu a esse disco voador. A minha opinião é que saiu da água depois de se afundar nas profundezas, não parecia ter-se despenhado, isto é, a sua entrada na água certamente não se deveu a um acidente», é a opinião do jovem. Mas o amigo Dan contradiz-o. Sustenta que o OVNI se despenhou por causa de uma avaria. «porque caiu de repente demais, em mergulho, como um avião que entra em parafuso», e provavelmente, acredita o liceal, preferiu afundar-se no Prut a cair sobre a aldeia.
+Curiosamente, segundo afirmam os dois, nos dias seguintes vários aldeões notaram, embora o céu estivesse nublado e não se visse vestígio da Lua, uma estranha luminosidade a surgir das águas do Prut, uma luminosidade que não parecia vir de fora, mas das próprias profundezas.....
+
+![blog-doi-tineri-vasluieni-sustin-ca-au-vazut-cu-ochii-lor-cum-o-farfurie-zb 1](/media/blog-doi-tineri-vasluieni-sustin-ca-au-vazut-cu-ochii-lor-cum-o-farfurie-zb-1.jpg)
+
+*Fonte: [Doi tineri vasluieni susțin ca au văzut cu ochii lor cum o farfurie zburătoare s-a scufundat în apele Prutului](https://asfan-ozn.blogspot.com/2019/02/doi-tineri-vasluieni-sustin-ca-au-vazut.html) — o blogue UFO-OZN.*
