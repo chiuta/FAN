@@ -1,0 +1,8 @@
+---
+title: "Knjiga: La hotarele posibilului (Na granicama mogućeg) (Alecu Marciuc)"
+summary: Knjiga Alecua Marciuca „La hotarele posibilului“, objavljena u ljeto 2017. kod Tracus Arte, posvećena je fenomenu NLO-a i sadrži poznate slučajeve, intervjue i komentare kozmonauta Dumitrua Prunariua.
+---
+
+U ljeto 2017. kod nakladnika Tracus Arte pojavila se knjiga „La hotarele posibilului“ (Na granicama mogućeg), posvećena fenomenu NLO-a. Napisao ju je Alecu Marciuc, jedan od rijetkih dobro upućenih autora s nekoliko desetljeća djelovanja na tom području. Radijski producent, Alecu Marciuc bio je glasnogovornik Udruge za proučavanje neidentificiranih zrakoplovno-svemirskih pojava (ASFAN) i jedan od pet članova njezina prvog Upravnog odbora. Nekoliko je godina Alecu Marciuc bio glavni izvor informacija udruge o fenomenu NLO-a na prostoru bivšeg Sovjetskog Saveza. U svojoj knjizi čitatelj će naći mozaik poznatih slučajeva NLO-a iz cijelog svijeta, malo poznate pojedinosti iz pozadine, kao i opsežne intervjue s osobnostima koje su imale ili imaju što reći na tom području: Ion Hobana, Călin Turcu, Florin Gheorghiță, Emil Străinu itd. Poseban doprinos sadržaju knjige daju komentari kozmonauta Dumitrua Dorina Prunariua, uključujući one iz svibnja 2017. na poleđini knjige. Dobro upućen rumunjski čitatelj osobito će cijeniti slučajeve s bivšeg sovjetskog područja, koje Marciuc vrlo dobro poznaje, a većina ih je ovdje malo poznata.
+
+*Izvor: [Knjiga: La hotarele posibilului (Na granicama mogućeg) (Alecu Marciuc)](https://asfanufo.ro/index.php/evenimente/273-alecu-marciuc-la-hotarele-posibilului) — ASFAN-România.*

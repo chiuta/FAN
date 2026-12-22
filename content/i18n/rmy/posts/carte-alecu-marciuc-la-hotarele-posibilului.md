@@ -1,0 +1,8 @@
+---
+title: "Chhib: La hotarele posibilului (At the Borders of the Possible) (Alecu Marciuc)"
+summary: I chhib e Alecu Marciuc-oski „La hotarele posibilului”, publikisardi ando nilaj 2017 katar o Tracus Arte, si dini e UFO fenomenoske thaj kuprinđel khanđine cazurja, interviuri thaj komentarja e kosmonautosko Dumitru Prunariu.
+---
+
+Ando nilaj 2017, katar o editura Tracus Arte, avilas i chhib „La hotarele posibilului” (At the Borders of the Possible), dini e UFO fenomenoske. Pisardi sas katar o Alecu Marciuc, jek katar e cikne informimo autorja e nesavo decenijengo buti ande kado domeno. Radio producento, o Alecu Marciuc sas portparolo e Asociaciako vash o Studio e Neidentifikime Aerospacijalone Fenomenengo (ASFAN) thaj jek katar e pandž membrura e lakre jekhto Konduceske Komitetosko. Nesave berša, o Alecu Marciuc sas o kreso izvori e asociaciako pal o UFO fenomeno ande o than e purane Sovietone Union. Ande lesko chhib, o genno arakhel jek mozaiko katar khanđine UFO cazurja katar sa i lumja, cikne džanle detaliurja katar palal e kulise, sar ani substantsialo interviuri e personalitatenca save sas vaj si len varesavo te phenel ande kado domeno: o Ion Hobana, o Călin Turcu, o Florin Gheorghiță, o Emil Străinu thaj aver. Jek specialo kontribucia ko substanca e chibake si dini katar e komentarja e kosmonautosko Dumitru Dorin Prunariu, ani odola katar maj 2017, pe i palutni koperta e chibake. O mištes informimo romanikano genno but chinel e cazurja katar i ex-sovietikani zona, save o Marciuc džanel but mištes, but katar lende cikno ratime kathe.
+
+*Izvori: [Chhib: La hotarele posibilului (At the Borders of the Possible) (Alecu Marciuc)](https://asfanufo.ro/index.php/evenimente/273-alecu-marciuc-la-hotarele-posibilului) — ASFAN-România.*

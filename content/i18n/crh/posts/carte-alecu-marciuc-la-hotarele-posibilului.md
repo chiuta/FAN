@@ -1,0 +1,8 @@
+---
+title: "Kitap: La hotarele posibilului (İmkânnıñ serhedlerinde) (Alecu Marciuc)"
+summary: Alecu Marciuc’nıñ 2017 senesi yazında Tracus Arte tarafından neşir etilgen “La hotarele posibilului” kitabı UFO ğadisesine bağışlana ve meşhur vaqialarnı, söhbetlerni ve kosmonavt Dumitru Prunariu’nıñ şerhlerini ihtiva ete.
+---
+
+2017 senesi yazında, Tracus Arte neşriyatından, UFO ğadisesine bağışlanğan “La hotarele posibilului” (İmkânnıñ serhedlerinde) kitabı çıqtı. Onı bu saada bir qaç on sene faaliyeti olğan az sayıdaki yahşı malümatlı müelliflerden biri olğan Alecu Marciuc yazdı. Radio prodüser Alecu Marciuc Bilinmegen Aerokosmik Ğadiselerni Tedqiq Etüv Cemiyetiniñ (ASFAN) sözcüsi ve onıñ ilk İdare Kurulınıñ beş azasından biri edi. Bir qaç sene devamında Alecu Marciuc cemiyetniñ evelki Sovet Birligi mıntaqasındaki UFO ğadisesi aqqında baş malümat menbası edi. Kitapta oquyıcı bütün dünyadan meşhur UFO vaqialarınıñ mozaikasını, perde artından az belli teferruatlarnı, ve de bu sahada aytacaq bir şeyi olğan ya da olğan şahıslar ile esaslı söhbetlerni tapacaq: Ion Hobana, Călin Turcu, Florin Gheorghiță, Emil Străinu ve ilâhre. Kitapnıñ mazmunına hususiy hisse kosmonavt Dumitru Dorin Prunariu’nıñ şerhleri, o cümleden kitapnıñ arqa qapağındaki 2017 senesi mayıs ayınıñ şerhleri, ile qoşula. Yahşı malümatlı rumen oquyıcı ayniqsa Marciuc’nıñ pek yahşı bilgen, burada çoq qısmı az yayılğan evelki Sovet mıntaqasındaki vaqialarnı qıymetlendirecek.
+
+*Menba: [Kitap: La hotarele posibilului (İmkânnıñ serhedlerinde) (Alecu Marciuc)](https://asfanufo.ro/index.php/evenimente/273-alecu-marciuc-la-hotarele-posibilului) — ASFAN-România.*

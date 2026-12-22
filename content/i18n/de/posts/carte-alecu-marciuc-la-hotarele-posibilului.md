@@ -1,0 +1,8 @@
+---
+title: "Buch: La hotarele posibilului (An den Grenzen des Möglichen) (Alecu Marciuc)"
+summary: Alecu Marciucs im Sommer 2017 bei Tracus Arte erschienenes Buch „La hotarele posibilului“ ist dem UFO-Phänomen gewidmet und enthält berühmte Fälle, Interviews und Kommentare des Kosmonauten Dumitru Prunariu.
+---
+
+Im Sommer 2017 erschien im Verlag Tracus Arte das dem UFO-Phänomen gewidmete Buch „La hotarele posibilului“ (An den Grenzen des Möglichen). Es wurde von Alecu Marciuc geschrieben, einem der wenigen gut informierten Autoren mit mehreren Jahrzehnten Tätigkeit auf diesem Gebiet. Alecu Marciuc, Radioproduzent, war Sprecher der Vereinigung für das Studium unidentifizierter Luft- und Raumfahrtphänomene (ASFAN) und eines der fünf Mitglieder ihres ersten Leitungsausschusses. Mehrere Jahre lang war Alecu Marciuc die wichtigste Informationsquelle der Vereinigung über das UFO-Phänomen im Raum der ehemaligen Sowjetunion. In seinem Buch findet der Leser ein Mosaik berühmter UFO-Fälle aus aller Welt, wenig bekannte Details hinter den Kulissen sowie ausführliche Interviews mit Persönlichkeiten, die auf diesem Gebiet etwas zu sagen hatten oder haben: Ion Hobana, Călin Turcu, Florin Gheorghiță, Emil Străinu usw. Einen besonderen Beitrag zum Gehalt des Buches leisten die Kommentare des Kosmonauten Dumitru Dorin Prunariu, darunter jene vom Mai 2017 auf dem Rückumschlag des Buches. Der gut informierte rumänische Leser wird besonders die Fälle aus dem ehemals sowjetischen Raum schätzen, den Marciuc sehr gut kennt und deren meiste hier wenig verbreitet sind.
+
+*Quelle: [Buch: La hotarele posibilului (An den Grenzen des Möglichen) (Alecu Marciuc)](https://asfanufo.ro/index.php/evenimente/273-alecu-marciuc-la-hotarele-posibilului) — ASFAN-România.*
