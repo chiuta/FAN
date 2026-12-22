@@ -1,0 +1,10 @@
+---
+title: 1968.07.20 – O humanoide ko ushtimos le vesheski (Cluj-Napoca)
+summary: Shtar humanoide le shere sar le shunengere, dikhle le dyurbinenca, sas pokrime le „zvonosko parashutenca” pala so jek surro balono mukhlas sfere.
+---
+
+Cazo katar e „Enciklopedia le Dikhlimatengi ando Romania” le Călin N. Turcu, f. 35, shukar dokumentuimo. Ko 20 iulie 1968, pashe ko 11:00, o A.S. thaj leski romni V.S., ando Valea Bongarului (pashe o Cluj-Napoca), dikhle le dyurbinenca Zeiss 8x30, pe e kriva ko ushtimos le Veshesko Popilor, 250-300 m dur, shtar humanoide zhivotna: duj ashte, le dumenca karing e dikhne, rodinas o ujalo ayer; jek zhuvdo ko dumo sar te lela kham; thaj o maj pashutno zhalas nervozno le sigo krokurenca, le vasta palal, pe jek drom le 30-40 m, le dyes pherdimata.
+
+Pala sar pandzh minute avilas ando ayer jek baro surro balono, cini ando forma jekhe parake, so zhalas katar o Apusos karing o Rasaritos sar 100 m opral o vesh, 20-25 m diametro, ko 50-60 km/h. Opral o than kaj mayinas e humanoide, mukhlas trin bare sfere (5-6 m) pe jek vertikalno drom thaj nov cine (2-3 m) pe jek parabolikano drom; e sfere ashile na dikhle ando mashkaro le dromesko, sar vi o balono. E humanoide vazdile e vasta, thaj jek sort parno parashuto ande forma jekhe zvonosko pokrisardas sakones katar o shero dji ko mashkaro le truposko; pala deshe sekunde, o shtar „parashuto-manusha” ushtile cini, ashindoj maj diffuze, thaj garuvile nesave metre opral e phuv.
+
+E humanoide sas cine (1,30-1,40 m), zoralo, le cine punre thaj le shukar barde muski, le tamna lalutni-kafeya morti, jek relativo baro shero le jekhe shunesko khorkhoro, thaj cine bala. O A.S. kerdas jek fotografia, bi rezultato vash e distantsa thaj kaj na sas les telefoto lenza. O cherchinitoro Adrian Pătruț avilas ko than ko 15 mai 1977 le duj martorenca thaj thodas kaj o than sas kodo (250-300 m karing o NNE, sar 100 m diferentsa le nivelosko, pashe 2,5 km NW katar o ushtimos le forosko thaj 7 km katar o mashkaro). Le 8x bariyalimasa le dyurbinenca, e dikhli distantsa sas 30-40 m.

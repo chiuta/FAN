@@ -1,0 +1,9 @@
+---
+title: 150605 Sighetu Marmatiei
+summary: Unser Korrespondent Ioan Dorel Bizeu berichtet von einer UFO-Erscheinung in Sighetu Marmației am 5. Juni 2015 zwischen 23:30 Uhr und Mitternacht. Er war mit seinem Nachbarn A.V. und dessen Tochter D. auf der Straße, in Sighetu Marmației…
+---
+
+Unser Korrespondent Ioan Dorel Bizeu berichtet von einer UFO-Erscheinung, die sich am 5. Juni 2015 zwischen 23:30 und 24:00 Uhr in Sighetu Marmației ereignete.
+Er war mit seinem Nachbarn A.V. und dessen Tochter D. auf der Straße, in Sighetu Marmației, im Viertel Cămara, zwischen der Strada Muncitorilor und der Strada Progresului, etwa 25 Meter westlich der Strada Muncitorilor. Alle drei sahen am Himmel, in 10–15 Metern Höhe, ein seltsames Phänomen. Es waren zwei konzentrische Kreise aus unregelmäßig angeordneten Lichtern, waagerecht, mit einem Durchmesser von etwa 30 Metern. Der mittlere Kreis bestand aus kleineren Lichtern, die sich etwas schneller bewegten, während der größere Kreis aus Lichtern von geschätzt etwa 50 cm bestand, die im Abstand von einer Sekunde aufeinander folgten. Die Zeugen riefen einige Nachbarn sowie die Frau des Korrespondenten herbei. Das Phänomen wiederholte sich etwa 100 Meter weiter. Er versuchte, es mit seinem Telefon (8 Megapixel) zu filmen, aber auf der Aufnahme ist nichts zu sehen.
+
+ Am zweiten Abend warteten sie darauf, dass sich das Phänomen wiederholte, da sie dachten, es könnte eine Laserprojektion gewesen sein, sahen aber nur gegen 23:00 Uhr ein Licht mit anderen kleineren Lichtern darum herum, in etwa 3 km Höhe. Die Erscheinung überquerte den Himmel von einem Horizont zum anderen in etwas mehr als 2 Minuten. Auch dieser Aspekt gab mir zu denken. Die Frau des Zeugen bietet eine mystische Erklärung der Beobachtungen an, angesichts des als „engelhaft“ beschriebenen Charakters der Erscheinung.

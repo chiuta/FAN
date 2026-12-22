@@ -1,0 +1,8 @@
+---
+title: 2011.10.11 – OVNIS “juguetones” en Târgoviște
+summary: Tres objetos (dos pequeños discoidales y uno grande trapezoidal con una cúpula) intercambiaron luces de colores durante 15-18 minutos.
+---
+
+Testigo: Camelia Ilie (nombre falso), 44 años, jefa de oficina. El 11 de octubre de 2011, hacia las 4:20, desde el segundo piso de un bloque de viviendas, vio hacia el sur-suroeste, a unos 45° de altura, dos pequeños objetos brillantes (de un blanco resplandeciente), cuyo lento movimiento constató tomando como referencia la luna llena. Un sonido como de turbina hidroeléctrica, con eco, la hizo abrir la ventana. Al cabo de un minuto apareció un tercer objeto, mucho más grande; entre ellos comenzó un juego de luces: uno “daba el tono” con un color y los otros respondían por turnos (amarillo, verde, índigo, azul, rojo, violeta, blanco). La formación cruzó lentamente el cielo hacia el este y pasó sobre el bloque; ella captó imágenes y un breve vídeo con su teléfono.
+
+Uno de los objetos pequeños era un disco con luces intermitentes en los bordes; el grande era un trapecio con el lado largo hacia arriba, con una cúpula y una luz intermitente en lo alto, rectángulos intensamente iluminados a intervalos iguales y algo parecido a niebla o vapor debajo. El fenómeno duró 15-18 minutos; la testigo permaneció agitada, con un leve dolor de cabeza durante todo el día. En mayo de 2010, desde el mismo lugar, había visto un punto de luz difusa del que se desprendieron otros tres que giraron en torno al central durante unos 60 segundos. Se describe a sí misma como una “Tomás incrédulo” y aficionada a la astronomía.

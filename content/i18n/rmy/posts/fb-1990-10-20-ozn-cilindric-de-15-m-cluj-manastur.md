@@ -1,0 +1,10 @@
+---
+title: 1990.10.20 – Duj cilindre opral 15 m lungo angla o balkono, Cluj-Mănăștur
+summary: Jek pensionarimo mekhaniko le lokomotivengo dikhlas katar o 8-to etaj duj bi-zumzetne cilindrikane obiekte le „sticlake jakha”; cazo katar „They Are Here” (vol. II) le Timothy Good, f. 93.
+---
+
+O cazo si ando „They Are Here”, vol. II, le Timothy Good, f. 93 (prevodo vi ando romanyi chib). O gazeta andar o Cluj „Adevărul liber” kerdas jek cini artikolo pa jek nevo UFO aparitsia; e reportera Monica Ghet katar e revista „Ecranul”, ando angleruptipe le Dr Savel Cheptea (lektoro ko Universitate le Cluj), inregistrisardas e deklaratsii le martoreske Ion Baghiu, pensionarimo mekhaniko le lokomotivengo.
+
+O martoro: ando rat katar 20/21 octombrie, pashe ko 2:30, katar e fereastra le kuhniyako dikhlas opral o gav Mănăștur, ko 2.000-3.000 m, sar biš cine galbene lumini ande jek round kontura thaj jek maj bari sursa ko tele, so mukhelas avri la bilaske, jek zoralo orange rayo. Dikhlas dji ko 4 e sastipasko; leski maj baro shey thaj e pashutni opral, Aurora Balaj, dikhle vi lenge o fenomeno. Pala 3:00, maj pashe o blok, duj nilutne thaj violete lumini sar fluorescentne tuburi bichhalde duj konuri le luminake karing e phuv nesave minute.
+
+Pala 4:00 jek but baro cilindrikano obiekto nakhlas cini thaj bi-zumzeteski paše lesko balkono ko ohto etaj: kalo-lalo, bi lumini, opral 15 m lungo, 3-4 m diametro, le jek vertikalno ushtaripe sar 70 cm shiro ko anglo kokalo, le shov „sticlake jakha” sar kale lenzi sar 10 cm sako, thaj shtar kale fereshti le kale ramenca. Ashilas pashe o balkono sar duj minute, pala kodo irisardas pe, kolbarindoj cini, thaj garuvilas. Pala kodo avilas jek dujto cilindro le jekhe bariyalimasa, parno-zelenyo, bi fereshti, le shtar tuburi sar le TV kamerengere lenzi so pherenas cini; achelas oblik ko 45°, thaj vi kodo irisardas pe. Ando agor, ko 5:20, o martoro dikhlas shov lumini so zhalas dur cini karing o Shilalo karing o vesh Baciu. Na daralas numa na shartisardas te nikliyel ko balkono.

@@ -1,0 +1,8 @@
+---
+title: 150900 Piața Presei
+summary: Mihai Raciu, 40 anni, ingegnere edile, un giorno dell’inizio di settembre 2015, alle 15:00, stava uscendo dal Parco Herăstrău in direzione di Piața Presei, a Bucarest. Proprio sopra il palazzo “torre” sulla sinistra, da…
+---
+
+Mihai Raciu, 40 anni, ingegnere edile, un giorno dell’inizio di settembre 2015, alle 15:00, stava uscendo dal Parco Herăstrău in direzione di Piața Presei, a Bucarest. Proprio sopra il palazzo “torre” sulla sinistra, uno dei due davanti al padiglione Romexpo (cioè verso ovest-sud-ovest), ha visto, a occhio nudo, qualcosa di argenteo che brillava al sole, con la forma e le dimensioni di una “fusoliera” d’aereo, come un’ellisse sottile e allungata.
+Si trovava a una quota “media” e si spostava verso sinistra. Dopo al massimo 5–6 secondi è svanito bruscamente, semplicemente, completamente. Il cielo era assolutamente sereno (azzurro), essendo una giornata di sole e calda. Fino ad allora l’“oggetto” volante era stato chiaramente visibile, brillando al sole, ed è per questo che il testimone è rimasto sbalordito quando si è accorto della scomparsa. Ha aspettato qualche minuto, sperando di rivederlo, ma non è riapparso.
+Non si è sentito alcun suono e non ci sono stati altri effetti particolari. Poiché in un primo momento il testimone aveva pensato che potesse trattarsi di un aereo, non ha pensato di scattare alcuna foto con il telefono. Non c’erano altre persone nelle vicinanze che potessero aver seguito l’evento. A causa del tempo brevissimo in cui l’evento si è svolto, non avrebbe potuto nemmeno mostrare a nessun altro ciò che aveva visto.

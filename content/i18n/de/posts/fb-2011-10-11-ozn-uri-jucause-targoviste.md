@@ -1,0 +1,8 @@
+---
+title: 2011.10.11 – „Verspielte“ UFOs in Târgoviște
+summary: Drei Objekte (zwei kleine scheibenförmige und ein großes trapezförmiges mit einer Kuppel) tauschten 15–18 Minuten lang farbige Lichter aus.
+---
+
+Zeugin: Camelia Ilie (falscher Name), 44, Büroleiterin. Am 11. Oktober 2011 gegen 4:20 Uhr sah sie vom zweiten Stock eines Wohnblocks aus in Richtung Südsüdwest, etwa 45° über dem Horizont, zwei kleine helle (strahlend weiße) Objekte, deren langsame Bewegung sie vor dem Vollmond feststellte. Ein Geräusch wie von einer Wasserkraftturbine, mit Echo, ließ sie das Fenster öffnen. Nach einer Minute erschien ein drittes, viel größeres Objekt; zwischen ihnen begann ein Lichterspiel: Eines „gab den Ton an“ mit einer Farbe, und die anderen antworteten der Reihe nach (Gelb, Grün, Indigo, Blau, Rot, Violett, Weiß). Die Formation überquerte langsam den Himmel nach Osten und zog über den Block hinweg; sie nahm Bilder und einen kurzen Clip mit ihrem Telefon auf.
+
+Eines der kleinen Objekte war eine Scheibe mit blinkenden Lichtern am Rand; das große war ein Trapez mit der langen Seite nach oben, mit einer Kuppel und einem blinkenden Licht an der Spitze, hell erleuchteten Rechtecken in gleichmäßigen Abständen und etwas wie Nebel oder Dampf darunter. Das Phänomen dauerte 15–18 Minuten; die Zeugin blieb den ganzen Tag über aufgewühlt und hatte leichte Kopfschmerzen. Im Mai 2010 hatte sie von derselben Stelle aus einen Punkt diffusen Lichts gesehen, von dem sich drei weitere lösten und etwa 60 Sekunden lang den zentralen umkreisten. Sie bezeichnet sich als „ungläubigen Thomas“ und als astronomiebegeistert.

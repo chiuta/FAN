@@ -1,0 +1,8 @@
+---
+title: Ĉu ekzistas ligo inter la Sânziene kaj la UFO-fenomeno? La mito de la ielele
+summary: Paraleloj inter la ielele de la rumana folkloro kaj la UFO-fenomeno, kun la kazo Vasile Pricop (1948) el la libro “UFO-oj super Rumanio”.
+---
+
+La rumanaj kristanoj festas la Sânziene la 24-an de junio; laŭ popola kredo, en la nokto de la 23-a al la 24-a de junio la ĉielo malfermiĝas kaj la Sânziene dancas. Pli proksimaj al la UFO-fenomeno, en la folkloro, estas la ielele: supernaturaj inaj estaĵoj, noktaj, kiuj flugas sen flugiloj, dancas en rondo, lasas bruligitajn cirklojn en la herbo, brulgratitajn arbojn, tuŝas homojn per dormo, forrabadoj kaj “frenezo”. Victor Kernbach kaj Nicolae Densușianu registris tiajn kredojn. Dan D. Farcaș notas similecojn kun la UFO-fenomeno: noktaj aperoj, aera origino, lumanta rotacio, la bruligita cirklo, altiro al akvo, la tuŝado de arboj, sonoj, rapideco, forrabo kaj la seksa kaj puna komponanto.
+
+Ekzemplo esplorita de Gabriel Tudor: en 1948 la juna Vasile Pricop (17-jara), revenante surĉevale de danco kun du amikoj, tagiĝe, en Valea Miului (proksime de Prundu, 35 km sude de Bukareŝto), vidis “fajrajn” volvaĵojn, aŭdis strangan melodion kaj, en lumigita maldensejo, kvin altajn virinojn (~2 m), blondajn, en blanko, dancantajn en rondo. Liaj du amikoj aliĝis; Pricop rezistis, ekdormis kaj vekiĝis en kampo proksime de Căscioarele, ĉirkaŭ 15 km for. Liaj amikoj estis trovitaj mortaj, sen spuroj de perforto; Pricop estis esplorita kaj la dosiero fermita. Dum du jaroj herbo ne kreskis tie denove. Tudor trovis ankaŭ “ebenaĵon de la ielele” en Valea Popii (Argeș), monteto Nucet, kun dekoj da observoj de lumoj kaj cirklo en la herbo de ~2,5 m, kiu persistis du jarojn. Fonto: “UFO-oj super Rumanio”, Dan D. Farcaș, p. 227.

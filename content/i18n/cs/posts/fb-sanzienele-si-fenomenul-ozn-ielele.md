@@ -1,0 +1,8 @@
+---
+title: Existuje souvislost mezi Sânziene a jevem UFO? Mýtus o ielele
+summary: Paralely mezi ielele z rumunského folkloru a jevem UFO, s případem Vasile Pricop (1948) z knihy „UFO nad Rumunskem“.
+---
+
+Rumunští křesťané slaví Sânziene 24. června; podle lidové víry se v noci z 23. na 24. června otevírá nebe a Sânziene tančí. Jevu UFO je ve folkloru blíže ielele: nadpřirozené ženské bytosti, noční, které létají bez křídel, tančí v kruhu, zanechávají v trávě vypálené kruhy, spálené stromy, dotekem přivádějí lidi do spánku, unášejí je a způsobují „šílenství“. Takové představy zaznamenali Victor Kernbach a Nicolae Densușianu. Dan D. Farcaș poukazuje na podobnosti s jevem UFO: noční zjevení, vzdušný původ, světelné otáčení, vypálený kruh, přitahování k vodě, působení na stromy, zvuky, rychlost, únos a sexuální i trestající složka.
+
+Příklad zkoumaný Gabrielem Tudorem: v roce 1948 mladý Vasile Pricop (17), který se za svítání vracel na koni z tanečních zábav se dvěma přáteli, uviděl ve Valea Miului (u Prundu, 35 km jižně od Bukurešti) „ohnivé“ smyčky, uslyšel podivnou melodii a na osvětlené mýtině pět vysokých žen (~2 m), blonďatých, v bílém, tančících v kruhu. Jeho dva přátelé se k nim připojili; Pricop odolal, usnul a probudil se na poli u Căscioarele, asi 15 km daleko. Jeho přátelé byli nalezeni mrtví, bez stop násilí; Pricop byl vyšetřován a spis byl uzavřen. Dva roky tam tráva znovu nerostla. Tudor našel také „pláň ielele“ ve Valea Popii (Argeș), na vrchu Nucet, s desítkami pozorování světel a kruhem v trávě o průměru ~2,5 m, který přetrvával dva roky. Zdroj: „UFO nad Rumunskem“, Dan D. Farcaș, s. 227.

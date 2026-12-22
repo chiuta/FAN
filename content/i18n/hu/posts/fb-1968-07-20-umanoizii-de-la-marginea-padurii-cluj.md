@@ -1,0 +1,10 @@
+---
+title: 1968.07.20 – Humanoidok az erdő szélén (Kolozsvár)
+summary: Négy, kutyaféle fejű humanoidot, akiket távcsővel láttak, „harangernyők” borítottak be, miután egy szürke léggömb gömböket lövellt ki.
+---
+
+Eset Călin N. Turcu „Romániai megfigyelések enciklopédiája” című művéből, 35. o., jól dokumentált. 1968. július 20-án 11:00 körül A.S. és felesége, V.S., a Bongar-völgyben (Kolozsvár közelében) Zeiss 8x30-as távcsővel a Popilor-erdő szélén lévő gerincen, 250–300 m távolságban négy humanoid lényt láttak: kettő mozdulatlanul állt, háttal a megfigyelőknek, és a tiszta eget pásztázta; egy a hátán feküdt, mintha napozna; a legközelebbi pedig idegesen, gyors léptekkel sétált, kezeit a háta mögött tartva, egy 30–40 m-es úton, hirtelen fordulatokkal.
+
+Körülbelül öt perc múlva egy nagy, szürke, kissé körte alakú léggömb jelent meg az égen, nyugatról keletre haladva mintegy 100 m-rel az erdő felett, 20–25 m átmérőjű, 50–60 km/h sebességgel. Azon a ponton felett, ahol a humanoidok vártak, három nagy gömböt (5–6 m) lövellt ki függőleges pályán és kilenc kicsit (2–3 m) parabolapályán; a gömbök félúton láthatatlanná váltak, ahogy a léggömb is. A humanoidok felemelték a karjukat, és egyfajta fehér, harang alakú ernyő borította be mindegyiküket a fejüktől a testük feléig; néhány tíz másodperc múlva a négy „ernyősember” lassan felemelkedett, egyre diffúzabbá válva, és eltűnt néhány méterrel a föld felett.
+
+A humanoidok alacsonyak voltak (1,30–1,40 m), zömökek, rövid lábúak és jól fejlett izomzatúak, sötét vörösesbarna bőrűek, viszonylag nagy fejűek, kutyaféle orrral, és rövid hajúak. A.S. fényképet készített, amely a távolság és a teleobjektív hiánya miatt nem meggyőző. Adrian Pătruț nyomozó 1977. május 15-én a két tanúval felkereste a helyszínt, és megerősítette a hely adatait (250–300 m észak-északkeletre, mintegy 100 m szintkülönbséggel, a város szélétől körülbelül 2,5 km-re északnyugatra és a központtól 7 km-re). A távcső 8-szoros nagyításával a látszólagos távolság 30–40 m volt.

@@ -1,0 +1,10 @@
+---
+title: 1993.08.13 – Um ecrã de luz perto de Câmpina e um engenho em forma de ovo
+summary: A família Popa, de Ploiești, ficou 18-20 minutos ao lado de um «ecrã de névoa leitosa» pulsante; caso da «Enciclopedia observațiilor din România», p. 163.
+---
+
+O caso consta da «Enciclopedia observațiilor din România» de Călin N. Turcu, p. 163. A família Popa, de Ploiești – Costin (engenheiro, 52 anos), Mariana (economista, 45) e Diana (estudante, 22) – partiu na sexta-feira, 13 de agosto de 1993, para casa de amigos perto de Câmpina, com um desvio por Puchenii Mari, contornando Ploiești pela circular, junto ao Complexo Petroquímico de Brazi.
+
+Depois de escurecer, num troço deserto entre aldeias, o motor morreu sem razão aparente e os faróis apagaram-se. Costin levantou o capô e, ao acender a lanterna, sentiu «um forte choque elétrico» da mão ao ombro; a mulher desligou e voltou a ligar a lanterna e concluíram que tinha sido uma cãibra aguda por dormência. De repente, uma violenta rajada de ar atingiu-os a todos «como um punho invisível», sem ruído. Depois viram, à direita da estrada, a 25-30 m, junto a uns arbustos, um «ecrã de névoa leitosa» pulsante: aproximadamente retangular, com cerca de 10 m de comprimento e 2,5-3 m de altura, meio metro acima da erva, amarelo-esbranquiçado, com a intensidade a variar de 2 em 2-3 segundos.
+
+Ficaram no carro 18-20 minutos, sem ruído nem efeito de calor, receando um rapto. O ecrã começou então a deslocar-se lentamente para a esquerda, alongando-se e afinando até ser uma faixa de luz de cerca de 30 m de comprimento e 1 m de largura atravessada na estrada, imóvel durante mais dois minutos; depois apagou-se em menos de dez segundos, deixando «um ovo de luz com três metros de comprimento e dois de largura», que ficou muito brilhante e subiu para a noite, desaparecendo em silêncio. O motor pegou imediatamente. Chegaram ao destino às 22:35, após uma «aventura» de 30-40 minutos, de rosto branco e a tremer; os anfitriões disseram que na zona tinham sido relatadas luzes estranhas, círculos de erva queimada e animais subitamente agitados.

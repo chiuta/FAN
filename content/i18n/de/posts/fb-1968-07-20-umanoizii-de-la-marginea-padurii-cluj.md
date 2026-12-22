@@ -1,0 +1,10 @@
+---
+title: 1968.07.20 – Die Humanoiden am Waldrand (Cluj-Napoca)
+summary: Vier Humanoide mit hundeartigen Köpfen, durch ein Fernglas gesehen, wurden von „Glocken-Fallschirmen“ bedeckt, nachdem ein grauer Ballon Kugeln ausgestoßen hatte.
+---
+
+Fall aus Călin N. Turcus „Encyclopedia of Observations in Romania“, S. 35, gut dokumentiert. Am 20. Juli 1968 gegen 11:00 Uhr sahen A.S. und seine Frau V.S. im Bongar-Tal (bei Cluj-Napoca) durch ein Zeiss-Fernglas 8x30 auf dem Kamm am Rand des Popilor-Waldes, 250–300 m entfernt, vier humanoide Wesen: zwei standen still, mit dem Rücken zu den Beobachtern, und musterten den klaren Himmel; eines lag auf dem Rücken, als würde es sonnenbaden; und das nächste ging nervös mit schnellen Schritten, die Hände hinter dem Rücken, auf einem 30–40 m langen Weg, mit plötzlichen Wendungen.
+
+Nach etwa fünf Minuten erschien am Himmel ein großer grauer, leicht birnenförmiger Ballon, der sich etwa 100 m über dem Wald von West nach Ost bewegte, 20–25 m im Durchmesser, mit 50–60 km/h. Über der Stelle, an der die Humanoiden warteten, stieß er drei große Kugeln (5–6 m) auf senkrechter Bahn und neun kleine (2–3 m) auf parabelförmiger Bahn aus; die Kugeln wurden auf halbem Weg nach unten unsichtbar, ebenso wie der Ballon. Die Humanoiden hoben die Arme, und eine Art weißer glockenförmiger Fallschirm bedeckte jeden von ihnen vom Kopf bis zur Körpermitte; nach einigen Dutzend Sekunden stiegen die vier „Fallschirm-Männer“ langsam auf, wurden dabei diffuser und verschwanden wenige Meter über dem Boden.
+
+Die Humanoiden waren klein (1,30–1,40 m), untersetzt, mit kurzen Beinen und gut entwickelten Muskeln, dunkelrotbrauner Haut, einem relativ großen Kopf mit hundeartiger Schnauze und kurzem Haar. A.S. machte ein Foto, aufgrund der Entfernung und des fehlenden Teleobjektivs nicht aussagekräftig. Der Ermittler Adrian Pătruț besuchte den Ort am 15. Mai 1977 mit den beiden Zeugen und bestätigte die Lage (250–300 m nach NNO, etwa 100 m Höhenunterschied, rund 2,5 km nordwestlich vom Stadtrand und 7 km vom Zentrum). Bei der 8-fachen Vergrößerung des Fernglases betrug die scheinbare Entfernung 30–40 m.

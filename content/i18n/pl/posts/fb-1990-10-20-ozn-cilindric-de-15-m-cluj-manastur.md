@@ -1,0 +1,10 @@
+---
+title: 1990.10.20 – Dwa cylindry o długości ponad 15 m przed balkonem, Cluj-Mănăștur
+summary: Emerytowany mechanik lokomotyw zobaczył z ósmego piętra dwa bezgłośne cylindryczne obiekty ze „szklanymi oczami”; przypadek z książki Timothy’ego Gooda „They Are Here” (t. II), s. 93.
+---
+
+Przypadek znajduje się w książce „They Are Here”, t. II, Timothy’ego Gooda, s. 93 (przetłumaczonej także na rumuński). Klużska gazeta „Adevărul liber” opublikowała krótki artykuł o nowym pojawieniu się UFO; reporterka Monica Ghet z czasopisma „Ecranul”, w obecności dr. Savela Cheptei (wykładowcy Uniwersytetu w Klużu), zapisała wypowiedzi świadka Iona Baghiu, emerytowanego mechanika lokomotyw.
+
+Świadek: w nocy z 20 na 21 października, około 2:30, z okna kuchni zobaczył nad przedmieściem Mănăștur, na wysokości 2000–3000 m, około dwudziestu małych żółtych świateł w zaokrąglonym zarysie i większe źródło u jego podstawy, z przerwami wysyłające bardzo intensywną pomarańczową wiązkę. Obserwował do 4 rano; jego najstarsza córka i sąsiadka z góry, Aurora Balaj, również widziały zjawisko. Po 3:00, bliżej bloku, dwa niebieskawe i fioletowe światła niczym świetlówki wysyłały przez kilka minut dwa stożki światła ku ziemi.
+
+Po 4:00 bardzo duży cylindryczny obiekt przepłynął powoli i bezgłośnie obok jego balkonu na ósmym piętrze: ciemnoczerwony, bez świateł, o długości ponad 15 m i średnicy 3–4 m, z pionową powierzchnią o szerokości około 70 cm na przednim końcu, na której znajdowało się sześć „szklanych oczu” jak ciemne soczewki, każde o średnicy około 10 cm, oraz cztery ciemne okna w czarnych ramach. Zatrzymał się przy balkonie na około dwie minuty, po czym oddalił się, lekko się kołysząc, i zniknął. Następnie pojawił się drugi cylinder tej samej wielkości, białawozielony, bez okien, z czterema rurami jak obiektywy kamer telewizyjnych, które powoli się obracały; zawisł ukośnie pod kątem około 45° i również się oddalił. Na końcu, o 5:20, świadek zobaczył sześć świateł powoli oddalających się na północ w stronę lasu Baciu. Nie bał się, ale nie odważył się wyjść na balkon.

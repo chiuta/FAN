@@ -1,0 +1,10 @@
+---
+title: 1990.10.20 – Dy cilindra mbi 15 m të gjatë përballë ballkonit, Cluj-Mănăștur
+summary: Një mekanik i pensionuar lokomotivash pa nga kati i 8-të dy objekte cilindrike pa zhurmë me „sy xhami”; rast nga „They Are Here” (vëll. II) i Timothy Good, f. 93.
+---
+
+Rasti është te „They Are Here”, vëll. II, nga Timothy Good, f. 93 (përkthyer edhe në rumanisht). Gazeta e Cluj-it „Adevărul liber” botoi një artikull të shkurtër për një shfaqje të re UFO; reporterja Monica Ghet e revistës „Ecranul”, në prani të dr. Savel Cheptea (lektor në Universitetin e Cluj-it), regjistroi deklaratat e dëshmitarit Ion Baghiu, mekanik i pensionuar lokomotivash.
+
+Dëshmitari: natën e 20/21 tetorit, rreth orës 2:30, nga dritarja e kuzhinës pa mbi periferinë Mănăștur, në 2.000–3.000 m, rreth njëzet drita të vogla të verdha brenda një konture të rrumbullakosur dhe një burim më të madh në bazën e saj, që lëshonte me ndërprerje një rreze portokalli shumë të fortë. E ndoqi deri në orën 4 të mëngjesit; edhe vajza e tij më e madhe dhe fqinja e katit sipër, Aurora Balaj, e panë dukurinë. Pas orës 3:00, më afër bllokut, dy drita bluzë dhe vjollcë si tuba fluoreshentë dërguan dy koni drite drejt tokës për disa minuta.
+
+Pas orës 4:00 një objekt cilindrik shumë i madh rrëshqiti ngadalë dhe pa zhurmë pranë ballkonit të tij të katit të tetë: i kuq i errët, pa drita, mbi 15 m i gjatë, 3–4 m në diametër, me një sipërfaqe vertikale rreth 70 cm të gjerë në majën e përparme me gjashtë „sy xhami” si lente të errëta rreth 10 cm secili dhe katër dritare të errëta me korniza të zeza. Qëndroi pranë ballkonit rreth dy minuta, pastaj u tërhoq, duke u tundur lehtë, dhe u zhduk. Pastaj u shfaq një cilindër i dytë me të njëjtën madhësi, në të bardhë-jeshile, pa dritare, me katër tuba si lente kamerash televizive që rrotulloheshin ngadalë; qëndroi i varur tërthorazi në rreth 45° dhe u tërhoq edhe ai. Në fund, në orën 5:20, dëshmitari pa gjashtë drita që largoheshin ngadalë drejt veriut, nga pylli Baciu. Nuk pati frikë por nuk guxoi të dilte në ballkon.

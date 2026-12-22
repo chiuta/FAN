@@ -1,0 +1,8 @@
+---
+title: Czy istnieje związek między Sânziene a zjawiskiem UFO? Mit o ielele
+summary: Paralele między ielele z rumuńskiego folkloru a zjawiskiem UFO, z przypadkiem Vasilego Pricopa (1948) z książki „UFO nad Rumunią”.
+---
+
+Rumuńscy chrześcijanie obchodzą Sânziene 24 czerwca; według wierzeń ludowych w nocy z 23 na 24 czerwca otwierają się niebiosa i Sânziene tańczą. Bliższe zjawisku UFO są w folklorze ielele: nadprzyrodzone istoty kobiece, nocne, które latają bez skrzydeł, tańczą w kole, zostawiają w trawie wypalone kręgi, osmalone drzewa, dotykają ludzi snem, porwaniami i „szaleństwem”. Victor Kernbach i Nicolae Densușianu zapisali takie wierzenia. Dan D. Farcaș zwraca uwagę na podobieństwa do zjawiska UFO: nocne objawienia, pochodzenie powietrzne, świetlisty ruch obrotowy, wypalony krąg, przyciąganie do wody, wpływ na drzewa, dźwięki, prędkość, porwanie oraz składnik seksualny i karzący.
+
+Przykład zbadany przez Gabriela Tudora: w 1948 roku młody Vasile Pricop (17 lat), wracając konno z zabawy tanecznej z dwoma przyjaciółmi, o świcie w Valea Miului (koło Prundu, 35 km na południe od Bukaresztu), zobaczył „ogniste” spirale, usłyszał dziwną melodię i na oświetlonej polanie pięć wysokich kobiet (~2 m), blondynek, w bieli, tańczących w kole. Dwaj przyjaciele przyłączyli się; Pricop się oparł, zasnął i obudził się na polu koło Căscioarele, około 15 km dalej. Jego przyjaciół znaleziono martwych, bez śladów przemocy; Pricopa przesłuchiwano, a akta zamknięto. Przez dwa lata trawa w tym miejscu nie odrastała. Tudor odnalazł też „równinę ielele” w Valea Popii (Argeș), na wzgórzu Nucet, z dziesiątkami obserwacji świateł i kręgiem w trawie o średnicy ~2,5 m, który utrzymywał się dwa lata. Źródło: „UFO nad Rumunią”, Dan D. Farcaș, s. 227.

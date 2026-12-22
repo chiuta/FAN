@@ -1,0 +1,8 @@
+---
+title: Sânzienelerniñ UFO hadisesi ile bir alâqası bar mı? İelelerniñ efsanesi
+summary: Rumın folklorındaki ielelernen UFO hadisesi arasında paralellikler, Vasile Pricop vaqiası (1948) ile, “Rumıniya üstünde UFO’lar” kitabından.
+---
+
+Rumın hristianları 24 iyünde Sânzienelerni bayram eteler; halq inanışına körä, 23 iyünden 24 iyünge keçken keceleri kökler açıla ve Sânziene’ler oynay. Folklorda UFO hadisesine daha yaqın olğanları ielelerdir: kanatsız uçqan, kecelik, çember olıp oynağan, otta yanğan daireler qaldıruvçı, ağaçlarnı qavurğan, insanlarğa uyqu, qaçırmalar ve “delilik” ile temas etken tabiiy üstü qadın mahluqlar. Victor Kernbach ve Nicolae Densușianu bunıñ kibi inanışlarnı qayd etkenler. Dan D. Farcaș UFO hadisesi ile oşaşlıqlarnı kösterir: keceki peyda olmalar, hava menşei, yaqtılı aylanma, yanğan daire, suvğa cezb, ağaçlarğa tesir, sesler, tezlik, qaçırma ve cinsiy ve cezalandırıcı unsur.
+
+Gabriel Tudor tarafından tedqiq etilgen misal: 1948 senesi yaş Vasile Pricop (17), eki dostu ile bir oyundan atqa binip qaytqanda, sabaqa yaqın, Valea Miuluda (Prundu yanında, Bükreşten 35 km cenüpte), “ateşli” halqalarnı kördi, acayip bir melodiyanı işitti ve yaqtılğan bir açıqlıqta, beş uzun boylı (~2 m), sarışın, aq urbalı qadınnıñ çember olıp oynağanını kördi. Eki dostu olarğa qoşuldı; Pricop qarşı turdı, uyuqladı ve tahminen 15 km uzaqlıqtaki Căscioarele yanında bir tarlada uyandı. Dostları şiddet izsiz ölü tapıldı; Pricop tedqiq etildi ve iş yabıldı. İki sene orada ot yañıdan bitmedi. Tudor ayrıca Valea Popiide (Argeș), Nucet tepesinde, yaqtılar aqqında onlarca közetme ve ot içinde iki sene devam etken ~2,5 m bir daire ile “ielelerniñ tüzlügini” tapqan. Menba: “Rumıniya üstünde UFO’lar”, Dan D. Farcaș, 227 saife.

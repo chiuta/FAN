@@ -1,0 +1,8 @@
+---
+title: 2011.10.11 – UFO “giocosi” a Târgoviște
+summary: Tre oggetti (due piccoli discoidali e uno grande trapezoidale con una cupola) si sono scambiati luci colorate per 15-18 minuti.
+---
+
+Testimone: Camelia Ilie (nome fittizio), 44 anni, office manager. L’11 ottobre 2011, verso le 4:20, dal secondo piano di un condominio, ha visto verso sud-sud-ovest, a circa 45° di altezza, due piccoli oggetti luminosi (di un bianco brillante), il cui lento movimento ha constatato rispetto alla Luna piena. Un suono simile a quello di una turbina idroelettrica, con eco, l’ha spinta ad aprire la finestra. Dopo un minuto è comparso un terzo oggetto, molto più grande; tra di loro è iniziato un gioco di luci: uno “dava il tono” con un colore e gli altri rispondevano a turno (giallo, verde, indaco, blu, rosso, viola, bianco). La formazione ha attraversato lentamente il cielo verso est ed è passata sopra il palazzo; lei ha catturato immagini e una breve clip con il telefono.
+
+Uno dei piccoli oggetti era un disco con luci lampeggianti sui bordi; quello grande era un trapezio con il lato lungo in alto, con una cupola e una luce lampeggiante in cima, rettangoli intensamente illuminati a intervalli regolari e qualcosa come nebbia o vapore al di sotto. Il fenomeno è durato 15-18 minuti; la testimone è rimasta agitata, con un lieve mal di testa per tutto il giorno. Nel maggio 2010, dallo stesso punto, aveva visto un punto di luce diffusa da cui se ne erano staccati altri tre che avevano girato attorno a quello centrale per circa 60 secondi. Si descrive come una “Tommaso incredulo” e appassionata di astronomia.

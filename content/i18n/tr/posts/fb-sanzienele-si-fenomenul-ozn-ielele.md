@@ -1,0 +1,8 @@
+---
+title: Sânziene ile UFO olgusu arasında bir bağ var mı? Ielele efsanesi
+summary: Romen halk kültüründeki ielelerle UFO olgusu arasındaki paralellikler; Dan D. Farcaș’ın “România Üzerinde UFO’lar” kitabından Vasile Pricop vakası (1948).
+---
+
+Romanyalı Hıristiyanlar Sânziene’yi 24 Haziran’da kutlar; halk inanışına göre 23’ü 24’üne bağlayan gece gökler açılır ve Sânziene’ler dans eder. Halk kültüründe UFO olgusuna daha yakın olanlar ielelerdir: doğaüstü, geceleri ortaya çıkan, kanatsız uçan, halka olup dans eden, çimenlerde yanık daireler bırakan, ağaçları kavuran, insanlara uyku, kaçırılma ve “delilik” veren dişi varlıklar. Victor Kernbach ve Nicolae Densușianu bu tür inanışları kaydetmiştir. Dan D. Farcaș, UFO olgusuyla benzerliklere dikkat çeker: gece görünümleri, havadan gelen köken, ışıklı dönüş, yanık daire, suya çekim, ağaçların etkilenmesi, sesler, hız, kaçırılma ve cinsel ve cezalandırıcı bileşen.
+
+Gabriel Tudor’un araştırdığı örnek: 1948’de genç Vasile Pricop (17), iki arkadaşıyla bir danstan atla dönerken, şafak vakti, Valea Miului’de (Prundu yakınlarında, Bükreş’in 35 km güneyi) “ateşten” halkalar gördü, garip bir ezgi duydu ve aydınlık bir açıklıkta, halka olup dans eden beyaz giysili, sarışın, uzun boylu (~2 m) beş kadın gördü. İki arkadaşı onlara katıldı; Pricop direndi, uykuya daldı ve yaklaşık 15 km uzaktaki Căscioarele yakınlarında bir tarlada uyandı. Arkadaşları şiddet izi olmadan ölü bulundu; Pricop sorgulandı ve dosya kapatıldı. İki yıl boyunca orada çimen bir daha çıkmadı. Tudor ayrıca Valea Popii’de (Argeș), Nucet tepesinde, onlarca ışık gözlemi ve çimende iki yıl boyunca kalan ~2,5 m’lik bir daire bulunan bir “ielele ovası” da buldu. Kaynak: “România Üzerinde UFO’lar”, Dan D. Farcaș, s. 227.

@@ -1,0 +1,10 @@
+---
+title: 1990.10.20 – Duo cylindri supra 15 m longi ante podium, Cluj-Mănăștur
+summary: Mechanicus locomotivarum emeritus ex octavo tabulato duo obiecta cylindrica silentia cum “oculis vitreis” vidit; casus ex “They Are Here” (vol. II) Timothy Good, p. 93.
+---
+
+Casus in “They Are Here”, vol. II, a Timothy Good, p. 93 (etiam in linguam Romanicam translato) est. Ephemeris Claudiopolitana “Adevărul liber” breve articulum de nova apparitione UFO edidit; relator Monica Ghet ephemeridis “Ecranul”, praesente Dr Savel Cheptea (lectore Universitatis Claudiopolitanae), declarationes testis Ion Baghiu, mechanici locomotivarum emeriti, notavit.
+
+Testis: nocte a die 20 ad 21 Octobris, circa horam 2:30, e fenestra culinae supra suburbium Mănăștur, in altitudine 2.000-3.000 m, circiter viginti lumina parva lutea intra formam rotundatam et fontem maiorem ad basim eius vidit, intermittenter radium aurantiacum valde intensum emittentem. Usque ad horam 4 matutinam spectavit; filia eius maxima et vicina superior, Aurora Balaj, phaenomenon quoque viderunt. Post horam 3:00, propius ad domum multiplicem, duo lumina caerulescentia et violacea sicut tubi fluorescentes duos conos lucis ad terram per pauca minuta miserunt.
+
+Post horam 4:00 obiectum cylindricum valde magnum lente et silenter praeter podium eius octavi tabulati labebatur: rubrum obscurum, sine luminibus, supra 15 m longum, diametro 3-4 m, cum superficie verticali circiter 70 cm lata in apice anteriore sex “oculos vitreos” gerente, sicut lentes obscuras circiter 10 cm singulas, et quattuor fenestras obscuras cum marginibus nigris. Prope podium circiter duo minuta mansit, deinde recessit, leviter se agitans, et evanuit. Deinde alter cylindrus eiusdem magnitudinis apparuit, albo-viridis, sine fenestris, cum quattuor tubis sicut lentes cameraes televisificae lente rotantibus; oblique circiter 45° pependit, et ipse recessit. In fine, hora 5:20, testis sex lumina lente ad septentrionem versus silvam Baciu recedentia vidit. Non timuit, sed in podium exire non ausus est.

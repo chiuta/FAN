@@ -1,0 +1,10 @@
+---
+title: 1968.07.20 – Humanoidy na skraju lasu (Cluj-Napoca)
+summary: Czterech humanoidów z głowami typu psiego, widzianych przez lornetkę, zostało przykrytych „dzwonowymi spadochronami” po tym, jak szary balon wyrzucił kule.
+---
+
+Przypadek z „Encyklopedii obserwacji w Rumunii” Călina N. Turcu, s. 35, dobrze udokumentowany. 20 lipca 1968 roku około 11:00 A.S. i jego żona V.S. w dolinie Bongar (koło Cluj-Napoca) zobaczyli przez lornetkę Zeiss 8x30, na grzbiecie na skraju lasu Popilor, w odległości 250–300 m, cztery istoty humanoidalne: dwie stały nieruchomo, tyłem do obserwatorów, wpatrując się w czyste niebo; jedna leżała na plecach, jakby się opalała; a najbliższa chodziła nerwowo szybkimi krokami, z rękami założonymi z tyłu, wzdłuż ścieżki długości 30–40 m, z gwałtownymi zawrotami.
+
+Po mniej więcej pięciu minutach na niebie pojawił się duży szary, lekko gruszkowaty balon, poruszający się z zachodu na wschód około 100 m nad lasem, o średnicy 20–25 m, z prędkością 50–60 km/h. Nad miejscem, gdzie czekały humanoidy, wyrzucił trzy duże kule (5–6 m) po trajektorii pionowej i dziewięć małych (2–3 m) po trajektorii parabolicznej; kule stały się niewidoczne w połowie drogi w dół, podobnie jak balon. Humanoidy podniosły ręce, a coś w rodzaju białego spadochronu w kształcie dzwonu przykryło każdego z nich od głowy do połowy ciała; po kilkudziesięciu sekundach czterej „ludzie-spadochrony” powoli się wznieśli, coraz bardziej się rozmywając, i zniknęli kilka metrów nad ziemią.
+
+Humanoidy były niskie (1,30–1,40 m), krępe, z krótkimi nogami i dobrze rozwiniętymi mięśniami, o ciemnej czerwonobrązowej skórze, względnie dużej głowie z pyskiem typu psiego i krótkich włosach. A.S. zrobił zdjęcie, niejednoznaczne z powodu odległości i braku teleobiektywu. Badacz Adrian Pătruț odwiedził miejsce 15 maja 1977 roku z dwojgiem świadków i potwierdził lokalizację (250–300 m na NNE, około 100 m różnicy poziomów, jakieś 2,5 km na NW od skraju miasta i 7 km od centrum). Przy 8-krotnym powiększeniu lornetki pozorna odległość wynosiła 30–40 m.

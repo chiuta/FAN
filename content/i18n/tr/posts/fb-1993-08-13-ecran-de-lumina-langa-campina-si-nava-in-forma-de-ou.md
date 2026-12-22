@@ -1,0 +1,10 @@
+---
+title: 1993.08.13 – Câmpina yakınlarında bir ışık ekranı ve yumurta biçimli bir araç
+summary: Ploiești’den Popa ailesi, titreşen bir “sütlü sis ekranı”nın yanında 18-20 dakika kaldı; “România’daki Gözlemler Ansiklopedisi”, s. 163’ten vaka.
+---
+
+Vaka, Călin N. Turcu’nun “România’daki Gözlemler Ansiklopedisi”nin 163. sayfasında yer alıyor. Ploiești’den Popa ailesi – Costin (mühendis, 52), Mariana (iktisatçı, 45) ve Diana (öğrenci, 22) – 13 Ağustos 1993 Cuma günü Câmpina yakınlarındaki arkadaşlarına gitmek üzere yola çıktı; Puchenii Mari üzerinden bir sapma yaptılar, Ploiești’yi çevre yolundan, Brazi Petrokimya Kompleksi’nin yanından geçerek dolaştılar.
+
+Hava karardıktan sonra, köyler arasındaki ıssız bir kesimde motor görünür bir neden olmadan durdu ve farlar söndü. Costin kaputu kaldırdı ve el fenerini yakarken elinden omzuna kadar “güçlü bir elektrik çarpması” hissetti; eşi el fenerini söndürüp yaktı ve bunun uyuşmadan kaynaklanan keskin bir kramp olduğu sonucuna vardılar. Birdenbire şiddetli bir hava dalgası hepsine “görünmez bir yumruk gibi”, sessizce çarptı. Sonra yolun sağında, bazı çalıların yanında, 25-30 m ötede, titreşen bir “sütlü sis ekranı” gördüler: yaklaşık dikdörtgen, yaklaşık 10 m uzunluğunda ve 2,5-3 m yüksekliğinde, çimenin yarım metre üzerinde, beyazımsı sarı; yoğunluğu her 2-3 saniyede değişiyordu.
+
+Kaçırılmaktan korkarak arabada 18-20 dakika kaldılar; ne ses ne de ısı etkisi vardı. Ekran sonra yavaşça sola doğru hareket etmeye başladı, uzayıp inceldi ve yolun karşısına uzanan yaklaşık 30 m uzunluğunda, 1 m genişliğinde bir ışık şeridi haline geldi; iki dakika daha hareketsiz kaldı; sonra on saniyeden kısa sürede söndü ve geride “üç metre uzunluğunda, iki metre genişliğinde bir ışık yumurtası” bıraktı; bu yumurta çok parlak hale geldi, geceye yükseldi ve sessizce kayboldu. Motor hemen çalıştı. 30-40 dakikalık bu “macera”dan sonra, yüzleri bembeyaz ve titreyerek, saat 22:35’te varış noktalarına ulaştılar; ev sahipleri bölgede garip ışıklar, kavrulmuş çimen daireleri ve ansızın huzursuzlaşan hayvanların bildirildiğini söyledi.

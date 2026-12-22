@@ -1,0 +1,10 @@
+---
+title: 1993.08.13 – Jek ekrano le luminako pashe o Câmpina thaj jek lodyi ande forma le vaiyako
+summary: E familia Popa andar o Ploiești achilas 18-20 minute paše jek pulsimo „ekrano le duhuresko le duduyesko”; cazo katar e „Enciklopedia le Dikhlimatengi ando Romania”, f. 163.
+---
+
+O cazo si ando „Enciklopedia le Dikhlimatengi ando Romania” le Călin N. Turcu, f. 163. E familia Popa andar o Ploiești – o Costin (inzhinero, 52 bersh), i Mariana (ekonomista, 45 bersh) thaj i Diana (studenta, 22 bersh) – nikliyas ko Shukro 13 august 1993 karing amala pashe o Câmpina, le jek dromaryimos prin Puchenii Mari, nakhindoj o Ploiești ko inelo pashe o Petrokimikano Kompleksos Brazi.
+
+Pala o tamnimos, ko jek shuno drom maškar gava, o motoro mulas bi vareso dikhlo kauz thaj e lumini le mashinako nikle. O Costin ushtadas o kapaco thaj, tintindoj e lanterna, alo „jek zoralo electrikano shoko” katar o vast dji ko phak; leski romni tintisardas e lanterna thaj pale thodas la, thaj achile kaj sas jek zoralo kramp katar o tembel. Ando jek moment jek zoralo balval ghelo pe sa „sar jek bi-dikhlo kuko”, bi zumzet. Pala dikhle, ko dashno rig le dromesko, 25-30 m dur, paše nesave kaste, jek pulsimo „ekrano le duhuresko le duduyesko”: sar jek dreptunghiuri, sar 10 m lungo thaj 2,5-3 m bara, jek poyal opral o char, parno-galbeno, le zor so paruvelas pe sako 2-3 sekunde.
+
+Achile ando mashina 18-20 minute, bi zumzet vi tato efekto, daralen kaj si chorrimos. O ekrano shirdilas pala kodo te chalel cini karing o bango, lungindoj thaj cinyindoj pe dji kaj kerdilas jek banda le luminake sar 30 m lungo thaj 1 m shiro opral o drom, ashta duj minute; pala kodo mulas ando maj cini sar desh sekunde, mukhlindoj „jek vaiyo le luminako trin metre lungo thaj duj shiro”, so kerdilas but ujalo thaj ushtilas ando rat, garuvindoj bi zumzet. Sigo o motoro shirdilas. Avile ko lengo than ko 22:35 pala jek „aventura” katar 30-40 minute, le parne muya thaj tremelindoj; e lengere pashutne phende kaj ando kodo than sas raportime cudne lumini, kolura le phabarde charesko thaj zhivotna dikhle sigo bukhlyarde.

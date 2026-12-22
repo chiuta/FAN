@@ -1,0 +1,10 @@
+---
+title: 1990.10.20 – Dois cilindros com mais de 15 m de comprimento diante da varanda, Cluj-Mănăștur
+summary: Um maquinista de locomotivas reformado viu do 8.º andar dois objetos cilíndricos silenciosos com «olhos de vidro»; caso de «They Are Here» (vol. II) de Timothy Good, p. 93.
+---
+
+O caso consta de «They Are Here», vol. II, de Timothy Good, p. 93 (traduzido também para romeno). O jornal de Cluj «Adevărul liber» publicou um breve artigo sobre uma nova aparição de OVNI; a repórter Monica Ghet da revista «Ecranul», na presença do Dr. Savel Cheptea (assistente na Universidade de Cluj), registou as declarações da testemunha Ion Baghiu, maquinista de locomotivas reformado.
+
+A testemunha: na noite de 20 para 21 de outubro, por volta das 2:30, da janela da cozinha viu por cima do subúrbio de Mănăștur, a 2000-3000 m, cerca de vinte pequenas luzes amarelas no interior de um contorno arredondado e uma fonte maior na base, que emitia intermitentemente um feixe laranja muito intenso. Observou até às 4 da manhã; a filha mais velha e a vizinha de cima, Aurora Balaj, também viram o fenómeno. Depois das 3:00, mais perto do prédio, duas luzes azuladas e violeta, como tubos fluorescentes, enviaram dois cones de luz para o solo durante alguns minutos.
+
+Depois das 4:00, um objeto cilíndrico muito grande deslizou lenta e silenciosamente junto à varanda do oitavo andar: vermelho-escuro, sem luzes, com mais de 15 m de comprimento, 3-4 m de diâmetro, com uma superfície vertical de cerca de 70 cm de largura na ponta dianteira que ostentava seis «olhos de vidro», como lentes escuras de cerca de 10 cm cada, e quatro janelas escuras com molduras pretas. Ficou perto da varanda cerca de dois minutos, depois recuou, balouçando ligeiramente, e desapareceu. Surgiu então um segundo cilindro do mesmo tamanho, esverdeado-esbranquiçado, sem janelas, com quatro tubos como lentes de câmaras de televisão a rodar lentamente; ficou suspenso na oblíqua, a cerca de 45°, e também recuou. No fim, às 5:20, a testemunha viu seis luzes a afastarem-se lentamente para norte, em direção à floresta de Baciu. Não teve medo, mas não ousou sair para a varanda.

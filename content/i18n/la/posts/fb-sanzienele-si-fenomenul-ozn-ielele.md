@@ -1,0 +1,8 @@
+---
+title: Estne nexus inter Sânziene et phaenomenon UFO? Mythus Ielelarum
+summary: Parallela inter ielele folclori Romanici et phaenomenon UFO, cum casu Vasile Pricop (1948) ex libro “UFO supra Romaniam”.
+---
+
+Christiani Romani Sânziene die 24 Iunii celebrant; secundum opinionem popularem, nocte a die 23 ad 24 Iunii caeli aperiuntur et Sânziene saltant. Phaenomeno UFO propiores, in folclore, sunt ielele: entia feminea supernaturalia, nocturna, quae sine alis volant, in orbem saltant, circulos ustos in herba relinquunt, arbores torrent, homines somno tangunt, rapiunt et “insaniam” inferunt. Victor Kernbach et Nicolae Densușianu tales opiniones notaverunt. Dan D. Farcaș similitudines cum phaenomeno UFO notat: apparitiones nocturnae, origo aeria, rotatio luminosa, circulus ustus, attractio ad aquam, affectio arborum, soni, celeritas, raptus et componens sexualis et punitiva.
+
+Exemplum a Gabriel Tudor investigatum: anno 1948 iuvenis Vasile Pricop (annorum 17), ex saltatione cum duobus amicis equo redeuns, ad auroram, in Valea Miului (prope Prundu, 35 km ad meridiem a Bucarestia), spiras “igneas” vidit, melodiam mirabilem audivit et, in clivo illuminato, quinque feminas altas (~2 m), flavas, albo vestitas, in orbem saltantes. Duo amici eius se adiunxerunt; Pricop restitit, obdormivit et in campo prope Căscioarele, circiter 15 km distante, expergefactus est. Amici eius mortui inventi sunt, sine vestigiis violentiae; Pricop interrogatus est et causa clausa. Per duos annos herba ibi non iterum crevit. Tudor etiam “planitiem ielelarum” apud Valea Popii (Argeș), in colle Nucet, invenit, cum multis observationibus luminum et circulo in herba ~2,5 m, qui per duos annos mansit. Fons: “UFO supra Romaniam”, Dan D. Farcaș, p. 227.

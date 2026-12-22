@@ -1,0 +1,10 @@
+---
+title: Altri due strani episodi di Laurențiu U. di Târgoviște
+summary: 1 – Un raggio di luce che penetra nel terreno e acceca un gruppo alle rovine di Chindia; 2 – un monitor CRT che si è acceso da solo.
+---
+
+1 – Quando avevo circa 16-17 anni (2006-07), sono andato a bere una birra (eravamo circa 10) alle rovine (dove si trova la Torre Chindia) verso le 22:30; a un certo punto ha cominciato a piovere e ci siamo riparati in una grotta che si diceva fosse infestata. Uno di noi ha cominciato a saltare sulle sbarre della grotta gridando “Vlad, prendimi, prendimi adesso”, finché la luce che ci illuminava si è spenta. Era spento solo il faro che ci illuminava, il resto era acceso. Siamo scappati tutti fuori, e quando siamo tornati circa 30 minuti dopo il faro era acceso. Poi un altro furbo del gruppo ha cominciato a dire “Dateci un segno, mostratevi.” Non è successo nient’altro di insolito, la pioggia è cessata e, quando abbiamo deciso di andare a casa (verso le 3 del mattino), ci siamo riuniti in cerchio per brindare; in quel momento ho guardato in basso e ho visto una luce forte che suppongo venisse dall’alto ed entrasse nel terreno (era una pavimentazione di cubetti di pietra) e non ho visto nulla per circa 10 secondi, tanto era forte la luce. Senza alcun suono, senza niente; la pioggia era finita, non c’erano più nuvole nel cielo. Abbiamo visto tutti la stessa cosa, siamo stati tutti accecati per qualche secondo. Preciso che l’abbiamo raccontato a tutti i nostri amici e nessuno ci ha creduto.
+
+2 – Avevo circa 13-14 anni (2003-04), non ricordo più la stagione; ero a letto a guardare la televisione, ho sentito uno scatto e ho guardato il monitor che avevo spento circa 30 minuti prima; era un monitor CRT con un grosso pulsante rotondo che era difficile da premere e faceva rumore (ci voleva un po’ di forza per accenderlo). Si è acceso da solo, e il LED, che fino ad allora era stato spento, lo ha confermato.
+
+Nota: la foto non ha nulla a che fare con gli episodi di Laurențiu, serve solo per la presentazione.

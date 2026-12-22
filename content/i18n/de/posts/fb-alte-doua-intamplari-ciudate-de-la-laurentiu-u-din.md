@@ -1,0 +1,10 @@
+---
+title: Zwei weitere seltsame Vorfälle von Laurențiu U. aus Târgoviște
+summary: 1 – Ein Lichtstrahl, der in den Boden eindrang und eine Gruppe bei den Ruinen von Chindia blendete; 2 – ein Röhrenmonitor, der sich von selbst einschaltete.
+---
+
+1 – Als ich etwa 16–17 war (2006–07), ging ich (mit etwa 10 Leuten) gegen 22:30 Uhr auf ein Bier zu den Ruinen (dort, wo der Chindia-Turm steht); irgendwann begann es zu regnen, und wir stellten uns in einer Höhle unter, die angeblich spukt. Einer von uns begann an den Gitterstäben der Höhle zu springen und rief „Vlad, nimm mich, nimm mich jetzt“, bis das Licht, das auf uns schien, ausging. Nur der Scheinwerfer, der auf uns schien, war aus, der Rest war beleuchtet. Wir rannten alle hinaus, und als wir etwa 30 Minuten später zurückkamen, war der Scheinwerfer an. Dann begann ein anderer Schlauberger in der Gruppe zu sagen: „Gib uns ein Zeichen, zeig dich.“ Nichts anderes Ungewöhnliches geschah, der Regen hörte auf, und als wir beschlossen, nach Hause zu gehen (gegen 3 Uhr morgens), stellten wir uns zum Anstoßen im Kreis auf; in diesem Moment schaute ich nach unten und sah ein starkes Licht, das, wie ich annehme, von oben kam und in den Boden eindrang (es war Würfelpflaster), und ich sah etwa 10 Sekunden lang nichts, so stark war das Licht. Ohne jedes Geräusch, ohne alles; der Regen hatte aufgehört, am Himmel waren keine Wolken mehr. Wir alle sahen dasselbe, wir alle waren einige Sekunden lang geblendet. Ich erwähne, dass wir es all unseren Freunden erzählten und uns niemand glaubte.
+
+2 – Ich war etwa 13–14 (2003–04), die Jahreszeit weiß ich nicht mehr; ich lag im Bett und sah fern, hörte ein Klicken und schaute auf den Monitor, den ich etwa 30 Minuten zuvor ausgeschaltet hatte; es war ein Röhrenmonitor mit einem großen runden Knopf, der schwer zu drücken war und ein Geräusch machte (man brauchte etwas Kraft zum Einschalten). Er schaltete sich von selbst ein, und die LED, die bis dahin aus gewesen war, bestätigte es.
+
+Hinweis: Das Foto steht in keinem Zusammenhang mit den Vorfällen von Laurențiu, es dient nur der Darstellung.

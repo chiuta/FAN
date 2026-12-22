@@ -1,0 +1,8 @@
+---
+title: A ka lidhje mes Sânziene-ve dhe fenomenit UFO? Miti i ielele-ve
+summary: Paralele mes ielele-ve të folklorit rumun dhe fenomenit UFO, me rastin Vasile Pricop (1948) nga libri „UFO mbi Rumaninë”.
+---
+
+Të krishterët rumunë festojnë Sânziene më 24 qershor; sipas besimit popullor, natën e 23 drejt 24 qershorit qiejt hapen dhe Sânziene vallëzojnë. Më afër fenomenit UFO, në folklor, janë ielele: qenie femërore të mbinatyrshme, të natës, që fluturojnë pa krahë, vallëzojnë në rreth, lënë rrathë të djegur në bar, pemë të përvëlura, prekin njerëzit me gjumë, rrëmbime dhe „çmenduri”. Victor Kernbach dhe Nicolae Densușianu regjistruan besime të tilla. Dan D. Farcaș vëren ngjashmëri me fenomenin UFO: shfaqje natën, origjinë ajrore, rrotullim i ndritshëm, rrethi i djegur, tërheqje drejt ujit, ndikimi te pemët, tingujt, shpejtësia, rrëmbimi dhe komponenti seksual e ndëshkues.
+
+Shembull i hetuar nga Gabriel Tudor: në 1948 i riu Vasile Pricop (17 vjeç), duke u kthyer me kalë nga një vallëzim me dy shokë, në agim, në Valea Miului (afër Prundu-t, 35 km në jug të Bukureshtit), pa spirale „të zjarrta”, dëgjoi një melodi të çuditshme dhe, në një lirishte të ndriçuar, pesë gra të gjata (~2 m), bionde, të veshura me të bardha, që vallëzonin në rreth. Dy shokët iu bashkuan; Pricop rezistoi, e zuri gjumi dhe u zgjua në një fushë pranë Căscioarele-s, rreth 15 km më tutje. Shokët e tij u gjetën të vdekur, pa gjurmë dhune; Pricop u hetua dhe dosja u mbyll. Për dy vjet bari nuk u rrit më atje. Tudor gjeti edhe një „fushë të ielele-ve” në Valea Popii (Argeș), kodra Nucet, me dhjetëra vëzhgime dritash dhe një rreth në bar prej ~2,5 m që qëndroi dy vjet. Burimi: „UFO mbi Rumaninë”, Dan D. Farcaș, f. 227.

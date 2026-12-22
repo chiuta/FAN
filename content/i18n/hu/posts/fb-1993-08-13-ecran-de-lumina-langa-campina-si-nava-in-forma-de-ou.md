@@ -1,0 +1,10 @@
+---
+title: 1993.08.13 – Fényernyő Câmpina közelében és egy tojás alakú jármű
+summary: A ploiești-i Popa család 18–20 percet töltött egy pulzáló „tejszerű ködernyő” mellett; eset a „Romániai megfigyelések enciklopédiájából”, 163. o.
+---
+
+Az eset szerepel Călin N. Turcu „Romániai megfigyelések enciklopédiájában”, a 163. oldalon. A ploiești-i Popa család – Costin (mérnök, 52 éves), Mariana (közgazdász, 45 éves) és Diana (egyetemista, 22 éves) – 1993. augusztus 13-án, pénteken elindult a Câmpina melletti barátokhoz, Puchenii Mari érintésével kerülővel, Ploieștit a körgyűrűn kerülve, a brazi-i Petrolkémiai Kombinát mellett.
+
+Sötétedés után, a falvak közötti elhagyatott szakaszon a motor minden látható ok nélkül leállt, a fényszórók pedig kialudtak. Costin felnyitotta a motorháztetőt, és a zseblámpát bekapcsolva „erős áramütést” érzett a kezétől a válláig; a felesége le-, majd felkapcsolta a lámpát, és arra jutottak, hogy az érzéketlenségből fakadó éles görcs volt. Hirtelen heves légörvény csapott le mindannyiukra, „mint egy láthatatlan ököl”, zaj nélkül. Aztán az út jobb oldalán, 25–30 m-re néhány bokor mellett egy pulzáló „tejszerű ködernyőt” láttak: nagyjából téglalap alakú, körülbelül 10 m hosszú és 2,5–3 m magas, fél méterrel a fű felett, fehéressárga, intenzitása 2–3 másodpercenként változott.
+
+18–20 percig az autóban maradtak, zaj és hőhatás nélkül, az elrablástól tartva. Az ernyő ezután lassan balra kezdett mozogni, megnyúlva és vékonyodva, míg egy mintegy 30 m hosszú és 1 m széles fénysáv lett az úton keresztben, amely még két percig mozdulatlan maradt; aztán tíz másodpercnél rövidebb idő alatt kialudt, „három méter hosszú és két méter széles fénytojást” hagyva maga után, amely nagyon fényes lett, felemelkedett az éjszakába, és némán eltűnt. A motor azonnal beindult. 22:35-kor értek célba a 30–40 perces „kaland” után, falfehéren és remegve; vendéglátóik azt mondták, hogy a környéken különös fényekről, megperzselt fűkörökről és hirtelen izgatottá váló állatokról érkeztek bejelentések.

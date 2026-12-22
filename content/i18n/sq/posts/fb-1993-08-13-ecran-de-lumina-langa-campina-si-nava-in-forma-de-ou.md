@@ -1,0 +1,10 @@
+---
+title: 1993.08.13 – Një ekran drite afër Câmpina-s dhe një aparat në formë veze
+summary: Familja Popa nga Ploiești qëndroi 18–20 minuta pranë një „ekrani mjegulle të qumështtë” që pulsonte; rast nga „Enciklopedia e Vëzhgimeve në Rumani”, f. 163.
+---
+
+Rasti është te „Enciklopedia e Vëzhgimeve në Rumani” e Călin N. Turcu, f. 163. Familja Popa nga Ploiești – Costin (inxhinier, 52 vjeç), Mariana (ekonomiste, 45 vjeçe) dhe Diana (studente, 22 vjeçe) – u nisën të premten, 13 gusht 1993, për te miq afër Câmpina-s, me një devijim nga Puchenii Mari, duke anashkaluar Ploiești-n në unazë pranë Kompleksit Petrokimik Brazi.
+
+Pas rënies së errësirës, në një segment të shkretë mes fshatrave, motori u shua pa ndonjë arsye të dukshme dhe fenerët u fikën. Costin ngriti kapakun e motorit dhe, duke ndezur elektrikun e dorës, ndjeu „një shok elektrik të fortë” nga dora te shpatulla; e shoqja e fiku dhe e ndezi elektrikun dhe ata arritën në përfundimin se kishte qenë një ngërç i mprehtë nga mpirja. Papritur një shpërthim i dhunshëm ajri i goditi të gjithë „si një grusht i padukshëm”, pa zhurmë. Pastaj panë, në të djathtë të rrugës, 25–30 m larg pranë disa shkurreve, një „ekran mjegulle të qumështtë” që pulsonte: përafërsisht drejtkëndor, rreth 10 m i gjatë dhe 2,5–3 m i lartë, gjysmë metri mbi bar, i bardhë-verdhë, me intensitet që ndryshonte çdo 2–3 sekonda.
+
+Qëndruan në makinë 18–20 minuta, pa zhurmë a efekt nxehtësie, duke u frikësuar nga rrëmbimi. Ekrani nisi pastaj të lëvizte ngadalë majtas, duke u zgjatur dhe hollësuar derisa u bë një brez drite rreth 30 m i gjatë dhe 1 m i gjerë përtej rrugës, i palëvizshëm edhe dy minuta të tjera; pastaj u shua për më pak se dhjetë sekonda, duke lënë „një vezë drite tre metra të gjatë dhe dy të gjerë”, që u bë shumë e ndritshme dhe u ngrit në natë, duke u zhdukur pa zhurmë. Menjëherë motori u ndez. Mbërritën në destinacion në orën 22:35 pas një „aventure” 30–40 minutash, me fytyrë të zbehtë dhe duke u dridhur; pritësit e tyre thanë se në zonë ishin raportuar drita të çuditshme, rrathë bari të përvëluar dhe kafshë të acaruara papritur.

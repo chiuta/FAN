@@ -1,0 +1,10 @@
+---
+title: 1990.10.20 – Du cilindroj pli ol 15 m longaj antaŭ la balkono, Cluj-Mănăștur
+summary: Emerita lokomotiva mekanikisto vidis de la 8-a etaĝo du silentajn cilindrajn objektojn kun “vitraj okuloj”; kazo el “Ili estas ĉi tie” (vol. II) de Timothy Good, p. 93.
+---
+
+La kazo estas en “Ili estas ĉi tie”, vol. II, de Timothy Good, p. 93 (tradukita ankaŭ en la rumanan). La gazeto de Cluj “Adevărul liber” publikigis mallongan artikolon pri nova apero de UFO; raportistino Monica Ghet de la revuo “Ecranul”, en ĉeesto de D-ro Savel Cheptea (lektoro ĉe la Universitato de Cluj), registris la deklarojn de la atestanto Ion Baghiu, emerita lokomotiva mekanikisto.
+
+La atestanto: en la nokto de la 20-a al la 21-a de oktobro, ĉirkaŭ la 2:30, el la kuireja fenestro li vidis super la antaŭurbo Mănăștur, je 2 000–3 000 m, ĉirkaŭ dudek malgrandajn flavajn lumojn ene de rondigita konturo kaj pli grandan fonton ĉe ĝia bazo, intermite elsendantan tre intensan oranĝan radion. Li rigardis ĝis la 4-a matene; lia plej aĝa filino kaj la supraetaĝa najbarino, Aurora Balaj, ankaŭ vidis la fenomenon. Post la 3:00, pli proksime al la bloko, du bluecaj kaj violaj lumoj kiel fluoreskaj tuboj sendis du konusojn da lumo al la tero dum kelkaj minutoj.
+
+Post la 4:00 tre granda cilindra objekto malrapide kaj silente glitis preter lia balkono de la oka etaĝo: malhele ruĝa, sen lumoj, pli ol 15 m longa, 3–4 m diametra, kun vertikala surfaco de ĉirkaŭ 70 cm larĝa ĉe la antaŭa pinto portanta ses “vitrajn okulojn” kiel malhelajn lensojn de ĉirkaŭ 10 cm ĉiu, kaj kvar malhelajn fenestrojn kun nigraj kadroj. Ĝi restis proksime de la balkono ĉirkaŭ du minutojn, poste retiriĝis, iomete balancante, kaj malaperis. Dua cilindro de la sama grandeco tiam aperis, blankete verda, sen fenestroj, kun kvar tuboj kiel lensoj de televidaj kameraoj malrapide turniĝantaj; ĝi pendis oblike je ĉirkaŭ 45° kaj ankaŭ retiriĝis. Fine, je la 5:20, la atestanto vidis ses lumojn malrapide foriĝantajn norden al la arbaro Baciu. Li ne timis, sed ne kuraĝis eliri sur la balkonon.

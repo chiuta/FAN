@@ -1,0 +1,10 @@
+---
+title: 1990.10.20 – Zwei über 15 m lange Zylinder vor dem Balkon, Cluj-Mănăștur
+summary: Ein pensionierter Lokführer sah aus dem 8. Stock zwei lautlose zylindrische Objekte mit „Glasaugen“; Fall aus Timothy Goods „They Are Here“ (Bd. II), S. 93.
+---
+
+Der Fall steht in „They Are Here“, Bd. II, von Timothy Good, S. 93 (auch ins Rumänische übersetzt). Die Klausenburger Zeitung „Adevărul liber“ veröffentlichte einen kurzen Artikel über eine neue UFO-Erscheinung; die Reporterin Monica Ghet der Zeitschrift „Ecranul“ nahm in Anwesenheit von Dr. Savel Cheptea (Dozent an der Universität Cluj) die Aussagen des Zeugen Ion Baghiu auf, eines pensionierten Lokführers.
+
+Der Zeuge: In der Nacht vom 20. auf den 21. Oktober sah er gegen 2:30 Uhr vom Küchenfenster aus über dem Vorort Mănăștur in 2.000–3.000 m Höhe etwa zwanzig kleine gelbe Lichter innerhalb eines abgerundeten Umrisses und an dessen Basis eine größere Quelle, die zeitweise einen sehr intensiven orangefarbenen Strahl aussandte. Er sah bis 4 Uhr morgens zu; seine älteste Tochter und die Nachbarin aus dem Stockwerk darüber, Aurora Balaj, sahen das Phänomen ebenfalls. Nach 3:00 Uhr sandten, näher am Block, zwei bläuliche und violette Lichter wie Leuchtstoffröhren einige Minuten lang zwei Lichtkegel zum Boden.
+
+Nach 4:00 Uhr glitt ein sehr großes zylindrisches Objekt langsam und lautlos an seinem Balkon im achten Stock vorbei: dunkelrot, ohne Lichter, über 15 m lang, 3–4 m im Durchmesser, mit einer senkrechten Fläche von etwa 70 cm Breite an der vorderen Spitze, die sechs „Glasaugen“ wie dunkle Linsen von je etwa 10 cm trug, und vier dunklen Fenstern mit schwarzen Rahmen. Es blieb etwa zwei Minuten in der Nähe des Balkons, zog sich dann leicht schaukelnd zurück und verschwand. Dann erschien ein zweiter Zylinder gleicher Größe, weißlich-grün, ohne Fenster, mit vier Röhren wie Fernsehkameraobjektiven, die sich langsam drehten; er hing schräg in etwa 45° und zog sich ebenfalls zurück. Am Ende, um 5:20 Uhr, sah der Zeuge sechs Lichter, die sich langsam nach Norden in Richtung des Waldes von Baciu entfernten. Er hatte keine Angst, wagte sich aber nicht auf den Balkon hinaus.

@@ -1,0 +1,10 @@
+---
+title: 1968.07.20 – Humanoidët në skajin e pyllit (Cluj-Napoca)
+summary: Katër humanoidë me koka të llojit të qenit, të parë me dylbi, u mbuluan nga „parashuta këmbane” pasi një balonë gri nxori sfera.
+---
+
+Rast nga „Enciklopedia e Vëzhgimeve në Rumani” e Călin N. Turcu, f. 35, i dokumentuar mirë. Më 20 korrik 1968, rreth orës 11:00, A.S. dhe e shoqja V.S., në Valea Bongar (afër Cluj-Napoca-s), panë me dylbi Zeiss 8x30, në kreshtën në skajin e pyllit Popilor, 250–300 m larg, katër qenie humanoide: dy në këmbë pa lëvizur, me shpinën nga vëzhguesit, që skanonin qiellin e kthjellët; një i shtrirë në shpinë si duke u zeshkur nën diell; dhe më i afërti që ecte nervozisht me hapa të shpejtë, me duart pas shpine, përgjatë një shtegu 30–40 m, me kthesa të papritura.
+
+Pas rreth pesë minutash në qiell u shfaq një balonë e madhe gri, pak në formë dardhe, që lëvizte nga perëndimi në lindje rreth 100 m mbi pyll, 20–25 m në diametër, me 50–60 km/h. Mbi vendin ku prisnin humanoidët nxori tri sfera të mëdha (5–6 m) në trajektore vertikale dhe nëntë të vogla (2–3 m) në trajektore parabolike; sferat u bënë të padukshme në gjysmë të rrugës poshtë, si edhe balona. Humanoidët ngritën krahët, dhe një lloj parashute e bardhë në formë këmbane e mbuloi secilin nga koka deri në mes të trupit; pas dhjetëra sekondash katër „burrat-parashutë” u ngritën ngadalë, duke u bërë më të përhapur, dhe u zhdukën disa metra mbi tokë.
+
+Humanoidët ishin të shkurtër (1,30–1,40 m), të shëndoshë, me këmbë të shkurtra dhe muskuj të zhvilluar mirë, me lëkurë kafe të kuqërremtë të errët, kokë relativisht të madhe me turi të llojit të qenit dhe flokë të shkurtër. A.S. bëri një fotografi, jo bindëse për shkak të distancës dhe mungesës së një teleobjektivi. Hetuesi Adrian Pătruț e vizitoi vendin më 15 maj 1977 me dy dëshmitarët dhe e konfirmoi vendndodhjen (250–300 m në VLP, rreth 100 m diferencë niveli, rreth 2,5 km në VP të skajit të qytetit dhe 7 km nga qendra). Me zmadhimin 8x të dylbive, distanca e dukshme ishte 30–40 m.

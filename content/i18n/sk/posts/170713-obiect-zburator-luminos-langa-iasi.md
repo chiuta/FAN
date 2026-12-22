@@ -1,0 +1,7 @@
+---
+title: 170713 Svietiaci lietajúci objekt pri Iași
+summary: Vo štvrtok 13. júla 2017 o 22:45 upozornil 55-ročný muž z Prisăcani, asi 20 kilometrov juhovýchodne od Iași, tiesňovú linku 112, že videl „niečo biele vychádzať z…
+---
+
+Vo štvrtok 13. júla 2017 večer o 22:45 upozornil 55-ročný muž z Prisăcani, asi 20 kilometrov juhovýchodne od Iași, tiesňovú linku 112, že videl „*niečo biele vychádzať z chvosta veľkého lietadla, ktoré letelo nad kopcom smerom k dedinám Costuleni – Osoi*“ a potom *„pokračovalo to tak a vytvorilo to červenú bublinu a spadlo to dolu do doliny*“, a dodal: „*Videl som lietadlo vo veľmi malej vzdialenosti. Určite spadlo za kopec. Nebol dôvod, aby letelo tak nízko. Malo na sebe nejaké červené svetlá a bolo biele*“.
+ Zástupcovia letiska v Iași, ako aj ROMATSA poprali, že by sa takýto incident odohral. Dr. Raed Arafat hovoril s leteckým úradom Moldavskej republiky, ale ani oni nemali čo hlásiť. Napriek tomu bol aktivovaný červený kód zásahu. Oblasť, ktorú označil muž, ktorý oznámenie podal, zaplavili všetky posádky SMURD v župe, záchranky, polícia a tímy ISU, ako aj pohraničná polícia. Do pohotovosti boli uvedené aj miestne orgány, ktoré vyslali niekoľko pátracích tímov. Asi dve a pol hodiny sa oblasť prečesávala meter po metri. Na mieste bol aj hlavný oznamovateľ, ktorý sa snažil viesť zásahové tímy. Medzitým poskytli úradom podobné podrobnosti dvaja ďalší miestni obyvatelia, z Costuleni a Mărăcești. Nakoniec sa nenašla nijaká stopa po zrútenom lietadle... Mohlo ísť o bolid? Alebo možno o UFO?

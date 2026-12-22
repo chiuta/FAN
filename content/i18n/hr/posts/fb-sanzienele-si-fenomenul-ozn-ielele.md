@@ -1,0 +1,8 @@
+---
+title: Postoji li veza između Sânziene i fenomena NLO-a? Mit o ielele
+summary: Paralele između ielele iz rumunjskog folklora i fenomena NLO-a, sa slučajem Vasilea Pricopa (1948.) iz knjige „NLO-i nad Rumunjskom“.
+---
+
+Rumunjski kršćani slave Sânziene 24. lipnja; prema narodnom vjerovanju, u noći od 23. na 24. lipnja nebesa se otvaraju i Sânziene plešu. Bliže fenomenu NLO-a, u folkloru, jesu ielele: nadnaravna ženska bića, noćna, koja lete bez krila, plešu u kolu, ostavljaju spaljene krugove u travi, osušena stabla, dodirom izazivaju san, otmice i „ludilo“. Takva su vjerovanja zabilježili Victor Kernbach i Nicolae Densușianu. Dan D. Farcaș ističe sličnosti s fenomenom NLO-a: noćna ukazanja, zračno podrijetlo, svjetlosno vrtnju, spaljeni krug, privlačnost prema vodi, utjecaj na drveće, zvukove, brzinu, otmicu te spolnu i kaznenu sastavnicu.
+
+Primjer koji je istražio Gabriel Tudor: 1948. mladi Vasile Pricop (17), vraćajući se jašući s plesa s dvojicom prijatelja, u zoru, u Valea Miului (blizu Prundua, 35 km južno od Bukurešta), vidio je „vatrene“ zavojnice, čuo čudnu melodiju i na osvijetljenoj čistini pet visokih žena (~2 m), plavokosih, u bijelom, kako plešu u kolu. Njegova dva prijatelja pridružila su im se; Pricop se opirao, zaspao je i probudio se u polju kraj Căscioarelea, oko 15 km dalje. Prijatelji su pronađeni mrtvi, bez tragova nasilja; Pricop je ispitivan i spis je zatvoren. Dvije godine trava tamo nije ponovno rasla. Tudor je također pronašao „ravnicu ielele“ u Valea Popii (Argeș), na brdu Nucet, s desecima opažanja svjetala i krugom u travi od ~2,5 m koji se zadržao dvije godine. Izvor: „NLO-i nad Rumunjskom“, Dan D. Farcaș, str. 227.

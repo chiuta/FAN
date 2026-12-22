@@ -1,0 +1,10 @@
+---
+title: 1968.07.20 – La humanoidoj ĉe la arbara rando (Cluj-Napoca)
+summary: Kvar humanoidoj kun hundecaj kapoj, viditaj tra binoklo, estis kovritaj de “sonorilaj paraŝutoj” post kiam griza balono elĵetis sferojn.
+---
+
+Kazo el la “Enciklopedio de observoj en Rumanio” de Călin N. Turcu, p. 35, bone dokumentita. La 20-an de julio 1968, ĉirkaŭ la 11:00, A.S. kaj lia edzino V.S., en la Valo Bongar (proksime de Cluj-Napoca), vidis tra binoklo Zeiss 8x30, sur la krestlinio ĉe la rando de la arbaro Popilor, 250–300 m for, kvar humanoidajn estaĵojn: du senmove starantajn, kun dorsoj al la observantoj, skanantajn la klaran ĉielon; unu kuŝantan sur la dorso kvazaŭ sunbrunumante; kaj la plej proksiman marŝantan nervoze per rapidaj paŝoj, kun manoj malantaŭ la dorso, laŭ vojo de 30–40 m, kun subitaj turnoj.
+
+Post ĉirkaŭ kvin minutoj granda griza, iomete piroforma balono aperis sur la ĉielo, moviĝante de okcidento al oriento ĉirkaŭ 100 m super la arbaro, 20–25 m diametra, kun 50–60 km/h. Super la loko, kie la humanoidoj atendis, ĝi elĵetis tri grandajn sferojn (5–6 m) laŭ vertikala trajektorio kaj naŭ malgrandajn (2–3 m) laŭ parabola trajektorio; la sferoj fariĝis nevideblaj duonvoje malsupren, same kiel la balono. La humanoidoj levis la brakojn, kaj ia blanka sonorilforma paraŝuto kovris ĉiun el ili de la kapo ĝis la mezo de la korpo; post dekoj da sekundoj la kvar “paraŝutviroj” malrapide leviĝis, fariĝante pli difuzaj, kaj malaperis kelkajn metrojn super la tero.
+
+La humanoidoj estis mallongaj (1,30–1,40 m), fortikaj, kun mallongaj kruroj kaj bone evoluintaj muskoloj, malhele ruĝbruna haŭto, relative granda kapo kun hundeca muzelo kaj mallonga hararo. A.S. faris foton, nekonkludan pro la distanco kaj manko de teleobjektivo. Esploristo Adrian Pătruț vizitis la lokon la 15-an de majo 1977 kun la du atestantoj kaj konfirmis la lokon (250–300 m al NNE, ĉirkaŭ 100 m da nivela diferenco, ĉirkaŭ 2,5 km NW de la urbrando kaj 7 km de la centro). Per la 8-obla pligrandigo de la binoklo, la ŝajna distanco estis 30–40 m.

@@ -1,0 +1,8 @@
+---
+title: Anomalía del campo eléctrico en Greci – Măcin (Tulcea)
+summary: En octubre, un detector de campo eléctrico se “descontroló” por fuertes impulsos en el sendero Cozluk – Pietrele Mariei; el GPS perdió la señal.
+---
+
+Los días 13 y 14 de octubre, miembros de ASFAN hicieron una breve excursión a Greci, Măcin, por el sendero Cozluk – Pietrele Mariei, con un detector de variaciones del campo eléctrico y una aplicación de teléfono para el campo magnético. Tras una pausa en la cabaña abandonada de los guardabosques, nada especial; luego, al subir por una barranca (zanja de drenaje), justo antes del ascenso, aparecieron fuertes impulsos que superaban la escala del instrumento (máximo 56 eV/m), reapareciendo a cada movimiento, solo en esa zona; el resto del sendero era normal. El instrumento nunca se había comportado así, ni siquiera en el bosque de Hoia-Baciu, en Poiana Rotundă. Los impulsos tenían un pico y bajaban en uno o dos segundos por debajo de 2,5 eV/m (el mínimo de la escala). Había calma, sin viento (en Pietrele Mariei un viento fuerte daba 5-10 eV/m, carga electrostática).
+
+De vuelta en casa, en Buzău, notaron que también se había perdido la señal del GPS en ese lugar. En las fotografías: a la derecha un árbol con una excrecencia en el tronco, como un animal, y a la izquierda un árbol viejo, seco y hueco. Las mediciones junto a una acacia del jardín con una excrecencia similar fueron normales. No se sabe si la anomalía es permanente, ocasional o única; harían falta nuevas mediciones precisas, y ASFAN dispone de las coordenadas aproximadas para quien quiera investigar la zona.
