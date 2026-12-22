@@ -1,0 +1,25 @@
+---
+title: 151228 Padurea Raioasa
+summary: La señora Cristina Cici, de Bucarest, carretera de Chitila, dice que durante 2015, y antes, al menos cinco veces —y no solo ella sino varias otras personas interesadas en estos temas— vio luces extrañas en el cielo sobre el bosque de Pădurea…
+---
+
+La señora Cristina Cici (nombre que usa públicamente en Facebook), de Bucarest, carretera de Chitila, dice que durante 2015, y antes, al menos 5 veces —y no solo ella sino varias otras personas interesadas en estos temas— vio luces extrañas en el cielo sobre el bosque de Pădurea Răioasa (es decir, al noroeste, más allá de la ciudad de Chitila), por ejemplo "2 luces en el cielo que se encendían y apagaban", o "una luz que giraba, luego se detuvo en el lugar y en un momento dado desapareció". Dice que, aunque la zona está poblada, con la carretera nacional 7 hacia Piteşti y Târgovişte atravesándola, "la gente no mira hacia arriba cuando conduce".
+
+ Una observación tuvo lugar el 28 de diciembre de 2015. La testigo pasaba por esta zona, hacia la medianoche, en un coche, junto con otras dos personas. Todos vieron sobre el bosque, muy cerca, un objeto luminoso. "Mientras volaba, las luces estaban en 4 ángulos" y "tenía forma de pentágono", que luego se volvió redonda, "como si hubiera cambiado de forma". Tenía "un diámetro de más de 5 metros y luces en los costados, azules y blancas, muy visibles". El objeto, que al principio se movía, se detuvo sobre las copas de los árboles del bosque, a una altitud que la testigo no pudo estimar, y, al cabo de poco tiempo, desapareció. Mientras el objeto se movía, un avión pasó por encima, pero mucho más alto y mucho más rápido.
+
+ La persona que conducía el coche "tuvo miedo de detenerse". Los testigos quisieron filmar o fotografiar la aparición, pero "todos nuestros teléfonos se apagaron, murieron, inexplicablemente", aunque tenían las baterías cargadas. Ella tenía un teléfono de 12 megapíxeles.
+
+ Quienes comentaron la observación dijeron que podía tratarse de un avión en aproximación para aterrizar o de un dron con luces, quizá uno más grande. La testigo mencionó, sin embargo, que había visto luces en el cielo de esa zona muchas veces y que sabe distinguir un avión, un helicóptero, un dron y demás, y que lo que vio no era nada de eso. Había un viento fuerte, que un dron difícilmente habría resistido: ni volando ni manteniéndose en el sitio a tal altura.
+
+ Cristina se ofreció, junto con las otras personas que fueron testigos, a participar en una observación sistemática de estas apariciones, siempre que dispusiera de equipo especial de alto rendimiento.
+
+ El 28 de diciembre de 2015, hacia la medianoche, tres personas que iban en un coche vieron sobre el bosque de Pădurea Răioasa, muy cerca, un espectacular objeto luminoso.
+La señora Cristina Cici (nombre que usa públicamente en Facebook), de Bucarest, carretera de Chitila, dice que durante 2015, y antes, al menos 5 veces —y no solo ella sino varias otras personas interesadas en estos temas— vio luces extrañas en el cielo sobre el bosque de Pădurea Răioasa (es decir, al noroeste, más allá de la ciudad de Chitila), por ejemplo "2 luces en el cielo que se encendían y apagaban", o "una luz que giraba, luego se detuvo en el lugar y en un momento dado desapareció". Dice que, aunque la zona está poblada, con la carretera nacional 7 hacia Piteşti y Târgovişte atravesándola, "la gente no mira hacia arriba cuando conduce".
+
+ Una observación tuvo lugar el 28 de diciembre de 2015. La testigo pasaba por esta zona, hacia la medianoche, en un coche, junto con otras dos personas. Todos vieron sobre el bosque, muy cerca, un objeto luminoso. "Mientras volaba, las luces estaban en 4 ángulos" y "tenía forma de pentágono", que luego se volvió redonda, "como si hubiera cambiado de forma". Tenía "un diámetro de más de 5 metros y luces en los costados, azules y blancas, muy visibles". El objeto, que al principio se movía, se detuvo sobre las copas de los árboles del bosque, a una altitud que la testigo no pudo estimar, y, al cabo de poco tiempo, desapareció. Mientras el objeto se movía, un avión pasó por encima, pero mucho más alto y mucho más rápido.
+
+ La persona que conducía el coche "tuvo miedo de detenerse". Los testigos quisieron filmar o fotografiar la aparición, pero "todos nuestros teléfonos se apagaron, murieron, inexplicablemente", aunque tenían las baterías cargadas. Ella tenía un teléfono de 12 megapíxeles.
+
+ Quienes comentaron la observación dijeron que podía tratarse de un avión en aproximación para aterrizar o de un dron con luces, quizá uno más grande. La testigo mencionó, sin embargo, que había visto luces en el cielo de esa zona muchas veces y que sabe distinguir un avión, un helicóptero, un dron y demás, y que lo que vio no era nada de eso. Había un viento fuerte, que un dron difícilmente habría resistido: ni volando ni manteniéndose en el sitio a tal altura.
+
+ Cristina se ofreció, junto con las otras personas que fueron testigos, a participar en una observación sistemática de estas apariciones, siempre que dispusiera de equipo especial de alto rendimiento.

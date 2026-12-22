@@ -1,0 +1,25 @@
+---
+title: 151228 Padurea Raioasa
+summary: I dumneaia Cristina Cici katar o Bukureshti, o drom Chitilei, phenel kaj ande 2015, thaj maj anglal, but te pandzh drom — thaj na numa voj numa vi nesave aver manusha interesime pa kadala chizi — dikhlas ciudne lumine ando bolipe opral o Pădurea…
+---
+
+I dumneaia Cristina Cici (jek anav so lel les publik pe Facebook), katar o Bukureshti, o drom Chitilei, phenel kaj ande 2015, thaj maj anglal, te pandzh drom — thaj na numa voj numa vi nesave aver manusha interesime pa kadala chizi — dikhlas ciudne lumine ando bolipe opral o ververo Pădurea Răioasa (kodova si, ko nord-vazdipe, dur katar o foro Chitila), sar misal „2 lumine ando bolipe so phandenas thaj putrenas pes”, vaj „jek lumina so phirelas, pale ashili pe jek than thaj ande jek momento nashadili”. Voj phenel kaj, chi te si i zona bashime, kaj nakhel o nacionalno drom 7 ko Piteşti thaj Târgovişte, „e manusha na dikhen opre kana vodin”.
+
+ Jek observatsia kerdili ko 28 decembri 2015. I marturi nakhelas pe kodova than, ko maškar-rat, ando jek mashina, le duj aver manushenca. Sa dikhle opral o ververo, zorales pashe, jek luminozno obiekto. „Kana phirelas, e lumine sas ande 4 uglurja” thaj „sas les i forma jekhe pentagonosko”, so pale avilas rotundo, „sar te phandlas i forma”. Sas les „jek diametro katar maj but sar 5 metrura thaj sas les lumine pe e rigi, nilo thaj parno, zorales dikhle”. O obiekto, ando ekhto mishkelas, ashilas opral e korkore le ververoske, pe jek bari kuchimata so i marturi na shaj te dikhel, thaj, palal cinoro vaxt, nashadilas. Kana o obiekto mishkelas, nakhlas opral leste jek avioni, numa but maj kuch thaj but maj sigo.
+
+ O manush so vodilas i mashina „daralas te ashel”. E marturi kamlam te filmisaren vaj te fotografisaren o sikavipe, numa „sa amare telefonura phandle pes, merde, bi explikatsia”, chi te sas len e baterie pherde. Voj sas la jek telefono katar 12 megapiksurja.
+
+ Kola so komentisarde i observatsia phende kaj shaj sas jek avioni so avelas te beshel tele vaj jek dron le luminenca, shaj jek maj baro. I marturi phendas, kaj dikhlas lumine ando bolipe ande kodova zona but drom thaj si pozitivo te dikhel i diferentsa maškar jek avioni, jek helikoptero, jek dron thaj aver chizi, thaj kaj so dikhlas na sas ni jek katar lende. Sas zoralo balval, so jek dron zorales ka asas te phandel pes: ni te phirel ni te ashel pe than pe kodoja kuchimata.
+
+ I Cristina kamlas, jekhe le avre manushenca so sas marturi, te lel kotor ande jek sistematikani observatsia kadala sikavipeske, te sas la specialo, zorale aparatura ande lakhi dzi.
+
+ Ko 28 decembri 2015, ko maškar-rat, trin manusha so sas ande jek mashina dikhle opral o ververo Pădurea Răioasa, zorales pashe, jek spektakulano luminozno obiekto.
+I dumneaia Cristina Cici (jek anav so lel les publik pe Facebook), katar o Bukureshti, o drom Chitilei, phenel kaj ande 2015, thaj maj anglal, te pandzh drom — thaj na numa voj numa vi nesave aver manusha interesime pa kadala chizi — dikhlas ciudne lumine ando bolipe opral o ververo Pădurea Răioasa (kodova si, ko nord-vazdipe, dur katar o foro Chitila), sar misal „2 lumine ando bolipe so phandenas thaj putrenas pes”, vaj „jek lumina so phirelas, pale ashili pe jek than thaj ande jek momento nashadili”. Voj phenel kaj, chi te si i zona bashime, kaj nakhel o nacionalno drom 7 ko Piteşti thaj Târgovişte, „e manusha na dikhen opre kana vodin”.
+
+ Jek observatsia kerdili ko 28 decembri 2015. I marturi nakhelas pe kodova than, ko maškar-rat, ando jek mashina, le duj aver manushenca. Sa dikhle opral o ververo, zorales pashe, jek luminozno obiekto. „Kana phirelas, e lumine sas ande 4 uglurja” thaj „sas les i forma jekhe pentagonosko”, so pale avilas rotundo, „sar te phandlas i forma”. Sas les „jek diametro katar maj but sar 5 metrura thaj sas les lumine pe e rigi, nilo thaj parno, zorales dikhle”. O obiekto, ando ekhto mishkelas, ashilas opral e korkore le ververoske, pe jek bari kuchimata so i marturi na shaj te dikhel, thaj, palal cinoro vaxt, nashadilas. Kana o obiekto mishkelas, nakhlas opral leste jek avioni, numa but maj kuch thaj but maj sigo.
+
+ O manush so vodilas i mashina „daralas te ashel”. E marturi kamlam te filmisaren vaj te fotografisaren o sikavipe, numa „sa amare telefonura phandle pes, merde, bi explikatsia”, chi te sas len e baterie pherde. Voj sas la jek telefono katar 12 megapiksurja.
+
+ Kola so komentisarde i observatsia phende kaj shaj sas jek avioni so avelas te beshel tele vaj jek dron le luminenca, shaj jek maj baro. I marturi phendas, kaj dikhlas lumine ando bolipe ande kodova zona but drom thaj si pozitivo te dikhel i diferentsa maškar jek avioni, jek helikoptero, jek dron thaj aver chizi, thaj kaj so dikhlas na sas ni jek katar lende. Sas zoralo balval, so jek dron zorales ka asas te phandel pes: ni te phirel ni te ashel pe than pe kodoja kuchimata.
+
+ I Cristina kamlas, jekhe le avre manushenca so sas marturi, te lel kotor ande jek sistematikani observatsia kadala sikavipeske, te sas la specialo, zorale aparatura ande lakhi dzi.

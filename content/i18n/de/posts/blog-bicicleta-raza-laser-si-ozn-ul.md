@@ -1,0 +1,42 @@
+---
+title: Das Fahrrad, der Laserstrahl und das UFO
+summary: Datum: 16.10.2001
+---
+
+Datum: 16.10.2001
+
+Ort: Cordun, bei der Stadt Roman
+
+Frau Patricia A. arbeitet seit mehreren Jahren als Grundschullehrerin in Roman. Nach dem Abschluss des pädagogischen Gymnasiums in Iași arbeitete sie zwei Jahre in Italien, wo sie den Mann kennenlernte, der ihr Ehemann wurde. Gemeinsam kehrten sie nach Rumänien zurück und kauften eine Wohnung in Roman.
+
+Obwohl sie im Fernsehen oder in Zeitungen vom UFO-Phänomen gehört hatte, hatte sie ihm nie Beachtung geschenkt, weil das Thema sie schlicht nicht interessierte. Doch ab dem Abend des 16. Oktober änderte sich alles grundlegend.
+
+## „Ich dachte, die Lampen an den Telegrafenmasten seien angegangen“
+
+Am Freitagnachmittag, nach dem Unterricht, nahm Patricia ihr Fahrrad und fuhr nach Cordun, zu ihrer Mutter, um sich für das kommende Wochenende einzudecken. „Zusammen mit meinem Mann und einem befreundeten Paar hatte ich für Samstagabend ein schönes Abendessen geplant, und um auf dem Markt nicht viel Geld auszugeben, wandte ich mich an strategische Ressourcen“, erklärt unsere Gesprächspartnerin. „Ich kam im Dorf an, und natürlich ließ mich meine Mutter nicht gehen, bevor ich mich an den Tisch gesetzt hatte, obwohl ich ihr sagte, ich hätte es eilig. Es wurde schon dunkel, als ich Richtung Roman aufbrach, aber ich hatte nur etwa drei Kilometer vor mir, also machte ich mir keine Sorgen. Doch als ich den Hof verließ, spürte ich, wie über mir ein starkes Licht anging. Zuerst schenkte ich dem keine Beachtung, weil ich dachte, die Lampen an den Telegrafenmasten am Straßenrand seien angegangen, und hielt an, um mir die Hose mit Sicherheitsnadeln festzustecken, damit sie sich nicht in den Speichen verfing. Aber als ich die Augen zum Himmel hob, erstarrte ich.“
+
+## Ein Fest der Farben
+
+„Über mir“, fährt die junge Frau fort, „war nicht nur das Licht der Telegrafenmasten, sondern auch ein Objekt in Form einer umgestülpten Schüssel, das in etwa fünfzig Metern Höhe in der Luft schwebte. Es war ganz sicher kein Flugzeug, kein Hubschrauber oder dergleichen... Es ähnelte nicht einmal den unsichtbaren Flugzeugen der Amerikaner, denn die sind dreieckig! Es schien von dunkler Farbe zu sein; ich kann nicht schwören, ob grau, blau oder schwarz, aber jedenfalls hob sich seine Silhouette perfekt vom klaren Himmel ab. Es war nicht das leiseste Geräusch zu hören, und an der Unterseite sah ich mehrere runde Schlitze, und aus einigen schossen helle Lichter hervor, in sehr schönen Violett-, Orange- und Hellgrüntönen... Es war etwas Prächtiges, etwas Magisches, wie im Märchen, und ich erinnere mich, dass ich dort stand, ohne im Geringsten Angst zu haben, obwohl ich begriff, dass etwas Ungewöhnliches geschah.“
+
+## „Obwohl ich nicht mehr in die Pedale trat, blieb das Fahrrad stehen, ohne umzufallen!“
+
+Wie ungewöhnlich ihre Lage war, begriff die junge Frau erst wenige Augenblicke später, als das Objekt, während sie fasziniert zusah, über ihr stehen blieb. Ein viel stärkerer Strahl als die bis dahin ausgesandten löste sich von ihm und wurde wie ein Scheinwerfer auf sie gerichtet. „Erst da bekam ich Angst, und was für eine! Ich begriff, dass ich das Ziel dieses Objekts war. Jetzt war ich sicher, dass es nur ein UFO sein konnte... Ich fürchtete, der Strahl könnte mir schaden, und es kam mir nie in den Sinn, dass das Objekt mich sehr wohl entführen könnte! Denn, um ehrlich zu sein, wusste ich vorher nicht wirklich, wie Entführungen durch Außerirdische funktionieren; erst nach diesem Ereignis habe ich mir ein Buch zu dem Thema besorgt und es, glauben Sie mir, von vorn bis hinten gelesen! Aber in diesem Moment dachte ich, wie gesagt, nicht daran, von Außerirdischen entführt zu werden. Ich hatte Angst, der vom UFO ausgesandte Strahl würde mir wehtun, denn er war ungeheuer stark. Ich setzte mich aufs Fahrrad und begann zu treten, aber beim Vorwärtsfahren hatte ich den Eindruck, auf Widerstand zu stoßen, als hindere mich eine unsichtbare Barriere daran, schneller zu fahren...
+
+Der Strahl, der auf mich projiziert worden war, begann mir zu folgen, ich sah meinen Schatten auf den Boden geworfen, und da geriet ich wirklich in Panik. Irgendwann spürte ich ein Brennen an der linken Hand und sah einen sehr dünnen grünen Strahl mit präzisen Umrissen, wie einen Zauberstab, der meine Uhr berührte. In diesem Augenblick schien alles ringsum zu erstarren, und eine völlige Taubheit ergriff mich, sodass ich das Gefühl hatte, nicht einmal die Augenlider bewegen zu können. Dieser Zustand dauerte, glaube ich, fast eine halbe Minute, in der, ich übertreibe überhaupt nicht, das Fahrrad im Gleichgewicht blieb, obwohl ich nicht in die Pedale trat und die Füße nicht auf dem Boden abstützte! Dann, als wäre der Bann gebrochen, ging das Licht aus, und ich fiel in einem Haufen über das Fahrrad... Ich weiß nicht, was aus diesem UFO wurde, denn als ich zur Besinnung kam und nach ihm suchte, war es schon verschwunden; am Himmel war keine Spur von ihm.“
+
+## Die Hunde bellten wütend; sie hatten etwas Seltsames gespürt
+
+„Ich eilte zurück ins Haus zu meiner Mutter und erzählte ihr, was passiert war, und sie sagte mir, dass sie zwar nichts Seltsames gespürt oder gehört habe, aber den Hund hinter dem Haus wütend habe bellen hören. Sie ging hinaus, um nachzusehen, was los war, aber nichts schien verdächtig. Sie ging wieder hinein, ohne eine Spur von einer fliegenden Untertasse gesehen zu haben. Die ganze Zeit bellte der Hund, als wäre Gefahr im Verzug... Eine Woche später, als ich wieder ins Dorf kam, erfuhr ich, dass sich die Hunde mehrerer Nachbarn genauso seltsam verhalten hatten und verzweifelt gebellt hatten, obwohl die Nachbarn behaupteten, nichts am Himmel gesehen zu haben! Wahrscheinlich, denke ich, spürten die Tiere instinktiv, was die Menschen nicht spüren konnten... Aber kehren wir zu dem zurück, was danach geschah, denn es ist wirklich unerklärlich. Ich kam zu Hause in Roman an, und an jenem Abend hatte ich keine Probleme. Als mein Mann von seinem Lauf zurückkam, gegen 22:00 Uhr, setzten wir uns an den Tisch, und ich erzählte ihm, was mir passiert war. Ich zeigte ihm auch die Uhr, die einwandfrei weiterlief, also, dachte ich, war sie vom Strahl nicht beeinträchtigt worden. Ich weiß nicht, ob er mir glaubte, denn er zuckte nur mit den Schultern, ein Zeichen dafür, dass ihn diese Dinge nicht sehr interessieren... Dann gingen wir zu Bett, aber gegen zwei Uhr nachts wachte ich mit einem furchtbaren Stechen an der Hand auf. Ich ging ins Bad und sah, dass die Haut dort, wo die Uhr gewesen war, rot geworden war und kleine Bläschen mit Flüssigkeit aufgetreten waren, wie bei einer Verbrennung... Ich behandelte es mit dem, was ich im Haus hatte, legte eine sterile Kompresse auf und ging, nachdem ich ein Algocalmin genommen hatte, wieder ins Bett.“
+
+## Die Zahnräder der Uhr hatten sich in ihre Haut eingeprägt!
+
+Zwei Tage später stellte die junge Frau fest, dass die Haut, obwohl die Bläschen aufgeplatzt waren, noch ziemlich rot war, aber nur in dem Bereich, der vom Metallgehäuse der Uhr bedeckt war. „Was mich überrascht, ist, dass die Verbrennung streng begrenzte Ränder hatte: nur drei Millimeter von der Stelle entfernt, wo rohes Fleisch war, war die Haut völlig unversehrt, was bei einer gewöhnlichen Verbrennung nicht vorkommt; dort gibt es eine Übergangszone. Ich ging zu einem Arzt und hatte das Glück, einen Spezialisten zu finden, der mir sagte, ein solches Mal könne nur von einem Laserstrahl stammen! Aber als er sah, dass ich von dieser Diagnose in Panik geriet, beruhigte er mich und versicherte mir, dass Verbrennungen dieser Art sehr gut und in relativ kurzer Zeit verheilen. Nach einer Woche war die Haut verheilt, und es tat überhaupt nicht mehr weh.
+
+Das Seltsamere ist, dass ich vor zwei Wochen bemerkte, dass sich beim Verheilen der Wunde auf der verbrannten Haut nicht nur die Form der Uhr, sondern auch die Formen der Zahnräder in ihrem Inneren abzeichneten.
+
+Es ist eine Art Tätowierung, und ich weiß nicht, ob sie jemals verschwinden wird, ebenso wie ich mir weder das Motiv dieser Verbrennung noch erklären kann, warum dieser rätselhafte Vorfall ausgerechnet mir passiert ist.“
+
+![blog-bicicleta-raza-laser-si-ozn-ul 1](/media/blog-bicicleta-raza-laser-si-ozn-ul-1.jpg)
+
+*Quelle: [Bicicleta, raza laser și OZN-ul](https://asfan-ozn.blogspot.com/2019/04/bicicleta-raza-laser-si-ozn-ul.html) — der UFO-OZN-Blog.*

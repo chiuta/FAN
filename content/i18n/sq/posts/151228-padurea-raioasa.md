@@ -1,0 +1,25 @@
+---
+title: 151228 Padurea Raioasa
+summary: Znj. Cristina Cici nga Bukureshti, rruga Chitilei, thotë se gjatë vitit 2015, dhe më parë, të paktën pesë herë — dhe jo vetëm ajo por edhe disa persona të tjerë të interesuar për gjëra të tilla — ka parë drita të çuditshme në qiell mbi pyllin Pădurea…
+---
+
+Znj. Cristina Cici (emër që e përdor publikisht në Facebook), nga Bukureshti, rruga Chitilei, thotë se gjatë vitit 2015, dhe më parë, të paktën 5 herë — dhe jo vetëm ajo por edhe disa persona të tjerë të interesuar për gjëra të tilla — ka parë drita të çuditshme në qiell mbi pyllin Pădurea Răioasa (pra në veriperëndim, matanë qytetit Chitila), për shembull „2 drita në qiell që ndizeshin e fiken vazhdimisht”, ose „një dritë që rrotullohej, pastaj ndaloi në vend dhe në një moment u zhduk”. Ajo thotë se, edhe pse zona është e banuar, dhe nëpër të kalon rruga kombëtare 7 drejt Piteștit dhe Târgoviștes, „njerëzit nuk shohin lart kur ngasin”.
+
+ Një vëzhgim u zhvillua më 28 dhjetor 2015. Dëshmitarja po kalonte nëpër këtë zonë, rreth mesnatës, me makinë, së bashku me dy persona të tjerë. Të gjithë panë mbi pyll, shumë afër, një objekt ndriçues. „Teksa fluturonte, dritat ishin në 4 këndet” dhe „kishte formën e një pentagoni”, i cili pastaj u bë i rrumbullakët, „sikur kishte ndryshuar formë”. Kishte „një diametër mbi 5 metra dhe drita anash, blu e të bardha, shumë të dukshme”. Objekti, fillimisht në lëvizje, ndaloi mbi majat e pemëve të pyllit, në një lartësi që dëshmitarja nuk mundi ta vlerësonte dhe, pas pak kohe, u zhduk. Ndërsa objekti lëvizte, mbi të kaloi një aeroplan, por shumë më lart dhe shumë më shpejt.
+
+ Personi që ngiste makinën „kishte frikë të ndalonte”. Dëshmitarët deshën ta filmonin ose ta fotografonin shfaqjen, por „të gjithë telefonat tanë u fiken, u shuan, pa shpjegim”, edhe pse bateritë i kishin të ngarkuara. Ajo kishte një telefon me 12 megapiksel.
+
+ Ata që komentuan vëzhgimin thanë se mund të ketë qenë një aeroplan që po zbriste për t'u ulur ose një dron i pajisur me drita, ndoshta një më i madh. Dëshmitarja përmendi megjithatë se ka parë shumë herë drita në qiell në atë zonë dhe di ta dallojë një aeroplan, një helikopter, një dron e kështu me radhë, dhe ajo që pa nuk ishte asnjëra prej tyre. Ishte erë e fortë, të cilës një dron vështirë t'i qëndronte: as duke fluturuar, as duke qëndruar në vend në një lartësi të tillë.
+
+ Cristina u ofrua, së bashku me personat e tjerë që ishin dëshmitarë, të marrë pjesë në një vëzhgim sistematik të këtyre shfaqjeve, me kusht që të kishte në dispozicion pajisje të veçanta, me performancë të lartë.
+
+ Më 28 dhjetor 2015, rreth mesnatës, tre persona që ishin në një makinë panë mbi pyllin Pădurea Răioasa, shumë afër, një objekt ndriçues spektakolar.
+Znj. Cristina Cici (emër që e përdor publikisht në Facebook), nga Bukureshti, rruga Chitilei, thotë se gjatë vitit 2015, dhe më parë, të paktën 5 herë — dhe jo vetëm ajo por edhe disa persona të tjerë të interesuar për gjëra të tilla — ka parë drita të çuditshme në qiell mbi pyllin Pădurea Răioasa (pra në veriperëndim, matanë qytetit Chitila), për shembull „2 drita në qiell që ndizeshin e fiken vazhdimisht”, ose „një dritë që rrotullohej, pastaj ndaloi në vend dhe në një moment u zhduk”. Ajo thotë se, edhe pse zona është e banuar, dhe nëpër të kalon rruga kombëtare 7 drejt Piteștit dhe Târgoviștes, „njerëzit nuk shohin lart kur ngasin”.
+
+ Një vëzhgim u zhvillua më 28 dhjetor 2015. Dëshmitarja po kalonte nëpër këtë zonë, rreth mesnatës, me makinë, së bashku me dy persona të tjerë. Të gjithë panë mbi pyll, shumë afër, një objekt ndriçues. „Teksa fluturonte, dritat ishin në 4 këndet” dhe „kishte formën e një pentagoni”, i cili pastaj u bë i rrumbullakët, „sikur kishte ndryshuar formë”. Kishte „një diametër mbi 5 metra dhe drita anash, blu e të bardha, shumë të dukshme”. Objekti, fillimisht në lëvizje, ndaloi mbi majat e pemëve të pyllit, në një lartësi që dëshmitarja nuk mundi ta vlerësonte dhe, pas pak kohe, u zhduk. Ndërsa objekti lëvizte, mbi të kaloi një aeroplan, por shumë më lart dhe shumë më shpejt.
+
+ Personi që ngiste makinën „kishte frikë të ndalonte”. Dëshmitarët deshën ta filmonin ose ta fotografonin shfaqjen, por „të gjithë telefonat tanë u fiken, u shuan, pa shpjegim”, edhe pse bateritë i kishin të ngarkuara. Ajo kishte një telefon me 12 megapiksel.
+
+ Ata që komentuan vëzhgimin thanë se mund të ketë qenë një aeroplan që po zbriste për t'u ulur ose një dron i pajisur me drita, ndoshta një më i madh. Dëshmitarja përmendi megjithatë se ka parë shumë herë drita në qiell në atë zonë dhe di ta dallojë një aeroplan, një helikopter, një dron e kështu me radhë, dhe ajo që pa nuk ishte asnjëra prej tyre. Ishte erë e fortë, të cilës një dron vështirë t'i qëndronte: as duke fluturuar, as duke qëndruar në vend në një lartësi të tillë.
+
+ Cristina u ofrua, së bashku me personat e tjerë që ishin dëshmitarë, të marrë pjesë në një vëzhgim sistematik të këtyre shfaqjeve, me kusht që të kishte në dispozicion pajisje të veçanta, me performancë të lartë.
