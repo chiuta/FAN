@@ -1,0 +1,19 @@
+---
+title: Valea Plopului – 2.–6. September 1972
+summary: In einer der Nächte zwischen dem 2. und 6. September 1972 wurde beobachtet, wie ein unidentifiziertes leuchtendes Objekt in einem Obstgarten nahe dem Dorf Valea Plopului, Gemeinde Poșești, landete. Mehrere Forscherteams untersuchten später die Spuren der…
+---
+
+In einer der Nächte zwischen dem 2. und 6. September 1972 wurde beobachtet, wie ein unidentifiziertes leuchtendes Objekt in einem Obstgarten nahe dem Dorf Valea Plopului, Gemeinde Poșești (Kreis Prahova), landete. Mehrere Forscherteams untersuchten später die Spuren der Landung.
+
+In einer der Nächte zwischen dem 2. und 6. September 1972 (das Datum ließ sich nicht genau feststellen), gegen 24:00–01:00 Uhr, sah Vasile Carabuș, Nachtwächter der LPG (landwirtschaftliche Produktionsgenossenschaft) von Poșești, nahe dem Dorf Valea Plopului, Gemeinde Poșești (Kreis Prahova), vom Hügel Tabacioi aus ein leuchtendes Objekt, einen gelben „Stern mit Schweif“, über den Himmel ziehen, schweben und sanft in einem Obstgarten etwa 2 Kilometer von ihm entfernt auf dem Hügel namens „La Odaia“ landen, woraufhin das Objekt verschwand. Es war kein Geräusch zu hören.
+
+Der Wächter untersuchte zusammen mit mehreren Dorfbewohnern etwa zwei Tage später die Stelle; es war ein mit Obstbäumen durchsetztes Maisfeld. Dort fanden sie eine kreisförmige Fläche von 4,5 Metern Durchmesser, auf der alle Stängel etwa einen Meter über dem Boden abgeknickt waren. In der Mitte des Kreises lag ein Erdhügel, in dessen Mitte sich ein rundes, zylindrisches Loch von 12–14 Zentimetern Durchmesser und mindestens 2 Metern Tiefe befand. Von diesem Loch gingen drei identische, fest in den Boden gedrückte Standfußabdrücke radial aus, genau im Abstand von 120 Grad.
+
+Danach kamen hunderte Neugierige hierher, außerdem Schüler, die zu „landwirtschaftlichen Arbeiten“ hergebracht wurden. Um die in der Gegend verbreiteten Gerüchte zu überprüfen, begab sich Professor Călin Turcu von einer Schule in Vălenii de Munte (etwa 17 Kilometer von Valea Plopului entfernt) am 29. November an den Ort. Damals waren die Spuren noch recht deutlich sichtbar. Călin Turcu kehrte hierher zurück, machte zahlreiche Fotografien und sprach mit den Zeugen. Seine Feststellungen übermittelte er Ion Hobana. In der Folge begleitete Professor Turcu in den nächsten Tagen Fachleute des „Wissenschaftlichen UFO-Zirkels“, der am Studentenkulturzentrum Bukarest organisiert wurde und von Ion Hobana geleitet wurde, nach Valea Plopului. Der Ingenieur Justin Capra aus Bukarest stellte mit einem Geiger-Müller-Zähler „einen erheblichen Anstieg der Gammaradioaktivität im zentralen Bereich der mutmaßlichen Landung“ fest; dann nahm am 10. Dezember 1972 eine Gruppe von 11 Personen Messungen und Fotografien vor, sammelte Boden- und Vegetationsproben, nahm einige Zeugen auf Tonband auf und sammelte schriftliche Erklärungen. Bei dieser Gelegenheit wurde auch ein Film gedreht, der später vielfach gezeigt wurde und auch einen Preis gewann. Nach der Tiefe der Spuren schätzte man, dass das Objekt mehrere zehn Tonnen gewogen haben könnte. Der Boden schien einer hohen Temperatur, nicht aber einer Flamme ausgesetzt gewesen zu sein. Das Objekt wich zwei Hochspannungsleitungen (je 135 Meter entfernt) sowie drei nahen Apfelbäumen aus und landete in gleichem Abstand von ihnen, ohne sie zu beschädigen.
+
+Călin Turcu stellte fest, dass auf dem Hügel in den folgenden vier Jahren jegliche Vegetation fehlte und dann spärlich war. Er verfolgte weitere Aspekte des Falles, obwohl ihn im Sommer 1973 zwei Personen, die unidentifiziert blieben, besuchten und ihm „rieten“, nicht mehr dorthin zu gehen.
+
+
+(Bearbeitet von Dan D. Farcaș nach Călin Turcus Band Cazuri OZN în România [UFO-Fälle in Rumänien], Ed. Sincron, 1992)
+
+PS: Interessante Untersuchungen und Kommentare zu diesem Fall stammen von Vlad-Ionuț Musceleanu. Sie sind einsehbar unter: **[TERRAMIRABILIS](https://terramirabilis.ro/asfan-ro/)**.
