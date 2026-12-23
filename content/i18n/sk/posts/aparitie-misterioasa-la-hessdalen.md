@@ -1,0 +1,6 @@
+---
+title: Záhadné zjavenie v Hessdalene
+summary: Svetlá v Hessdalene sú nevysvetliteľné svetelné zjavenia. Dňa 8. februára 2015 Live CAM2 opäť zachytila čudné svetlo, ako nadprirodzenú bytosť, vznášajúce sa nad úrovňou zeme. Neexistuje vysvetlenie…
+---
+
+[![Hessdalen2015](/media/hessdalen2015.jpg)](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)Svetlá v Hessdalene sú nevysvetliteľné svetelné zjavenia. [Dňa 8. februára 2015 Live CAM2 (NW) opäť zachytila čudné svetlo, ako nadprirodzenú bytosť, vznášajúce sa nad úrovňou zeme. Neexistuje vysvetlenie, čo by to mohlo byť.](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)V doline Hessdalen v Nórsku sa často videli nezvyčajné svetlá. Hlásia sa tu od roku 1940, ak nie skôr. Jav dosiahol maximálnu intenzitu od decembra 1981 do leta 1984, keď sa svetlá pozorovali 15 – 20-krát týždenne. Odvtedy aktivita poklesla a svetlá sa teraz pozorujú asi 10 – 20-krát za rok. Svetlá v Hessdalene sa trvalo monitorujú kamerami umiestnenými v oblasti. Väčšinou ide o silné biele alebo žlté svetlá a ich pôvod nebol objasnený. [.](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)

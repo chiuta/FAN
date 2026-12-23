@@ -1,0 +1,6 @@
+---
+title: Тајанствена појава код Hessdalena
+summary: Светла из Hessdalena су необјашњиве светлеће појаве. Дана 8. фебруара 2015. Live CAM2 је поново снимила чудну светлост, налик натприродном бићу, која лебди изнад нивоа тла. Нема објашњења…
+---
+
+[![Hessdalen2015](/media/hessdalen2015.jpg)](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)Светла из Hessdalena су необјашњиве светлеће појаве. [Дана 8. фебруара 2015. Live CAM2 (NW) је поново снимила чудну светлост, налик натприродном бићу, која лебди изнад нивоа тла. Нема објашњења шта би то могло бити.](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)У долини Hessdalen у Норвешкој често су виђена необична светла. Пријављују се овде од 1940, ако не и раније. Појава је достигла максималан интензитет од децембра 1981. до лета 1984, када су светла посматрана 15–20 пута недељно. Од тада је активност опала, а светла се данас посматрају око 10–20 пута годишње. Светла из Hessdalena непрекидно прате камере постављене у том подручју. Углавном су то јака бела или жута светла, а њихово порекло није разјашњено. [.](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)

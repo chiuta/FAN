@@ -1,0 +1,6 @@
+---
+title: Záhadné zjevení v Hessdalenu
+summary: Hessdalenská světla jsou nevysvětlitelná zářící zjevení. Dne 8. února 2015 zachytila kamera Live CAM2 opět podivné světlo, jako nadpřirozená bytost, vznášející se nad úrovní země. Vysvětlení neexistuje…
+---
+
+[![Hessdalen2015](/media/hessdalen2015.jpg)](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)Hessdalenská světla jsou nevysvětlitelná zářící zjevení. [Dne 8. února 2015 zachytila kamera Live CAM2 (SZ) opět podivné světlo, jako nadpřirozená bytost, vznášející se nad úrovní země. Není žádné vysvětlení, čím by to mohlo být.](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)V údolí Hessdalen v Norsku byla často vidět neobvyklá světla. Hlásí se zde od roku 1940, ne-li dříve. Jev dosáhl největší intenzity od prosince 1981 do léta 1984, kdy byla světla pozorována 15–20krát týdně. Od té doby aktivita klesla a světla jsou nyní pozorována asi 10–20krát ročně. Hessdalenská světla jsou trvale sledována kamerami umístěnými v oblasti. Většinou jde o silná bílá nebo žlutá světla a jejich původ nebyl objasněn. [.](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)

@@ -1,0 +1,6 @@
+---
+title: Таємничый яв в Hessdalen
+summary: Світла Hessdalen суть невыяснены світляны явленя. 8 фебруара 2015 Live CAM2 знову сфільмовала чудне світло, як надприродну істоту, што плавала над рівнём землі. Выясненя нема…
+---
+
+[![Hessdalen2015](/media/hessdalen2015.jpg)](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)Світла Hessdalen суть невыяснены світляны явленя. [8 фебруара 2015 Live CAM2 (NW) знову сфільмовала чудне світло, як надприродну істоту, што плавала над рівнём землі. Нема выясненя, чім бы то могло быти.](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)Незвычайны світла были чясто видны в долині Hessdalen в Норвеґії. Повідомляють ся тут од 1940, єдли не скорше. Яв достиг максімалной інтензівности од децембра 1981 до лїта 1984, коли ся світла набльудовали 15–20 раз на тыждень. Од тогды ся актівность зменшыла, а світла ся теперь набльудують коло 10–20 раз на рік. Світла Hessdalen ся постійно слідують камерами, поставленыма в окресі. Найчастійше суть то сильны білы або жовты світла, а їх походжіня не было выяснене. [.](http://beforeitsnews.com/paranormal/2015/02/mysterious-entity-caught-on-webcam-in-hessdalen-norway-feb-2015-video-2483700.html)

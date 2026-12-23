@@ -1,0 +1,23 @@
+---
+title: O pai dos aviões «stealth» sobre a presença extraterrestre
+summary: Segundo um artigo do número de maio de 2010 do MUFON UFO Journal, Benjamin Robert Rich, apelidado de pai dos aviões «stealth», antigo diretor, entre 1975 e 1991, da Lockheed Skunk Works…
+---
+
+Como resulta de um artigo publicado no número de maio de 2010 do MUFON UFO Journal, Benjamin Robert Rich (1925–1995), apelidado de pai dos aviões «stealth», antigo diretor, entre 1975 e 1991, da Lockheed Skunk Works, admitiu no leito de morte que tivera acesso a provas da presença extraterrestre na Terra.
+
+Skunk Works era uma alcunha oficial da empresa Lockheed Martin quando levava a cabo programas avançados, incluindo os famosos aviões militares U-2, SR-7 Blackbird, F-117 Nighthawk, F-22 Raptor e F-35 Lightning II. Ben Rich participou na conceção destes, bem como de outras aeronaves, muitas delas ainda secretas. O artigo do MUFON UFO Journal, escrito por Tom Keller, engenheiro aeroespacial que trabalhou como analista informático no Jet Propulsion Laboratory da NASA, reproduz uma série de declarações de Ben Rich, feitas no leito de morte, sobre a realidade de visitantes extraterrestres que desciam de OVNI e sobre a possibilidade de militares americanos viajarem entre as estrelas. Citamos algumas delas a seguir.
+
+«Na Skunk Works éramos um grupo pequeno, mas muito unido, composto por cerca de cinquenta engenheiros e projetistas veteranos e talvez cerca de cem mecânicos e operários.
+O nosso objetivo era construir pequenas séries de aeronaves muito avançadas, para missões ultrassecretas.»
+
+
+
+«Já possuímos os meios necessários para o voo interestelar, mas essas tecnologias estão fechadas a sete chaves em projetos negros. Seria um milagre divino se alguma vez viessem a beneficiar a humanidade.» «Com as tecnologias que temos, podemos trazer o ET para casa. Não seria preciso uma vida humana para o fazer. Há um erro nas equações e sabemos qual é. Temos capacidade para voar entre as estrelas. Antes de mais, é preciso compreender que não chegaremos às estrelas por propulsão química. Em segundo lugar, temos de conceber uma nova tecnologia de propulsão. O que temos de fazer é mostrar onde Einstein se enganou.»
+
+Perguntado sobre como funciona a propulsão dos OVNI, Rich respondeu com outra pergunta: «mas como funciona a perceção extrassensorial?», explicando depois que a explicação reside no facto de todos os pontos do tempo e do espaço estarem ligados entre si.
+
+Num e-mail de 1999, o ufólogo William L. «Bill» McDonald afirmou que outro lendário engenheiro da Lockheed – John Andrews, grande amigo de Rich – lhe confirmara, em numerosas conversas, que os famosos veículos militares não tripulados (UCAV) construídos por esta empresa, bem como outras aeronaves militares, utilizavam princípios quase «biomórficos», inspirados na nave extraterrestre que se despenhou em Roswell. Diz-se que Ben Rich contou a Andrews, antes de morrer de cancro, que há dois tipos de OVNI: «uns que nós construímos, outros que ELES construíram». A opinião de Rich era, inicialmente, que não se deve dizer ao grande público a verdade sobre os OVNI e os extraterrestres, porque as pessoas comuns nunca conseguiriam viver com tal verdade. No entanto, nos últimos meses de vida começou a interrogar-se «se aquele «conselho de administração empresarial internacional», que se ocupa do «assunto», não representaria talvez um problema ainda maior para a liberdade pessoal dos cidadãos do que a presença de visitantes não terrestres». Estas ideias constam também de cartas enviadas por Rich a Andrews já em 1986, cartas que são conhecidas e reproduzidas, nomeadamente na internet.
+
+Recentemente, também Boyd Bushman, investigador de topo na Lockheed Martin Skunk Works, na Texas Instruments e na Hughes Aircraft, um dos inventores do míssil Stinger, afirmou que «os visitantes extraterrestres em OVNI são reais».
+
+Na mesma ocasião, para evidenciar o sigilo que rodeia as utilizações militares do fenómeno OVNI, recordou-se um incidente. Em 1997, o vice-almirante Thomas R. Wilson, que era chefe dos serviços de informações do Estado-Maior Conjunto (e viria a ser diretor da Agência de Informações de Defesa dos EUA), ficou extremamente frustrado quando lhe foram dados os nomes de código de projetos relacionados com OVNI e identificou os responsáveis nas empresas envolvidas, mas estes negaram-lhe o acesso aos projetos, com o argumento de que o acesso só é permitido a quem «precisa absolutamente de conhecer a informação em causa», o que não era o seu caso. O incidente era conhecido e foi também confirmado por um oficial da marinha e por vários ufólogos, entre eles Steven Greer e Richard Dolan, bem como pelo astronauta Edgar Mitchell, o sexto homem a pisar a Lua.

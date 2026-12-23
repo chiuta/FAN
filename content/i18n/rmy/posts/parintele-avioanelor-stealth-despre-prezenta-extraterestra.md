@@ -1,0 +1,23 @@
+---
+title: O dad e aeroplanengo „stealth” pa i extraterestra prezentsa
+summary: Sar phenel jek artikolo ando numeros katar maj 2010 e MUFON UFO Journal, o Benjamin Robert Rich, akhardo o dad e aeroplanengo „stealth”, palutno direktoros, maškar 1975 thaj 1991, e Lockheed Skunk Works…
+---
+
+Sar ikljol katar jek artikolo so ikljilo ando numeros katar maj 2010 e MUFON UFO Journal, o Benjamin Robert Rich (1925–1995), akhardo o dad e aeroplanengo „stealth”, palutno direktoros, maškar 1975 thaj 1991, e Lockheed Skunk Works, phendja pe pesko meribnaskoro pato kaj sas leske drom ke dovadi e extraterestra prezentsako pe Phuv.
+
+O Skunk Works sas jek oficialo anav e kompanijako Lockheed Martin kana kerelas importante programe, maškar lende o pinjardo militarno aeroplano U-2, SR-7 Blackbird, F-117 Nighthawk, F-22 Raptor thaj F-35 Lightning II. O Ben Rich lelja kotor ande lengo proektaripe, sar vi ande avre aeroplana, but lendar mek garude. O artikolo ande o MUFON UFO Journal, hramosardo katar o Tom Keller, jek aerokosmikano inžineris so bučarda sar analistos kompjuterosko ande o Jet Propulsion Laboratory e NASA, kerel pale jek serija e phenimatengi le Ben Rich, kerde pe pesko meribnaskoro pato, pa o čačipe e extraterestra vizituren so ušten katar e UFO thaj pa o šajipe e amerikane militarone manušengo te dromaren maškar e čherena. Citisaras nesave lendar tele.
+
+„Ande o Skunk Works sas amen jek cikno ali but phandlo grupo, katar varekaj panžvardeš veteranone inžinera thaj proektanturi, thaj efti varekaj šel mekhanika thaj butjarne.
+Amaro skopo sas te keras cikne serii e but avanzime aeroplanengo, vaš ultra-garude misii.”
+
+
+
+„Si amen sa so trubul vaš interstelarno fugipe, ali kala tehnologii si phandle ande kale proekturi. Avela jek devleskero čudo te ela varekana ande lačhipe e manušipnaske.” „Le tehnologiencar so si amen šaj te anas o ET ke kher. Ni ela te lel jek dživdipe e manušeskoro. Si jek greši ande e ekvacii thaj džanas savi. Šaj te fugasa maškar e čherena. Angluno trubul te haćaras kaj ni resasa e čherena le chemikane propulsiasa. Dujto, trubul te kerasa jek nevi propulsiaki tehnologia. So trubul te keras si te sikavas kaj o Einstein sas bi-čačo.”
+
+Pučindoj sar bučharel o propulsia e UFOnge, o Rich del jek avro puchipe sar vorba: „ali sar bučharel i extrasensorikani percepcia?”, pale sikavindoj kaj o sikaibe si ande o fakto kaj sa e punkturi ando vakht thaj ando than si phandle jekh avrenca.
+
+Ande jek e-mail katar 1999, o ufologos William L. „Bill” McDonald phendja kaj aver legendaro inžineris e Lockheed – o John Andrews, jek lačho amal e Rich-oskoro – konfirmisardja leske, ande but vorbi, kaj e pinjarde bi-manušengere militarone vehikulura (UCAV) kerde katar kadi kompania, sar vi avre militarone aeroplana, xasnisarde skoro „biomorfikane” principurja inspirime katar o extraterestra lav so peli ando Roswell. O Ben Rich phenelas pes kaj phendja le Andrews-oske, angle te merel katar kancero, kaj si duj sorti UFO: „varesave so kerdam amen, avre so kerde VON”. O gindo e Rich-oskoro sas ande o angluno vakht kaj ni trubul te phenel pes o baro publikoske o čačipe pa e UFO thaj e extraterestra, kaj e normalone manuša ni ela te šaj te dživen kale čačipaja. Ali ande lesko palutne čhon e dživdipaskere lelja te puchel „te kodo «internacionalo korporativo konsilio e direktorengo», so si grižnime katar o «tema», ni si, efti, jek vi maj baro problema vaš o korkoro svobodipe e civilonengo sar i prezentsa e ne-phuvjakire vizituren”. Kala gindura si ande lila bičhalde katar o Rich le Andrews-oske vi ando 1986, lila so si pinjarde thaj kerde pale, vi pe internet.
+
+Maj nevimasa, vi o Boyd Bushman, jek importanto rodipnaskero ande Lockheed Martin Skunk Works, Texas Instruments thaj Hughes Aircraft, jek katar e kerdenge e raketako Stinger, phendja „e extraterestra UFO vizituria si čače”.
+
+Ande o isto momento, te sikavel pes o garudipe e militarone xasnisaripaskoro e UFO fenomenosko, sas phendo yaduvipe jekhe incidentosko. Ando 1997 o vice-admiralo Thomas R. Wilson, so sas šefos e intelligence vaš e Joint Chiefs of Staff (thaj palal ela direktoros e US Defense Intelligence Agency), sas extreme frustrime kana sas leske dende e kodurja anava e UFO-phandle proekturengere thaj pinjardja e zoralone ande e korporacii phandle, ali von nakhadine leske o drom ke proektura, le argumentosa kaj o drom si dino samo kodolenge so „trubun absolut te džanen e informacia”, so ni sas leske. O incidento sas pinjardo thaj sas konfirmisardo katar jek oficiro e flotako, thaj katar nesave ufologi, maškar lende o Steven Greer thaj o Richard Dolan, sar vi katar o astronavtos Edgar Mitchell, o šovto manuš so thodja pindre pe i Čhon.

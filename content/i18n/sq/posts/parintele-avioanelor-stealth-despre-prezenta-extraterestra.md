@@ -1,0 +1,23 @@
+---
+title: Ati i avionëve „stealth” për praninë ekstratokësore
+summary: Siç thuhet në një artikull të numrit të majit 2010 të MUFON UFO Journal, Benjamin Robert Rich, i quajtur ati i avionëve „stealth”, ish-drejtor, midis 1975 dhe 1991, i Lockheed Skunk Works…
+---
+
+Siç del nga një artikull i botuar në numrin e majit 2010 të MUFON UFO Journal, Benjamin Robert Rich (1925–1995), i quajtur ati i avionëve „stealth”, ish-drejtor, midis 1975 dhe 1991, i Lockheed Skunk Works, pranoi në shtratin e vdekjes se kishte pasur qasje në prova të pranisë ekstratokësore në Tokë.
+
+Skunk Works ishte një pseudonim zyrtar i kompanisë Lockheed Martin kur kryente programe të përparuara, përfshirë avionët e famshëm ushtarakë U-2, SR-7 Blackbird, F-117 Nighthawk, F-22 Raptor dhe F-35 Lightning II. Ben Rich mori pjesë në projektimin e tyre, si edhe të avionëve të tjerë, shumë prej tyre ende sekretë. Artikulli në MUFON UFO Journal, i shkruar nga Tom Keller, inxhinier hapësinor që punoi si analist kompjuterik për Laboratorin e Shtytjes Reaktive të NASA-s, riprodhon një seri deklaratash të Ben Rich-it, të bëra në shtratin e vdekjes, lidhur me realitetin e vizitorëve ekstratokësorë që zbresin nga UFO-t dhe me mundësinë e udhëtimit të personelit ushtarak amerikan mes yjeve. Citojmë disa prej tyre më poshtë.
+
+„Në Skunk Works ishim një grup i vogël por shumë i lidhur ngushtë, që përbëhej nga rreth pesëdhjetë inxhinierë e projektues veteranë dhe ndoshta rreth njëqind mekanikë e punëtorë.
+Objektivi ynë ishte të ndërtonim seri të vogla avionësh shumë të përparuar, për misione ultrasekrete.”
+
+
+
+„Zotërojmë tashmë mjetet e nevojshme për fluturimin ndëryjor, por këto teknologji janë të mbyllura në projekte të zeza. Do të ishte një mrekulli hyjnore nëse do të vinin ndonjëherë në dobi të njerëzimit.” „Me teknologjitë që kemi, mund ta sjellim ET-në në shtëpi. Nuk do të duhej një jetë njerëzore për ta bërë. Ka një gabim në ekuacione dhe ne e dimë cili është. Kemi aftësinë të fluturojmë mes yjeve. Para së gjithash duhet kuptuar se nuk do t'i arrijmë yjet me shtytje kimike. Së dyti, duhet të projektojmë një teknologji të re shtytjeje. Ajo që duhet të bëjmë është të tregojmë ku e gabonte Ajnshtajni.”
+
+Kur u pyet se si funksionon shtytja e UFO-ve, Rich u përgjigj me një pyetje tjetër: „po si funksionon perceptimi jashtëshqisor?”, duke shpjeguar pastaj se shpjegimi qëndron në faktin që të gjitha pikat e kohës e të hapësirës janë të lidhura me njëra-tjetrën.
+
+Në një e-mail të vitit 1999, ufologu William L. „Bill” McDonald deklaroi se një inxhinier tjetër legjendar i Lockheed-it – John Andrews, mik i mirë i Rich-it – i kishte konfirmuar, në shumë biseda, se mjetet e famshme ushtarake pa pilot (UCAV) të ndërtuara nga kjo kompani, si edhe avionë të tjerë ushtarakë, përdornin parime pothuajse „biomorfike” të frymëzuara nga mjeti ekstratokësor që u rrëzua në Roswell. Ben Rich thuhet se i ka thënë Andrews-it, para se të vdiste nga kanceri, se ka dy lloje UFO-sh: „disa që i ndërtuam ne, të tjera që i ndërtuan ATA”. Mendimi fillestar i Rich-it ishte se publikut të gjerë nuk duhet t'i thuhet e vërteta për UFO-t dhe ekstratokësorët, sepse njerëzit e zakonshëm nuk do të mund të jetonin kurrë me një të vërtetë të tillë. Megjithatë në muajt e fundit të jetës filloi të pyeste veten „nëse ai «bord ndërkombëtar korporatash drejtorësh», që merret me «temën», nuk përfaqëson ndoshta një problem edhe më të madh për lirinë personale të qytetarëve se prania e vizitorëve jotokësorë”. Këto ide përmbahen edhe në letra të dërguara nga Rich Andrews-it që në 1986, letra që janë të njohura e të riprodhuara, përfshirë në internet.
+
+Kohët e fundit, edhe Boyd Bushman, kërkues kryesor në Lockheed Martin Skunk Works, Texas Instruments dhe Hughes Aircraft, një nga shpikësit e raketës Stinger, deklaroi „vizitorët ekstratokësorë UFO janë realë”.
+
+Me të njëjtin rast, për të theksuar fshehtësinë që rrethon përdorimet ushtarake të dukurisë UFO, u kujtua një incident. Në 1997 nënadmirali Thomas R. Wilson, që ishte shef i inteligjencës për Shefat e Përbashkët të Shtabeve (dhe më vonë u bë drejtor i Agjencisë së Inteligjencës së Mbrojtjes së SHBA-së), ishte jashtëzakonisht i frustruar kur i dhanë emrat kod të projekteve të lidhura me UFO dhe identifikoi përgjegjësit në korporatat e përfshira, por ata i mohuan qasjen në projekte, me arsyetimin se qasja lejohet vetëm për ata që „kanë absolutisht nevojë të njohin informacionin në fjalë”, gjë që nuk ishte rasti i tij. Incidenti ishte i njohur dhe u konfirmua edhe nga një oficer detar, dhe nga disa ufologë, mes tyre Steven Greer dhe Richard Dolan, si edhe nga astronauti Edgar Mitchell, njeriu i gjashtë që shkeli në Hënë.
