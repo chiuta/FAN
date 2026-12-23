@@ -1,0 +1,50 @@
+---
+title: UFO rozbite w Rosji w 1968 roku?
+summary: sverdlovsk0
+---
+
+![sverdlovsk0](/media/sverdlovsk0.jpg)
+
+Amerykański film *The Secret KGB UFO Files* przedstawia fragmenty nagrań, które miały zostać nakręcone w 1969 roku, dotyczące odzyskania rozbitego UFO i sekcji zwłok kilku istot pozaziemskich, wraz z relacjami z pierwszej ręki byłych agentów KGB o incydentach z UFO.
+
+W grudniu 1991 roku Związek Radziecki przestał istnieć. Na Zachodzie wiedziano, że różne radzieckie służby wywiadowcze przechowują liczne dokumenty, w tym pochodzące z programów (*Setka MO*, *Setka AN* itd.) monitorowania zjawiska UFO. Jednocześnie wiedziano, że w chaosie przejścia do nowej Rosji wszystkie te informacje mogą z łatwością trafić na czarny rynek, gdzie za odpowiednią cenę w twardej walucie można było zdobyć każdy dokument.
+
+ Po stronie rosyjskiej osoby zainteresowane takimi transakcjami wiedziały, że Zachodowi będzie bardzo trudno odróżnić autentyczne rosyjskie historie i dokumenty od podrobionych, więc zaczęło się mnóstwo „rewelacji” o radzieckich tajemnicach UFO. Wyszły w ten sposób na jaw informacje, jedna dziwaczniejsza od drugiej, na delikatne tematy, w tym o rozbiciach UFO, paktach z istotami pozaziemskimi i tym podobnych, które rzekomo miały miejsce na przestrzeni lat na terytorium ZSRR…
+
+ Oczywiście sytuacja odpowiadała służbom kontrwywiadu po obu stronach, zainteresowanym potęgowaniem zamieszania wokół tego tematu i ośmieszaniem tych, którzy wierzą w obecność pozaziemską. Nie jest wykluczone, że służby rosyjskie wręcz wymyśliły niektóre historie, by zwiększyć zamieszanie.
+
+![sverdlovsk](/media/sverdlovsk.jpg)
+
+W tym mętnym kontekście *Associated Television Inc* z Hollywood wyprodukowała w 1998 roku film *The Secret KGB UFO Files*, wyemitowany w sieci TNT (*Turner Network Television***)** 13 września 1998 roku. W reklamie głoszono, że zawiera „specjalne, nigdy dotąd niewidziane nagrania tego, co uważa się za prawdziwe rozbicie UFO, i sekcji zwłok kilku istot pozaziemskich, relacje z pierwszej ręki byłych agentów KGB o incydentach z UFO, przekonujące rekonstrukcje spotkań z istotami pozaziemskimi oraz pierwsze wywiady z ekspertami, którzy widzieli dokumenty i znają prawdę”.
+
+ Rdzeń filmu stanowiły — jak mówiono — fragmenty czterech rolek kinowych na 16-milimetrowej taśmie kolorowej, nagranych wiosną 1969 roku i pochodzących z tajnych archiwów KGB. W jednym fragmencie widać żołnierzy docierających na skraj brzozowego lasku, który miał się znajdować niedaleko Jekaterynburga (wówczas Swierdłowska). Tam, do połowy zagłębiony w piaszczystej glebie i oparty niemal pionowo o drzewa, leżał przedmiot w kształcie dysku, biały, o średnicy około 6 metrów. Żołnierze, oficerowie i cywile o zatroskanych twarzach krzątali się wokół przedmiotu. Zdjęcia kręcono z trzech różnych punktów, z których jeden był ruchomy, ale na żadnym z ujęć dysk nie jest widoczny inaczej niż od przodu.
+
+ Drugi zestaw nagrań pokazuje sekcję małej, pozornie humanoidalnej istoty. Na stole sekcyjnym nie zostało nic poza tułowiem, z widocznym tylko jednym barkiem, i oderwanym ramieniem. Klatka piersiowa nie była większa niż u średniej wielkości psa, ramię miało cztery palce. Wszystkie te szczątki były w kolorze *zielonym*… Osoby pracujące przy zwłokach miały rękawice, ale nie nosiły ani masek ochronnych, ani okularów.
+
+![autop](/media/autop.jpg)
+
+Film amerykański prezentował znany aktor Roger Moore. Twórcy zamieścili też wypowiedź rosyjskiego pisarza o nazwisku Wieniamin G. Wereszczagin, który wydawał się przekonany, że znaleziony obiekt spadł w lesie 27 listopada 1968 roku, kiedy doszło także do eksplozji; kilku świadków widziało upadek, a zdarzenie odnotowała gazeta wydawana w Swierdłowsku. Następnie wiosną 1969 roku chłopi z okolic Bieriozowska znaleźli dysk i zawiadomili KGB. Wereszczagin powiedział, że wydał też książkę (pokazaną w filmie), w której broni tej hipotezy. W tym samym filmie pojawiają się także dokumenty z archiwum KGB, zdobyte, jak mówiono, okrężnymi drogami, dotyczące operacji odzyskania, a znaleziono też świadka w osobie byłego pracownika KGB Pawła A. Klimczenkowa, który przed kamerą twierdził, że osobiście brał udział w tej operacji. Oświadczył, że początkowo sądzono, iż to amerykański samolot szpiegowski, potem okazało się, że żadne ziemskie mocarstwo nie posiada takich statków powietrznych ani technologii potrzebnych do wytworzenia ich części.
+
+ Ustalono — mówił film — że taśma na czterech rolkach pochodziła z tamtego okresu i była jakości używanej do takich operacji. Mundury, odznaki żołnierzy, wszystko potwierdzało autentyczność filmu. Zidentyfikowano także salę sekcyjną w Moskwie i — złowieszczy zbieg okoliczności — odkryto, że w tamtym okresie zmarło trzech członków personelu medycznego tej kostnicy (akty zgonu pokazano w filmie), wszyscy tego samego dnia i wszyscy na „przekrwienie mózgu”…
+
+ W filmie amerykańskim występują też niekwestionowane postacie ufologii: Antonio Huneeus, George Filer i Stanton Friedman. Friedman był wymijający, nie tracąc głowy; Filer nie wydawał się przysięgać, że rozbicie i sekcja były autentyczne. Huneeus był bardziej pewny autentyczności sprawy. Ale w artykułach, które później opublikował na ten temat, oświadczył, że film nie wydaje mu się autentyczny.
+
+ Wśród ufologów, których widzimy w filmie, jest Paul Stonehill, rosyjskiego pochodzenia, jedyny, który później zaciekle bronił autentyczności sprawy. Wysunął nawet hipotezę, że radziecki przemysł wojskowy mógł z kolei skorzystać na „inżynierii wstecznej” artefaktów znalezionych w tym UFO.
+
+ Pierwsze wrażenie, jakie film wywarł na wtajemniczonych w Rumunii, było takie, że nie jest niemożliwe, iż rolki z 1969 roku rzeczywiście zrobiło wówczas KGB, ale mogły to być filmy albo fikcyjne, „pokazowe”, albo „szkoleniowe”, przeznaczone do oglądania i omawiania jako „studium przypadku”, a może do testów psychologicznych osób w strukturach KGB. Mniej prawdopodobne, lecz wciąż możliwe, że film mógł powstać do celów dezinformacji. Wiadomo, że w USA struktury wywiadowcze Sił Powietrznych kręciły filmy o UFO do takich celów.
+
+ Niestety jednak, jak na tak piękną historię, nic z powyższego się nie potwierdziło. Prawdopodobnie najważniejsze badania mające potwierdzić autentyczność sprawy przeprowadził weteran rosyjskiej ufologii Boris Szurinow, wówczas autor dwóch książek (jednej po rosyjsku, drugiej po francusku) i stały uczestnik międzynarodowych kongresów ufologicznych. Już w styczniu 1999 roku ogłosił, że mamy do czynienia z mistyfikacją.
+
+ Szurinow odkrył na początek, że nikt w Rosji nie słyszał o tym Wereszczaginie, a tym bardziej o jego książce. Następnie poszukiwano gazety (pokazanej w filmie), w której rzekomo opublikowano artykuł o tajemniczej eksplozji jesienią 1968 roku. Gazeta nie przypominała żadnej publikacji ówczesnego Swierdłowska, a w tych, które istniały i znajdują się w bibliotekach, nie było wzmianki o żadnej eksplozji ani o odzyskanym dysku.
+
+ Kontynuując analizę nagrań, Szurinow skomentował: „Strażnicy wydają się rozstawieni raczej bezładnie, trzymają kałasznikowy jak bałałajki, celując bronią niemal w każdym kierunku… a nawet w starszych oficerów, którzy pozornie oglądają obiekt”. Ponadto żołnierze występują w otwartych ciężarówkach, co byłoby niemożliwe w warunkach syberyjskiego marca. Największe niespójności pojawiają się jednak w mundurach. Są to mundury, które zaczęto wprowadzać dopiero w lipcu 1969 roku, a upowszechniono je dopiero w latach 1970–71, więc nie mogły być noszone w marcu 1969 roku. Ponadto wszyscy żołnierze mają pasy właściwe wyłącznie oficerom, co, gdyby zdarzyło się naprawdę, byłoby rażącym naruszeniem przepisów.
+
+ Na domiar wszystkiego w pewnym momencie pojawiła się pani Olga Dolgalewa ze studia filmowego im. Maksyma Gorkiego w Moskwie. Oświadczyła, że w lutym 1998 roku przyszło do niej dwóch młodych amerykańskich filmowców (reżyser i operator), mówiąc, że chcą nakręcić materiał do klipu reklamowego. Poprosili Olgę, by została ich asystentką reżysera i zorganizowała niewielką ekipę do zdjęć. Było to zajęcie poza jej pracą, na którym dało się zarobić trochę pieniędzy (niewiele, skomentowała), więc się zgodziła.
+
+ Znaleziono miejsce, używane przez „Mosfilm”, w Alabinie (pod Moskwą, 40 minut pociągiem podmiejskim), gdzie istniały wszystkie warunki: piękna przyroda, las, pole. Amerykanie zapłacili pewnemu oficerowi, po czym kompania żołnierzy była od razu gotowa włączyć się w poszukiwania istot pozaziemskich. Olga powiedziała, że Amerykanie bardzo nalegali, by żołnierze wyglądali jak żołnierze wojsk przeciwlotniczych z 1968 roku. Kierowniczka garderoby żołnierzy znalazła się w bardzo trudnej sytuacji — nie było pod ręką niczego odpowiedniego. Był nawet problem ze spodniami, ale zamaskowano je płaszczami (do klipu reklamowego to było do przyjęcia, prawda?). Potem kilka metrów od skraju lasu Amerykanie ustawili dysk z polistyrenu ekspandowanego. Było wietrznie — mówiła Dolgalewa — i dysk wciąż się przewracał…
+
+ Szurinow zidentyfikował także budynek, pomieszczenie i stół, na którym przeprowadzono „sekcję”. Procedura, odzież itd. były całkowicie inne niż to, co było normalne w Rosji. Nie ujawnił nazwisk osób zaangażowanych, by nie robić im kłopotów. Akty zgonu w filmie były falsyfikatami, pełnymi błędów i anachronicznych określeń itd. Szurinow dowodzi tego wszystkiego kilkudziesięcioma fotografiami, które do dziś można znaleźć na [jego stronie](http://boris-shurinov.info/uftnt/tnt2.htm), aby czytelnik mógł przekonać się sam.
+
+ W 2007 roku emerytowanego generała Nikołaja Aleksiejewicza Szczama, byłego wiceprzewodniczącego Prezydium Komitetu KGB, zapytał reporter w związku z tym filmem, czy zostałby poinformowany, gdyby rzeczywiście doszło do rozbicia lub sekcji. Generał odpowiedział, że oczywiście tak, ponieważ takie zdarzenie nie mogłoby ujść uwagi na jego szczeblu, ale że o niczym takim nie wie.
+
+ A Szurinow uważa, że film jest przede wszystkim bardzo dobrym testem uczciwości naszego umysłu, a także rzetelności, z jaką podchodzimy do spraw.

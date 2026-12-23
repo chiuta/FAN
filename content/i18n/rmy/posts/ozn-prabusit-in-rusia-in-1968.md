@@ -1,0 +1,50 @@
+---
+title: Peljas jekh UFO ando Rusia ando 1968?
+summary: sverdlovsk0
+---
+
+![sverdlovsk0](/media/sverdlovsk0.jpg)
+
+O amerikano filmo *The Secret KGB UFO Files* sikavel kotora katar filmuime materialo, save phenen kaj sas filmuime ando 1969, pa o lipe jekhe peritne UFO thaj e autopsie varesave extraterestrutnenge, le dikhlipnaskere phenipnenca katar e phurane KGB agentura pa UFO cazura.
+
+Ando decembre 1991, e Sovietikani Unia našadas pes. Ando Vestos džanenas kaj e vrjamengere sovietikane informacienge servicie rakhenas but dokumente, vi kodola katar e programe (*Setka MO*, *Setka AN* thaj avre) vash o dikhipe e UFO fenomenosko. Ando kodo vreme džanenas kaj, ando haos e prekero ando nevi Rusia, sa kala informacie šaj ele lehko ando kalo bazaro, kaj sa dokumento šaj te lel pes, vash o čačo pret ande zorale lova.
+
+ Pe e rusikani rig, e manuša interesime ande asavke biznisura džanenas kaj si zorales phares le vestutnenge te dikhen o maškar e čače rusikane historie thaj dokumente thaj e falšo, anda kava cidlja pes jekh bari but e „sikavipnengi” pa e sovietikane UFO garudipa. Aviline avri informacie, sakones maj bizara, pa delikate temaça, vi UFO peripa, pakti le extraterestrutnenca thaj avre, save phenen kaj ker pes, ande e berša, pe e phuv e SSSR-eski...
+
+ Čačipe, e situacia mishto sas le kontra-informacienge servicienge pe duj rige, save sas interesime te baredel e konfuzia pa kava temaç thaj te asan kolenge save patyan ando extraterestrutni prezenca. Naj avri kaj e rusikane servicie vi gindisarde varesave historie, le gindosa te baredel e konfuzia.
+
+![sverdlovsk](/media/sverdlovsk.jpg)
+
+Ando kava kalo kontekstos, e *Associated Television Inc* katar Hollywood kerdas ando 1998 o filmo *The Secret KGB UFO Files*, savo sas dino pe e rețea TNT (*Turner Network Television***)** pe 13 septembre 1998. E reklama phenelas kaj si ande leste „specialo, anglal na dikhlo materialo katar so patyan kaj si jekh čačuno UFO peripe thaj e autopsie varesave extraterestrutnenge, dikhlipnaskere phenipa katar e phurane KGB agentura pa UFO cazura, patyavne rekonstruktie e extraterestrutne arakhipengi thaj e angluna intervie le ekspertonca save dikhle e dokumente thaj džanen o čačipe”.
+
+ O centro e filmosko sas – phenenas – kotora katar štar kinosko rolka, pe 16-milimetro kolorime filmo, kerde ando bašo e 1969 thaj aviline katar e garude KGB arhive. Ando jekh kotor, dikhel pes sar e soldatura avena ko ververo jekhe breznosko veš, savo sas, phenenas, na dur katar o foro Ekaterinburg (akana Sverdlovsk). Kothe, jekh kotor pherdo ande e baluvali phuv thaj tekime, sar vertikalno, pe e rukha, sas jekh discoidno objekto, parno, katar 6 metre dijametro. Soldatura, oficira thaj civile le dukhade muja kerenas buti pašo objekto. O filmuipe kerdas pes katar trin ververe thana, jekh lendar sas mobilo, ama ni jekh e imadžengo na sikavel o disko avrikaj sar anglal.
+
+ Jekh dujto kotor e filmuime materialostar sikavel e dezeciripe jekhe cine, ka dikhel pes humanoido dživdo. Pe e autopsiake bešni na ačhilas ni so avri sar jekh torso, le jekh kandhi dikhlo, thaj jekh vast čhindo. E rebra naj maj baro sar kodo jekhe maškar-baro džukeleskoro, o vast sas le štar angušta. Sa kala ačhipa sas *zelene* ando rang... E manuša save kerenas buti le laša sas le dastane, ama na sas le maske vaj okjakeskere šuvlja.
+
+![autop](/media/autop.jpg)
+
+O amerikano filmo sas sikado katar o mishto džanlo aktoro Roger Moore. E kerdine vi lije jekh phenipe katar jekh rusikano lekhipnaskero anav Veniamin G. Vereshchagin, savo dikhelas patyardo kaj o objekto peljas ando veš pe 27 novembre 1968, kana ker pes vi jekh eksplozia; varesave dikhlipnaskere dikhle o peripe, o ačhipe sas lekhardo ando gazeta savi avelas ando Sverdlovsk. Palal, ando bašo e 1969, e phurane katar o than Berezovsk arakhle o disko thaj phende e KGB. O Vereshchagin phendas kaj vi publikisardas jekh lil (sikado ando filmo) kaj zurakerel kava ipoteza. Ando kodo filmo si vi dokumente katar e KGB arhiva, lije, phenenas, prekal bilačhe droma, save phenen pa e operacie e arakhipnaskere, thaj arakhlas pes vi jekh dikhlipnaskero, o palaleder KGB bućarno Pavel A. Klimchenkov, savo phendas, anglal e kamera, kaj korkoro lija kotor ande kava operacia. Ov phendas kaj ando angluno vreme gindisardine kaj si jekh amerikano spijuno avion, palal arakhline kaj ni jekh phuvjako zor na ašarel asavke avione, ni e technologie trubutne te kerel pes lengere kotora.
+
+ Dikhline – phendas o filmo – kaj o filmo pe e štar rolke aviline katar kodo vreme thaj sas katar e kvaliteta e kerdini vash asavke operacie. E uniforme, e semnura e soldaturengere, sa sikadas e čačipe e filmosko. Arakhline vi e than e dezeciripnaskoro, ando Moskva, thaj, jekh bilačho jekhipe, arakhline kaj ando kava vreme mule trin e medicinako personalo katar kodo morgo (e lila e meribnaskere sas sikade ando filmo), sa ando jekh dive thaj sa katar „cerebralo kongestia”...
+
+ Ando amerikano filmo si vi bari džanlo ufologi: o Antonio Huneeus, o George Filer thaj o Stanton Friedman. O Friedman sas evaziv, bi te našavel o šero; o Filer na dikhlas te del lav kaj o peripe thaj e autopsia sas čače. O Huneeus sas maj patyardo ando čačipe e cazoske. Ama ande e artikolurja so publikisardas palal pa kava temaç, phendas kaj o filmo na dikhelas leske čačuno.
+
+ Maškar e ufologi save dikhas ando filmo si o Paul Stonehill, rusikano katar o neamo, o jekhesko savo palal zorales aracharda e čačipe e cazoske. Vi phendas e ipoteza kaj e sovietikani militarni industria šaj zurales lija avantažo katar e „reverse engineering” e artefaktenge arakhle ande kava UFO.
+
+ O angluno sikavipe savo kerdas o filmo pe kodola save džanenas ando Romania sas kaj naj lek bi-šajipe kaj e rolke katar 1969 čače kerde pes katar e KGB ando kodo vreme, ama kaj šaj sas vaj fikcie, „demonstrativne”, vaj „instruirimaske” filmura, kerde vash dikhipe thaj debata sar „studia e cazosko”, vaj šaj vash e psihologikano zumavipe e manušengo ande KGB struktur. Maj cine šajipe, ama ešće possibilo, o filmo šaj kerdas pes vash dezinformacia. Džanel pes kaj, ande SUA, e informacienge struktur e Vazdukhutne Forcengere kerde UFO filmura vash kala ciljurja.
+
+ Bibaxtale, ama, vash jekh asavi šukar historia, ni jekh katar kodo opral na sas zurakerdo. Šaj e maj importanto rodipa vash te zurakerel pes e čačipe e cazoske kerde le phuro rusikano ufologo Boris Shurinov, pale autoro duje lilengo (jekh ando rusikano, o aver ando francuzikano) thaj sakodivesko kotor ande internacionalo ufologikane kongresura. Ov phendas, vi ando januare 1999, kaj si jekh dzuvlipe.
+
+ O Shurinov arakhlas, ando angluno, kaj ni jekh ando Rusia na šunlja pa kava Vereshchagin, maj kamlas pa leskoro lil. Palal rodle e gazeta (sikadi ando filmo) ande savi sas publikisardo, phenenas, o artikolo pa e čačuni eksplozia katar e toamna 1968. E gazeta na dikhelas ni jekh publikacia katar o Sverdlovsk e kodole vremengo, thaj ande kodola save sas, rakhle ande bibliotekurja, na sas ni jekh lav pa varesavi eksplozia vaj pa varesavo arakhlo disko.
+
+ Dživdoj leskiri analiza pe e filmuime materialo, o Shurinov phendas: „E arakhline pes te si ande jekh zorales bi-organizuime than, rakhenas e Kalashnikove sar balalajke, thodas e šere kaj sakon rig... vi kerenas sar te kamen te cidel pe e bare oficira save dikhenas o objekto”. Vi, e soldatura sikaven pes ande putarde kamionura, so sas bi-šajipnaskero ande e sibirutni mart. Ama e maj bare bi-jekhipa si ande e uniforme. Kala si kodola save kerde pes te anel ando juli 1969 thaj na sas generalizime dži 1970–71, anda kava našti sas te avel e phirde ando mart 1969. Vi, sa e soldatura le phirde kolane paskaripa jekhe numa e oficirenge, so, te sas kerdo čače, sas jekh bari greši pe e regule.
+
+ Sar agorutno, ando jekh moment avilas jekh dzuvli, e Olga Dolgaleva, katar e filmosko studia Maxim Gorky ando Moskva. Voj phendas kaj ando februare 1998 duj terne amerikane filmatura (jekh režisoro thaj jekh kamerakero) aviline kote thaj phende kaj kamen te kerel varesavo filmuipe vash jekh reklamako klipo. Mangle e Olga te avel lengi asistentka thaj te organizisarel jekh cini ekipa vash o filmuipe. Sas jekh buti avri katar lakiri, kaj šaj sas te lel pes varesave lova (na but, phendas voj), anda kava lija les.
+
+ Arakhline jekh than, kerdo pa „Mosfilm”, ando Alabino (pašo Moskva, 40 minutura e trenoha), kaj sas sa e kondicie: šukar natura, veš, kheto. E amerikane pačile jekhe oficiroske, palal so jekh kompania soldatura sas gata te len kotor ando rodipe e extraterestrutnengo. E Olga phendas kaj e amerikane zurales mangle te dikhen e soldatura sar kodola katar e kontra-avioneski arma ando 1968. O šefo e soldaturengere gardrobake arakhlja pes ande zorali situacia – na sas ni so mishto pašo vas. Sas vi problema le pantalonenca, ama garude tele e šinelurja (vash jekh reklamako klipo kava sas mishto, na?). Palal, cine metre katar o ševo e vešesko, e amerikane čhide jekh disko kerdo katar polistireno. Sas balval – phendas e Dolgaleva – thaj o disko ačhelas te pelel...
+
+ O Shurinov vi arakhlja e kher, e odaja thaj e sasto pe savo kerdas pes e „autopsia”. E procedura, e phirde thaj avre sas zorales aver katar so sas normalo ando Rusia. Ov na phendas e anava e manušengo ande kava, te na keren lenge problemurja. E lila e meribnaskere ando filmo sas falšo, pherde greši thaj anachronistikane lava thaj avre. O Shurinov sikavel sa kava le varesave desh fotografienca save si ešće akana pe [leskoro sajto](http://boris-shurinov.info/uftnt/tnt2.htm), kaj o genitoro te patyarel korkoro.
+
+ Ando 2007, o phuro generalo Nikolai Alexeevich Scham, palaleder vice-prezidento e Prezidiumosko Komiteto e KGB, sas phučlo katar jekh reporteri, pa kava filmo, te lela džanelas, te sas čače jekh peripe vaj jekh autopsia. O generalo phendas kaj čače džanelas, ke jekh asavko peripe našti sas te na phenel pes ando leskoro nivelo, ama kaj ov na džanlas ni so asavko.
+
+ Thaj o Shurinov dikhel kaj o filmo si, opral sa, jekh but mishto zumavipe e čačipnaskero amare gindengo, vi e lačhipe le savesa džas pe butja.

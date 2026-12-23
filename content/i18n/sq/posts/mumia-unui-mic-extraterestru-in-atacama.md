@@ -1,0 +1,46 @@
+---
+title: Mumja e një ekstraterrestri të vogël në Atakama?
+summary: 13 ataboy
+---
+
+![13 ataboy](/media/13-ataboy.jpg)
+
+Në të ashtuquajturin „Dëgjim Qytetar mbi Zbulimin”, mbajtur nga 29 prilli deri më 3 maj 2013 në Uashington, për të bindur qeverinë amerikane që të zbulojë gjithçka që di për praninë ekstraterrestre në Tokë, dr. Steven M. Greer prezantoi një dokumentar me metrazh të gjatë, me regji të Amardeep Kaleka-s, me titull „Sirius”. Një figurë e rëndësishme në këtë dokumentar është mumja e një humanoidi xhuxh, me një gjatësi totale prej vetëm 13 centimetrash, e supozuar jotokësore.
+
+Mumja u zbulua në vitin 2003 në shkretëtirën Atakama të Kilit dhe u bli nga Ramón Navia-Osorio Villar, një biznesmen i interesuar për fenomenin UFO, president i një instituti studimesh ekzobiologjike në Barcelonë, Spanjë.
+
+Greer tregoi, në një artikull të 22 prillit 2013, se për ekzistencën e mumjes mësoi në vitin 2009 dhe se në shtator 2012 pronari i saj lejoi një ekzaminim të hollësishëm. Me atë rast u morën mostra ADN-je, të cilat do të shqyrtoheshin nga një ekip i drejtuar nga dr. Garry Nolan, profesor në Departamentin e Mikrobiologjisë dhe Imunologjisë të Shkollës së Mjekësisë të Universitetit Stanford në Kaliforni, sipas një protokolli të mirëpërcaktuar, i destinuar për rastet e ADN-së të lashtë ose të vjetër. Dr. Ralph Lachman, po ashtu nga Universiteti Stanford, ekspert i njohur ndërkombëtar në displazitë skeletore, do të shqyrtonte anomalitë e skeletit, duke përdorur imazhe me rreze X dhe tomografi kompjuterike.
+
+Humanoidi i Atakamasë ka një gjatësi totale prej vetëm 13 centimetrash, trupi është jashtëzakonisht i tharë, por i paprekur. Tomografia tregon qartë organet e brendshme të kafazit të kraharorit (mushkëritë dhe ato që duken si mbetje të zemrës). Nuk ka absolutisht asnjë dyshim se ekzemplari është një organizëm i vërtetë dhe jo një falsifikim i çfarëdo lloji, fakt i konfirmuar si nga dr. Nolan, ashtu edhe nga dr. Lachman.
+
+Krijesa ka vetëm dhjetë brinjë, gjë që nuk është vërejtur kurrë te njerëzit. Kafka është e pazakontë, me një kupolë proporcionalisht shumë më të gjerë se te njerëzit normalë. Kockat janë të zhvilluara mirë dhe nuk janë ato të një fetusi, por skeleti paraqet disa anomali. Ka rëndësi që nofulla e poshtme përmban dhëmbë të pjekur, jo fetalë. Vërehet një frakturë e shpatullës së djathtë, si dhe një frakturë konkave e kafkës, në pjesën posterio-anësore të djathtë, që me shumë gjasa ishte shkaku i vdekjes.
+
+Si pikë shumë e rëndësishme, dr. Lachman konstatoi se pamja e humanoidit nuk është pasojë e ndonjë deformimi, displazie skeletore apo defekti gjenetik, as e ndonjë anomalie njerëzore të njohur. Përfundimi më interesant ishte se humanoidi ka jetuar midis 6 dhe 8 vjetësh, siç dëshmohet nga gjendja e kërcit në gjunjë, e krahasuar me atë të njerëzve normalë në mosha të ndryshme. Ai saktësoi gjithashtu se nuk njihet asnjë rast njeriu që të arrijë moshën 6–8 vjeç me një gjatësi prej vetëm 13 centimetrash.
+
+Duhet përmendur se dr. Manchon nga një qendër radiologjike në Barcelonë, i cili e kishte ekzaminuar gjithashtu ekzemplarin, saktësoi se nuk bëhet fjalë për një fetus, por për një qenie që ka jetuar ndoshta disa vjet. Ndryshe nga disa pohime të bëra menjëherë pas gjetjes së mumjes, mendimet e dy mjekëve theksojnë se imazhet me rreze X tregojnë dallime të dukshme midis fazës së zhvillimit të skeletit të një fetusi dhe asaj të humanoidit të Atakamasë.
+
+Kufoma e mumifikuar lejoi nxjerrjen e një sasie të madhe ADN-je me cilësi të mirë, me dëmtime të pakta dhe të parëndësishme. dr. Nolan theksoi se analiza e sekuencave e përjashton përfundimisht hipotezën se ekzemplari është një majmun. Ai vuri në dukje gjithashtu se analiza paraprake e gjeneve nuk zbuloi ndryshimet e zakonshme për xhuxhizmin (persona me shtat shumë të shkurtër). Pra, nëse është një çrregullim gjenetik, ai nuk është gjetur për momentin. Në çdo rast, do të duhet edhe një vit ose më shumë përpara se të mund të kryhet një analizë e plotë manuale e ADN-së. dr. Nolan përmendi se neandertalët janë, nga ana gjenetike, 99,5% identikë me njerëzit, kurse shimpanzetë dhe majmunët e tjerë antropoidë 96–97%.
+
+Nolan synonte të vazhdonte hetimet në këtë drejtim, përfshirë dërgimin e mostrave të ADN-së në laboratorë të tjerë për një ekzaminim të pavarur, përpara se të publikonte rezultatet në një revistë shkencore të akredituar.
+
+Humanoidi ka jetuar shumë dekada, ose madje shekuj më parë (data e saktë është ende e panjohur). Në këto kushte, është e vështirë të kuptohet si ka mundur një fëmijë të jetojë 6–8 vjet, sidomos në një zonë kaq të thatë dhe të pazhvilluar. Edhe sot, në një njësi të kujdesit intensiv neonatal do të ishte e vështirë të mbahej gjallë një qenie me përmasa të tilla. Nëse do të ishte një krijesë njerëzore e deformuar, tha dr. Nolan, nuk duket e mundur që të kishte jetuar deri në moshën 6–8 vjeç. Përveç kësaj, ekzemplari kishte në gojë dhëmbë të dukshëm e të zhvilluar mirë, gjë që nuk gjendet te fetuset me një madhësi të tillë.
+
+Misterin e thellojnë raportet e Ramón Navia-Osorio Villar-it dhe të bashkëpunëtorëve të tij, të cilët udhëtuan në zonën ku u gjet mumja dhe morën informacion nga banorët vendas. Ata folën për UFO dhe për krijesa të vogla që përputhen me përshkrimin e humanoidit. Qarkullon gjithashtu informacioni se ka mumje të tjera të ngjashme në vende të vështira për t’u arritur të zonës.
+
+Dr. Greer pyeti, në përfundim, nëse humanoidi i Atakamasë mund të jetë një hibrid, i llojit për të cilin flitet në rrëfimet e rrëmbimeve nga UFO-t, dhe nëse njerëzimi në tërësi nuk mund të jetë edhe ai rezultat i hibridizimeve, si efekt i kontakteve me civilizime ekstraterrestre gjatë miliona vjetëve.
+
+Nga burime të tjera, që Greer nuk i specifikon, rezulton se dr. Nolan ka deklaruar se beson se kemi të bëjmë megjithatë me një banor vendas mashkull të zonës kiliane, që ka jetuar ndoshta në shekullin e kaluar.
+
+Lee Speigel, nga grupi mediatik Huffington Post, njoftoi se mumja, e quajtur nga media „Ata Boy” (shkurtim i emrit të shkretëtirës Atakama), mund të ketë një kushëri tokësor, të ashtuquajturin „Atta Boy”. Ky u gjet nga milioneri ekscentrik Robert LeRoy Ripley (1890–1949), që popullarizoi shumë gjëra të çuditshme përmes programeve radiofonike dhe televizive me emrin „Believe It or Not!”. Atta Boy, 15 centimetra i gjatë, shfaqet në një fotografi të vitit 1933, me referencë te indianët Jivaro (ose Shuar) të Perusë, të njohur për teknikat e prodhimit të kokave të njerëzve të tkurrura, duke i tharë me gurë të ngrohur.
+
+Neal Thompson, autor i një biografie të Ripley-t, tha se Ripley nuk la asnjë shënim se ku dhe si e pati në zotërim „Atta Boy”-n. Gjithçka që dihet është se e prezantoi si pjesë të specieve njerëzore. Ai ishte i magjepsur nga teknikat e tkurrjes së trupave me tharje (pas heqjes së kockave) të përdorura nga indianët e Amerikës së Jugut dhe ishte i bindur se kishte të bënte me një qenie njerëzore të vërtetë, të miniaturizuar nga mumifikimi. Fatkeqësisht, origjina e objektit është e panjohur dhe pas viteve 1930 ai u zhduk plotësisht, ndoshta duke u bërë pjesë e një koleksioni privat.
+
+Edward Meyer, nënkryetar për ekspozitat dhe arkivat te Ripley’s, thotë se e konsideron „Atta Boy”-n më tepër një fetus të mumifikuar, ngaqë, duke iu referuar teknikave të vendasve, tha: „Kam parë trupa të tkurrur, por dukeshin krejt ndryshe”.
+
+Megjithatë, pyet Lee Speigel, çfarë mund të themi për rastësitë midis Atës dhe Attës? Të dyja kanë të njëjtën gjatësi, të dyja u gjetën në vende fqinje të Amerikës së Jugut, në zonën e shkretëtirës Atakama, dhe të dyja kanë të njëjtin lloj tiparesh misterioze.
+
+Siç i tha Edward Meyer The Huffington Post, „As nuk do ta quaja rastësi. Mendoj se është e njëjta histori 70 ose 80 vjet më vonë.” Dhe për „Atta Boy”-n shtoi: „Nuk do të thoja se ka vetëm një. Personalisht mendoj se është më tepër një mumje boliviane sesa një trup i tkurrur nga fisi Jivaro.” Ai shtoi se njihen vetëm tre raste kur një trup i tërë është tkurrur me tharje dhe të tria duket se janë bërë nga një mjek gjerman në Peru. Dikush i tregoi si bëhet, siç e bënin indigjenët, me kokën, dhe ai donte ta çonte një hap më tej, duke tkurrur trupin e tërë. „Për të tkurrur trupin, duhet hequr të gjitha kockat. Lëkurën mund ta shtrëngosh, por kockat jo. Është një nga gjërat, lidhur me kokat e tkurrura, që njerëzit nuk i kuptojnë”, shtoi Meyer. „Indianët Jivaro e mbajnë kokën sepse besojnë se aty banon shpirti.”
+
+A mund të ketë ndonjë lidhje midis Atës dhe Attës? Do të ishte e shkëlqyer sikur të gjenim Atta Boy-n. Prandaj Meyer e konsideron të justifikuar interesimin e grupit Huffington Post. Ai dha adresën e tij të postës elektronike, që kushdo që di diçka për vendin ku mund të ndodhet tani Atta Boy t’ia përcjellë këtë informacion. Për më tepër, personi i parë që do të çojë në identifikimin e vendit ku gjendet Atta Boy do të marrë leje hyrjeje në 32 muzetë Ripley (të quajtur „Odditorium”), si dhe në akuariumet Ripley. Nëse do të gjendej, mostrat e ADN-së së tij mund të krahasoheshin me ato të Atës.
+
+Debati tërhoqi jo vetëm vëmendjen e ufologëve, por edhe dha një artikull të shkurtër në javoren e njohur dhe shumë serioze shkencore Science të 10 majit 2013. Përfundimi: Ata është kategorikisht qenie njerëzore. Fatkeqësisht, misteri nuk zgjidhet kështu, por bëhet edhe më i theksuar.

@@ -1,0 +1,50 @@
+---
+title: UFO falis en Rusio en 1968?
+summary: sverdlovsk0
+---
+
+![sverdlovsk0](/media/sverdlovsk0.jpg)
+
+La usona filmo *The Secret KGB UFO Files* prezentas fragmentojn de filmaĵo, kiu laŭdire estis filmita en 1969, koncerne la reakiron de falinta UFO kaj la nekropsiojn de kelkaj eksterteranoj, kun rektaj rakontoj de iamaj agentoj de la KGB pri UFO-okazaĵoj.
+
+En decembro 1991 la Sovetunio malaperis. En la Okcidento oni sciis, ke la diversaj sovetiaj sekretaj servoj posedas multajn dokumentojn, inkluzive de tiuj devenantaj el la programoj (*Setka MO*, *Setka AN* ktp.) por observado de la fenomeno UFO. Samtempe ili sciis, ke en la ĥaoso de la transiro al la nova Rusio ĉiuj tiuj informoj facile povus atingi la nigran merkaton, kie ĉiu dokumento povus esti akirita, kontraŭ la ĝusta prezo en forta valuto.
+
+ Flanke de Rusio, personoj interesataj pri tiaj transakcioj sciis, ke estos tre malfacile por okcidentanoj distingi inter aŭtentaj rusaj historioj kaj dokumentoj kaj falsaj, tial komenciĝis abundo da “revelacioj” pri sovetiaj UFO-sekretoj. Tiel aperis informoj, ĉiu pli stranga ol la antaŭa, pri delikataj temoj, inkluzive de UFO-falegoj, pakto kun eksterteranoj kaj similaj, kiuj supozeble okazis, tra la jaroj, sur la teritorio de Sovetunio...
+
+ Evidente, la situacio konvenis al la kontraŭspionaj servoj de ambaŭ flankoj, kiuj interesiĝis pliigi la konfuzon pri tiu temo kaj ridindigi tiujn, kiuj kredas la eksterteranan ĉeeston. Ne estas ekskludite, ke la rusaj servoj eĉ inventis kelkajn historiojn, kun la ideo pliigi la konfuzon.
+
+![sverdlovsk](/media/sverdlovsk.jpg)
+
+En tiu malklara kunteksto, *Associated Television Inc* de Holivudo produktis en 1998 la filmon *The Secret KGB UFO Files*, elsenditan en la reto TNT (*Turner Network Television***)** la 13-an de septembro 1998. La reklamo diris, ke ĝi prezentas “specialan, neniam antaŭe viditan filmaĵon pri tio, kio estas kredata esti reala UFO-falego kaj la nekropsioj de kelkaj eksterteranoj, rektajn rakontojn de iamaj agentoj de la KGB pri UFO-okazaĵoj, konvinkajn rekreojn de eksterteranaj renkontoj kaj unuafoajn intervjuojn kun fakuloj, kiuj vidis la dokumentojn kaj konas la veron”.
+
+ La kerno de la filmo konsistis — laŭdire — el eltiraĵoj el kvar kinorulaĵoj, sur 16-milimetra kolora filmo, registritaj en la printempo de 1969 kaj venantaj el la sekretaj arkivoj de la KGB. En unu fragmento videblas soldatoj alvenantaj al la rando de betulbosko, kiu supozeble troviĝis ne malproksime de la urbo Yekaterinburg (tiam Sverdlovsk). Ĉi tie, duone enfosita en la sabla grundo kaj apogita, preskaŭ vertikale, kontraŭ arboj, kuŝis diskoforma objekto, blanka, ĉirkaŭ 6 metrojn en diametro. Soldatoj, oficiroj kaj civiluloj kun zorgoplenaj vizaĝoj estis okupataj ĉirkaŭ la objekto. La filmado estis farita de tri malsamaj punktoj, unu el ili movebla, sed neniu el la bildoj montras la diskon alie ol de antaŭe.
+
+ Dua aro de registraĵoj montras la dissekcon de malgranda, ŝajne homsimila estaĵo. Sur la nekropsia tablo restis nenio krom torso, kun nur unu ŝultro videbla, kaj disigita brako. La brustkorbo ne estis pli granda ol tiu de mezgranda hundo, la brako havis kvar fingrojn. Ĉiuj tiuj restaĵoj estis *verdaj* laŭ koloro... La personoj laborantaj kun la kadavro portis gantojn, sed portis nek protektajn maskojn, nek okulvitrojn.
+
+![autop](/media/autop.jpg)
+
+La usona filmo estis prezentita de la fama aktoro Roger Moore. La kreintoj inkluzivis ankaŭ deklaron de rusa verkisto nomata Veniamin G. Vereshchagin, kiu aperis konvinkita, ke la trovita objekto falis en la arbaron la 27-an de novembro 1968, kiam okazis ankaŭ eksplodo; pluraj atestantoj vidis la falon, la evento estis registrita en la gazeto eldonata en Sverdlovsk. Poste, en la printempo de 1969, kamparanoj el la regiono de Berezovsk trovis la diskon kaj sciigis la KGB. Vereshchagin diris, ke li publikigis ankaŭ libron (montritan en la filmo), en kiu li argumentas tiun hipotezon. La sama filmo prezentas ankaŭ dokumentojn el la arkivo de la KGB, akiritajn, laŭdire, per ĉirkaŭvojoj, kiuj rilatas al la reakiraj operacioj, kaj troviĝis ankaŭ atestanto, en la persono de la iama laboranto de la KGB Pavel A. Klimchenkov, kiu asertis, antaŭ la fotilo, ke li persone partoprenis tiun operacion. Li deklaris, ke komence oni pensis, ke temas pri usona spiona aviadilo, poste oni konstatis, ke neniu tera potenco posedas tiajn aviadilojn, nek la teknologiojn necesajn por produkti ĝiajn komponantojn.
+
+ Estis konstatite — diris la filmo — ke la filmmaterialo sur la kvar rulaĵoj venis el tiu periodo kaj estis de la kvalito uzata por tiaj operacioj. La uniformoj, la insignoj de la soldatoj, ĉio konfirmis la aŭtentecon de la filmo. Ankaŭ la dissekca ĉambro, en Moskvo, estis identigita kaj, sinistra koincido, oni malkovris, ke dum tiu periodo tri medicinaj dungitoj de tiu kadavrejo mortis (la mortatestoj estis montritaj en la filmo), ĉiuj en la sama tago kaj ĉiuj pro “cerbaj kongestioj”...
+
+ La usona filmo prezentas ankaŭ nediskuteblajn figurojn de la ufologio: Antonio Huneeus, George Filer kaj Stanton Friedman. Friedman estis evitema, sen perdi la kapon; Filer ne ŝajnis ĵuri, ke la falego kaj la nekropsio estis aŭtentaj. Huneeus estis pli certa pri la aŭtenteco de la kazo. Sed en la artikoloj, kiujn li poste publikigis pri tiu temo, li deklaris, ke la filmo ne ŝajnis al li aŭtenta.
+
+ Inter la ufologoj, kiujn ni vidas en la filmo, estas Paul Stonehill, rusa laŭ deveno, la sola, kiu poste ardege defendis la aŭtentecon de la kazo. Li eĉ prezentis la hipotezon, ke la sovetia militindustrio povus siavice profiti el la “inversa inĝenierado” de artefaktoj trovitaj en tiu UFO.
+
+ La unua impreso, kiun la filmo faris sur la komprenantoj en Rumanio, estis, ke ne estas neebla, ke la rulaĵoj de 1969 efektive estis faritaj de la KGB tiutempe, sed ke ili povus esti aŭ fikciaj, “demonstraj”, aŭ “trejnaj” filmoj, destinitaj por rigardado kaj diskutado kiel “kazstudo”, aŭ eble por la psikologia testado de personoj ene de la strukturoj de la KGB. Malpli probable, sed tamen eble, la filmo povus esti farita por misinformado. Oni scias, ke, en Usono, la sekretaj servoj de la Aerarmeo faris UFO-filmojn por tiaj celoj.
+
+ Bedaŭrinde tamen, por tiel bela historio, nenio el la supra estis konfirmita. Verŝajne la plej gravaj esploroj por konfirmi la aŭtentecon de la kazo estis faritaj de la veterana rusa ufologo Boris Shurinov, tiam aŭtoro de du libroj (unu en la rusa, la alia en la franca) kaj regula partoprenanto de internaciaj ufologiaj kongresoj. Li anoncis, jam en januaro 1999, ke ni traktas trompaĵon.
+
+ Shurinov malkovris, unue, ke neniu en Rusio aŭdis pri tiu Vereshchagin, des malpli pri lia libro. Poste oni serĉis la gazeton (montritan en la filmo), en kiu supozeble estis publikigita la artikolo pri la mistera eksplodo de aŭtuno 1968. La gazeto ne similis ian publikaĵon de la Sverdlovsk de tiuj tempoj, kaj en tiuj, kiuj ekzistis, konservataj en bibliotekoj, ne troviĝis mencio pri ia eksplodo aŭ pri ia reakirita disko.
+
+ Daŭrigante sian analizon de la filmaĵo, Shurinov komentis: “La gardistoj ŝajnas esti poziciigitaj sufiĉe malorganizite, tenante siajn kalaŝnikovojn kiel balalajkojn, direktante la armilojn preskaŭ ĉiudirekten... kaj eĉ celante la altrangajn oficirojn, kiuj ŝajne inspektas la objekton”. Krome, la soldatoj aperas en malfermaj kamionoj, kio estus neebla en la kondiĉoj de siberia marto. Sed la plej grandaj nekongruoj aperas en la uniformoj. Tiuj estas tiaj, kiuj komencis esti enkondukitaj nur en julio 1969 kaj ne estis ĝeneraligitaj ĝis 1970–71, do ili ne povus esti portataj en marto 1969. Poste, ĉiuj soldatoj portas zonojn specifajn nur por oficiroj, kio, se ĝi okazus efektive, estus flagranta malobservo de la regularoj.
+
+ Kronante ĉion, iam aperis sinjorino, Olga Dolgaleva, el la filmstudioj Maxim Gorky en Moskvo. Ŝi deklaris, ke en februaro 1998 du junaj usonaj filmistoj (reĝisoro kaj kameraisto) venis al ŝi dirante, ke ili volas fari filmaĵon por reklama klipo. Ili petis Olga esti ilia asistanta reĝisoro kaj organizi malgrandan teamon por la filmado. Tio estis agado ekster ŝia profesio, el kiu eblis gajni iom da mono (ne multe, ŝi komentis), do ŝi akceptis.
+
+ Oni trovis lokon, uzatan de “Mosfilm”, en Alabino (proksime de Moskvo, 40 minutoj per antaŭurba trajno), kie ekzistis ĉiuj kondiĉoj: bela naturo, arbaro, kampo. La usonanoj pagis oficiron, post kio kompanio da soldatoj tuj pretis engaĝiĝi en la serĉado de eksterteranoj. Olga diris, ke la usonanoj tre insistis, ke la soldatoj aspektu kiel tiuj de la kontraŭaviadila armeo en 1968. La estro de la vestoĉambro de la soldatoj trovis sin en tre malfacila situacio — nenio taŭga estis mane. Ekzistis eĉ problemo kun la pantalonoj, sed tiuj estis kamuflitaj sub mantoj (por reklama klipo tio estis akceptebla, ĉu ne?). Poste, kelkajn metrojn de la rando de la arbaro, la usonanoj metis diskon faritan el ekspandita polistireno. Blovis vento — diris Dolgaleva — kaj la disko daŭre renversiĝis...
+
+ Shurinov identigis ankaŭ la konstruaĵon, la ĉambron kaj la tablon, sur kiu estis farita la “nekropsio”. La proceduro, la vestaĵoj ktp. estis tute malsamaj ol kio estis normala en Rusio. Li ne malkaŝis la nomojn de la implikitaj personoj, por ne kaŭzi problemojn al ili. La mortatestoj en la filmo estis falsaĵoj, plenaj de eraroj kaj anakronismaj terminoj, kaj tiel plu. Shurinov pruvas ĉion supran per kelkaj dekoj da fotoj, ankoraŭ troveblaj hodiaŭ en [lia retejo](http://boris-shurinov.info/uftnt/tnt2.htm), por ke la leganto konvinkiĝu mem.
+
+ En 2007 la emerita generalo Nikolai Alexeevich Scham, iama vicprezidanto de la Prezidia Komitato de la KGB, estis demandita de raportisto, rilate tiun filmon, ĉu li estus informita, se falego aŭ nekropsio efektive okazus. La generalo respondis, ke kompreneble jes, ĉar tia okazaĵo ne povus ne esti menciita je lia nivelo, sed ke li ne scias nenion tian.
+
+ Kaj Shurinov opinias, ke la filmo estas, antaŭ ĉio, tre bona testo de la integreco de niaj mensoj, same kiel de la honesteco, kun kiu ni alproksimiĝas al aferoj.
