@@ -1,0 +1,22 @@
+---
+title: Vălenii de Munte, 1974
+summary: L’avvistamento dell’8 febbraio 1974 di due sfere luminose a Vălenii de Munte, indagato da Călin Turcu, e i segni trovati sulla collina vicina, in un racconto adattato da Dan D. Farcaș.
+---
+
+Il 2 febbraio 1974, verso le 18:00, un gran numero di testimoni osservò un oggetto brillante e luminoso che si muoveva in direzione SO – NO, con una lunga scia colorata, disseminando intorno a sé piccole stelle e scintille. Poiché il fenomeno fu segnalato da diverse località — da Bucarest a Piatra Neamț — potrebbe essersi trattato di un bolide.
+
+Călin Turcu contattò un gran numero di testimoni, di 17 località della valle del Teleajen, tra cui molti alunni di Vălenii de Munte, per compilare un fascicolo su questo caso.
+
+In questo clima, la mattina dell’8 febbraio 1974, Călin Turcu fu chiamato d’urgenza da un gruppo di alunne della Casa dei Bambini della Scuola di Vălenii de Munte, che poco prima avevano osservato un fenomeno insolito. Giunto sul posto, stabilì che alle 7:20 l’alunna Steluța Sotrean (15 anni) vide quanto segue, dal secondo piano del dormitorio della scuola, insieme ad altre nove ragazze che aveva avvertito (di età compresa tra 11 e 18 anni), verso ovest, sul crinale della collina Bughii, situata a 1,5–1,8 chilometri di distanza:
+
+A 5–6 metri sopra le cime degli alberi, su uno sfondo di cielo nuvoloso, due sfere luminose, arancioni, fluttuavano a poca distanza l’una dall’altra, in orizzontale, avvolte da un alone biancastro. Le due sfere si avvicinarono poi l’una all’altra e si fusero in un ovale che aveva un’escrescenza nella parte superiore sinistra, dopodiché il nuovo “oggetto” si spostò molto lentamente verso O – SO, rimpicciolendosi. A un certo punto, però, accelerò di colpo e si allontanò a grande velocità nella stessa direzione. Non si udì alcun rumore attribuibile all’apparizione; solo alcuni dei testimoni accennarono all’insistente abbaiare dei cani. Călin Turcu cronometrò separatamente con ciascun testimone la successione di queste fasi, giungendo alla conclusione che l’intera osservazione era durata circa 40 secondi.
+
+Dopo aver individuato il luogo del fenomeno con la maggior precisione possibile, Călin Turcu, insieme ai testimoni, salì sulla collina in cerca di eventuali tracce. Il fatto che gli oggetti non fossero stati visti avvicinarsi aveva fatto nascere l’ipotesi che si fossero levati da dietro gli alberi. Una volta lì, su un altopiano arato fin dall’autunno, trovarono due segni freschi, apparentemente fatti dalle grandi ruote di un trattore che era slittato sul terreno molle. I segni, paralleli e orientati est-ovest, erano lunghi 150 cm e larghi 35 cm, con una profondità massima di 35 cm, con i lati interni distanti 138 cm. Intorno alle due depressioni c’erano cumuli di terra scavata. Sul fondo delle depressioni c’era un liquido verdastro. Furono prelevati sedici campioni, ma in seguito andarono perduti, per un’infelice combinazione di circostanze, prima di poter essere analizzati. Tornato sul posto dopo questo contrattempo, Călin Turcu non trovò più il liquido verdastro, i segni avevano perso la loro freschezza e i campioni di terreno, analizzati in seguito, non mostrarono caratteristiche particolari.
+
+Călin Turcu sostiene che è comunque improbabile che le depressioni fossero tracce di trattore, perché intorno non si vedevano altre tracce fresche, da nessuna parte erano visibili tracce delle ruote anteriori e, a parte le due depressioni, non c’erano altre tracce di ruote grandi. La carreggiata tra le “ruote” era di 185 cm, il che non corrisponde ad alcun tipo noto di trattore. L’acqua delle pozzanghere circostanti era grigia, solo quella delle due buche era verdastra. Sui lati delle buche c’erano striature perpendicolari, che sarebbero dovute sparire nel caso di ruote slittanti. Inoltre le depressioni — visibilmente fresche — coincidevano troppo da vicino con il luogo dell’osservazione mattutina.
+
+Tutta l’atmosfera nel dormitorio delle ragazze, così come i commenti fatti lì in seguito, escludeva l’ipotesi di uno scherzo. “Le ragazze hanno visto qualcosa.” Poteva trattarsi di un fenomeno ottico di riflessione sulle nubi a ovest della luce del sole che stava per sorgere? Molto improbabile.
+
+(Adattamento di Dan D. Farcaș, dal volume di Călin Turcu *UFO Cases in Romania*, Ed. Sincron, 1992)
+
+*Fonte: [Vălenii de Munte, 1974](https://asfan.ro/new_page_5.htm) — archivio del vecchio sito asfan.ro.*
