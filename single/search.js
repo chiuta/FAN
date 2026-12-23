@@ -194,7 +194,7 @@
 
     /* ---------- RUFOR: la cerere, cu progres, anulabil; indexul se reutilizează ---------- */
     let rfAbort = null, rfTok = 0;
-    const rfBase = () => (cfg.localBase ? cfg.localBase + '/' : '/') + 'media/rufor/';
+    const rfBase = () => 'https://rufor.fediverse.ro/media/rufor/';
     const mb = n => (n / 1048576).toLocaleString(loc || undefined, { maximumFractionDigits: 1, minimumFractionDigits: 1 });
     const rfTitle = it => { const m = /^RUFOR nr\.\s*(.+)$/.exec(it.title || ''); return m ? _('RUFOR nr. {0}', m[1]) : (it.title || it.id); };
     const loadRufor = () => window.__rufor ? Promise.resolve() : new Promise((ok, ko) => { const sc = document.createElement('script'); sc.src = cfg.rufor + '.js'; sc.onload = ok; sc.onerror = ko; document.head.append(sc); });
@@ -239,7 +239,7 @@
       const per = new Map(); hits.forEach(h => per.set(h.it.id, (per.get(h.it.id) || 0) + h.c));
       hits.sort((x, y) => per.get(y.it.id) - per.get(x.it.id) || x.it.i - y.it.i || x.page - y.page || 0);
       const sn = h => snippet(esc, { xo: h.o, xn: h.n }, Q, 170) ?? esc(h.o.slice(0, 170));
-      const li = h => `<li class="sp-r"><a class="sp-t" href="#/rufor/${esc(h.it.id)}/${h.page}" data-sp="1" data-rf="1">${esc(rfTitle(h.it))} · ${esc(_('pagina {0}', h.page))}${h.c > 1 ? ` <small>×${h.c}</small>` : ''}</a><span class="sp-s">${sn(h)}</span></li>`;
+      const li = h => `<li class="sp-r"><a class="sp-t" href="https://rufor.fediverse.ro/?lang=${esc(cfg.lang || 'ro')}#/rufor/${esc(h.it.id)}/${h.page}" data-sp="1" data-rf="1">${esc(rfTitle(h.it))} · ${esc(_('pagina {0}', h.page))}${h.c > 1 ? ` <small>×${h.c}</small>` : ''}</a><span class="sp-s">${sn(h)}</span></li>`;
       const warn = RF.fails ? `<p class="sp-err">${esc(_('Unele numere nu au putut fi încărcate ({0}).', RF.fails))} <button type="button" class="btn ghost sp-rfretry">${esc(_('Reîncearcă'))}</button></p>` : '';
       box.innerHTML = `<section class="sp-g sp-rf" aria-labelledby="sp-rfh"><h2 class="sect" id="sp-rfh">${esc(_('Revista RUFOR'))} <span class="sp-n">(${hits.length})</span></h2>${warn}
         <p class="muted" role="status">${RF.fails >= cat.all.length ? '' : esc(!hits.length ? _('Niciun rezultat în revista RUFOR.') : issues === 1 ? (hits.length === 1 ? _('1 pagină într-un singur număr') : _('{0} pagini într-un singur număr', hits.length)) : _('{0} pagini în {1} numere', hits.length, issues))}</p><ol class="sp-list"></ol><p class="more"><button type="button" class="btn ghost sp-more" hidden></button></p></section>`;

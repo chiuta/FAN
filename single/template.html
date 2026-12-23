@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ro" data-theme="metamorfoza">
 <head>
-<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://rufor.fediverse.ro; frame-src https://www.youtube-nocookie.com https://videos.trom.tf https://www.openstreetmap.org; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -824,13 +824,12 @@ function tlInit() {
   $$('.tl-dec a').forEach(a => a.onclick = e => { e.preventDefault(); const d = +a.dataset.d; const t = li.find(x => !x.hidden && +x.dataset.y >= d); if (t) t.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
   if ('IntersectionObserver' in window) { const o = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); o.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' }); li.forEach(e => o.observe(e)); } else li.forEach(e => e.classList.add('in'));
 }
-function ruforLoad(b) { // cititorul RUFOR (JS+CSS separate) se încarcă doar aici, la prima vizită
+const RUFOR = 'https://rufor.fediverse.ro/';
+function ruforLoad(b) { // revista RUFOR are site propriu; legăturile vechi #/rufor* ajung direct acolo
   const root = $('#rf-root'); if (!root) return;
-  const run = () => { if ($('#rf-root') === root && location.hash.indexOf('#/rufor') === 0) addStop(window.__rufor.mount(root, { _, _n, esc, cfg, b })); };
-  if (!document.querySelector('link[data-rf]')) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = cfg.rufor + '.css'; l.dataset.rf = '1'; document.head.append(l); } // și când rufor.js a fost adus deja de căutare
-  if (window.__rufor) return run();
-  const sc = document.createElement('script'); sc.src = cfg.rufor + '.js'; sc.onload = run;
-  sc.onerror = () => { root.innerHTML = `<p>${_('Cititorul nu a putut fi încărcat.')}</p>`; }; document.head.append(sc);
+  const url = RUFOR + '?lang=' + encodeURIComponent(cfg.lang || 'ro') + '#/rufor' + (b ? '/' + b : '');
+  root.innerHTML = `<p><a href="${esc(url)}">${_('Revista RUFOR — arhivă online')}</a></p>`;
+  location.replace(url);
 }
 /* căutare globală: codul (search.js + search.css) se încarcă doar la ruta #/cauta */
 let srchPrev = null;
