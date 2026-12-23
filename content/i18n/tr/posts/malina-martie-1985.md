@@ -1,0 +1,24 @@
+---
+title: Mălina – Mart 1985
+summary: Botoșani’deki bir sigorta şirketinde müdür olan 45 yaşındaki Bay Doru Voloșeniuc, askerlik görevini Galați ilindeki Mălina atış alanında faaliyet gösteren bir birlikte yaptığı sırada başından geçenleri ASFAN’a anlattı…
+---
+
+Botoşani’deki bir sigorta şirketinde müdür olan 45 yaşındaki Bay Doru Voloşeniuc, askerlik görevini Galați ilindeki Mălina atış alanında faaliyet gösteren bir birlikte yaptığı sırada başından geçenleri anlatan bir yazıyı ASFAN’a gönderdi. Her şey 1985 baharında, Mart’ın ilk günlerinde, öğleye yakın bir saatte oldu.
+
+Şöyle anlatıyor: "O sırada meteoroloji istasyonunda gözlemci olarak görev yapıyordum. O gün komutan beni, birkaç pusulayı birliğe geri getirmem için gönderdi. Pusulalar, deneme atışları sırasında ölçümlerin yapıldığı bir araçtaydı. Yolculuk tehlike bölgesinin dışındaydı. Hava kasvetliydi ve erimemiş birkaç kar parçası görülüyordu. İleride, yaklaşık 600 metre ötede bir akasya şeridi vardı. Bu şeridin ötesinde, daha alçak bir bölgede, izleme cihazlarını taşıyan araçlar duruyordu. Pusulaları oradan alacaktım. Atış alanının yaklaşık yarısında, sağda, bir kaç yıl önce bir “biută” yapılmıştı; yerden neredeyse 3 metre yükseklikte bir yükselti. Bu yükseltinin hizasına, ama ondan yaklaşık 150 metre uzaklıkta geldiğimde orada bir şey olduğunu hissettim. Yerden yaklaşık 1,5 metre yukarıda havada asılı duran, yassı, mat gümüş rengi bir cisim. Ne lombozları ne de başka pencereleri vardı. Durdum, orada gerçekte ne olduğunu kestiremedim. Cisim üç saniye sonra varlığımı fark etti. Cismi yeşilimsi mavi bir sis sardı. Bu sisi bir kamuflaj olarak değil, dönme hareketinin ani bir artışı olarak algıladım. Sonra olanlar, bana öyle geldi ki, bir saniye içinde oldu. Çok güçlü bir vızıltı beni sardı; o cismin yönünden değil, her yönden, stereo bir sinyal gibi geliyordu. Acı veren bir duyumdu, vücudumun kemiklerini bile titreten bir gürültü. Hemen yerden 30–40 cm kaldırıldım, yatay hâle getirildim ve yüzüstü yere çarpıldım. Üzerime bir şey inip bana zarar vermesini bekledim. Bundan kötüsü ne olabilir ki! Dehşet içinde o yöne, sonra tepeme baktım ama... hiçbir şey yoktu. Kaybolmuştu.
+
+Birliğe koştum. Batarya komutanına, sonra birlikte kurmay başkanına ve birlik komutanına bildirdim. Birlik komutanı olayın nasıl olduğunu anlatmamı istedi. Olay, o günlerde birlikte Varşova Paktı’ndan yabancı subayların da bulunması nedeniyle olağanüstü bir olay olarak iletildi. Birliğin doktoru ve kurmay başkanı tarafından muayene edildim; “doğuştan bir şakacı” olup olmadığımı ya da aklımda bir “bozulma” bulunup bulunmadığını anlamaya çalıştılar.
+
+Olay yerine bir ziyaret yapıldı. Üç subay ve iki astsubay. Hepsi cismin durmuş olabileceği yeri, yanmış toprağı, baskı izlerini, başka belirtileri arıyordu... Cismin yere değmediğini, altında “destek ayakları” ya da başka çıkıntılar da fark etmediğimi söyledim. Ayrıca onu gördüğümde herhangi bir alev de yoktu. Elle tutulur hiçbir şey yoktu. “Zenit” fotoğraf makinesi taşıyan bir subay, boşuna hazırlandığı için bana çarpık çarpık bakıyordu.
+
+O gün ve sonraki günlerde çok konuşuldu. Haber birlikte hızla yayıldı, sonra bir önceki gece olan başka olaylar da bildirildi. Atış alanındaki nöbetçi kulübelerinde konaklayan askerler, önceki gece alanda ışıklar gördüklerini ve telsizlerinin çalışmaz hâle geldiğini söyledi. Bölgede işi olmayan komşu köylerin traktörleri olduklarını sanmışlardı.
+
+Neredeyse ters çevrilmiş bir fincan tabağına benzediğini düşünmek beni eğlendirdi. Ama eğrileri çok hafifti ve pek kubbeli değildi. Kenarlarının keskin olup olmadığını da söyleyemem. Belleğime güçlü biçimde kazınan, sis gibi görünen şeyin görünümü oldu. Cismin çevresinde oluşmaya başladığında beni dehşete düşürdü. Hikâyeyi ilk kez anlattığım kişilerin önerdiği gibi duman değildi. Cismin içinden gelmiyordu; çevresindeki hava, yalnızca yeşilimsi mavi, dağınık renklere dönüşüyordu. Çok hızlı oluştu.
+
+Gözlem çıplak gözle yapıldı; ikincil olgular olarak şunu not ettim: cisim kaybolur kaybolmaz, sanki şeritteki akasyaların tüm dallarını birden kırmış gibi, elektrik arkına benzer çıtırtılar duydum; oysa rüzgâr yoktu ve dallar kımıldamıyordu.
+
+Daha önce hiç böyle bir şey görmemiştim, o günden sonra da görmedim. Böyle anları bir daha yaşamak da istemem, çünkü güçlü bir dehşet ve korku hissettim. Muazzam bir korku.
+
+Bu tür olayları okumadığımı ya da duymadığımı söyleyemem; o zamana kadar onları yalnızca kurgu, hayal ürünü saymış, tıpkı dünya dışı uygarlıklar gibi görmüştüm. Ama şimdi kendime sorular soruyorum. Çok sayıda soru. Yine de dünya dışı uygarlıklar hakkında değil, İÇ-DÜNYASAL olanlar (Dünya’nın içinden) hakkında."
+
+Bay Doru Voloșeniuc’un gözlemlenen cismin kökenine ilişkin görüşüne saygı duyuyor, anlatının Derneğimizin icra müdürü Bay Gheorghe Cohal’ın aracılığıyla “Lumea misterelor” dergisinde de yayımlandığını belirtiyoruz.

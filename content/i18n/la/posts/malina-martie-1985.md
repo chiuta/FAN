@@ -1,0 +1,24 @@
+---
+title: Mălina – Martio 1985
+summary: Dominus Doru Voloșeniuc, annos natus 45, praeses societatis assecurationis Botoșani, ASFAN narrationem misit de eo quod ei accidit cum miles conscriptus esset in unitate quae in campo tormentario Mălina operabatur…
+---
+
+Dominus Doru Voloşeniuc, annos natus 45, praeses societatis assecurationis Botoşani, ASFAN narrationem misit de eo quod ei accidit cum miles conscriptus esset in unitate quae in campo tormentario Mălina, comitatu Galați, operabatur. Totum vere anni 1985, primis diebus Martii, prope meridiem, accidit.
+
+Narrat: "Illo tempore observator in statione meteorologica serviebam. Illo die a praefecto missus sum ut aliquot magnetica instrumenta (busolas) ad unitatem referrem. In vehiculo erant, ex quo mensurae inter ictus experimentales fiebant. Iter extra zonam periculosam erat. Tempestas tristis erat et aliquot maculae nivis non liquefactae videbantur. Ante nos, circiter 600 metra, cingulum acaciarum erat. Ultra hoc cingulum vehicula cum apparatu monitorii in regione inferiore erant. Illuc busolas colligere debebam. Circiter in medio campo, a dextra, "biută" aliquot ante annis exstructa erat, elevatio soli fere 3 metra alta. Cum ad libellam huius tumuli pervenissem, sed ad distantiam circiter 150 metrorum ab eo, sensi aliquid ibi esse. In aere circiter 1,5 metra super terram pendens, obiectum complanatum, argenteum matte. Sine fenestellis vel aliis fenestris. Constiti nec dicere potui quid revera ibi esset. Praesentiam meam post tres secundas sensit. Nebula viridi-caerulea obiectum involvit. Hanc nebulam non ut dissimulationem, sed ut incrementum instantaneum motus rotationis eius percepi. Quae postea accidit, videbatur intra unam secundam fieri. Sibilus valde altus me involvit, undique veniens, non ex parte illius obiecti, sed quasi signum stereo, ex omnibus partibus. Sensatio dolorosa erat, sonus qui etiam ossa corporis mei vibrare faciebat. Statim a terra 30–40 cm levatus sum, horizontalis versus et pronus allisus. Exspectabam aliquid in me descensurum et mihi nocturum. Quid peius esse potest! In terrore in illam partem aspexi, deinde supra me, sed... nihil. Evanuerat.
+
+Ad unitatem cucurri. Praefecto baterriae nuntiavi, deinde simul ad praefectum stabuli et ad praefectum unitatis. Hic me rogavit ut narrarem quomodo factum esset. Ut eventus exceptionalis traditum est, quia illis diebus etiam officiales externi ex Pacto Varsaviensi in unitate erant. A medico unitatis et a praefecto stabuli examinatus sum ut viderent num "iocator natura" essem, vel num aliqua "deterioratione" mentis laborarem.
+
+Sequuta est visitatio loci. Tres officiales et duo non-commissionati. Omnes locum quaerebant ubi obiectum stare potuisset, terram ustam, vestigia pressionis, alia signa... Commemoravi id in terra non quievisse, nec "pedes sustentationis" vel alias protuberantias sub obiecto animadvertisse. Et nullam flammam cuiusvis generis ostendebat cum vidi. Nihil palpabile. Officialis cum camera "Zenit" me oblique spectabat quia eam frustra paraverat.
+
+Multum eo die et diebus sequentibus dictum est. Nuntius celeriter per unitatem diffusus est, deinde alii quoque eventus, qui nocte praecedenti acciderant, relati sunt. Milites in tuguriis custodiae campi hospitati declaraverunt nocte superiore se lumina in campo vidisse et radiophona sua functionem cessavisse. Putabant tractores e vicis proximis esse, qui tamen in ea regione nihil agere debebant.
+
+Me delectabat cogitare id fere scutellae inversae simile fuisse. Sed curvae lenissimae erant et non multum convexum. Et dicere non possum num margines acuti essent. Quod fortiter in memoria mea impressum est, fuit species eius quod nebulae simile erat. Cum circa obiectum formari coepit, me terruit. Non fumo similis erat, ut ii quibus primum fabulam narravi mihi suggesserunt. Non ex interiore obiecti veniebat, sed aer circa id simpliciter in colores viridi-caeruleos, diffusos mutabatur. Celerrime formata est.
+
+Observatio oculo nudo facta est et, ut phaenomena secundaria, notavi me, statim postquam obiectum evanuit, sonos crepitantes audivisse, similes arcui electrico, quasi aliquid subito omnes ramos acaciarum in cingulo fregisset, quamvis ventus non esset et rami non moverentur.
+
+Nihil tale antea nec postea umquam vidi. Nec tales momenta iterum experiri velim, quia vehementem statum terroris et timoris sensi. Timorem immensum.
+
+Dicere non possum me de talibus eventibus non legisse vel audivisse; usque tunc eos tantum ut fictionem, imaginationem tractaveram, sicut civilizationes extraterrestres. Nunc autem mihi quaestiones pono. Multas quaestiones. Non tamen de civilizationibus extraterrestribus, sed de INTRATERRESTRIBUS (ex interiore Terrae)."
+
+Opinionem domini Doru Voloseniuc de origine obiecti observati observamus et notamus narrationem etiam in ephemeride "Lumea misterelor" apparuisse, per bona officia domini Gheorghe Cohal, directoris exsecutivi Associationis nostrae.

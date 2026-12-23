@@ -1,0 +1,24 @@
+---
+title: Mălina – ožujak 1985.
+summary: G. Doru Voloșeniuc, 45 godina, rukovoditelj u osiguravajućem društvu u Botoșaniju, poslao je ASFAN-u izvještaj o onome što mu se dogodilo dok je bio vojnik na služenju vojnog roka u postrojbi koja je djelovala unutar…
+---
+
+G. Doru Voloşeniuc, 45 godina, rukovoditelj u osiguravajućem društvu u Botoşaniju, poslao je ASFAN-u izvještaj o onome što mu se dogodilo dok je bio vojnik na služenju vojnog roka u postrojbi koja je djelovala unutar strelišta Mălina, županija Galați. Sve se zbilo u proljeće 1985., prvih dana ožujka, blizu podneva.
+
+Pripovijeda: „U to sam vrijeme služio kao promatrač na meteorološkoj postaji. Toga me dana zapovjednik poslao da u postrojbu donesem nekoliko kompasa. Bili su u vozilu iz kojeg su se uzimala mjerenja tijekom pokusnih gađanja. Put je vodio izvan opasne zone. Vrijeme je bilo turobno, a vidjelo se nekoliko neotopljenih zaostataka snijega. Ispred, oko 600 metara dalje, nalazio se pojas bagrema. Iza tog pojasa, u nižem predjelu, bila su vozila s opremom za praćenje. Tamo sam trebao uzeti kompase. Otprilike na polovici strelišta, s desne strane, prije nekoliko godina bila je podignuta „biută“, uzvisina gotovo 3 metra visoka. Došavši u visinu tog nasipa, ali na udaljenosti od oko 150 metara od njega, osjetio sam da je ondje nešto. U zraku, oko 1,5 metara iznad tla, lebdio je spljošten predmet, mat srebrne boje. Bez okruglih prozorčića i ikakvih drugih otvora. Zaustavio sam se i nisam mogao reći što je zapravo ondje. Opazio je moju prisutnost nakon tri sekunde. Zelenkastoplava magla obavila je predmet. Tu sam maglu doživio ne kao kamuflažu nego kao trenutno povećanje njegova rotacijskog gibanja. Ono što se zatim zbilo, činilo se, trajalo je sekundu. Obavilo me vrlo glasno zavijanje, koje je dolazilo odasvud, ne iz smjera tog predmeta, nego poput stereo signala, sa svih strana. Bio je to bolan osjećaj, buka od koje su zavibrirale čak i kosti mog tijela. Odmah sam bio podignut od tla za 30–40 cm, okrenut vodoravno i tresnut licem prema dolje. Očekivao sam da će se nešto spustiti na mene i naškoditi mi. Što bi moglo biti gore! U strahu sam pogledao u tom smjeru, zatim iznad sebe, ali... ništa. Nestalo je.
+
+Potrčao sam u postrojbu. Javio sam se zapovjedniku baterije, zatim smo zajedno otišli načelniku stožera i zapovjedniku postrojbe. Potonji me zamolio da mu ispričam kako se to dogodilo. Dojavljeno je kao izniman događaj jer su se tih dana u postrojbi nalazili i strani časnici iz Varšavskog pakta. Pregledali su me liječnik postrojbe i načelnik stožera da vide nisam li „šaljivdžija po naravi“ ili ne trpim možda od nekog „propadanja“ uma.
+
+Slijedio je odlazak na mjesto događaja. Tri časnika i dva dočasnika. Svi su tražili mjesto gdje je predmet mogao stajati, spaljenu zemlju, tragove pritiska, druge znakove... Spomenuo sam da nije počivao na tlu, niti sam primijetio „potporne noge“ ili druge izbočine ispod predmeta. I nije pokazivao nikakav plamen kad sam ga vidio. Ništa opipljivo. Jedan časnik s fotoaparatom „Zenit“ krivo me gledao jer ga je uzalud pripremio.
+
+Toga se dana i sljedećih dana mnogo govorilo. Vijest se brzo proširila postrojbom, a zatim su prijavljeni i drugi događaji od prethodne noći. Vojnici smješteni u stražarnicama strelišta izjavili su da su prethodne noći vidjeli svjetla na strelištu i da su im radioprijamnici prestali raditi. Mislili su da su to traktori iz susjednih sela, koji tamo ipak nisu imali posla.
+
+Zabavljala me pomisao da je izgledao gotovo kao okrenut tanjurić. No zakrivljenja su bila vrlo blaga, a nije bio jako izbočen. I ne mogu reći jesu li mu rubovi bili oštri. Ono što mi se snažno urezalo u pamćenje bio je izgled nečega nalik magli. Kad se počela stvarati oko predmeta, užasnulo me. Nije bila poput dima, kako su mi sugerirali oni kojima sam priču prvi put ispričao. Nije dolazila iz unutrašnjosti predmeta, nego se zrak oko njega jednostavno pretvorio u zelenkastoplave, difuzne boje. Nastala je vrlo brzo.
+
+Opažanje je izvršeno golim okom, a kao sporedne pojave zabilježio sam da sam, odmah nakon nestanka predmeta, čuo pucketanje poput električnog luka, kao da je nešto naglo slomilo sve grane bagrema u pojasu, iako nije bilo vjetra, a grane se nisu micale.
+
+Nikad prije ni poslije nisam vidio ništa slično. I ne bih htio ponovno proći kroz takve trenutke jer sam osjetio snažno stanje užasa i straha. Golem strah.
+
+Ne mogu reći da nisam čitao ili čuo o takvim događajima; do tada sam ih smatrao samo izmišljotinom, maštom, poput izvanzemaljskih civilizacija. Ali sada si postavljam pitanja. Mnogo pitanja. Ne o izvanzemaljskim civilizacijama, nego o INTRATERESTRIČKIM (iz unutrašnjosti Zemlje).“
+
+Poštujemo mišljenje g. Dorua Voloșeniuca o podrijetlu opaženog predmeta i napominjemo da je izvještaj objavljen i u časopisu „Lumea misterelor“, zahvaljujući g. Gheorghe Cohalu, izvršnom direktoru našeg Udruženja.

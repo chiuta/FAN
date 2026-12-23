@@ -1,0 +1,24 @@
+---
+title: Mălina – 1985. március
+summary: Doru Voloșeniuc úr, a 45 éves botoșani biztosítótársasági vezető beszámolót küldött az ASFAN-nak arról, mi történt vele sorkatonaként egy olyan egységnél, amely a mălinai lőtéren belül működött…
+---
+
+Doru Voloşeniuc úr, a botoşani biztosítótársaság 45 éves vezetője beszámolót küldött az ASFAN-nak arról, mi történt vele, amikor sorkatonaként egy olyan egységnél szolgált, amely a Galați megyei Mălina lőterén belül működött. Mindez 1985 tavaszán, március első napjaiban, dél közeledtével történt.
+
+Elmeséli: „Akkoriban megfigyelőként szolgáltam az időjárás-állomáson. Aznap a parancsnok elküldött, hogy hozzak vissza néhány iránytűt az egységhez. Egy járműben voltak, amelyből a kísérleti lövészetek során méréseket végeztek. Az út a veszélyzónán kívül vezetett. Borús idő volt, és néhány elolvadatlan hófolt látszott. Előttünk, mintegy 600 méterre akácsor húzódott. Ezen a soron túl, egy mélyebb részen álltak a megfigyelőberendezéseket tartalmazó járművek. Onnan kellett elhoznom az iránytűket. A lőtér felénél jobbra néhány évvel korábban egy „biută” épült, közel 3 méter magas földhányás. Amikor elértem e domb magasságát, de tőle mintegy 150 méterre, éreztem, hogy ott van valami. A talaj fölött körülbelül 1,5 méterrel a levegőben lebegett egy lapos, matt ezüst tárgy. Ablakok, illetve bármilyen más nyílás nélkül. Megálltam, és nem tudtam megmondani, mi is van ott valójában. Három másodperc múlva érzékelte a jelenlétemet. Zöldeskék köd vette körül a tárgyat. Ezt a ködöt nem álcázásnak éreztem, hanem a forgómozgás pillanatnyi felgyorsulásának. Ami ezután történt, úgy tűnt, egy másodpercen belül zajlott. Egy nagyon erős sivító hang vett körül, mindenhonnan jött, nem a tárgy irányából, hanem mint egy sztereó jel, minden oldalról. Fájdalmas érzés volt, olyan zaj, amely még a testem csontjait is rezgésbe hozta. Azonnal felemelt a földről 30–40 cm-re, vízszintesre fordított, és arccal lefelé a földhöz csapott. Vártam, hogy valami rám zuhan és bántani fog. Mi lehetne ennél rosszabb! Rémületemben abba az irányba néztem, aztán fölém, de... semmi. Eltűnt.
+
+Az egységhez futottam. Jelentést tettem az üteg parancsnokának, majd együtt a törzsfőnöknek és az egység parancsnokának. Az utóbbi megkért, hogy meséljem el, hogyan történt. Kivételes eseményként továbbították, mert azokban a napokban a Varsói Szerződés külföldi tisztjei is az egységnél tartózkodtak. Megvizsgált az egység orvosa és a törzsfőnök, hogy nem vagyok-e „természetemnél fogva tréfacsináló”, illetve nem szenvedek-e valamilyen szellemi „leromlásban”.
+
+Helyszíni szemle következett. Három tiszt és két tiszthelyettes. Mind azt a helyet keresték, ahol a tárgy állhatott, megperzselt földet, nyomásnyomokat, egyéb jeleket... Megemlítettem, hogy nem a földön nyugodott, és nem vettem észre „támaszlábakat” vagy más kiemelkedéseket a tárgy alatt. És semmiféle lángot sem mutatott, amikor megláttam. Semmi kézzelfogható. Egy „Zenit” fényképezőgéppel felszerelt tiszt sandán nézett rám, mert hiába készítette elő.
+
+Aznap és a következő napokban sokat beszéltek róla. A hír gyorsan elterjedt az egységben, aztán más, az előző éjszaka történt eseményekről is beszámoltak. A lőtér őrkunyhóiban elszállásolt katonák azt nyilatkozták, hogy előző éjjel fényeket láttak a lőtéren, és a rádióik leálltak. Azt hitték, a szomszéd falvakból érkezett traktorok, amelyeknek azonban semmi dolguk nem volt a környéken.
+
+Mulattatott a gondolat, hogy majdnem olyan volt, mint egy fejjel lefelé fordított csészealj. De az ívek nagyon enyhék voltak, és nem volt nagyon domború. És nem tudom megmondani, hogy a szélei élesek voltak-e. Ami erősen belém vésődött, az a köd külseje volt. Amikor elkezdett kialakulni a tárgy körül, megrémített. Nem olyan volt, mint a füst, ahogy azok sugallták, akiknek először elmeséltem a történetet. Nem a tárgy belsejéből jött, hanem a levegő körülötte egyszerűen zöldeskék, diffúz színekbe váltott. Nagyon gyorsan kialakult.
+
+A megfigyelést szabad szemmel végeztem, és másodlagos jelenségként azt jegyeztem meg, hogy közvetlenül a tárgy eltűnése után elektromos ívhez hasonló ropogó hangokat hallottam, mintha valami hirtelen letörte volna az akácsor összes ágát, pedig nem volt szél, és az ágak nem mozogtak.
+
+Soha azelőtt nem láttam hasonlót, és azóta sem. És nem kívánnék még egyszer ilyen pillanatokat átélni, mert erős rémületet és félelmet éreztem. Óriási félelmet.
+
+Nem mondhatom, hogy nem olvastam vagy hallottam ilyen eseményekről; addig csupán fikciónak, képzeletnek tekintettem őket, akárcsak a földönkívüli civilizációkat. De most kérdéseket teszek fel magamnak. Sok kérdést. Nem a földönkívüli civilizációkról azonban, hanem a FÖLDBELIEKRŐL (a Föld belsejéből).”
+
+Tiszteletben tartjuk Doru Voloseniuc úr véleményét a megfigyelt tárgy eredetéről, és jelezzük, hogy a beszámoló megjelent a „Lumea misterelor” folyóiratban is, Gheorghe Cohal úr, egyesületünk ügyvezető igazgatója közvetítésével.

@@ -1,0 +1,24 @@
+---
+title: Mălina – 1985 sene mart
+summary: Botoșani'deki bir sığorta şirketiniñ müdiri 45 yaşındaki Doru Voloșeniuc efendi, Galați vilâyetindeki Mălina atış meydanı içinde çalışqan bir bölükte askerlik hızmetindeki asker vaqtında başına kelgenlerniñ bayanını ASFAN'ğa yolladı…
+---
+
+Botoşani'deki bir sığorta şirketiniñ müdiri 45 yaşındaki Doru Voloşeniuc efendi, Galați vilâyetindeki Mălina atış meydanı içinde çalışqan bir bölükte askerlik hızmetindeki asker vaqtında başına kelgenlerniñ bayanını ASFAN'ğa yolladı. Hepsi 1985 senesi baharda, mart ayınıñ ilk künlerinde, kün ortasına yaqın oldı.
+
+O anlata: "O vaqıt men meteorologiya istasyasında közetüvci olaraq hızmet ete edim. O kün komandir meni bölükke bir qaç pusula keltirmege yolladı. Olar tecrübe atışları vaqtında ölçüvler alınğan bir arabada edi. Yol tehlükeli zonanıñ haricinde edi. Hava qasvetli edi ve erimegen qarnıñ bir qaç parçası körüne edi. Ögümizde, takriben 600 metre uzaqta, akasiya ağaçlarından bir kemer bar edi. Bu kemerniñ ötesinde, alçaq bir yerde, közetüv cihazlı arabalar bar edi. Pusulalarnı oradan almam kerek edi. Meydanıñ ortasına yaqın, sağ tarafta, bir qaç sene evel "biută" yapılğan, yerniñ deñiz seviyesinden takriben 3 metre yüksek bir tepesi bar edi. Bu tepeniñ seviyesine yetkende, lâkin ondan takriben 150 metre uzaqta, meni orada bir şey olğanını hissettim. Yerden takriben 1,5 metre yüksekte havada asılıp turğan, yassı, mat kümüş reñli bir cism. İllüminatorsız ve diger hiç bir pencere olmadan. Toqtadım ve orada aslında ne olğanını añlay bilmedim. O, mevcudiyetimni üç saniyeden soñ sezdi. Yeşilimtır-mavi bir pus cismni sardı. Bu pusnı men saqlanuv degil, onıñ aylanuv areketiniñ ani artması olaraq qabul ettim. Soñra olğan şey, körüngeni kibi, bir saniye içinde edi. Pek küçlü bir şıñılı meni sardı, o cism tarafından degil, her taraftan, stereo sinyal kibi kele edi. Bu ağrılı bir his edi, hatta vücudımnıñ süyeklerini titretken bir gürültü. Derhal men yerden 30–40 sm yuqarığa kötürildim, yatay çevrildim ve yüzüm aşağığa çarpıldım. Üzerime bir şey inip zarar berir dep beklep turdım. Bundan da fena ne ola bilir! Qorqu ile o tarafqa baqtım, soñra üstüme, lâkin... hiç bir şey. O yoq olğan edi.
+
+Bölükke yügürdim. Batareya komandirine, soñra birlikte qurmay reisine ve bölük komandirine haber berdim. Soñkisi men aña bu nasıl olğanını anlatmamnı rica etti. Bu müstesna vaqia olaraq bildirildi, çünki o künlerde bölükte Varşava Pakt'ınıñ yabancı zabitleri de bar edi. Meni bölükniñ doktorı ve qurmay reisi, "tabiaten şaqacı" olmağanımnı yaki aqıl "bozuqlığından" ızdırap çekmegenimni añlamaq içün tekşerdiler.
+
+Yerge baruv soñra oldı. Üç zabit ve eki başçavuş. Olar hepsi cism turğan ola bilgen yerni, yanğan topraqnı, basım izlerini, diger işaretlerni ızlay edi. Cismniñ yerge dayanmağanını, onıñ altında "destek ayaqları" yaki diger çıqıntılarnı da körmegenimni qayd ettim. Ve onı körgende hiç bir alev yoq edi. Hiç bir añlaşılır şey. "Zenit" fotoaparatlı bir zabit, onı boş yere hazırlağanı içün, maña közünıñ qıyığı ile baqa edi.
+
+O kün ve soñraki künlerde çoq laf boldı. Haber bölükte tez yayıldı, soñra bir kün evelki gecede olğan diger vaqialar da bildirildi. Meydanıñ közetüv kulübelerinde yerleşken askerler, keçken gece meydanda yaruqlar körgenlerini ve radiolarınıñ çalışmağanını bildirdiler. Olar bu yaruqlarnı qomşu köylerniñ traktorları dep oylağan edi, lâkin onıñ o mıntıqada işi yoq edi.
+
+Onıñ qaryb ters çevrilgen tabaqqa beñzegeni meni külüntirdi. Lâkin eğrilikler pek yumuşaq edi ve o pek de qubbalı degil edi. Ve qıyılarınıñ keskin olıp-olmağanını aytamam. Hafızama güçlü hakkedilgen şey puşqa beñzegen körünüştir. Cismniñ etrafında oluşmağa başlağanda meni qorqutqan edi. Bu tütün kibi degil edi, vaqianı ilk kere anlatqan kişiler maña şöyle teklif ettiler. O cismniñ içinden gelmey edi, lâkin onıñ etrafındaki hava yeşilimtır-mavi, yayılğan reñlerge çevrildi. Pek tez peyda oldı.
+
+Közetüv çıplaq köz ile yapıldı ve ikincil hadiseler olaraq, cism yoq olğanından derhal soñ, elektrik yay kibi çıtırdağan sesler işittim, sanki ani bir şey kemerdeki akasiya ağaçlarınıñ bütün dalları qırğan kibi, yel olmasa da ve dallar qımıldamasa da.
+
+Men bundan evel hiç bir şey körmegen edim ve bundan soñ da. Ve o anlarnı yañıdan yaşamaq istemez edim, çünki küçlü dehşet ve qorqu halini hissettim. Büyük qorqu.
+
+Bu kibi vaqialar aqqında oqumağan yaki işitmegen edim, desem olmaz; ta o vaqıtqa qadar olarnı sadece qurğu, tahayyül, yerdenhariç medeniyetler kibi qabul etken edim. Lâkin şimdi özümge suallar berem. Çoq suallar. Lâkin yerdenhariç medeniyetler aqqında degil, YER İÇİ medeniyetler (Yerniñ içinden) aqqında."
+
+Doru Voloseniuc efendiniñ közetilgen cismniñ menşei aqqındaki fikrini hürmet ile qarşılaymız ve bayannıñ "Lumea misterelor" mecmuasında da, Cemiyetimizniñ icraiy müdiri Gheorghe Cohal efendiniñ yardımınen, çıqqanını işaret etemiz.

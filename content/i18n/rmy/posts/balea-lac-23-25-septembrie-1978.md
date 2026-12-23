@@ -1,0 +1,32 @@
+---
+title: Bâlea Lac – 23–25 Septembre 1978
+summary: Ando brishindo e 1978 bersheskoro, na dur katar i kabana Bâlea Lac sas jek maj cikni kabana kaj sas thode nesave askerosqe soldatura, anle te keren butja e kerimasqe.
+---
+
+Ando brishindo e 1978 bersheskoro, na dur katar i kabana Bâlea Lac sas jek maj cikni kabana kaj sas thode nesave askerosqe soldatura (maškar 12 thaj 20, pala diferiti izvora), anle te keren butja e kerimasqe.
+
+E 23 Septembre 1978, ande 24:00, duj tehnicura ando opralutno statsia e kabloski ghila – savi sas na dur katar i kabana e soldaturengiri – ushtile katar jek lolo luchi, ande forma jekhe kruzhlosqi, savi dikhlas pes prin o zhudo cumaro, thaj bharelas lengo sasto dikhipe. E martora gindinas kaj sas ka 5–10 metre katar o prozoro. Sas perfekto shantipe. Ande o kesdipe e duj gindinas kaj ardel i kabana Bâlea Lac, so na sas chacho. Vi e aver posibile clarisipena sas phende avri paluter: e luchi e mashinakere, jek lampa thaj aver.
+
+Ande o isto vriama, o kaporalo Ioan Dörr ikhlas katar i soldatongiri odaja te pil paji. Ande o drom kai o robineto katar o kuntso e kherosko, lucime katar jek bec opral o vudar, dikhlas, katar 6–8 metre, jek kali silueta, bi te vazdel pes, savi gindinas pes kaj sas 1,90–2,00 metre bari. Katar o cumaro na dikhlas e detalie. O kaporalo zigardas „kon si kote?”, ali, na dindoj les vakeripe, gindisardas kaj si maj sigurno te boldel pes ande i odaja. Pashe pandž minute i silueta sas pale kote, maj pashe e zid e kherosqo, ali pala desh minute maj dur našlas.
+
+E aver sarbe, ka 21:45, anglal i kabana, o serzhanto Ion Radu sikadas e soldaturenge Dörr thaj Vulpe kaj pe jek vazdipe e phuvjakoro, ande o direcia e kabloski ghila, ande jek rastojanie e 15–20 metrenge, sas jek kali silueta. Lakoro barimo sas gindino ka 2,5 metre, le disel cisterna e 2 metrenge savi sas pashe late. Sas clearo thaj bi cumaro. O Dörr la sikadas e siluetake e jekhe astronautosqe le ponderozne vazdipenasa. Ande o isto vriama e soldatura katar i aver odaja kesdine te zigaren kaj nesavo putrdas e shutre katar lengere prozora, save astardine bas le tela vi le pliersa thaj jek transversalo kedino (e astarimata e shutrenge sas 2,5 metre opral i phuv). Aver soldatura kesdinas te shuven bara pe i silueta, savi paluter sas ghelo pe o vazdipe. Ande jek moment, o serzhanto Radu, lindoj jek buzdugano, ghelas kai kodoja rig, zigarindoj e soldaturen D. Sibu thaj Gh. Stan te phirel palal leste. Sar ginlas pe jek than 1–1,5 metre katar i dikhipe, o Radu vazdas o buzdugano te marel la. Shundas pes jek „vaipe sar jekhe tigrosqo” thaj o serzhanto peljas pe pesko dumo, sar lino katar o bolt, ande o shvet, le vastenca putrde, le shero kai i luma. E aver duj, save sas ka 3–4 metre, ačhile phandle vi nesave sekunde. O bitimo, savo – pala nesave martora – sas le lungo noxtura pe peskere vasta, dikhlas o serzhanto, paluter našlas, „sar kana vazdelas pes ando vazdukh, le rigutne cikne shuvlimatenca”. Duj aver martora dikhle i scena katar jek cinkes maj dur. Jek katar lende phendas kaj o bitimo vazdelas pes „sar jek manush savo phirel pe paji, zorales nakhavindoj pes kai jek rig thaj kai aver, ali na sar jek ricch vaj aver džuvel, kaj dikhlem but ricche. Sas sar kana vazdelas pes, akana pe jek pindre, akana pe aver”.
+
+E duj avile pale pe peste, ghele kai o serzhanto thaj kesdine te shuven les, paluter, le zhutipeha e dujengo averengo phralenge, anle les andre ande i kabana. Sas bi sasto, ali na mukhlas o vast katar o buzdugano. Avilas pe peste samo pala desh minute repetime zhutipenge te zhivdel. Na zhanglas ni so katar o moment kana vazdas o kasht. Ande kadi vriama, pandž soldatura dikhle, ando than kaj sas i „sikhava”, opral i phuv, „jek cikni krunosa e luchengiri” ka jekh jumatate metro diametro. Shtar luchi sas maj cikne, thaj aver shtar maj bare, „ka sar jek ando”, save „khelenas ande jek kruzhlo” thaj „uchalenas katar jek rig kai aver”.
+
+E soldatura phandle pe ande jek odaja. Pala ka jek ora thaj jumatate, shunde nesave scarpindoj ande e shutre e prozorengere. Duj martora phenen kaj shunde jek dundo glaso savo sikado phenlas e lavura „serzhanto... serzhanto...”.
+
+Sas jek bi sovipe rat vash sa.
+
+I aver diminjatsa dikhle, pe e shutre, save sas rangime samo 2–3 dies anglal, shtar paralele, oblikve scarpinduri, ka 10 santimetre jekhe katar aver, shindle katar jek pandžto, perpendikulari pe lende. Ande o than kaj peljas o Ion Radu, na dikhlas pes ni jek aver semno ande o shvet ke vi o peskoro e serzhantosqo.
+
+E aver rat e soldatura, avral o serzhanto thaj jek kaporalo, sas aša daravde kaj ghele tele kai jek kabana pashe e "Bâlea Cascadă", boldindoj pes samo e 26 Septembre, khetane le jekhe oficerosa.
+
+O cazo sas cerkhetime katar jek grupa membrenge e klubosqe “Univers” katar o Sibiu, savi lelas e Gabriel Pál thaj e Gheorghe Butiu, khetane le bukureshtikane inzhineriensa Justin Capra thaj M.T., thaj paluter vi o Călin Turcu. Ande kadi okazia, kolecisardine pes ghinime vakeripena thaj skice e zonako, le fapturenca ande lengo rendo, thaj vi dikhimata save sikaven e „siluetake” sar dikhlas la o martoro thaj sar kerde te sikaven la.
+
+O Mihai Danciu katar o Brașov dikhlas jek simila le maj but pinjardo cazo, pe sa i phuv, katar o isto bersh, 1978, kana, ande i rat katar 6 pe 7 Decembre, ande o than Marzano, ande i provincia Genova, Italia, o pazitori Fortunato Zanfretta arakhlas jek trikutno UFO savo mukhlas ghelja pe i phuv, thaj nesave monstroza dikhipena, ka 3 metre bare, save shude les ando ghiv, thaj paluter lele les „ande aver than”, sigurno ande jek abdukcia.
+
+Nesave bersha paluter, o serzhanto Ion Radu sikadas e fapturen e Călin Turcuske, phenindoj kaj sas 20 soldatura ando kabana, thaj kaj o dikhipe sas „sar jek gruba metalikani tuba, le diametrosa maj but 50 santimetre, bi aver particulara semnura” thaj kaj na sas but maj bari sar o. O oficeri, savo ghelas opre le soldaturenca e 26 Septembre, avilas armime, te del zor e soldaturenge, thaj ačhilas ande i kabana nesave dies palal. E soldatura sas daravde, maškar aver, kaj o dikhipe na mukhlas ni jek ghel pe i phuv. Ka duj masek pala e fapta avilas vi jek militarno anketakiri komisia, savi phendas kaj „sas jek fenomeno e elektrizimasqo vaj e magnetizimasqo e vazdukhosqo”, savo kerdas „jek elektrikano shok” te shuvel tele o serzhanto. O Ion Radu lelas kadi clarisipe.
+
+
+
+(Adaptime katar o Dan D. Farcaș, pala o volumo e Călin Turcu Cazuri OZN în România [UFO Cazura ande Romania], Ed. Sincron, 1992)
