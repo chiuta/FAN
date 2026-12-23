@@ -1,0 +1,157 @@
+---
+title: 4. UFO FENOMENİ, MİFOLOGİYA VE DİN
+summary: Ruhaniy, mifologik ve diniy manalar
+---
+
+Ruhaniy, mifologik ve diniy manalar
+
+Mubarek körünişlernen paralellikler
+
+UFO fenomeniniñ eñ ciddiy tedqiqatçılarından biri olğan astrofizik Jacques Vallée Bakire Meryemniñ yahut başqa mubarek şahıslarnıñ körünüş vaqialarını tahlil etip, olarnıñ UFO közetüvlerine şaşırtıcı benzerliklerini kösterdi. O misal olaraq Tenochtitlan (Meksika şeeri) yanında, aztek imperiyasınıñ ispan fethinden on yıl soñra, 1531 senesi dekâbr 9 künü başlağan Santa Maria de Guadalupe körünişlerini, 1917 senesinde Fatimadaki (Portugaliya), 1981 senesi yazında Medjugorje köyü (Bosna) yanındaki körünişlerni, ayrıca 1858 senesinde Fransiyanıñ Lourdes şeerinde 14 yaşlı qız Bernadette Soubirous qarşısında olğanlarnı, yahut 1846 senesi sentâbr 19 künü Fransiya Alplerindeki bir yerleşme olğan
+
+La Salettede eki yaş çobanğa titrek ışıqtan bir şar körüngen, o açılğan ve onıñ ortasında Bakire Meryem dep tanılğan bir “Güzel Hanım” peyda olğan vaqianı aldı. 1968 senesi aprel 2 kününden 1971 senesi iyünge qadar Bakire minlerce şaat tarafından, olarnıñ çoğı müsülman, Qahirediñ Zeytun mahallesindeki Kopt hristian kilisesiniñ qubbesinde yüz sekiz kere (bazı yazılarğa köre) körüldi. Ması'ullar yigirmi beş kilometr yarım çapında qatı teşkerüvler emr etti, elektron ve proyeksiya cihazlarını yoq etip yahut müsadere etip, kilisediñ elektrik telleriniñ sökip, etrafındaki ağaçlarnıñ dallarını kesip, ve hatta yolnıñ qarşı tarafındaki garajnı yıqıp, amma körünişlerni toqtata bilmedi. Bir çoq fotoğraf fenomenni tasdiqlay. Bakire Meryemnen yahut başqa mubarek şahıslarnen bu kibi minlerce vaqia bar.
+
+1988 senesinde Jacques Vallée bu körünişler ile UFO vaqialarınıñ pek çoq paralelligine diqqat çekti; olar arasında: tuman arqasından körüle bilgen közni qamaştıran ışıq, yarıq şar, pek tez aylanğan disk, kökten tüşken, şaat yerden kötürile bilgen ışıq kolonnası, yağmurğa baqmadan quru qalğan esvaplar, yerdeñ taşqarı mevcut peyda olğan bulut, ısı tüşmesi, tabiiy olmağan sükünet, vaqıt hissiniñ yoğalması, trans alı, körüşüvniñ soñundan soñ yorğunlıq ve ilâhre.
+
+İncilde ve başqa eski yazılarda UFOlar mı?
+
+Amma UFO alıp kitüvlerine benzer hikâyeler Eski Ahitte de (apokriflerde, meselâ Hanok Kitabında da) bulunalar. Meselâ Hanokuñ kök yolculıqları aqqında oqumaq mümkün: “Bu andan başlap men özümni insan balaları arasında körmedim, eki ruh arasında qoyuldım” [...] “er yüzünde hiç körmegenim qadar uzun eki adam. Ve yüzleri küneş kibi parlaq edi ve közleri yanğan meşaleler kibi edi ve dudaqlarından alevler çıqa edi.” “Olar meni qanatlarına aldı ve bir bulutqa qoydı. Ve işte ğaraip! bulutlar areket etmege başladı. Ve meni daa yuqarığa kötergende men havanı kördim, daa yuqarıda ise efirni kördim; ve olar meni birinci köke ketirdi”. “yañıltıcı olmağan yeller qanatlarımnı kötergen ve yolumnı tezleştirdi [...] Men böylece Köke kötürildim ve tez kristal taşlardan yapılğan bir divarğa yettim. Yutıcı alevler onıñ qırıqlarını quşatqan edi. Qorqunıñ meni tutqanını his ettim, yine de özümni bu alevler ortasına attım”. “yañıltıcı olmağan yeller qanatlarımnı kötergen” ifadesi, elbette, Hanokuñ qanatlı olğanı manasında añlaşılmamalı. Aksine, keltirilgen metafora onıñ yerden levitasiya ile tez kötürilgenini devirdeşlerine añdıra bilgen yeganesi olğanını qabul etmek kerek. Çoq UFO alıp kitüvinde de qurbanıñ yerden kötürilgende eki yerdeñ taşqarı mevcut arasında olğanı şaşırtıcı. Yolculıqında Hanok aytqanı: “Men ayrıca Yerniñ, Köklerniñ yarıq direklerinde gizlenken çeşmelerini de kördim. Ve Köklerniñ bu direklerinde sayısız fışqırğan ateşlerni kördim, amma ne yuqarığa, ne de aşağığa. Bu çeşmeler üzerinde ne yuqarıda qubbesi, ne aşağıda yeri olmağan bir yer kördim, ve bir damla suv yoq edi; tamamen issız bir yer”. Kim ki zamanaviy teleskoplar ketirgen tasvirlerde Galaktikanıñ toz bulutlarını, etraftaki yıldızlar tarafından yarıtılğan kolonna şeklinde, vaqıt keçkende Yer kibi sayyarelerniñ “çıqqan” bulutlarnı körse, Arabistannıñ issız yerlerinde yaşağan bir adamnıñ bu kibi tafsilâtnı nasıl sezgenine şaşacaq.
+
+Tişbeli İlyas aqqında yazılğan: “Rab İlyasnı bir qasırğa ile köke alacağı vaqıtta [...] mine, ateşten bir arabanıñ ve ateşten atlarnıñ olarnı ayırdı [...] ve İlyas bir qasırğa ile köke çıqtı” (2 Padişalar 2; 1-12). Eki minden ziyade yıl evelki bir kâtip kâh “qasırğa”, kâh “ateşten araba” dep atağan bir vasıta bizim fikirlerimizni UFOğa yöneltmeymi? Benzer vaqialar peyğamber Yeşayağa da isnat etile. Peyğamber Hezekiel ise “etrafına parlaq ışıq saçqan, ortasında ateşniñ içinden çıqqan cilâlanğan pirinç kibi bir şey parıldağan bir ateş demetine” raslağan. “Ortasında insan şekline benzegen körünişli dört canlı mevcut da körüle edi” (Hezekiel 1; 4-5).
+
+“O elge benzegen bir şey uzattı ve meni saçımnıñ bir buklesinden tuttı. Ruh meni yer ve kök arasında köterdi ve Allahnıñ körünişlerinde Qudüske ketirdi” (Hezekiel 8; 2-3). O “el” UFOdan tüşirilgen, alıp kitilgenni yerden kötergen şuağa benzey. Bu kibi tasvirler başqa pek çoq eski yazıda bar.
+
+Ateş çemberleri, perilar, cüceler ve ilâhre
+
+Jacques Vallée zamanaviy UFO fenomeniniñ folklor hikâyelerine benzerligini de belirtti; olarnı biz sadece balalar masalı sayamız, amma eskiler olarğa bizim tahmin etkenimizden daa çoq inana edi. Men Romen kontekstinde ielelerniñ sadece bir misalini keltirem. Olar, Victor Kernbachqa (1995) köre, sihirli quvetli ve büyük aldatma qabiliyetli tabiiy üstü qadın mevcutlar, “havada, ormanlarda yahut mağaralarda, dağlarda, qayalarda yahut suv qırğaqlarında, çalılıqlarda yahut yol ayrıclarında yaşayıp, çoq vaqıt saf çeşmelerde yuvunalar; olar eñ evel gece Ay ışığında, yalıñız yerlerde döñgelek oyunda dönip peyda ola dep ışanıla [...] olarnıñ evelki oyun çemberi [...] ateşten yanğan kibi qala, ayaq astı yerde ot bir daa büyüyemey ve etraftaki ağaçlarnıñ dalları yanğan olur”. Olar qanatsız uça bilir ve masal kibi tezliklerde areket ete bilir. Olarnıñ el qoyğanları “alıp kitile ve izsiz yoq ola” yahut “qasırğalarda kötürilip soñra işkence etile ve deli etile”. Ve Nicolae Densusianuğa köre, iele keçken yerde “ot bitmey”, “qırmızı otnıñ bir atqulağı qala” yahut “ot çember şeklinde qaralır”. İelelar “yuqardan kemançilernen kele”, hususan “gaydacılarnen”, “yanğan şemler bar” ve “ağaçlarda oynay”. İnsanlarnen körüşkende “olarnı havadan taşıy, şöyleki ömürlerine qadar adamsız qala”. Dimitrie Cantemir Descriptio Moldaviae kitabında (1716) ielelerni “havanıñ nimfaları, çoq vaqıt eñ güzel yigitlerge aşıq” dep atadı. Mine UFO fenomeninen ne qadar çoq benzerlik.
+
+Amma ormanlarnıñ cücelerinden, bütün halqlarnıñ folklorında bar olğan başqa çoq mucizeviy mevcutlardan, sihirli çemberlerden, yahut ekin tarlalarındaki çemberlerden de laf ete bilir edik. Soñkilerniñ er biriniñ sahte olğanına inanğanlarğa, ekin tarlalarındaki çemberlerden bahs etken ilk vesiqa 815 senesinden olğanını ve Lyonda yazılğanını hatırlatamız. Çemberlerniñ hava qasırğalarınıñ netijesi olğanı nazariyası (bugün terk etilgen) İngiliz alim Robert Plot tarafından 1677 senesinde ileri sürülgen edi. 1678 senesindeki bir gravürede “orıq şeytanı” dep ataladığı biri bazı bugday qulaqlarını yerge yatırıp, eki merkezdeş çember teşkil ete. Yanındaki metinde “bir adamğa er bir qulaqnı bu qadar duqqatnen yatırmaq içün yıllar kerek olacaq, şeytan ise buña sadece bir gece lâzim” dep tahmin etildi.
+
+Körünişte, demek, UFO fenomeni sadece XX asırnıñ ikinci yarısına has degil, insaniyetniñ başından berli bizge arqadaşlıq ete. Sadece biz añlatılmaz sayğanımız şey, çoq evelki insanlar içün dünyanıñ adiy tertibine kire edi. Bazı halqlar içün olar bugün de adiy. John Mack “ilk medeniyetlerniñ” birkaç vekili ile körüşip, olar içün “UFO fenomeni”niñ yoq olğanını şaşqınlıqnen keşif etti, sebebi bu kategoriyağa qoyğan vaqialarımız olar içün dünyanıñ eski tertibiniñ bir qısmıdır. John Mackniñ Passport to the Cosmos kitabından keltirilgen bayanatlarınıñ birkaç parçasını anam:
+
+“Alimler buña UFO dey… çünki olarnıñ amaliyatı yoq, Bilgelikten, İlimden, Quvetten ve Lütufdan alâqasını yoqatqan… olar yıldız halqından alâqasını yoqatqan”.
+
+Wallace Black Elk, Şimaliy Amerika hindisi.
+
+“Afrika medeniyetine ve dinine köre kökte yigirmi dört ana-dünya bar ve bizim Yer yigirmi beşinci… Ana-dünya hayatqa can bermek maqsadınen hususan yapılğan sayyaredir”.
+
+Vusamazulu Credo Mutwa, Cenübiy Afrikadan yüksek maqamlı tabip.
+
+“O mevcutlar maña ‘olar hiç bir yerden kelgenlerini… çünki er yerde olğanları’ ayttı. Büyük Ruh olarnı elçiler olaraq yiberdi, ‘çünki biz o pek büyük enerjiya ile yüzbe-yüz turmaq içün çıdamay edik’.”
+
+Bernardo Peixoto, Brazil cuñglesinden şaman.
+
+“Siz bu yerde sadece müvaqqat vaqıtqa sizler. Bu bedenleriñiz sizge öğrenmek içün berilgen cihazlardır […] Biz sizge yardım etmek içün bu yerdemiz, amma serbest iradeñizge müdaale etmeymiz”.
+
+Şimaliy Amerika hindisi Sequoyah Troeblood tarafından qabul etilgen haberden
+
+İncildeki genetik tecribeler
+
+UFO alıp kitüvlerinde yapılğan munaqaşalı genetik tecribeler eski an'anelerde de eksik degil. Tekvin kitabında yazılğanına köre, Allah dünyanı, canlılarnı, insannı yarattı. O Havvanı Adamnıñ bir qabırğasından yarattı (bu bugün genetik inşaatnı, klonlamanı ve Y xromosomanıñ terk etilmesini de añdıra). Kitap-ı Mukaddesniñ İbranice aslında Rabbiniñ adı Elohimdir, çoqluq ismi. Ondan maada, Kitap-ı Mukaddes başqa vaqıtlarda da çoqluqnı qullana. Allah ayta: “İnsannı bizim suretimizge, bizim benzerligimizge köre yaratayıq” (Tekvin 1; 26). Bu padişalıq çoqluq mı yoqsa bir-birine benzegen birkaçı bu areketke iştirak etti mi? Sual daa da yerinde, çünki birkaç saifeden soñ biz melekler, olarnıñ qayerden kelgeni hiç bir yerde aytılmağanlarnıñ bazılarınıñ genetik tecribelerge qarışqanını kördik.
+
+Bunıñnen, eger UFO alıp kitüvleriniñ şaatları bugünki insanlardan daa muvafaqiyetli gibridlerni dünyağa ketirmek içün niyetlengen esrarlı genetik tecribelerden yahut alıp kitilgen ve ziyaretçilerden bazı nümüneler arasında cinsiy munasebetlerden laf etse, Kitap-ı Mukaddeste “Allahnıñ oğulları insan qızlarınıñ güzel olğanını kördi; ve olar ketkenlerinden er birinden qadın aldı... Allahnıñ oğulları insan qızlarına kirdi ve olar olarğa bala tuvdurdı: bular eski zamanlarda olğan qudretli adamlar, meşur adamlar edi” (Tekvin 6; 2, 4) yazıla. Hanok Kitabında “insan qızları ile günâ etken közetüvciler” aleyhinde daa şaatlıqlar keltirile.
+
+Biologiya nazarından bu melekler yahut insan nevinden er kişi vekilleri, yahut genetik inşaat mutaħassısları olması kerek edi. Amma er halda, olar “qudretli adamlar” ve “meşur adamlar” yaratmaqnen, yani olarnıñ müdaaleleri olmasa tuvulacaq olğanlardan daa muvafaqiyetli insan nev nümüneleri yaratmaqnen qızıqtı.
+
+Eski mubarek yazılar da meleklerniñ “tecribeleriniñ” Allahnıñ hoşuna kelmegenini, o olarnı cezalandırmağa, gibrid nesilni yoq etmege qarar berdigini ayta. Amma Allahnıñ özü de bu kibi tecribeler yapqanı körüne. Meselâ Nuh tuvğanda, o er bir başqa balağa o qadar benzemey edi ki, babası Lemek, umutsızlıqnen, babası Metuşalağa: “o oña hiç benzemey ve insan irqından olmağan kibi körüne” dep ayta, çünki “terisi qar kibi aq ve gül kibi qırmızı, saçları yün kibi aq ve uzun” ve közleri “Küneş şuaları kibi parlaq” edi. O ayrıca aytqan: “bu şübesiz Köklerden bir melektir, bizim irqımızdan degil” (bu hususiyetler onı bu qadar rahatsız etse, o başqa
+ balalar qanday körünmek kerek edi?). Yuqarıdaki hikâye Hanok Kitabında eki kere anlatıla, amma Ölü Deñiz yazmalarında daa da inkişaf etken şekilde de bulunğan. Metuşala da bir añlatma tapa bilmey, o da, soñra, babası Hanokqa müracaat etmege qarar bere. Soñkisi oña “Rab Yerde yañı bir iş yapmaq üzre” dep ayta, barlıq Yer sakinlerini yoq etmek kerek olğan, sadece Nuhnı ve onıñ nesillerini qalırıp, Tufannıñ kelmesini añdıra. Tekrarlanğan genetik tecribelerden soñ Nuh, nihayet, Yüksek Aqıl tarafından istelgen muvafaqiyetli gibridni temsil etken olamaz mı?
+
+“Tecribeler” bunda toqtamadı. Jacques Vallée da Anatole Francedan keltirip belirtkeni kibi, melekler ve yerdeñ qadınlar arasındaki sevgi munasebetleri aqqında hikâyeler (Tufandan soñra qoyulğan) eskilerniñ yazılarında bol bulunalar. Bu hikâyelerni keltirgen müelliflerden Justin, Flavius Josephus, Athenagoras, Lactantius, Tertullian, Efesli Marqos, Eusebius, Mubarek Ambrosius, Mubarek Augustinus ve ilâhre zikir etilebilir. Olardan bizge de qadınlarnıñ melekleri aldatmamaq içün başları örtülü olaraq dua etmesi kerek olğanı aqqında nasihat ketti, bu nasihat bugün de çoq yerde riayet etile.
+
+Isa Bakire Meryemden bozulmağan şekilde tuvulğanını bazı müelliflerniñ aynı kategoriyağa qoşqanını añdıramız (aynen kibi, Yaya Mevsiyniñ tuvuluvı da). Ondan maada, Isanıñ tuvğan vaqtında, o zamannıñ yazılarına (kanoniy yahut apokrif İncillerge) köre, çoq fenomen haber berildi: yem çanağınıñ üstünde közni qamaştıran ışıq, Magilerniñ yol kösterici yıldızı, İsanıñ tuvulğan mağarası etrafında Yusufnıñ taş parçaları kibi areketsiz körgen ayvanlar ve adamlar (bugün “areketsiz alda tutulğan” derlerdi), ve ilâhre, olarnıñ er biri UFO körüşüvleri aqqındaki haberlerge xas.
+
+Eski Yunanistanda qaramanlar yerdeñ analardan ve Olimpten inğen babalardan tuvğan gibridler dep sayıla edi. Meselâ, bir qulede qapatılğan ve köklerden, Zevstan, altın yağmurnen tuvdurılğan Danaë qaraman Perseusnı dünyağa ketirdi. Onıñ nevresi Alkmene, öz tarafından, Zevsnen yattı ve boylece Herakl tuvuldı, ve ilâhre.
+
+Romalılar inkublarnı, başqa bir diyardan kelgen, çiftleşmek içün gece qadınlarnıñ yatağına gizlice kirgen mevcutlarnı bilgen edi. Bir şekilde yahut başqasında bu mevcutlar deyerli bütün halqlarnıñ mifleri ve hikâyelerinde, Romen zburător rivayetlerinde de, bar. Roma tarihçısı Suetonius imperator Avgustnıñ anasınıñ bir inkubnen munasebetiniñ neticesi olğanını ayta; aynı şey Platon, Büyük İskender, Sezar, rivayetli sihirbaz Merlin ve çoq başqası aqqında da ayttılar. Eskiler sukkublarğa, gece er kişilerniñ yatağına kelgen farazî qadın mevcutlarğa da inana edi.
+
+Halqlarnıñ mifologiyasında ruhlar dünyası
+
+Bazen bedenini terk ete bilgenini, uzaqqa yolculıq etip, orada ne olğanını közetip ve soñra haber berip bilgenini da'va etken şahıslar bar. 1960 senelerinde bu maqsadnen Duke Universitetinde (Şimaliy Karolina) tecribeler bile yapıldı. 1970 senelerinde Dr. Elisabeth Kübler-Ross, Raymond Moody ve çoq başqaları tarafından klinik ölüm vaziyetlerinde haber berilgen bedenden taşqarı tecribe fenomeni aqqındaki tedqiq etilgen vaqialar pek büyük şamata çıqardı. İngilizcede fenomenge Near Death Experience (qısqartma NDE) adı berildi, Romence ise “experiență la limita morții” yahut “experiență a morții apropiate”. Esasında klinik ölümden qaytqan şahıslarnıñ belli bir yüzdesi özlerini fizik bedeninden çıqqanını, bir yerde yüksekte yüzgenini, bedeni etrafındaki telaşnı közetkenini, bulunğanlarnıñ añlatmalarını, öldigi aqqında da, dinlegenini ayttı. Bazıları böylece başqa odalarğa keta ve soñra başqa türlü bilmegi mümkün olmağan tafsilâtnı añlata bilir. Ondan maada, alâqadarlar büyük parlaqlıq ve güzellikli yarıq körünişlernen yüzleşti, sulh his etti ve bazen pek tez bir qarañğı tünelden keçip, başqa bir dünyağa yetkenini, orada ölgen aqrabalarnen ve dostlarnen, belki meleklernen yahut azizlernen ve ilâhre körüşkenini zanneti.
+
+Bu fenomen – bedenden taşqarı tecribe – bizge UFO alıp kitüvlerini añlatqanda zikir etmegen bir tafsilâtnı keltirmek fırsatı bere, yani bu alıp kitüvler bazen “bedende” ve bazen “ruhta” olğanı körüne.
+
+İnsanda fizik bedenden maada, bazı vaqialarda özbaşına ola bilgen başqa “bedenler” bar olğanı gipotezası insan fikri qadar eski. Eski mısırlılarnıñ añlayışında fizik bedenniñ ölümünden eki mevcut qaldı: Ka ve Ba. Yunanlılar da üç “beden” bile edi: soma, psixe ve pneuma. Aynı bölünüş Ulu Albertte (1193–1280) de bar. Bizge daa yaqın vaqıtta “efir beden” ve “astral beden” aqqında laf ettiler, birinci yarım maddiy, fizik beden ile ruh arasında ara beden, ikinci ruhaniy, fizik bedenden bağımsız yaşay bilgen. 1939 senesinde SSSRde universitet laboratoriyasınıñ tehniki Semyon Kirlian adını daa bugün taşığan, fizik bedenden maada “ikinci” bedenniñ, adetince efir yahut “fluid” beden dep atalğanıñ, barlığını isbat etken körüngen bir tesirni keşif etti; o belli şartlarda fizik bedenniñ ösmesini yahut yañıdan ösmesini temin ete bilgen malümat matritsasını içine ala edi. Ruh ile aynı olacağı astral beden, amma er vaqıt bu “efir ikizden” başqa bir şey dep sayıldı.
+
+Alıp kitilgen bir şahıs insan şeklindeki yarıq mevcutlarnen körüşkenini haber berdi, olar bir vaqıt yarıq şarlarğa aylandı. Bir müddetten soñ şarlar yañıdan insan siluetlerine aylandı. Başqa körüşmelerde bu kibi ışıq küreleri taşıma vasıtası olıp hızmet etti yahut aqıl deposı olğanı ayttılar.
+
+Alıp kitüvlerniñ (soñunda sizge körgen ve işitkenlerni aytmamaq kerek olğanı aytıla) bazen bedende ve bazen ruhta olğanı eskilerni de meşğul etken edi. Resul Pavel Korintlilerge ikinci mektubında (2 Kor 12, 2-4) şöyle yaza: “Men Mesihte bir adamnı bilemen, o on dört yıl evel üçüncü köke alındı (bedende mi bilmem; bedenden taşqarıda mı bilmem; Allah bile). Ve bu adamnıñ (bedende yahut bedenden taşqarıda bilmem; Allah bile) cennetke alınğanını ve aytılması mümkün olmağan, adamnıñ añlatmağa izni olmağan şeylerni işitkenini bilemen”.
+
+Öbür diyardan UFOlar
+
+Acayip ruhaniy alıp kitüvler, olarnıñ NDE fenomenine benzerligi, alıp kitilgenlerniñ maqsad yeri ile cennet arasında – Resul Pavel de çizgen – paralellik ve zikir etkenimiz başqa benzerlikler közden qaçmadı. Raymond Fowler The Watchers II kitabında şöyle şerh etti: “UFO fenomeni ve ölüm yaqınındaki tecribeler (NDE) başqa bir ölçümde mevcut, qısmen ölüm süreci vasıtasınen bu ölçümge kirgen insanlarnen yaşalğan ileri bir medeniyet tarafından idare etile bilir mi? Orada raslanğan melek kibi humanoid mevcutlar bizim özümiz kelecek varlıqlarda evolyusiya yolu ile olacağımız şey ola bilir mi? Bizim realligimizdeki insanlar belki bu medeniyetniñ larva şekilleri mi?”… “belki UFO alıp kitüvleri, bedenden taşqarı tecribe ve ruhnıñ ölümden soñ saqlanması ortaq bir sebebke bar”. [UFOlarnen bizni ziyaret etken aqıllar] “bizim [ölümden soñ] barmaq kereklerimiz yerden kele. Ölüm, esasında, eñ yüksek [UFO] alıp kitüv tecribesidir”.
+
+Connecticut Universitetiniñ psixologiya fahriy professori Dr. Kenneth Ring de fikir bildirdi: “NDEler dünyası ve UFO alıp kitüvleri dünyası, aralarındaki farqlarğa baqmadan, farqlı kâinatlar degil, aynı kâinatnıñ qısımları ola bilmez mi? NDE ve UFO tecribeleriniñ biri-biri ile bugünge qadar şübelengenimizden daa çoq ortaqlığı ola bilmez mi?”. Fransız tedqiqatçı Jean Sider yaza: “Şübe kölgesiz... “ölülerniñ” [eyaletleriniñ] peyda olması fenomeniniñ menbası UFOlarnı ve Yerdeñ taşqarılarnı tuvdurğan menbanıñ bulunğan yeri ile aynıdır”.
+
+Kontaktçılar ve kanallaşuv fenomeni
+
+UFO alıp kitüvi yaşağan şahıslarnı, kabaca, olğanını dehşet ile hatırlağan “qurbanlarğa” ve yerdeñ taşqarılar tarafından Yer sakinlerine haberler yetkizmek içün saylanğanına inanğan “kontaktçılarğa” bölmek mümkün. Birinci ve aslında kontaktçılar fenomenini başlatqan George Adamski (1891–1965) edi. O 1946 senesi oktâbr 9 künü şahsiy teleskopı ile sigara şekilli bir UFO kördigini ayttı. Soñraki yıllarda o birkaç tamaşalı fotoğraf çekti, orada birkaç diskoid, yarıq “keşif vasıtası”nıñ birer-birer bir uzunğa sozulğan, pek daa büyük “ana gemiden” ayrılğanını izlemek mümkün. Aynı devirde Adamski ayrıca California çöl mıntıqasında yerge enken bir UFOnı ve ondan çıqqan, boyu yaqınca 1,70 metr, sarı saçlı, insan körünişli bir mevcutnı kördigini da'va etti. Soñkisi Adamskige telepatik olaraq adınıñ Orthon olğanını ve vasıtanıñ Venera sayyaresinden kelgenini bildirdi. Ziyaretçi “yerdeñ taşqarılar yerdeki yadro tecribelerinden pek endişe etkenini, olar Kâinatnıñ ekologik muvazenesini bozğanını” ve insanlardan qaçqanını, sebebi olarnıñ nevinden bazıları Yer sakinleri tarafından öldürilgenini qoştı. Adamski Orthon ile soñra yañıdan körüştü ve UFOda Kosmos boyunca yolculıqqa da alındı. O tecribelerini birkaç muvafaqiyetli kitapta añlattı.
+
+Az soñra Adamskiniñ birkaç şerigi yahut dostları da kontaktçı olğanlarını bildirdi. Olar arasında John McCoy, George Hunt Williamson, Ray ve Rex Stanford kibi kitap müellifleri, yahut meşur scientologiya kilisesiniñ babası L. Ron Hubbard kibi mezhep qurucıları bar. 1950 senelerniñ ortasında UFO kontaktçılarınıñ yahut bu tipniñ yaqınca 150 kulübi bar edi, çoqusı diniy ibadet haracterine malik. Bugün olarnıñ sayısı pek daa çoq, hususan Californiyada. CIA er vaqıt olarnen qızıqtı, hem gizli sociologik tecribeler içün, hem de hususan olarnı misal keltirip, şahsiy UFO tedqiqatlarnı tahsilli ümumiyet közünde itibarsızlandıra bilmek içün.
+
+UFOlarğa ibadet etken mezheplerniñ bir qaç vaqıt qurbanları da oldı. Meselâ, 1997 senesi mart ayında “Heaven's Gate” mezhebiniñ 26 ile 72 yaş arası 39 mensubı (21 qadın ve 18 er kişi) San Diegodan (California) uzaq olmağan Rancho Santa Fedeki bir villada barbiturat ve alkogol qarışımı qullanıp intiar etti. Olar bu suretnen Hale-Bopp kuyruqlı yıldızınıñ qıyısında gizlengen bir UFOnen körüşmege ketkenini, o aslında olarnıñ “kosmik vatanlarına” qayta bilecekleri bir “pencere” olğanını “yüksek ruhaniylik seviyesine yetmek içün” yazıp qaldırğan edi.
+
+Alıp kitüvlerniñ “bedende” yahut “ruhta” yapıla bilgeni kibi, “fizik” kontaktçılardan maada “psixik” kontaktçılar dep atalğan hususiy bir kategoriya da bar. Bular et ile UFOlarğa alındığını aytmay, amma yine de bizimkinden yüksek dünyalardan mevcutlarnen daimiy alâqada olğanını da'va ete. Bu bağlantı ya İngilizce edebiyatta channelling dep atalğan – hususiy qabiliyetli bir şahıs tarafından qalbsızlıq vasıtasınen haberlerni, tasvirlerni, sezgilerni ve ilâhre qabul etüv – ya da otomatik yazuv ile, şahıs qağıtqa metinlerni yahut bazen añlamağan işaretlerni yazmaq ihtiyacını his etkende, temin etile. Bu yolnen onlarca kitap yazılğan vaqialar da belli (meselâ brazilialı Chico Xavierge bu şekilde yaratılğan 126 kitap isnat etile).
+
+Scott Mandelkerge (1995) köre Yer sakinleri arasında çoq “kosmik şahıs” bar. Olar eki esas vaziyette: kezgenler: yañı tuvğan balalarğa tecessüm etken, böylece kendi isteklerinen kimliginiñ ve keçmiş hayatlarnıñ hatırasını yoqatqan ruhlar (demek, biz adetince reinkarnasiya dep atağan şey), ve ziyaretçiler: yer sakininiñ bedenine kirgen, onıñ hayatı boyunca onı alğan ruhlar. Bu fenomenlerni tasdiqlağan körüngen, bazıları yaxşı tedqiq etilgen çoq misal bar.
+
+Men (Ruth Montgomerinıñ bir kitabına köre) sadece Albuquerque (Yañı Meksika) şeerinden David Paladinniñ vaqiasını zikir etem. O mektepniñ altı sınıfını zor bitirdi, soñra evden qaçıp, macera dolu bir hayat sürdi. İkinci Cian Harbi vaqtında o nazist ordusınıñ formasını kiyip, keşif vazifesine yiberildi. Tutuldı, işkence etildi, taşlandı ve ölü sayıldı; o derin komada, belgisiz kimlik ile Vena askeriy hastanesine yatırıldı. Oradan, vaqıt-vaqıt rusça bir şeyler mırıldağanı sebebinden, Şarqiy Avropalılar içün hastanege köçürildi, orada nihayet barmaq izleri esasında amerikalı asker dep tanıldı ve Battle Creekteki (Michigan) askeriy hastanege köçürildi, orada ancaq eki buçuq yıldan soñ şuurına keldi. Kimligi aqqında soralğanda o derhal “men rassam, adım Vasiliy Kandinskiy” dep cevap berdi. Sanat tarihine kem aşina olğanlarğa şunı zikir etemiz ki, Vasiliy Kandinskiy, aslen rus, soñra Almaniya ve Fransiya vatandaşı, XX asırnıñ eñ büyük rassamlarından biri, belki 1910 senesinde abstrakt sanatnıñ ilk başlatıcısı. David resim aqqında hiç bir bilgisi yoq edi, Kandinskiy aqqında işitmege imkânı yoq edi ve rus tilini bilmege de. Kandinskiy 1944 senesinde Fransiyada öldi, o vaqıt David 18 yaşında edi. Demek, bu añlayışnıñ adiy manasında “reinkarnasiya” ola bilmez edi. Sağlıqqa qavuşuv vaqtında bizim qaramanımız Qızıl Haç vasıtasınen resim yapmaq içün kerek cihazlarnı istedi ve aldı, sanat dünyası tarafından derhal fark etilgen, üslûbı Kandinskiy sanatına benzegeni belirtilgen birkaç eser yarattı. Birkaç yıldan soñ o bir kolledjde resim ögretmege de başladı ve eserleri pek yüksek qıymetlendirilgen oldı.
+
+Konfutsiy ve Lao Tsıdan berli insaniyetniñ eki irqqa bölünüp olğanı belirtile: bir tarafta munasebetler, kâr, an'aneler ile meşğul olğanlar, olarnıñ rehber fiili “bolmaq”, ve başqa tarafta ğayrimaqsat olaraq aqiqatnı, yaxşılıqnı ve güzellikni aramağa çalışqanlar, olar içün rehber fiil “olmaq”. Mandelkerge köre, birinciler Yer halqınıñ %99unı teşkil ete, bu çoq tahlilcilerge köre, niçün “Galaktik Kulüpten” çıqarılğanımızğa añlatma bere. Aşikâr ki, “kosmik şahıslar” o soñki %1de aramaq kerek.
+
+SRV usulları
+
+Bedenden taşqarı tecribe harbiy maqsadlar içün de qullanıldı; daa aniq, “bedensiz qalğan” şahısnı duşman ordugâhında sırlarnı keşif etmek içün yiberilmege tırışıldı. Amerikalılar 1970 senelerinde SCANATE proyekti vasıtasınen adiy şahıslar bu kibi qabiliyetler qazana bilecek usul bile yarattı. Bu usul Ilmiy Uzaqtan Körüv (Scientific Remote Viewing, SRV) dep atalğan edi. Onıñ üç devri bar: (1) şuur sahasını keñleştirgen ve toldırğan, qalbsızlıq ile ahenkte transsendental meditasiya egzersizleri, (2) Monroe institutında yaratılğan beyin sıqlıqlarını (meselâ elektroensefalogramma ile kösterilgenlerni) idare etüv usulları, (3) eki şahıs içün “senariyalar” ile yaxşı belgilengen rollarnı özleştirüv: medium ve onıñ rehberi. Mediumnıñ qalbsızlığı tarafından qabul etilgen malümat “daqqalar” sistemasınen yazıla.
+
+Böylece yaratılğan SRV usulları soñraki yıllarda, az-çoq muvafaqiyetnen, gizli, körünişte yaxşı qorğalğan yerlerni “aramağa” qullanıldı. Meselâ, bir vaqıt közetüv “koordinatları” SSSRdeki yoldaş közetüv merkezlerine yönelttirildi. Soñra tamamlayıcı keşif areketleri vasıtasınen kehanetle alınğan malümatnıñ fevqulâde doğru olğanı isbat etildi. 1977 senesinde bu şekilde hazırlanğan kâhin Pat Price, Virciniya eyaletindeki gizli bir yerde yerleşken yer altı askeriy qurulışındaki, Price hiç körmegen, ofislerni añlatmağa soraldı. Tasvir kerçeklikke o qadar yaxşı uyğun kele edi ki, sınavda bulunğan bir Amerika gizli hızmeti memuru şaşqınlıqnen “lânet olsun – er bir sır artıq saqlana bilmey!” dep bağırdı.
+
+1990 senelerinde bu kibi tedqiqatlar içün büdcet vasıtaları kesildi, amma o Atlantadaki (Georgiya) The Farsight Institutta şahsiy vasıtalarnen devam ete. Burada evelden ilân etilgen kurslar ve ümumiy kösterüvler keçirile, ve o usullarını ve netice tahmin formalarını, internette de, yayğan. Buradaki kâhinler “astral bedende” tedqiq etilgen yerge yolculıq etkenlerini ayta. Usulnıñ doğrulığı mükemmel degil, amma parallel çalışqan bir qaç kâhin ve soñra olarnıñ añlatmalarını muqayese etüv ile arttırıla bilir.
+
+Bularnıñ bazıları, Mel Riley, Ray Bordon, Courtney Brown ve başqaları, bu şekilde UFOlarnı ve olar kelgen yerlerni ziyaret etmege çıqtı. Olar körgenlerini deyerli aynı şekilde añlattı. Olarğa ışansaq, yerdeñ taşqarı mevcutlar “astral ikizde” kelgen Yer sakinlerini memnuniyetnen qarşıladı ve olarnıñ sualleri cevap bermege razı edi. Olar insanlarnıñ alıp kitüvlerini, genetik tecribelerni ve ilâhre, ayrıca Yerde çoqtan berli ekenlerini, amma biz yetişkenge qadar bizimnen alâqağa kirmeycegini tasdiqladı. Ondan maada, bizim olarnen yapacağımız bütün ehemiyetli alâqalar ruhta olacağını, qoşıp aytqan: “Fizik mevcutlar Galaktikanı koordinatsiya ete bilmez edi”.
+
+Añlatılacaq sözler:
+
+“Bizge, UFOlar dar manada yerdeñ taşqarı olmaq yerine, insaniyetniñ şuurınıñ tañından berli dinler ve mifologiyalarnıñ mozaikasını tuvdurğan aynı er şeyni quşatqan aqılnıñ bir qısmı ola bilecegi añlaşılmağa başladı”.
+
+Prof. J. Allen Hynek
+
+
+
+“Yerdeñ taşqarılarnıñ barlığını artıq inkâr etmek mümkün degil, olar ve uçqan tabaqlar aqqında artıq pek çoq şaatlıq bar, UFO tedqiqatları ispat etkeni kibi. Olarnıñ yanılsama ve haluçinasiya olğanını yahut közetüvcini haberi ispat olmağanını qatiy aytmaq yañlıştır. Bu umumiyetnen şaatlıqnıñ qıymetini şübe altına qoymaq manasına kele edi, bu dinniñ özü içün de ciddiy neticeler olır edi […] İnsan şaatlıqlarınıñ qıymetini küçümsemeyik […] Dinniñ özü ilâhiy vahyni yaşağan insanlarnıñ şaatlığına dayana […] Yañı Ahitte resul Pavelniñ İsağa sadece yerdeki dünyanıñ padişası degil, Kâinatnıñ Padişası dep atağan bir yeri bar. Bu manası, Kâinattaki er şeyniñ, yerdeñ taşqarılar, UFOlar ve ilâhre daħil, Allah ile barışıq olğanını añlata”.
+
+“Eger men yerdeñ taşqarılarnen alâqağa kirsem, olardan evel Yüksek Mevcut aqqında ne fikirde olğanlarını, Allah aqqındaki añlayışları ne ekenini soraır edim. Olar bizden daa dindar ola bilir […] Belli olğan şey şu ki, Hristian dini yerdeñ taşqarılarnıñ barlığını, […] uçqan tabaqlarnıñ barlığını, […] yerdeñ taşqarılarnıñ bizden daa inkişaf etkenini inkâr etmey […] UFO tedqiqatlarında bu mevcutlarnıñ bedenden, maddeden daa bağımsız ruhı olğanına aydın işaretler tapamız […] Belki yerdeñ taşqarılar maddiy tarafı ruhaniy tarafqa tâbi olğan mevcutlardır […] Amma elbette bizge benzegenleri, yahut ruhaniy nazarından hatta bizden aşağı olğanları da mümkün, ilmiy cihetten daa ileri olsalar da […] Allah bizge Kâinatta başqa meskûn dünyalar aqqında hiç bir şey aytmadı, çünki bunıñ lâzim olmağanını fikir etti”
+
+“Men melekler uçqan tabaqlarnı qullanğanına inanmayım. Amma, elbette, olar bunı bizge bir şeyni kösterip içün qullana bilir […] İlim meleklerniñ uçqan tabaqlarda seyahat etkenini isbatlasın! Men ne inkâr, ne de tasdiq etmem”.
+
+“Yerdeñ taşqarılar […] bizni Allahqa yaqınlaştırmaq isteyen pek büyük yaxşılıqlı mevcutlardır. Amma bu yerde biz tahmin zemininde. Er bir [UFO] vaqiası eñ büyük dikqatnen teşkerilmeli, mucize olaraq degil, adiydan yuqarı bir şey olaraq; ilâhiy yahut şeytaniy vaqia olaraq degil, tabiattıñ bir qısmı olğan fizik kerçeklik olaraq. Zaman keçe-keçe ilmiy ilerleyiş parapsixologiyağa da, UFO tedqiqatlarına da yardımğa kele”
+
+Monsenyor Corrado Balducci, Vatikan papa kuriyasınıñ azası (1996)
+
+Papa Yoan Pavel II 1999 senesi dekâbrde Akapulkodaki halqara UFO kongresine eñ yaxşı tileklerini yübertti, “olarnıñ yapqanı pek ehemiyetli bir faaliyet” dep qoşıp. O ayrıca 1999 senesinde bir kiçkene oğlanıñ yerdeñ taşqarılar bar mı degen sualine şöyle cevap berdi: “Er vaqıt hatırlañız: Olar Allahnıñ balalarıdır, aynen bizim kibi”.
+
+
+
+Dalay Lama John Mackqa şahsen 1992 senesi aprel 15 künü bildirdi: “Ziyaretçiler Kâinatnıñ ‘hissetken mevcutlarıdır’, körünişte Yerde olıp çıqqan şeylerden endişe eteler”.
+
+Bibliografiya
+
+-            Courtney Brown, Cosmic Voyage, Penguin Books USA, 1996.
+
+-            Raymond E. Fowler, The Watchers: The Secret Design Behind UFO Abduction, Bantam Books, 1990.
+
+-            Raymond E. Fowler, The Watchers II: Exploring UFOs and the Near-Death Experience, Wild Flower Press, 1995.
+
+-            Florin Gheorghiță, OZN eterice. Ei sunt printre noi, Ed. Polirom, Iași, 1997.
+
+-            Florin Gheorghiță, Incursiuni în alte lumi, Ed. Polirom, Iași, 1999.
+
+-            John E. Mack, Passport to the Cosmos, Crown Publishers, New York, 1999.
+
+-            Scott Mandelker, From Elsewhere: The subculture of those who claim to be of nonearthly origins, 1995, (Romen tercimesi: Veniți din altă lume, Ed. Domino, Târgoviște, 1996).
+
+-            Robert A. Monroe, Journeys Out of the Body, 1971, (Romen tercimesi: Călătorii extracorporale, 1997).
+
+-            Jacques Vallée, Revelations, Ballantine Books, New York, 1991; (Romen tercimesi: Contacte cu extratereștrii, Aldo Press, București, 1995)
+
+-            *** Cartea lui Enoh, Editura Miracol, București, 1997.
+
+-            Dan D. Farcaș, Extratereștrii și religia, Ed. Cartea de Buzunar, 2005.
