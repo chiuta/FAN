@@ -1,0 +1,19 @@
+---
+title: Valea Plopului – 2–6 de setembro de 1972
+summary: Numa das noites entre 2 e 6 de setembro de 1972, foi visto um objeto luminoso não identificado a aterrar num pomar perto da aldeia de Valea Plopului, comuna de Poșești. Várias equipas de investigadores examinaram depois os vestígios de…
+---
+
+Numa das noites entre 2 e 6 de setembro de 1972, foi visto um objeto luminoso não identificado a aterrar num pomar perto da aldeia de Valea Plopului, comuna de Poșești (distrito de Prahova). Várias equipas de investigadores examinaram depois os vestígios da aterragem.
+
+Numa das noites entre 2 e 6 de setembro de 1972 (a data não pôde ser determinada com precisão), por volta das 24:00–01:00, perto da aldeia de Valea Plopului, comuna de Poșești (distrito de Prahova), Vasile Carabuș, guarda noturno da C.A.P. (cooperativa agrícola) de Poșești, viu da colina Tabacioi um objeto brilhante, uma «estrela com cauda» amarela, atravessar o céu, ficar suspenso e aterrar suavemente num pomar a cerca de 2 quilómetros dele, na colina chamada «La Odaia», após o que o objeto desapareceu. Não se ouviu nenhum ruído.
+
+O guarda, juntamente com vários aldeões, investigou o local cerca de dois dias depois; era um campo de milho salpicado de árvores de fruto. Aí encontraram uma zona circular de 4,5 metros de diâmetro em que todos os caules estavam partidos a cerca de um metro do solo. No centro do círculo havia um montículo de terra, com um buraco redondo e cilíndrico no meio, de 12–14 centímetros de diâmetro e pelo menos 2 metros de profundidade. Deste buraco partiam radialmente três marcas idênticas de pés de apoio, bem pressionadas no solo, espaçadas exatamente 120 graus.
+
+Depois vieram aqui centenas de curiosos, bem como alunos levados para «trabalhos agrícolas». Para verificar os rumores que se tinham espalhado pela zona, o professor Călin Turcu, de uma escola de Vălenii de Munte (a cerca de 17 quilómetros de Valea Plopului), foi ao local a 29 de novembro. Nessa altura os vestígios ainda eram bastante claramente visíveis. Călin Turcu voltou aqui, tirou numerosas fotografias e falou com as testemunhas. Enviou as suas constatações a Ion Hobana. Em consequência, o professor Turcu acompanhou a Valea Plopului, nos dias seguintes, especialistas do «Círculo Científico OVNI» organizado no Centro Cultural Estudantil de Bucareste, círculo dirigido por Ion Hobana. O engenheiro Justin Capra, de Bucareste, verificou com um contador Geiger-Müller «um aumento substancial da radioatividade gama na zona central da presumível aterragem»; depois, a 10 de dezembro de 1972, um grupo de 11 pessoas fez medições e fotografias, recolheu amostras de solo e de vegetação, gravou em fita alguns testemunhos e reuniu declarações escritas. Nessa ocasião foi também rodado um filme, que mais tarde foi amplamente exibido e foi também premiado. A julgar pela profundidade dos vestígios, estimou-se que o objeto poderia pesar várias dezenas de toneladas. O solo parecia ter estado exposto a uma temperatura elevada, mas não à chama. O objeto evitou duas linhas de alta tensão (a 135 metros de cada uma), bem como três macieiras próximas, aterrando a igual distância delas sem as danificar.
+
+Călin Turcu verificou que no montículo, nos quatro anos seguintes, a vegetação esteve completamente ausente e depois foi escassa. Continuou a acompanhar outros aspetos do caso, apesar de no verão de 1973 duas pessoas, que permaneceram não identificadas, lhe terem feito uma visita e o terem «aconselhado» a não voltar lá.
+
+
+(Adaptado por Dan D. Farcaș, a partir do volume de Călin Turcu Cazuri OZN în România [Casos OVNI na Roménia], Ed. Sincron, 1992)
+
+PS: Vlad-Ionuț Musceleanu fez investigações e comentários interessantes sobre este caso. Podem ser vistos em: **[TERRAMIRABILIS](https://terramirabilis.ro/asfan-ro/)**.

@@ -1,0 +1,22 @@
+---
+title: Vălenii de Munte, 1974
+summary: O avistamento de 8 de fevereiro de 1974 de duas esferas luminosas em Vălenii de Munte, investigado por Călin Turcu, e as marcas encontradas na colina vizinha, num relato adaptado por Dan D. Farcaș.
+---
+
+A 2 de fevereiro de 1974, por volta das 18:00, um grande número de testemunhas observou um objeto brilhante e luminoso que se deslocava na direção SO – NO, com um longo rasto colorido, espalhando à sua volta pequenas estrelas e faíscas. Visto que o fenómeno foi comunicado de várias localidades — de Bucareste a Piatra Neamț —, pode ter-se tratado de um bólido.
+
+Călin Turcu contactou um grande número de testemunhas, de 17 localidades do vale do Teleajen, entre elas muitos alunos de Vălenii de Munte, a fim de elaborar um processo sobre este caso.
+
+Neste ambiente, na manhã de 8 de fevereiro de 1974, Călin Turcu foi chamado com urgência por um grupo de alunas da Casa das Crianças da Escola de Vălenii de Munte, que pouco antes tinham observado um fenómeno insólito. Ao chegar lá, apurou que às 7:20 a aluna Steluța Sotrean (15 anos) viu o seguinte, do segundo andar do dormitório da escola, juntamente com outras nove raparigas que tinha avisado (com idades entre os 11 e os 18 anos), para oeste, na crista da colina Bughii, situada a 1,5–1,8 quilómetros de distância:
+
+A 5–6 metros acima das copas das árvores, sobre um fundo de céu nublado, duas esferas luminosas, cor de laranja, flutuavam a pequena distância uma da outra, na horizontal, envoltas num halo esbranquiçado. As duas esferas aproximaram-se depois uma da outra e fundiram-se num oval que tinha uma excrescência na parte superior esquerda, após o que o novo «objeto» se deslocou muito lentamente para O – SO, tornando-se mais pequeno. A certa altura, porém, acelerou de repente e afastou-se a grande velocidade na mesma direção. Não se ouviu nenhum ruído atribuível à aparição; apenas algumas das testemunhas mencionaram o ladrar insistente dos cães. Călin Turcu cronometrou separadamente com cada testemunha a sequência destas fases, chegando à conclusão de que toda a observação durou cerca de 40 segundos.
+
+Depois de identificar o local do fenómeno o mais exatamente possível, Călin Turcu, juntamente com as testemunhas, subiu à colina em busca de eventuais vestígios. O facto de os objetos não terem sido vistos a aproximar-se deu origem à hipótese de que se tinham elevado de trás das árvores. Chegados lá, num planalto que fora arado desde o outono, encontraram duas marcas recentes, feitas aparentemente pelas rodas grandes de um trator que tinha derrapado no solo mole. As marcas, paralelas e orientadas de este para oeste, tinham 150 cm de comprimento e 35 cm de largura, com uma profundidade máxima de 35 cm, estando os lados interiores afastados 138 cm. À volta das duas depressões havia montes de terra escavada. No fundo das depressões havia um líquido esverdeado. Foram colhidas dezasseis amostras, mas perderam-se mais tarde, por uma infeliz conjugação de circunstâncias, antes de poderem ser analisadas. Ao regressar ao local depois deste contratempo, Călin Turcu já não encontrou o líquido esverdeado, as marcas tinham perdido o seu frescor e as amostras de solo, analisadas mais tarde, não revelaram características especiais.
+
+Călin Turcu sustenta que, ainda assim, é pouco provável que as depressões fossem marcas de trator, porque à volta não se viam outras marcas recentes, em lado nenhum eram visíveis marcas das rodas da frente e, para além das duas depressões, não havia outras marcas de rodas grandes. A bitola entre as «rodas» era de 185 cm, o que não corresponde a nenhum tipo conhecido de trator. A água das poças em redor era cinzenta, só a dos dois buracos era esverdeada. Nos lados dos buracos havia estrias perpendiculares, que deviam ter desaparecido no caso de rodas a derrapar. Além disso, as depressões — visivelmente recentes — coincidiam demasiado com o local da observação matinal.
+
+Todo o ambiente no dormitório das raparigas, bem como os comentários feitos aí depois, excluía a hipótese de uma brincadeira. «As raparigas viram qualquer coisa.» Poderá ter sido um fenómeno ótico de reflexo, nas nuvens a oeste, da luz do sol que estava prestes a nascer? Muito improvável.
+
+(Adaptado por Dan D. Farcaș, a partir do volume de Călin Turcu *UFO Cases in Romania*, Ed. Sincron, 1992)
+
+*Fonte: [Vălenii de Munte, 1974](https://asfan.ro/new_page_5.htm) — arquivo do antigo sítio asfan.ro.*
