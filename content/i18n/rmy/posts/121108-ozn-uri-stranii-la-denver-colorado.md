@@ -1,0 +1,28 @@
+---
+title: 121108 Ćudne UFO-nura opre o Denver, Colorado
+summary: Pe 8 novembri 2012, o xabarengo kanalo andar o Denver Fox31 raportisardas kaj jek bari numaro na-pinžarde zborutne objekturengo sas astarde opre o foro Denver.
+---
+
+Pe 8 novembri 2012, o xabarengo kanalo andar o Denver (Colorado) Fox31 anunciisardas kaj jek bari numaro na-pinžarde zborutne objekturengo sas astarde opre o foro Denver.
+
+O angluno so raportisardas o fenomeno sas jek manuš savo ramosardas e imadži jekha video kamerasa, katar jek ćhandi, ando sikavno, dikhindoj ando centro e forosko. Ov phendas kaj „E zborutne objektura ikliyon paše maškar o dive, paše 1.00, nesave droma ande kurko”. Von džan but sigo te dikhen pes e jakhenca, ama šaj dikhen pes ando video te dikhes e kadrura ande ćhuti miško. Ande e klipi thode pe e sajto e kanalosko, o kontrasto e rangosko sas baro te del maj lokhe te ćirdes e objektura. Te dikhel pes e informacija, jek foto-žurnalisto e Fox31, vičimo Noah Skinner, geljas e kamerasa pe kodi isto ćhandi, vi paše 1.00, thaj ov vi ramosardas varesavo na-axaladilo ando video.
+
+Mangle vi o gindo e vazdukhutne specialistosko Steve Cowell, purano komercialno pilotos, instruktoro thaj konsultanto e FAA (Federal Aviation Administration) pe prevencija e nesrekjengi. Angle te dikhel e ramosarimo, ov sas patyardo kaj šaj te del jek logikano axaljaripe e fenomenoske. Pala so dikhlas o film, o Cowell pharadas lesko gindo: „Naj avionura, naj elikopterura, naj dronura, naj čiriklja. Na šaj te pinžarav len”. Na džanelas ni jek aparato so te zborol aso sigo. Ov ačhardyas kaj e objektura na sas ni insekti. Ama, ov na čhudyas avri jek šajipe, kodo kaj šaj sas e kotora e šmenkos vazdene katar e balval. Ama pe lesko profesionalno gindo, „pala definicija si jek na-pinžardo zborutno objekto”.
+
+
+
+E FAA dikhel sa o vazdukhutno traso ando štato Colorado, sar vi opre e sa teritorija e Phandle Themengi. Pe mangipe e Fox31, bičhadas dipe-pale so phenelas „Dikhlam, prekal e kontrolo e vazdukhutne trafikoski, kaj khoni na lelas ni jek raporto vash e aktivnimo so tumen vakeren... thaj amare butyarne vi na dikhle khanči kadale sorteski, ni e jakhenca ni radaroski”. O NORAD (North American Aerospace Defense Command), so dikhel e nebo te na ovel e šaj vazdukhutne atakuri mamuj e SUA thaj e Kanada, si les o štabo paše o Colorado Springs, paše 100 km ando sikavno katar o Denver. Puchle, vi von dende dipe-pale kaj „dikhlam e registrisaripa thaj na sas ni jek vazno vazdukhutno aktivitato ande e zona Denver ande o vakto so tumen phende”.
+
+O manuš so kerdas e angluni registracie, thaj so na kamlas te ikalel lesko anav, patyalas kaj arakhlas o than e ićhutipasko thaj e ućipasko e UFO-nengo, ande jek zona e cine kherengi ande foro.
+
+O angluno raporto, kerdo katar e Heidi Hemmat ando televiziako kanalo KDVR e Fox31, ačhardyas o dipe-pale putardo, puchindoj e dikhutnen e sajtosko so gindin kaj si: UFO-nura, jek garudo militarikano test, zborutno ćhoćho? O numero e dipe-palengo xulajlas sa so čačes gindisarde. E terni prezentatoro e emisiaki xuljardyas pes kaj vi kodola so patyan vi kodola so na patyan thodenas pe puchipe lakiri žurnalistikani poštenipe, xoxavindoj la kaj ćhudel UFO-nura.
+
+Pala kodo voj komentisardas: „O fenomeno si na-axaladilo; vakerdem sa e specialistenca... Na džanav so maj šaj te kerav”. Naturalno, phende lake kaj ni kana na konsultisardas sa e specialisturen thaj kaj šaj te mangel, sar misal, jek „triangulacijake test”, te del exact e dur.
+
+O than katar so sas kerde e registrisaripa sigo ulo jek than kaj, pala o maškar-dive, avenas amaterura save kamenas te keren registrisaripa. E Fox31 sas pherdi telefonenca thaj email-urenca andar sa e them, ama vi andar dur thana sar e Grecija, e Hrvatska, e Japonija vaj e Korea. E manuša andar e Fox31 komentisarde kaj kadava na si ćudo, kaj jek Google rodipe vash o lav „UFO” del 234 milioni rezultatura, so si, naturalno, numaj jek kotor e 3 miliardurengo rezultaturengo vash o lav „sex”, ama ačhel ande dujto sa maj bares, paše 4 droma, e 83 milionurenge rezultatura vash o lav „Jesus”.
+
+But katar kodola so ramosarde bičhade fotografie e objekturengo e sa dikhipasa. Avera sas patyarde kaj „arakhle o misterio”. E buteder gindura sikavenas pe trin axaljarimata: jek dur-kontrolirimo aparato, militarikane dronura, vaj insekti.
+
+E Heidi Hemmat komentisardas kaj o manuš so kerdas e angluni registracie ćhardyas nesave dive ande e zona kaj dikhelas pes kaj e UFO-nura ikalenas thaj ućhenas, ama na dikhlas ni jek dur-kontrolirimo zborutno phelo, thaj ni e bešle andar o kvartalo. E hipoteza e dronurengi sas čhudi avri katar o vazdukhutno specialisto Steve Cowell, savo vi ov ande dumo gindisardas kaj kadava si o axaljaripe. Ov ačhardyas kaj ni kana na dikhlas jek dur-kontrolirimo zborutno aparato te zborol aso na-regulato. Vash e dronura, trubul e autorizacija katar e FAA. Voj dendas šelengone kadale autorizacie e Universiteto e Colorado-ske, mukhindoj e dronuren te zboren ando sikavno e Denver; ama o zboripe e dronurengo opre e metropolitano zona Denver, kaj sas filmirimo o misteriozno objekto, sas zurales phandlo.
+
+E maj populari axaljaripe si katar jek insekto. But phende kaj but šaj si jek mačhi. E Heidi Hemmat sikadas e registrisaripa e entomologa Mart Ann Hamilton. „Si jek zuralo problema. Ni kana na dikhlem khanči sar kadava,” phendas voj. Pala so dikhlas pale thaj pale e kadrura, ando agor phendas „Na gindinav kaj si insekto. E forma na zuravel e insektoske”. Naturalno, lakoro gindo na ka patyarel e skeptikuren, save ka phenen, sar jek andar e komentatora e cazoski phendas ironikano: „E UFO-nura na si maj UFO-nura, pinžardam len sa sar insekti”.

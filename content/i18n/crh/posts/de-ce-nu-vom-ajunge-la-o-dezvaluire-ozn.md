@@ -1,0 +1,37 @@
+---
+title: Nege “UFO aşkârelenüvine” kelmeycekmiz
+summary: Nicholas Redfern tarafından 2015 senesi iyunde neşir etilgen maqale Yerde yerden taşqarı mahlûqlarnıñ bar olğanı aqqındaki faraz etilgen sırlarnıñ hiç bir vaqıt “aşkârelenmeycegi” aqqında münasip, paylaşmağa değer bir nuqtai nazar teklif ete…
+---
+
+Nicholas Redfern tarafından 2015 senesi iyunde neşir etilgen maqale Yerde yerden taşqarı mahlûqlarnıñ bar olğanı aqqındaki faraz etilgen sırlarnıñ hiç bir vaqıt “aşkârelenmeycegi” aqqında münasip, paylaşmağa değer bir nuqtai nazar teklif ete.
+
+ Nicholas Redfern, ABŞ’ta yaşağan britan jurnalist ve ufolog, UFO’lar, Bigfoot, köl canavarları, yabanıy qar adamı ve Gollivud skandalları aqqında 30’dan ziyade kitapnıñ müellifi. 2015 senesi iyunde Ohayodaki yıllıq MUFON konferentsiyasında dinleyiciler ondan amerikan hökümetiniñ Yerde yerden taşqarı mahlûqlarnıñ bar olğanı aqqındaki aqiqatnı umumiy halqtan gizlemek faraz etilgen siyaseti, ayrıca bir künü “UFO aşkârelenüvi” olmaq ihtimalı aqqında fikirini sordılar. Konferentsiya bitkenden soñ devam etken bu muzakerelerniñ netice olaraq Redfern *Mysterious Universe* saytında “Why We Will Not Get a UFO Disclosure” başlıqlı maqale yerleştirdi, onıñ esas fikirlerini aşağıda hulâsa etmege yarar.
+Resmiy ABŞ organlarınıñ UFO meselesi boyunca sensatsion, munaqaşalı, gizli malümatnı yaşırğanına inanıla. Redfern ABŞ Hökümetiniñ bu cihetten bir şey yaşırğanına hiç inanmay. Onıñ sözlerine köre, bütün meseleni qara bütçelerden maliyelenüvçi, kimsege cevap bermegen, pek yahşı yaşırılğan az sayıdaki şahıslar nezaret etkeni çoq daha ihtimallı. Ve bir qaç işaret esasında hökümetteki, ordudaki ve istihbarat toplulığındaki insanlarnıñ pek büyük ekseriyeti bu aqqında hiç bir şey bilmegenini çoq ihtimal dep saya.
+
+ Bazı areketler boş yerge “hökümet yerden taşqarı mahlûqlarnıñ Yerde bar olğanı aqqında bilgenini bizge aytsın” dep ısrarlay. Yapılğan sayısız talepke baqmadan, netice 100 faiz muvafaqiyetsizlik edi ve qala.
+
+ Lâkin Redfern “aşkârelememek” yalıñız “kölge idaresiniñ” iradesiniñ yaki tembelliginiñ neticesi olmaması mümkün dep saya. O, ayni zamanda, UFO hadisesiniñ arqasındaki aqıllarnıñ özleri qabul etken yanaşuv da ola bilir.
+
+ UFO dünyası ile bir qadar alâqası olğan herkes o daima soralğan suvalni bile: “yerden taşqarı mahlûqlar bar olsa, nege Aq Evniñ çimeninde qonıp, Yerdeki bar olğanını aşkâre etmeyler?” Bazıları suvalni mantıqlı saya bilir, lâkin maqalenin müellifi, aksine, onıñ tamamen manasız olğanına inana. Yerden taşqarı mahlûqlarnıñ parlaq gemilerde qonıp, prezident ile ve insanlar ile söyleşkeni bu resim bizim, “olarnıñ” degil. Bu halq medeniyetiniñ, ilmiy-hayaliy dünyanıñ ve yerden taşqarı mahlûqlar nasıl areket etmek kerek olğanı aqqındaki öz faraziyelerimizniñ mahsuludır.
+
+ UFO hadisesi aqiqatan da yerden taşqarı bir şey ise, o bizim içün amelde *añlaşılmaz* olacaq, dep ayta Redfern. Olarnıñ fikir yürsetüv usullarınıñ, maqsatlarınıñ yaki alâqa yanaşuvlarınıñ bizimkilerni aks etkenine inanmaq yaki faraz etmek içün hiç bir sebep yoq, prezident Dwight D. Eisenhower’niñ 1950 senelerinde yerden taşqarı mahlûqlar ile, olarnıñ texnologiyalarına eriştirmek mukabilinde sayaremizde nasıl isteseler öyle areket etmelerine izin berüvçi muqavele imzalağanını iddia etken külkünç hikâyelerde kibi.
+
+ Redfern UFO heveslileri arasında az fikir yürsetüvniñ olğan bu türlü hikâyelerni “bir yığın bok” dep adlandıra. Birev aqiqatan da tasavvur ete bilirmi — dep soray — uzaq bir Quyaş sistemasından yaki diger galaktikadan kelgen qudretli bir mahlûqlar irqınıñ maqsadlarına yetmek içün muqaveleye ihtiyac duyacağını? Elbette yoq! Olar neni istese, onı yapa bilir, Yer insanlarınıñ olarnı toqtatmağa yaki bir şekilde tesir etmege hiç bir vastası olmaz.
+
+ Demek, biz aslında muqaveleler, prezident ögünde qonuvlar yaki aşkârelenüv ihtiyacı ile degil, kendi yolundan barğan, hepimiz içün amelde añlaşılmaz qalğan, pek yerden taşqarı bir hadise ile işimiz bar.
+
+ Redfern’niñ fikirine köre, bizde “UFO aşkârelenüvi” olmağanınıñ ve olmaycağınıñ *eki sebebi* bar. Birinci şu ki, UFO hadisesiniñ arqasında kim olsa da (yerden taşqarı mahlûqlar, arası-ölçem mahlûqları, kriptoteristriallar yaki bizim şimdiki añlayışımızdan tamamen taşqarı bir şey), olar insan nesli ile alâqada belli bir yanaşuvnı qullanalar. Çoq ilmiy-hayaliy filmlerde kösterilgen kibi istilâdan söz yoq. Olarnıñ yanaşuvı şahsiy seviyede, yaqın şekilde ve yalıñız belli insanlar ile areketlenmek.
+
+ Bir misal UFO hadisesi ile yüzleşüv, onıñ esas unsurları çoq şahsiy tabiatlı yaqın qarşılaşuvlar (meselâ qaçırıluvlar), yaki añlatılmaz sinxronlıqlar, yaki bazı hallerde bir kecede tamamen deñişken ömürler.
+
+ Redfern qat’iy ısrarlay: *aqiqiy* UFO hadisesi bar ve onıñ ile bağlı *aqiqiy* bir gündem bar. Lâkin bu “olarnıñ” gündemi, onıñ maqsadı bizden qaça. Ve UFO hadisesiniñ arqasındaki aqıllarnıñ tabiatı ve niyetleri aqqında bütün dünya boyunca aşkârelenüv olmaycaq, çünki olarnıñ gündemi böyle aşkârelenüvni körmey. Ömürlerni şahsiy seviyede deñiştirmekniñ gizli usulı — dep ayta Redfern — hadise ilâhlar, melekler, şeytanlar, periler, ruhlar ve daha çoq kiyafet altında körüngen devirlerde nasıl devam etken bolsa, devam etecek...
+
+ Bütün bunıñ maqsadı tam ne, qaysı neticeler aranğanı, elbette, sırdır. Lâkin ufuqta deñişüv işareti körünmey. İnsanlar ehemiyetli, ömürni deñiştirüvçi tecribelerge malik olmağa devam etecekler; olar bunı gece geç, yalıñız yol qısımlarında, yaki ormanda lager qurğanda, hatta öz evlerinde yaşayacaqlar. Lâkin yerden taşqarı mahlûqlar hiç bir vaqıt ABŞ prezidenti ile qave ve kruassan üzerinde muzakere içün oturmaycaqlar.
+
+ UFO aşkârelenüvi olmağanınıñ ve olmaycağınıñ ekinci sebebi yuqarıda añdırılğan “kölge idaresi”niñ hiç bir şeyni aşkâre etmeycegi. Onıñ azaları bileler ve qorqıp qatalar ki, UFO hadisesi, añdırğanımız kibi, bir künü amelde herhangi birimiz ile aqiqiy temasqa kirmek qabiliyetine sahip ve şahsiy añlayışlarımıznı, aqılımıznı ve bütün kelecegimiznı deñiştire bile. Ve bu hadisenin arqasındakiler zorbalıq ile yaki herkesge aşkârelenüv vastası ile degil, öz şahsiy muhitimizge tam olarnıñ muvafıq körgen şekilde qarışıp areket eteler. Ve olarnı toqtatmaq mümkün degil...
+
+ Eskeriy idareler — bütün sayare boyunca — potentsial düşmanlar ile olarnıñ añlaya bilgen şekilde iş körmege alışqan. UFO hadisesi “Independence Day” yaki “Dünyalar Muharebesi” kibi filmlerde kösterilgen şekilde areket etmekni tehdid etse, bu endişeli olur edi, lâkin ordu eñ azdan aniq kim ile iş körgenini añlar edi. Esef ki, olar yalıñız orada *bir şey* bar olğanını bile, fevqelâde adetiy olmağan, derin şaşırtıcı ve añlaşılmaz bir şey. Ve bu şeyniñ herhangi birimizni, qol salıp, saylap ala bilgeni ve soñra bizni deñiştire bilgeni sırnıñ saqlavcılarını qorqula.
+
+ Netice olaraq — yaza Redfern — işte, qısqası, aşkârelenüv olmaycağınıñ sebepleri: (a) hadise aşkârelenüvni qapsamağan usul ve gündem ile işley, ve (b) bütün bunıñ aleyhine bizni qorçalamaq vazifesi olğan insanlar açıqçası bilgenlerini yaki şübe etkenlerini insanlarğa aytmaq fikirinden qorqa.
+
+ Hökümetler ile yerden taşqarı mahlûqlar arasındaki mümkün işbirliği aqqındaki sırlarnıñ aşkârelenüvini daima talap etken “UFO Aşkârelenüvi” areketlerindekilerge — dep netice çıqara Redfern — aqiqatqa uyanmaq ve bunıñ yalıñız “hökümetni bizge aqiqatnı aytqanğa mecbur etmege” tırışmaq olmağanını añlamaq içün “yüzge qatı bir yumruq” kerek. Bu çoq daha derin bir şey...

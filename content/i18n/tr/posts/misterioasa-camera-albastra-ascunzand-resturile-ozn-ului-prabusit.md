@@ -1,0 +1,23 @@
+---
+title: Düşen UFO’nun kalıntılarını saklayan gizemli “Mavi Oda”
+summary: Roswell’deki tartışmalı düşüşün ve ele geçirilen kalıntıların Wright üssüne taşınmasının hemen ardından, bu kalıntıların saklandığı iddia edilen gizemli bir “mavi oda” hakkında söylentiler dolaşmaya başladı. Hava…
+---
+
+Roswell’deki tartışmalı düşüşün ve ele geçirilen kalıntıların Wright üssüne (bugünkü Wright-Patterson) taşınmasının hemen ardından, bu kalıntıların saklandığı iddia edilen gizemli bir “mavi oda” hakkında söylentiler dolaşmaya başladı. Hava Kuvvetleri böyle bir yerin varlığını reddetti, ancak yakın zamanda durumu değiştirebilecek belgeler ortaya çıktı.
+
+Ufolog Anthony Bragalia, 13 Haziran 2012 tarihli bir makalesinde, yakın zamanda bulunan resmî bir belgenin kesin kanıt sunduğunu ve bunun sonucunda Hava Kuvvetleri’nin bu yerin varlığını ve diğer ayrıntıları kabul etmek zorunda kalacağını belirtti.
+
+İstihbarat camiası “Mavi Oda” terimini genellikle, son derece güvenli bir binanın içinde, büyük hassasiyet taşıyan ve büyük teknolojik ilgi çeken nesneleri barındırmak üzere ayrılmış ve donatılmış bir alanı belirtmek için kullanır. Wright-Patterson’daki mavi oda söz konusu olduğunda, uzaylı teknolojisiyle bağlantılı nesneleri düşünebiliriz.
+
+
+
+Bu odaya erişim sağlamaya yönelik ilk girişimlerden biri, 30 Aralık 1980’de William Moore tarafından Bilgi Edinme Özgürlüğü Yasası (FOIA) kapsamında yapıldı. Aldığı yanıt, herhangi bir mavi odanın varlığına ilişkin belge bulunmadığı yönündeydi. Beş kez seçilen, eski general ve Amerika Birleşik Devletleri başkan adayı Senatör Barry Goldwater da bir röportajında bu yöndeki kendi girişimlerinden söz etti. 1960’ların başında General Curtis LeMay’e “Biliyorum, [Wright-Patterson’da] bütün gizli şeyleri koyduğunuz bir odanız var” dediğini ve oraya erişim istediğini, ancak bu isteğinin kategorik olarak reddedildiğini söyledi.
+
+Gazeteci Grant Cameron yakın zamanda, Brian Parks adlı bir vatandaşın bilgi edinme özgürlüğü yasası kapsamında yaptığı ve Wright-Patterson’daki “Mavi Oda”ya atıfta bulunduğunu belirttiği bir talebe Hava Kuvvetleri’nin 9 Ekim 1991’de verdiği yanıtı buldu. Yanıtı, ABD Savunma Bakanlığı’na bağlı Hava Kuvvetleri Dairesi, Illinois’deki Scott Hava Kuvvetleri Üssü’ndeki Karargâh vermişti; bilgi yönetimi direktörü Albay Eddie L. Anderson tarafından imzalanmıştı ve 23775 numaralı USAF kimlik numarasını, 7307 numaralı bir proje numarasını ve “Blue Room, Wright Patterson, AFB, OH 1955” başlığını taşıyordu. Albay Anderson bu yanıtta, “Mavi Oda” filminin, bu tür filmlerin saklandığı Norton Hava Kuvvetleri Üssü’nde tutulan kayıtlara göre 9 Eylül 1965’te imha edildiğini belirtiyor.
+
+Ufolog Anthony Bragalia bu belgeyi Cameron’dan öğrenince, 12 Nisan 2012’de yine FOIA kapsamında bir talepte bulundu; “Mavi Oda”nın dosyalarına, işlevlerine ve operasyonlarına ilişkin her türlü belge ya da başka kayıt türünü istiyordu, çünkü bu odanın Wright-Patterson’da en geç 1955’ten beri var olduğu, önceki belgeyle artık kabul edilmiş durumdaydı.
+
+Analist Lynn Kane’in imzasını taşıyan, 11 Mayıs 2012’de alınan yanıtta, belki de istemeden, “Mavi Oda”ya ilişkin resmî kayıtların Wright-Patterson’da değil, iletişim bilgileri de verilen Ulusal Hava ve Uzay İstihbarat Merkezi’nde (NASIC) bulunduğu belirtiliyor. Yani Kane de bu odanın varlığını kabul etmiş oldu. Üstelik NASIC’in, Hava Kuvvetleri’nin, Roswell kalıntılarını tersine mühendislik için elinde tuttuğu baştan beri söylenen Yabancı Teknoloji Bölümü’nün 1992’den beri kullanılan yeni adı olduğu biliniyor. Gizemli mavi odanın nispeten yeni bir kurumda bulunması, bu “odanın” hâlâ “faaliyette” olabileceğini gösteriyor. Nitekim NASIC’in kamuya yönelik tanıtımında, görevinin “hava ve uzaydan gelen mevcut ve gelecekteki tehditlere ilişkin küresel bilgilerin toplanması ve analiz edilmesi” olduğu çok açık biçimde belirtiliyor.
+
+17 Mayıs 2012’de NASIC’ten de yanıt geldi; geçmişte de yapılan yoğun aramalara rağmen “mavi oda”yla ilgili hiçbir kayda rastlanamadığı bildiriliyordu. Bragalia, bu yanıtın, mavi odayla ilgili kayıtların varlığını kabul eden eski yanıtlarla çeliştiğine dikkat çekiyor. Konuyu aydınlatmak için tüm yasal yollarla çabalamayı sürdüreceğine söz veriyor.
+Bu tür bir inkâr, Hava Kuvvetleri’nin tipik özelliği gibi görünüyor. Geçmişte başka bir aşırı gizli devlet kuruluşunun, Gezegenler Arası Olay Birimi’nin (IPU) varlığı da aynı şekilde yalanlandı. İlgilenenlerin bu kuruma ilişkin esaslı bilgiye ulaşabilmesi on yıl sürdü. Sonra da IPU’ya ait tüm dosyaların imha edildiği öne sürüldü. Daha da önce, Ulusal Keşif Ofisi’nin (NRO) ya da onunla ilgili herhangi bir belgenin varlığı da inkâr edilmişti; oysa bugün bunların varlığı biliniyor ve herkesçe kabul ediliyor.

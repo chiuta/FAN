@@ -1,0 +1,28 @@
+---
+title: „Reverse engineering” jekhe aliajosko lino ando Roswell?
+summary: O ufologo Tony Bragalia kerdas te del svetlo pe e vakeripa kaj e resturi andar o supozirimo UFO peldipe ando Roswell ande 1947 sas dine e amerikane militarikane industrijake, savi šajisardas te kerel pale jek kotor lendar…
+---
+
+O ufologo Tony Bragalia kerdas te del svetlo pe e vakeripa kaj e resturi andar o supozirimo UFO peldipe ando Roswell ande 1947 sas dine e amerikane militarikane industrijake, savi šajisardas te kerel pale jek kotor lendar prekal „reverse engineering”, lindoj avantažo opre e Sovietura.
+
+Vakeripa ande kadava gindo sas ćhude vi ande nesave kenvi, maškar lende „The Day After Roswell” (1997) katar o Philip Corso thaj „Area 51” (2011) katar e Annie Jacobsen.
+
+E dikhutne andar o Roswell phende, maškar avera, kaj khetane-lije katar e phuv metalikane kotora exceptionalno cine thaj ćhoče, save, te phandle, ulenas pale bi ni jek semno ande e purani forma. Kadala resturi sas, dikhel pes, bičhade ando baza Wright-Patterson (ando legendarno „Hangar 18”).
+
+O ufologo Tony Bragalia kerdas jek zuralo rodipe pe kadava, fokusirindoj pe jek metalikano aliajo katar nikelo thaj titano vičimo „nitinol”, so si les e zuralipa so si phende e objekturenge lime katar o peldipe. Ov puchlas te kadava „memorijako” metalo sas khetane-lino ando Roswell thaj pala kodo „thodo” ande e amerikani industrija. E semnuri e supozirime buti ćirdle dži ando Battelle Memorial Institute. E dokumentura sikaven kaj, ande e masek pala o Roswell incidento, e vazdukhutni bazi Wright-Patterson kontaktirisardas o Battelle Institute vash studie pe memorijake metalura pe e baza nikel-titano aliajura. Kadala studie sas kerde, ande čačipe, kaj si pomenime ande nesave avera butya. Ama, kana kamle te dikhen len, phendas pes kaj na šaj te arakhen len maj.
+
+
+
+E svedočipa e duje generalengo e Air Force vi zuralon e hipoteza e originosko e nitinolosko ande e resturi andar o Roswell. Kana o ufologo Kevin Randle puchlas o General Arthur Exon, katar e baza Wright-Patterson, savo metalo sas arakhlo ande e resturi khetane-lime ando Roswell, ov phendas specifikano vash o titano.
+
+Si čačipe kaj, vi ande 1930-tune berš, sas rodipe ande Evropa vi vash e „pseudo-elastičnimo”, e aluminijosko aliajurenca. E studie kerde e nikel-titano aliajosa ando Battelle, pala 1947, sas ama jek sa aver buti. Oficialno phenel pes kaj o nitinol sas arakhlo ando agor e berš 1960, ando Naval Ordnance Laboratory ando Maryland. Ama o Bragalia, vakerindoj e pinžarde autorenca e arakhipasko, sikljas kaj von na šaj te phenen ni o berš ni o drom sar kerde o arakhipe. Ande lengere artikolurja, ande aver rig, sas referencie e butyake kerdi ando Battelle. Odothe, sar šefo metalurgo, butyarelas o Dr Howard Cross, savo sikadyas, ande decemvri 1948, e Office of Naval Research, jek referato vash „Aliajura pe e baza titanosko”, thaj ande 1949 jek „dujto progresivno raporto”. Duj si pomenime vi dži ande 1970-tune berš ande artikolurja katar o Naval Ordnance Laboratory, vi ande butya save autorura si e oficialne arakhutne e aliajosko. Thaj o Office konfirmisardas, maj but, lesko permanento kolaboracija e Battelle-sa.
+
+Dokumentura arakhle maj nevo vi sikade o interesi e NASA-ko vash e „memorijake” materialura, save šaj sas te ovel xasnime ande neve tipura „termoelastikane” motorura thaj ande e xasnimo e na-običajno energienge. Ande e testura kerde pe e aliajo „nitinol”, e NASA sas, bi-gindoski, interesime vi te kadava aliajo reakcionirinel e mentalne sugestienge, e gindosa te kerel ande avutnipe komandne thaj navigacijake sistemura vazdene katar „gindoski energija”. Džanel pes kaj nesave lekhimata gindisarde kaj e UFO-nura si kontrolirime katar kadale sistemura.
+
+O Battelle raporto andar 1949, so sas gindo našado, sas, ando agor, arakhlo thaj ikaldo andar e garuvipe ande 2009, pala jek formalno mangipe tele e zakono vash e slobodno informacie. O dokumento naštisardas 30% andar leskere flete, avere sas bi-numeruime, ama sas ande leste e metodi thaj e stepeni vash o kerdipe e titano aliajurengo, esencijale vash o nitinol, thaj dendas vi e anava e anglune rodimaskengo save kolaborisarde ando kerdipe e aliajosko. Maškar lende sas o Elroy John Center (meli 1991), vash savo sas pinžardo pale vakto kaj ande 1960 phendas, privatno, kaj ande kodo vakto kana butyarelas ando Battelle, dikhlas jek kotor jekhe peldo UFO-esko so sas les starne hieroglifikane semnuri. Thaj membrura leskere familijako phende vi vash o specijalno interesi so sas les pe UFO-nura thaj e extraterestrurja.
+
+Sikljas pes vi kaj o Battelle metalurgo Howard Cross sas, katar jek bizarno khetane-ulipe, jek garudo kolaboratoro e Proektosko Blue Book, dedikimo e UFO fenomenoske, thaj kaj sas ov so pala kodo „thodyas” e studie vash e titano aliajura ande e laboratorie e Office of Naval Research.
+
+Ande aprilie 2011 o Bragalia kontaktirisardas vi o Colonel Richard Weaver, o autoro e raportosko e Air Force andar 1994 vičimo „The Roswell Report: Case Closed”, so phenel kaj numaj jek balon andar o Proekto Mogul peldas ando Roswell. O Weaver achadyas kaj džanelas vash e svedočipa pal e metalikane resturi so lenas pale lengi forma pala so sas phandle, ama na džanelas vash o rodipe pe nitinol. Ov ačhardyas vi kaj, ande čačipe, e materialura xasnime vash e balonura e Proektosko Mogul, ako lokhe, na sas lenge e zuralipe te ule pale ande lengi purani forma. O Weaver na vazdyas ni e puchipe kaj šaj sas te aven e khetane-lime resturi, gindindoj kaj si leski buti numaj te dikhel e dokumentura so sas les ande vast.
+
+O Bragalia pomenisarel vi nesave raporturi manušenge save phende kaj astarde jek UFO lengere vastenca thaj kaj kadala, „ako metalikane pe dikhipe, sas lenge e elastičnimo e gumako”.

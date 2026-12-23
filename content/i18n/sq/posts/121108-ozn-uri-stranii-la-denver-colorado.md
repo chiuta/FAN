@@ -1,0 +1,28 @@
+---
+title: 121108 UFO të çuditshme mbi Denverin, Kolorado
+summary: Më 8 nëntor 2012, kanali i lajmeve i Denverit Fox31 raportoi se një numër i madh objektesh fluturuese të paidentifikuara ishin kapur mbi qytetin e Denverit.
+---
+
+Më 8 nëntor 2012, kanali i lajmeve i Denverit (Kolorado) Fox31 njoftoi se një numër i madh objektesh fluturuese të paidentifikuara ishin kapur mbi qytetin e Denverit.
+
+I pari që raportoi fenomenin ishte një burrë që i regjistroi pamjet me një kamerë video, nga një kodër, drejt jugut, duke parë qendrën e qytetit. Ai deklaroi se „Objektet fluturuese shfaqen rreth mesditës, afër orës 1.00, disa herë gjatë javës". Fluturojnë shumë shpejt për t'u parë me sy të lirë, por mund të shihen në video nëse ekzaminon kuadrot në lëvizje të ngadaltë. Në klipet e postuara në faqen e kanalit, kontrasti i ngjyrave ishte rritur për të qenë më e lehtë ndjekja e objekteve. Për të verifikuar informacionin, një fotoreporter i Fox31 me emrin Noah Skinner shkoi me një kamerë në të njëjtën kodër, gjithashtu rreth orës 1.00, dhe edhe ai regjistroi në video diçka të pashpjegueshme.
+
+U kërkua edhe mendimi i ekspertit të aviacionit Steve Cowell, ish-pilot komercial, instruktor dhe këshilltar i FAA-s (Administrata Federale e Aviacionit) për parandalimin e aksidenteve. Para se të shihte regjistrimin, ai ishte i bindur se mund të ofronte një shpjegim logjik për fenomenin. Pasi pa filmin, Cowell e ndryshoi mendimin: „Nuk janë aeroplanë, nuk janë helikopterë, as dronë, as zogj. Nuk mund t'i identifikoj." Ai nuk dinte për asnjë avion që të fluturonte kaq shpejt. Shtoi se objektet nuk ishin as insekte. Megjithatë, nuk e përjashtoi një mundësi, përkatësisht që mund të ishin copa mbeturinash të ngritura nga era. Por sipas mendimit të tij profesional, „sipas përkufizimit është një objekt fluturues i paidentifikuar".
+
+
+
+FAA monitoron të gjithë trafikun ajror në shtetin e Kolorados, siç bën në të gjithë territorin e Shteteve të Bashkuara. Me kërkesë të Fox31, ajo dërgoi një përgjigje që thoshte „Kemi kontrolluar, përmes kontrollit të trafikut ajror, se askush nuk ka marrë asnjë raportim për aktivitetin që përshkruani… dhe punonjësit tanë nuk vëzhguan asgjë të tillë as vizualisht, as me radar". NORAD (Komanda e Mbrojtjes Ajrore-Hapësinore e Amerikës së Veriut), që vëzhgon qiejt për të parandaluar sulme të mundshme ajrore ndaj SHBA-së dhe Kanadasë, ka selinë pranë Colorado Springs, rreth 100 km në jug të Denverit. Të pyetur, edhe ata u përgjigjën se „i kemi rishikuar regjistrimet dhe nuk pati aktivitet ajror të dukshëm në zonën e Denverit në periudhën kohore që përmendët".
+
+Burri që bëri regjistrimet e para, dhe që nuk dëshiroi të zbulohej identiteti i tij, besonte se kishte lokalizuar pikën e ngritjes dhe uljes së UFO-ve, në një zonë me shtëpi të veçanta në qytet.
+
+Raportimi fillestar, bërë nga Heidi Hemmat në kanalin televiziv KDVR të Fox31, e la përgjigjen të hapur, duke pyetur vizitorët e faqes çfarë mendonin se ishte: UFO, një provë ushtarake e fshehtë, mbeturina fluturuese? Numri i përgjigjeve i tejkaloi të gjitha pritjet. Prezantuesja e re e programit u ankua se si ata që besonin ashtu edhe ata që nuk besonin vunë në dyshim integritetin e saj gazetaresk, duke e akuzuar se shpiku UFO.
+
+Pastaj ajo komentoi: „Fenomeni është i pashpjegueshëm; kam folur me të gjithë ekspertët… Nuk e di çfarë tjetër mund të bëja." Natyrisht, iu tha se në asnjë mënyrë nuk kishte konsultuar të gjithë ekspertët dhe mund të kërkonte, për shembull, një „test triangulimi", për të përcaktuar saktësisht distancën.
+
+Vendi nga u bënë regjistrimet shpejt u bë një vend ku, pas mesditës, mblidheshin amatorë të etur për të bërë regjistrime. Fox31 u përmbyt nga telefonata dhe e-maile nga i gjithë vendi, por edhe nga vende të largëta si Greqia, Kroacia, Japonia apo Koreja. Njerëzit e Fox31 komentuan se kjo nuk ishte për t'u habitur, pasi një kërkim në Google për fjalën „UFO" jep 234 milionë rezultate, që është natyrisht vetëm një pjesë e 3 miliardë rezultateve për fjalën „sex", por megjithatë e tejkalon me gati 4 herë 83 milionët e rezultateve për fjalën „Jesus".
+
+Shumë nga ata që shkruan dërguan fotografi objektesh me pamje të ngjashme. Të tjerë ishin të bindur se kishin „zgjidhur misterin". Shumica e mendimeve tregonin tri zgjidhje: një aeroplan i drejtuar nga distanca, dronë ushtarakë, ose insekte.
+
+Heidi Hemmat komentoi se personi që bëri regjistrimet e para kaloi disa ditë në zonën ku UFO-t dukej se ngriheshin dhe uleshin, por nuk pa asnjë lodër fluturuese të drejtuar nga distanca, e as banorët e lagjes. Hipoteza e dronëve ishte eliminuar nga eksperti i aviacionit Steve Cowell, i cili gjithashtu fillimisht kishte besuar se ky ishte shpjegimi. Ai shtoi se nuk kishte parë kurrë një pajisje fluturuese të drejtuar nga distanca të fluturonte kaq çrregullt. Për dronët kërkohet autorizim nga FAA. Ajo kishte lëshuar qindra autorizime të tilla për Universitetin e Koloradit, duke lejuar dronët të fluturojnë në veri të Denverit; por fluturimi i dronëve mbi zonën metropolitane të Denverit, ku u filmua objekti misterioz, ishte rreptësisht i ndaluar.
+
+Shpjegimi më i përhapur është ai i një insekti. Shumë thanë se, me gjasë më të madhe, është një mizë. Heidi Hemmat ua tregoi regjistrimet entomologes Mart Ann Hamilton. „Është një problem i vështirë. Nuk kam parë kurrë diçka të tillë," tha ajo. Pasi i rishikoi kuadrot disa herë, më në fund deklaroi: „Nuk mendoj se është insekt. Forma nuk përputhet me atë të një insekti." Natyrisht, mendimi i saj nuk do t'i bindë skeptikët, që do të thonë, siç vërejti ironikisht një nga komentuesit e rastit: „UFO-t nuk janë më UFO, i kemi identifikuar të gjitha si insekte".

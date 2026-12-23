@@ -1,0 +1,28 @@
+---
+title: 121108 OVNIs estranhos sobre Denver, Colorado
+summary: A 8 de novembro de 2012, o canal de notícias de Denver Fox31 noticiou que um grande número de objetos voadores não identificados tinha sido captado sobre a cidade de Denver.
+---
+
+A 8 de novembro de 2012, o canal de notícias de Denver (Colorado) Fox31 anunciou que um grande número de objetos voadores não identificados tinha sido captado sobre a cidade de Denver.
+
+O primeiro a dar conta do fenómeno foi um homem que gravou as imagens com uma câmara de vídeo, de uma colina, para sul, olhando para o centro da cidade. Afirmou que «Os objetos voadores aparecem por volta do meio-dia, perto das 13h00, várias vezes durante a semana». Voam depressa demais para serem vistos à vista desarmada, mas veem-se no vídeo se se examinarem as imagens em câmara lenta. Nos clipes publicados no site do canal, o contraste de cor foi aumentado para facilitar o acompanhamento dos objetos. Para verificar a informação, um fotojornalista da Fox31 chamado Noah Skinner foi com uma câmara à mesma colina, também por volta das 13h00, e também ele registou em vídeo algo inexplicável.
+
+Foi também solicitada a opinião do perito em aviação Steve Cowell, antigo piloto comercial, instrutor e consultor da FAA (Federal Aviation Administration) para a prevenção de acidentes. Antes de ver a gravação, estava convencido de que poderia oferecer uma explicação lógica para o fenómeno. Depois de ver o filme, Cowell mudou de opinião: «Não são aviões, não são helicópteros, nem drones, nem pássaros. Não consigo identificá-los.» Não conhecia nenhuma aeronave que voasse tão depressa. Acrescentou que os objetos também não eram insetos. No entanto, não excluiu uma possibilidade, a de que pudessem ser pedaços de lixo levantados pelo vento. Mas, na sua opinião profissional, «por definição, é um objeto voador não identificado».
+
+
+
+A FAA vigia todo o tráfego aéreo no estado do Colorado, como, aliás, em todo o território dos Estados Unidos. A pedido da Fox31, enviou uma resposta dizendo: «Verificámos, através do controlo de tráfego aéreo, que ninguém recebeu qualquer comunicação sobre a atividade que descrevem… e os nossos funcionários também não observaram nada do género, nem visualmente nem por radar.» O NORAD (North American Aerospace Defense Command), que vigia os céus para prevenir possíveis ataques aéreos contra os EUA e o Canadá, tem o quartel-general perto de Colorado Springs, a cerca de 100 km a sul de Denver. Interrogados, também eles responderam que «revimos as gravações e não houve atividade aérea notável na zona de Denver no período de tempo que indicaram».
+
+O homem que fez as primeiras gravações, e que não quis que a sua identidade fosse divulgada, acreditava ter localizado o ponto de descolagem e aterragem dos OVNIs, numa zona de moradias isoladas da cidade.
+
+A reportagem inicial, feita por Heidi Hemmat no canal de televisão KDVR da Fox31, deixou a resposta em aberto, perguntando aos visitantes do site o que achavam que era: OVNIs, um teste militar secreto, lixo voador? O número de respostas excedeu todas as expectativas. A jovem apresentadora do programa queixou-se de que tanto os que acreditavam como os que não acreditavam punham em causa a sua integridade jornalística, acusando-a de inventar OVNIs.
+
+Comentou então: «O fenómeno é inexplicado; falei com todos os peritos… Não sei que mais poderia fazer.» Claro que lhe disseram que não tinha, de modo algum, consultado todos os peritos e que poderia pedir, por exemplo, um «teste de triangulação», para determinar exatamente a distância.
+
+O local de onde foram feitas as gravações tornou-se depressa um sítio onde, depois do meio-dia, se reuniam amadores ansiosos por fazer gravações. A Fox31 foi inundada de telefonemas e e-mails de todo o país, mas também de lugares distantes como a Grécia, a Croácia, o Japão ou a Coreia. O pessoal da Fox31 comentou que isso não é de admirar, visto que uma pesquisa no Google pela palavra «UFO» devolve 234 milhões de resultados, o que é, claro, apenas uma fração dos 3 mil milhões de resultados da palavra «sex», mas ainda assim excede em quase 4 vezes os 83 milhões de resultados da palavra «Jesus».
+
+Muitos dos que escreveram enviaram fotografias de objetos com aspeto semelhante. Outros estavam convencidos de que tinham «resolvido o mistério». A maior parte das opiniões apontava para três soluções: uma aeronave telecomandada, drones militares ou insetos.
+
+Heidi Hemmat comentou que a pessoa que fez as primeiras gravações passou vários dias na zona onde os OVNIs pareciam descolar e aterrar, mas não viu nenhum brinquedo voador telecomandado, nem os residentes do bairro. A hipótese dos drones foi eliminada pelo perito em aviação Steve Cowell, que também inicialmente acreditara que essa era a explicação. Acrescentou que nunca tinha visto um dispositivo voador telecomandado voar de forma tão errática. Para os drones é necessária uma autorização da FAA. Esta tinha emitido centenas dessas autorizações à Universidade do Colorado, permitindo que drones voassem a norte de Denver; mas voar com drones sobre a área metropolitana de Denver, onde foi filmado o misterioso objeto, era estritamente proibido.
+
+De longe, a explicação mais popular é a de um inseto. Muitos disseram que, muito provavelmente, é uma mosca. Heidi Hemmat mostrou as gravações à entomologista Mart Ann Hamilton. «É um problema difícil. Nunca vi nada assim», disse. Depois de rever repetidamente as imagens, acabou por declarar: «Não creio que seja um inseto. A forma não corresponde à de um inseto.» Claro que a sua opinião não convencerá os céticos, que dirão, como ironicamente observou um dos comentadores do caso: «Os OVNIs já não são OVNIs, identificámo-los todos como insetos.»

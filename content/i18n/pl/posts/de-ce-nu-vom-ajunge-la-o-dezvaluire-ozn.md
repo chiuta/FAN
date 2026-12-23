@@ -1,0 +1,37 @@
+---
+title: Dlaczego nie dojdzie do „ujawnienia UFO”
+summary: Artykuł opublikowany w czerwcu 2015 roku przez Nicholasa Redferna przedstawia trafny punkt widzenia, wart upowszechnienia, na to, dlaczego nigdy nie dojdzie do „ujawnienia” rzekomych tajemnic o obecności pozaziemskiej…
+---
+
+Artykuł opublikowany w czerwcu 2015 roku przez Nicholasa Redferna przedstawia trafny punkt widzenia, wart upowszechnienia, na to, dlaczego nigdy nie dojdzie do „ujawnienia” rzekomych tajemnic o obecności pozaziemskiej na Ziemi.
+
+ Nicholas Redfern, brytyjski dziennikarz i ufolog mieszkający w USA, jest autorem ponad 30 książek o UFO, Wielkiej Stopie, potworach jeziornych, yeti, a także o hollywoodzkich skandalach. W czerwcu 2015 roku na dorocznej konferencji MUFON w Ohio słuchacze poprosili go o opinię na temat rzekomej polityki rządu amerykańskiego polegającej na ukrywaniu przed ogółem prawdy o obecności pozaziemskiej na Ziemi, a także o szanse, że kiedyś dojdzie do „ujawnienia UFO”. W podsumowaniu tych debat, które trwały po zakończeniu konferencji, Redfern zamieścił na stronie *Mysterious Universe* artykuł zatytułowany „Why We Will Not Get a UFO Disclosure”, którego główne myśli warto streścić poniżej.
+Uważa się, że oficjalne organy USA trzymają w tajemnicy sensacyjne, kontrowersyjne, tajne informacje w kwestii UFO. Redfern wcale nie wierzy, że rząd USA cokolwiek w tym zakresie ukrywa. Znacznie bardziej prawdopodobne, mówi, że całą sprawą zajmuje się niewielka liczba dobrze ukrytych osób, finansowanych z czarnych budżetów, które nikomu się nie tłumaczą. I na podstawie kilku wskazówek uważa za bardzo prawdopodobne, że ogromna większość osób w rządzie, wojsku i środowisku wywiadowczym nie wie na ten temat absolutnie nic.
+
+ Niektóre ruchy na próżno nalegają, by „rząd powiedział nam, co wie” o obecności pozaziemskiej na Ziemi. Mimo niezliczonych złożonych wniosków wynik był i pozostaje stuprocentową porażką.
+
+ Ale, jak uważa Redfern, „nieujawnianie” może nie być wyłącznie wytworem woli lub opieszałości „agencji w cieniu”. Może też być jednocześnie podejściem przyjętym przez same inteligencje stojące za zjawiskiem UFO.
+
+ Każdy, kto miał jakikolwiek kontakt ze światem ufologii, zna to stałe pytanie: „jeśli istoty pozaziemskie istnieją, dlaczego nie lądują na trawniku przed Białym Domem, ujawniając swoją obecność na Ziemi?” Niektórzy mogą uznać to pytanie za logiczne, ale autor artykułu uważa, że przeciwnie, jest zupełnie pozbawione sensu. Ten obraz nieziemian lądujących w lśniących statkach i rozmawiających z prezydentem i z ludźmi jest nasz, nie „ich”. To wytwór kultury popularnej, świata SF i naszych własnych założeń o tym, jak istoty pozaziemskie powinny się zachowywać.
+
+ Jeśli zjawisko UFO jest naprawdę czymś nieziemskim, będzie dla nas praktycznie *niezrozumiałe*, mówi Redfern. Nie ma powodu wierzyć ani zakładać, że ich procesy myślowe, cele czy sposoby komunikacji odzwierciedlałyby nasze, tak jak w tych niedorzecznych historiach twierdzących, że prezydent Dwight D. Eisenhower podpisał w latach 50. traktat z istotami pozaziemskimi, by pozwolić im robić na naszej planecie, co zechcą, w zamian za dostęp do ich technologii.
+
+ Redfern nazywa takie historie, krążące wśród fanów UFO o mniejszym rozeznaniu, „stekiem bzdur”. Czy ktoś naprawdę potrafi sobie wyobrazić — pyta — że wszechmocna rasa istot, przybywająca z odległego układu słonecznego albo z innej galaktyki, kiedykolwiek potrzebowałaby paktu, by osiągnąć swoje cele? Oczywiście, że nie! Mogłaby robić, na co ma ochotę, a Ziemianie nie mieliby absolutnie żadnych środków, by ją powstrzymać czy w jakikolwiek sposób na nią wpłynąć.
+
+ A więc w istocie nie mamy do czynienia z traktatami, lądowaniami przed prezydentem ani potrzebą ujawnień, lecz ze zjawiskiem tak nieziemskim, że podąża własną drogą, która pozostaje dla nas wszystkich praktycznie niezrozumiała.
+
+ Zdaniem Redferna są *dwa powody*, dla których nie doszło i nie dojdzie do „ujawnienia UFO”. Pierwszy jest taki, że ktokolwiek stoi za zjawiskiem UFO (istoty pozaziemskie, byty międzywymiarowe, kryptoziemianie albo coś całkowicie wykraczającego poza nasze obecne rozumienie), stosuje szczególne podejście w kontakcie z rodzajem ludzkim. Nie chodzi o inwazję, jaką przedstawia wiele filmów SF. Ich podejściem jest oddziaływanie na poziomie jednostki, w sposób intymny i tylko na pewne osoby.
+
+ Jednym z przykładów jest kontakt ze zjawiskiem UFO, którego głównymi elementami są bliskie spotkania o głęboko osobistym charakterze (takie jak uprowadzenia), niewytłumaczalne synchroniczności albo życia, które w niektórych przypadkach zmieniają się radykalnie z dnia na dzień.
+
+ Redfern podkreśla stanowczo: istnieje *prawdziwe* zjawisko UFO i istnieje z nim związany *prawdziwy* plan. Ale to plan „ich”, którego cel nam umyka. I nie będzie ogólnoświatowego objawienia natury i zamiarów inteligencji stojących za zjawiskiem UFO, bo ich plan takiego objawienia nie przewiduje. Ukryty sposób zmieniania życia na poziomie jednostki — mówi Redfern — będzie trwał dalej, tak jak działo się to za dawnych czasów, gdy zjawisko objawiało się pod postaciami bogów, aniołów, demonów, wróżek, skrzatów i wielu innych…
+
+ Do czego dokładnie to wszystko zmierza i jakich wyników się szuka, jest oczywiście tajemnicą. Ale na horyzoncie nie widać żadnego znaku zmiany. Ludzie będą nadal mieć niezwykłe, zmieniające życie doświadczenia; będą je mieć późną nocą, na samotnych odcinkach drogi, albo biwakując w lesie, a nawet we własnych domach. Ale istoty pozaziemskie nigdy nie usiądą z prezydentem USA do rozmowy przy kawie i croissancie.
+
+ Drugim powodem, dla którego nie doszło i nie dojdzie do ujawnienia UFO, jest to, że wspomniana wyżej „agencja w cieniu” nigdy niczego nie ujawni. Jej członkowie wiedzą i są przerażeni, że zjawisko UFO, jak wspomniano, ma zdolność oddziaływania w pewnym momencie bezpośrednio praktycznie na każdego z nas i może zmieniać nasze indywidualne postrzeganie, mentalność i całą przyszłość. A ci, którzy za tym zjawiskiem stoją, nie działają agresywnie ani przez ujawnienie wszystkim, lecz ingerując w nasze osobiste środowisko dokładnie tak, jak uważają za stosowne. I są nie do powstrzymania…
+
+ Agencje wojskowe — na całej planecie — są przyzwyczajone do radzenia sobie z potencjalnymi wrogami w sposób, który potrafią zrozumieć. Gdyby zjawisko UFO groziło działaniem w sposób ukazany w filmach takich jak Dzień Niepodległości czy Wojna światów, byłoby to niepokojące, ale wojsko przynajmniej rozumiałoby, z kim dokładnie ma do czynienia. Niestety wie tylko, że jest tam *coś*, coś niezwykle niecodziennego, głęboko zbijającego z tropu i niezrozumiałego. A fakt, że to coś może wybrać dowolnego z nas jakby machnięciem ręki, a potem nas przekształcić, przeraża strażników tajemnicy.
+
+ W konsekwencji — pisze Redfern — oto w skrócie powody, dla których nie dojdzie do ujawnienia: (a) zjawisko działa w sposób i z planem, które nie obejmują ujawnienia, oraz (b) ludzie, których zadaniem jest nas przed tym wszystkim bronić, są, szczerze mówiąc, przerażeni na myśl o powiedzeniu ludziom, co wiedzą lub podejrzewają.
+
+ Ci z ruchów „UFO Disclosure”, którzy nieustannie domagają się ujawnienia tajemnic o możliwych współpracach rządów z nieziemianami, potrzebują — konkluduje Redfern — „solidnego ciosu w twarz”, by obudzić się na rzeczywistość i zrozumieć, że nie chodzi tylko o to, by spróbować skłonić „rząd, żeby powiedział nam prawdę”. To coś znacznie głębszego…

@@ -1,0 +1,26 @@
+---
+title: Offizielle Politik der Diskreditierung und Lächerlichmachung der UFO-Forschung im Vereinigten Königreich
+summary: Nach der Freigabe britischer Militärdokumente zu UFOs im August 2011 räumte Nick Pope, ein ehemaliger Mitarbeiter des britischen Verteidigungsministeriums, ein, dass er an Aktionen beteiligt war, mit denen Aktivitäten diskreditiert und lächerlich gemacht wurden…
+---
+
+Nach der Freigabe britischer Militärdokumente zu UFOs im August 2011 räumte Nick Pope, ein ehemaliger Mitarbeiter des britischen Verteidigungsministeriums, ein, dass er an Aktionen beteiligt war, mit denen Aktivitäten zur Aufklärung von UFO-Meldungen diskreditiert und lächerlich gemacht wurden.
+
+Der Ufologe Nick Pope leitete von 1991 bis 1994 das Sekretariat 2(a) des Luftwaffenstabs im britischen Verteidigungsministerium, in dem UFO-Meldungen geprüft wurden. Später veröffentlichte er seine Schlussfolgerungen in dem Buch „Open Skies, Closed Minds“, das 1996 erschien und ein Bestseller auf Platz eins wurde.
+
+Unter den im August 2011 freigegebenen britischen Militärdokumenten zu UFOs befinden sich 76 Seiten, stark geschwärzt durch zensierte Passagen, mit den internen Beratungen des Verteidigungsministeriums über die Genehmigungen für dieses Buch. Sie zeigen, wie peinlich dem Ministerium Popes Entscheidung, über UFOs zu schreiben, tatsächlich war, und dass es beschloss, diese Peinlichkeit zu verbergen. Nachdem die Freigabe des Schriftwechsels, die auch Pope nicht gelegen kam, 2003, 2007 und 2010 wiederholt abgelehnt worden war, wurden die Seiten im August 2011 zugänglich.
+
+
+
+Interessant sind auch die handschriftlichen Randbemerkungen in den Texten, die der Zensur entgangen sind. Auf einem Dokument vom 10. Oktober 1995 mit dem Titel „UFO Book – Clearance“, das Nick Pope an seinen Vorgesetzten schickte, findet sich zum Beispiel die kuriose Anmerkung: „Schade, dass sich keine dauerhaftere Entführung durch Außerirdische arrangieren lässt.“
+
+Am 17. August 2011 räumte Nick Pope in einem Interview mit der amerikanischen Nachrichtenseite The Huffington Post (Teil von AOL) ein, dass er in jener Zeit an der Politik beteiligt war, UFO-Meldungen lächerlich zu machen. „Der breiten Öffentlichkeit gegenüber beharrten wir mit aller Kraft darauf, dass das Phänomen ohne militärisches Interesse sei.“ „Wir konnten nicht sagen, dass in unserem Luftraum Dinge geschehen; Piloten sehen sie; sie werden auf Radar verfolgt; manchmal ließen wir Flugzeuge aufsteigen, um sie abzufangen, aber wir konnten sie nicht einholen. Damit hätten wir zugegeben, dass wir die Kontrolle über unseren Luftraum verloren hatten, was untragbar war.“ „Jedes Mal, wenn wir eine Meldung von einem Piloten bekamen, prüften wir die Radaraufzeichnungen. Es war ein interessantes Taschenspielerstück. Der breiten Öffentlichkeit sagten wir, dass wir nicht interessiert seien und alles Unsinn sei, während wir in Wirklichkeit verzweifelt jedes Detail des Phänomens verfolgten“, fügte Pope hinzu.
+
+Er räumte auch seine Beteiligung an der Politik der Diskreditierung des UFO-Phänomens ein, durch eine Mischung aus „Kungelei und schmutzigen Tricks“. Über die mit dem Phänomen Befassten wurden abfällige Begriffe verwendet. Man nannte sie „UFO buffs, UFO spotters“, Begriffe, die nahelegten, „dass dies nur ein Hobby von Exzentrikern und Sonderlingen sei, im Gegensatz zu ernsthaften wissenschaftlichen Tätigkeiten“. „Ein weiterer Trick war, absichtlich Ausdrücke wie ‚kleine grüne Männchen‘ zu verwenden. Wir versuchten zweierlei: entweder jede Medienstory zu dem Thema abzuwürgen oder dafür zu sorgen, dass sie so verlief, dass das Thema lächerlich wirkte und die daran Interessierten lächerlich aussahen.“
+
+Manchmal war es einfach, so wie im Fall des UFOs, das im Juni 2003 beim Musikfestival von Glastonbury gemeldet wurde. „Wir mussten nicht einmal etwas sagen, denn die öffentliche Wahrnehmung war, dass Drogen und Alkohol im Spiel gewesen sein mussten.“
+
+Ein weiterer Fall aus dem Jahr 2007 ereignete sich in der Nähe der Inseln im Ärmelkanal und betraf ein kleines Verkehrsflugzeug. „Der Pilot und einige seiner Passagiere sahen ein UFO, das nach ihren Angaben eine Meile lang war“, erzählte Pope. „Auch andere Piloten sahen es, sagten aber, sie wollten es nicht melden … Es stellte sich dann heraus, dass sich der Vorfall einige hundert Meter entfernt im französischen Luftraum ereignet hatte, sodass die Briten sich nicht einmischen mussten. Es war eindeutig eine ungeheuerliche Verantwortungsflucht.“
+
+Pope entschuldigt sich heute für die Rolle, die er damals gespielt hat. Er erklärt: „Ich glaube, dass das UFO-Phänomen wichtige Fragen der Verteidigung, der nationalen Sicherheit und der Flugsicherheit aufwirft; und wenn ich dazu beigetragen habe, Initiativen in dieser Richtung zu unterdrücken, tut mir das zutiefst leid.“
+
+Pope räumt ein, dass es trotz Tausender Seiten freigegebener Dokumente bislang keinen schriftlichen Beweis gibt, der einen außerirdischen Besuch auf der Erde bestätigt. „Noch nicht – wir haben keinen rauchenden Colt, das heißt ein Raumschiff in einem Hangar. Dennoch gibt es eine sehr große Zahl von Beobachtungen, die meiner Ansicht nach zeigen, dass es sich nicht bloß um Lichter von Flugzeugen oder um Wetterballons handelt.“

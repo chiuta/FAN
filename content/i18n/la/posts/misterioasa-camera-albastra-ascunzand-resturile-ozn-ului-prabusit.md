@@ -1,0 +1,23 @@
+---
+title: Arcanum “Cubiculum Caeruleum”, reliquias UFO prolapsi celans
+summary: Mox post casum controversum ad Roswell et transportationem reliquiarum recuperatarum ad basim Wright, rumores de arcano “cubiculo caeruleo” circumferri coeperunt in quo hae reliquiae reponi dicebantur. Aer…
+---
+
+Mox post casum controversum ad Roswell et transportationem reliquiarum recuperatarum ad basim Wright (hodie Wright-Patterson), rumores de arcano “cubiculo caeruleo” circumferri coeperunt in quo hae reliquiae reponi dicebantur. Aeris Copiae exsistentiam talis loci negaverunt, sed nuper documenta in lucem venerunt quae condicionem mutare possint.
+
+In articulo diei 13 Iunii anni 2012, ufologus Anthony Bragalia affirmavit documentum officiale nuper repertum probationem conclusivam praebere, ex qua Aeris Copiae obligabuntur exsistentiam huius loci, aliaque singula, admittere.
+
+Communitas informationum vulgo voce “Blue Room” (Cubiculum Caeruleum) utitur ad designandum spatium, intra aedificium summe tutum, destinatum et instructum ad res maximae sensibilitatis et maximi momenti technologici recipiendas. In casu cubiculi caerulei apud Wright-Patterson, de rebus cum technologia extraterrestri coniunctis cogitare possumus.
+
+
+
+Unus ex primis conatibus ad hoc cubiculum accedendi factus est, sub Freedom of Information Act (FOIA), die 30 Decembris anni 1980, a William Moore. Responsum quod accepit fuit nulla documenta de exsistentia ullius cubiculi caerulei esse. Senator quoque Barry Goldwater, quinquies electus, quondam dux et candidatus ad praesidentiam Civitatum Foederatarum, in colloquio de suis conatibus hac in re retulit. Dixit se, primis annis 1960, Duci Curtis LeMay dixisse “Scio te cubiculum [apud Wright-Patterson] habere ubi omnes res secretas reponis”, accessum eo petens, qui ei categorice denegatus est.
+
+Nuper diurnarius Grant Cameron responsum invenit ab Aeris Copiis datum die 9 Octobris anni 1991 ad petitionem civis nomine Brian Parks, ex lege libertatis informationum factam, in qua mentionem fecit se “Blue Room” apud Wright-Patterson referre. Responsum a Departimento Aeris Copiarum Ministerii Defensionis Civitatum Foederatarum emissum erat, cum sede principali ad Scott Air Force Base, Illinois, a Colonello Eddie L. Anderson, directore administrationis informationum, subscriptum, et numerum identificationis USAF 23775, numerum projecti 7307, et titulum “Blue Room, Wright Patterson, AFB, OH 1955” ferebat. In hoc responso Colonellus Anderson specificat pelliculam “Blue Room” die 9 Septembris anni 1965 destructam esse, secundum acta apud Norton Air Force Base servata, ubi tales pelliculae reponebantur.
+
+Ufologus Anthony Bragalia, hoc documentum a Cameron cognoscens, petitionem fecit die 12 Aprilis anni 2012, rursus sub FOIA, petens quodlibet documentum aut aliud genus recordationis de dossieriis, functionibus et operationibus “Blue Room”, cum eius exsistentia apud Wright-Patterson, iam anno 1955, per documentum prius iam agnita esset.
+
+In responso accepto die 11 Maii anni 2012, ab analysta Lynn Kane subscripto, dicitur, fortasse non consulto, acta officialia de “Blue Room” non apud Wright-Patterson esse sed apud National Air and Space Intelligence Center (NASIC), datis contactus additis. Ergo Kane quoque exsistentiam huius cubiculi admisit. Praeterea notum est NASIC novum nomen esse, ab anno 1992, Divisionis Technologiae Externae Aeris Copiarum, de qua per totum tempus dictum est reliquias Roswell ad reverse engineering tenere. Quod arcanum cubiculum caeruleum in agentia relative nova situm est ostendit hoc “cubiculum” adhuc “in operatione” esse posse. Revera, praesentatio publica NASIC clarissime declarat missionem eius in “colligendis et analysandis informationibus globalibus de minis praesentibus et futuris ex aere et ex spatio exteriore” consistere.
+
+Die 17 Maii anni 2012 responsum quoque a NASIC advenit, dicens, quamvis investigationes intensivae, etiam in praeteritum factae, nullum recordum de “cubiculo caeruleo” inveniri posse. Bragalia notat hoc responsum antiquioribus contradicere, quae exsistentiam recordorum de cubiculo caeruleo admiserunt. Promittit se omnibus viis legalibus pergere ut rem clarificare conetur.
+Hoc genus negationis Aeris Copiis proprium esse videtur. In praeterito exsistentia alterius entitatis gubernialis summe secretae eodem modo contestata est: Interplanetary Phenomenon Unit (IPU). Decem anni transierunt antequam ii qui curabant notitias substantiales de hac agentia obtinere potuerunt. Et tunc affirmatum est omnia dossieria de IPU destructa esse. Etiam antea exsistentia National Reconnaissance Office (NRO), aut ullius documenti ad eam pertinentis, negata est, quamvis hodie exsistentia eorum nota et universaliter accepta sit.

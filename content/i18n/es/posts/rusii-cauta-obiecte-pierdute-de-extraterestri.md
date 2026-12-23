@@ -1,0 +1,24 @@
+---
+title: Los rusos buscan objetos perdidos por extraterrestres
+summary: El 15 de noviembre de 2010, la agencia RIA Novosti publicó una interesante entrevista con Vadim Chernobrov, director de la organización pública rusa Kosmopoisk, dedicada al estudio del fenómeno OVNI y de otros fenómenos inexplicados, una entrevista en la que…
+---
+
+El 15 de noviembre de 2010, la agencia RIA Novosti publicó una interesante entrevista con Vadim Chernobrov, director de la organización pública rusa *Kosmopoisk*, dedicada al estudio del fenómeno OVNI y de otros fenómenos inexplicados, una entrevista en la que comentó el trabajo de investigación de los misterios de este campo.
+
+Al preguntarle el periodista Samir Shakhbaz cuál consideraba el acontecimiento más interesante del año que terminaba, Chernobrov respondió que los archivos de que disponen ahora sus colegas contienen datos suficientes para anticipar incluso ciertos sucesos, como la aparición de formaciones en campos de cultivo o de OVNIs. Podrían acudir al lugar antes de que el hecho se produjera. «Cuanto más precisas sean esas predicciones, más cerca estaremos de resolver estos misterios. En este campo hay una competencia muy seria…»
+
+«Nuestro objetivo final no es obtener imágenes de gran calidad… He visto cientos de ejemplos. Sería algo nuevo encontrar pruebas físicas, algo que se pueda medir y tocar, algo que podamos pasar a nuestros ingenieros para ponerlos a pensar. Veo la ufología como un problema de ingeniería, con, por supuesto, también dimensiones psicológicas y sociológicas. Como ingeniero aeroespacial, siempre me ha interesado… cómo será el vuelo dentro de 50 o 100 años. En el fondo, la ufología es un intento de echar un vistazo al futuro cercano y lejano. Eso es lo que nos motiva.»
+
+
+
+Preguntado por el reportero si habían encontrado esas pruebas físicas de los OVNIs y si habían contribuido al avance tecnológico de la humanidad, Chernobrov declaró: «En aproximadamente un cuarto de siglo de trabajo hemos encontrado unas decenas de objetos misteriosos. Probamos la mayoría en nuestros laboratorios y en la mayor parte de ellos no hemos logrado identificar con claridad para qué podrían servir. Los que sí logramos identificar eran muy simples, por ejemplo un trozo de alambre o una pieza metálica. Pero esos objetos tienen miles de años, mucho más que las tecnologías humanas avanzadas. Hay también objetos que no podemos identificar de ninguna manera.
+Ni siquiera sabemos cómo llamarlos. Somos como un salvaje al que le dan una radio de transistores y no tiene idea de qué hacer con ella… Los expertos están divididos en cuanto a sus funciones básicas.»
+
+Preguntado si los gobiernos se interesan por el tema OVNI o prefieren ocultarlo, Chernobrov respondió que las dos situaciones no se excluyen. «Los gobiernos son responsables de toneladas de basura en los medios y en internet. Algunos de los informes son fraudes sofisticados destinados a inducir a error… A nuestros especialistas, que se dedican a la ingeniería inversa, los desvían constantemente hacia pistas falsas. Hablo de falsificaciones de gran calidad hechas por falsificadores profesionales.»
+
+Sobre la posibilidad de que también los estadounidenses posean pruebas tangibles, Chernobrov declaró: «Si les interesa, podemos publicar la fotografía de un objeto del Área 51, que suponemos que forma parte de un OVNI.
+Mediante una operación extremadamente complicada, también nos hicimos con algunos objetos. Nos ayudaron socios de Japón, con la condición de que realizáramos un análisis detallado del objeto y de que los resultados fueran exclusivamente para ellos. En realidad, los objetos resultaron ser obras maestras de la falsificación. Nuestros colegas japoneses se disgustaron muchísimo, y nosotros también, hasta que comprendimos que, si alguien gasta tanto dinero en fabricar esas falsificaciones y en colocarlas, significa que hay algo auténtico que ocultar.»
+
+«En cuanto a Rusia, hemos examinado todos los sucesos que conocíamos. Recorrimos las bases ultrasecretas en 1990, pero no encontramos nada. Al parecer, el 99 % de los informes sobre extraterrestres son falsos. Tenemos que aceptarlo. Pero al menos el 1 % de esos informes es auténtico, y eso basta para que sigamos adelante.»
+
+Respondiendo a una última pregunta, Chernobrov subrayó que el contacto con los extraterrestres «tendrá lugar cuando estemos preparados para él. Si se mira con objetividad la civilización humana, se ve lo agresiva y descerebrada que es hoy. No hay posibilidades de contacto mientras seamos tan primitivos. Y desde luego no hay posibilidades de que obtengamos tecnologías extraterrestres. A veces decimos que el hecho de que no nos hayan contactado es la prueba de que no existe vida inteligente en el Universo. Pero solo una civilización extraterrestre demente estaría dispuesta a contactar con nosotros tal como somos.»

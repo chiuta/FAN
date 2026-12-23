@@ -1,0 +1,28 @@
+---
+title: A Roswellnél megtalált ötvözet „visszafejtése”?
+summary: Tony Bragalia ufológus fényt kívánt deríteni azokra az állításokra, hogy az 1947-es feltételezett roswelli UFO-lezuhanás maradványait átadták az amerikai katonai iparnak, amely részben képes volt reprodukálni őket…
+---
+
+Tony Bragalia ufológus fényt kívánt deríteni azokra az állításokra, hogy az 1947-es feltételezett roswelli UFO-lezuhanás maradványait átadták az amerikai katonai iparnak, amely „visszafejtés” útján részben képes volt reprodukálni őket, ezáltal előnyre téve szert a szovjetekkel szemben.
+
+Ilyen értelmű állítások több könyvben is szerepeltek, köztük Philip Corso „The Day After Roswell” (1997) és Annie Jacobsen „Area 51” (2011) című művében.
+
+A roswelli szemtanúk egyebek mellett azt állították, hogy rendkívül vékony és könnyű fémdarabokat szedtek fel a földről, amelyek ha meghajlították őket, nyomtalanul visszaváltak korábbi alakjukra. Ezeket a maradványokat állítólag a Wright-Patterson támaszpontra (a legendás „18-as hangárba”) küldték.
+
+Tony Bragalia ufológus alapos vizsgálatot végzett ezzel kapcsolatban, a „nitinol” nevű nikkel-titán fémötvözetre összpontosítva, amely rendelkezik a lezuhanásból származó tárgyaknak tulajdonított tulajdonságokkal. Feltette a kérdést, hogy ezt a „memóriafémet” esetleg Roswellnél gyűjtötték-e be, majd „ültették át” az amerikai iparba. A feltételezett ügy nyomai a Battelle Memorial Institute-hoz vezettek. Dokumentumok szerint a Roswell-incidenst követő hónapokban a Wright-Patterson légitámaszpont kapcsolatba lépett a Battelle Intézettel a nikkel-titán ötvözeteken alapuló memóriafémek tanulmányozása érdekében. E tanulmányok valóban elkészültek, hiszen több más munka is idézi őket. Csakhogy amikor meg akarták vizsgálni őket, azt mondták, hogy már nem találhatók.
+
+
+
+Két légierős tábornok vallomása is alátámasztja azt a hipotézist, hogy a nitinol a roswelli maradványokból ered. Amikor Kevin Randle ufológus megkérdezte Arthur Exon tábornokot, a Wright-Patterson támaszpont tisztjét, hogy milyen fémet találtak a Roswellnél begyűjtött maradványok között, ő kifejezetten a titánt említette.
+
+Igaz, hogy már az 1930-as években Európában is folytak kutatások a „pszeudo-rugalmasságról”, alumíniumötvözetekkel. A Battelle-nél 1947 után megkezdett, nikkel-titán ötvözettel végzett tanulmányok azonban egészen mások voltak. Hivatalosan azt mondják, hogy a nitinolt az 1960-as évek elején fedezték fel a marylandi Naval Ordnance Laboratoryban. Csakhogy Bragalia a felfedezés elismert szerzőivel beszélve megtudta, hogy sem az évet, sem azt nem tudták megjelölni, hogyan jutottak a felfedezéshez. Cikkeikben viszont hivatkozások szerepeltek a Battelle-nél végzett munkákra. Ott dolgozott főmetallurgusként dr. Howard Cross, aki 1948 decemberében a Haditengerészeti Kutatási Hivatalnak (Office of Naval Research) bemutatott egy „Titánalapú ötvözetek” című tanulmányt, 1949-ben pedig egy „második előrehaladási jelentést”. Mindkettőt még az 1970-es években is idézik a Naval Ordnance Laboratory cikkei, beleértve az ötvözet hivatalos felfedezőinek műveit is. A Hivatal ezenfelül megerősítette a Battelle-lel való állandó együttműködését.
+
+A közelmúltban felfedezett dokumentumok a NASA érdeklődését is aláhúzták a „memória”-anyagok iránt, amelyeket új típusú „termoelasztikus” motorokban és a nem hagyományos energiák hasznosításában lehetne alkalmazni. A „nitinol” ötvözeten végzett kísérletekben a NASA váratlanul azt is vizsgálta, hogy az ötvözet reagál-e mentális sugallatokra, a jövőben „gondolati energiával” irányított parancs- és navigációs rendszerek építése céljából. Köztudott, hogy egyes írások azt találgatták, hogy az UFO-kat ilyen rendszerek irányítják.
+
+Az elveszettnek hitt 1949-es Battelle-jelentést 2009-ben végül megtalálták és titkosításának feloldásával nyilvánosságra hozták, egy információszabadság-törvény alapján benyújtott hivatalos kérelem nyomán. A dokumentumból az oldalak 30%-a hiányzott, mások számozatlanok voltak, de tartalmazta a nitinol számára alapvető titánötvözetek előállításának módszereit és lépéseit, és megnevezte az ötvözet előállításában együttműködő első kutatókat is. Köztük volt Elroy John Center (meghalt 1991-ben), akiről régóta tudták, hogy 1960-ban négyszemközt kijelentette: amikor a Battelle-nél dolgozott, megvizsgálta egy lezuhant UFO egy darabját, amelyen különös hieroglif jelek voltak. Családtagjai is beszéltek arról a különleges érdeklődésről, amelyet az UFO-k és a földönkívüliek iránt tanúsított.
+
+Az is kiderült, hogy a Battelle metallurgusa, Howard Cross különös egybeesésként az UFO-jelenségnek szentelt Blue Book projekt titkos munkatársa volt, és ő „ültette át” később a titánötvözetekről szóló tanulmányokat a Haditengerészeti Kutatási Hivatal laboratóriumaiba.
+
+2011 áprilisában Bragalia felvette a kapcsolatot Richard Weaver ezredessel is, a légierő 1994-es, „The Roswell Report: Case Closed” (A Roswell-jelentés: lezárt ügy) című jelentésének szerzőjével, amely azt állítja, hogy Roswellnél csak egy Mogul projektbeli léggömb zuhant le. Weaver elismerte, hogy tudott a hajlítás után visszanyerő fémtörmelékről szóló vallomásokról, de a nitinollal kapcsolatos kutatásokról nem tudott. Azt is hozzátette, hogy a Mogul projekt léggömbjeihez használt anyagok bár rugalmasak voltak, nem rendelkeztek az eredeti alakjukba való visszatérés tulajdonságával. Weaver fel sem vetette a kérdést, hogy hová kerülhettek a begyűjtött maradványok, kötelességének csupán a hozzáférhető dokumentumok vizsgálatát tekintette.
+
+Bragalia több olyan beszámolót is idéz, amelyekben emberek azt állították, hogy saját kezükkel megérintettek egy UFO-t, és kijelentették, hogy ezek „bár fémesnek tűntek, gumirugalmasságúak voltak”.

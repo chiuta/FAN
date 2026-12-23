@@ -1,0 +1,21 @@
+---
+title: Astronauti a kosmonauti o fenoménu UFO
+summary: Astronauti jsou ve svých výrocích o UFO obvykle velmi zdrženliví. Existují však výjimky. Poté, co Edgar Mitchell opakovaně prohlásil nejen že fenomén UFO je skutečný, ale že představuje projevy mimozemských návštěv…
+---
+
+Astronauti jsou ve svých výrocích o UFO obvykle velmi zdrženliví. Existují však výjimky. Poté, co Edgar Mitchell opakovaně prohlásil nejen že fenomén UFO je skutečný, ale že představuje projevy mimozemských návštěv, rozhodli se nyní svůj názor na věc vyslovit i někteří ruští kosmonauti.
+
+Dr. Edgar Mitchell byl šestým člověkem, který vstoupil na Měsíc.
+Již v roce 1991 připustil, že „o mimozemských výzkumech se ví mnohem víc, než bylo zpřístupněno veřejnosti“, a v roce 1996 prohlásil: „Měl jsem příležitost mluvit s lidmi ze tří různých zemí, kteří tvrdí, že při výkonu svých úředních povinností se setkali s mimozemšťany.“ Na další otázku, co sám soudí o důkazech o návštěvách mimozemšťanů na Zemi, Mitchell řekl: „Pokud tomu rozumím, z vlastní zkušenosti a z toho, co jsem na vlastní oči viděl, věřím, že pro to existují velmi silné důkazy a že jejich velká část se drží v tajnosti.“
+
+V červenci 2008 Mitchell opět překvapil, když prohlásil, že zřícení UFO v Roswellu v roce 1947 se skutečně stalo a že americká vláda skrývá, co o něm ví. Mitchell vyprávěl, že když vyrůstal v okolí Roswellu, chtělo se mu před smrtí svěřit několik pamětníků událostí, stejně jako vojáci a lidé ze zpravodajské oblasti, kteří byli vázáni přísnou přísahou, aby si ulevili od výčitek svědomí. Řekli mu, že „zřícení kosmické lodi poblíž Roswellu byla skutečná událost“ a že většina informací, které kolují, byť ne všechny, je pravdivá: „že těla byla získána, že někteří z těch tvorů byli naživu, že nepocházeli z tohoto světa“. Tyto skutečnosti byly oznámeny a objevily se v novinách Roswell Daily Record a následujícího dne byly oficiálně popřeny a nahrazeny vymyšleným příběhem o meteorologickém balonu a dalšími nesmysly.
+
+
+
+Krátce po Mitchellově prohlášení se objevily reakce i z druhé kosmické „velmoci“. Ruský kosmonaut Alexandr Baladin potvrdil, že UFO byla spatřena v těsné blízkosti orbitální stanice MIR i na kosmodromu Bajkonur. Podle jeho názoru existuje dost důkazů, které ospravedlňují vědecké studium tohoto fenoménu, a nadešel čas, aby vlády na celém světě oficiálně uznaly existenci fenoménu UFO. Uvedl, že „generál Vladimir Ivanov, bývalý velitel ruských vojenských kosmických sil, potvrdil, že nad kosmodromem Bajkonur přeletěly ve značné výšce tři objekty, které byly sledovány na radaru. V žádném případě to nemohla být letadla.“
+
+Baladin již dříve na Prvním mezinárodním fóru o ufologii v Brazílii prohlásil, že on a jeho kolega, kosmonaut Musa Manarov, při manévrech spojených s připojováním kosmické kabiny ke stanici MIR pozorovali v těsné blízkosti světelný objekt. Manarovovi se podařilo úkaz natočit a film byl předveden i na kongresu v Brazílii. Baladin tvrdil, že tento film i další důkazy, které zmínili, „by měla studovat mezinárodní vědecká komise“. Kosmonaut trval na tom, aby ruská armáda významně přispěla k výzkumu UFO. Jako příklad uvedl případ s velkým počtem svědků z Kapustinu Jaru, přísně tajné vojenské raketové základny východně od Volgogradu. V červnu 1989 se nad základnou objevil polokruhový objekt, který letěl v malé výšce a osvětlil celý areál mimořádně silným paprskem. „Mnoho mých bývalých kolegů, kteří dnes pracují na přísně tajných vojenských projektech, připouští, že viděli UFO přelétat nad výrobními středisky, dělostřeleckými střelnicemi a vojenskými zařízeními.“
+
+Baladin však dodává výhradu a říká, že „ne vše, co bylo hlášeno, by se mělo považovat za UFO, neboť je docela možné, že máme co do činění s přírodními jevy, které dosud nebyly řádně prostudovány“.
+
+Zvláštní zmínku si naopak zaslouží, že základna Kapustin Jar, stejně jako lokalita Žitkur ve stejné oblasti, představuje pro ruskou ufologii, ale především pro nespočet vymyšlených příběhů, obdobu amerických základen v Roswellu a v Oblasti 51. I zde se prý nacházejí zřícená UFO, z jejichž trosek se údajně vyvíjely sofistikované vojenské technologie, i zde jsou údajně podzemní mimozemské základny a tak dále. Zvídavý čtenář si to může sám ověřit procházením internetu, po čemž si bude moci procvičit úsudek rozlišováním pravdy od mystifikace.

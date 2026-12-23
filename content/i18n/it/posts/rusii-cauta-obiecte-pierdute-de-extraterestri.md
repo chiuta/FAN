@@ -1,0 +1,24 @@
+---
+title: I russi cercano gli oggetti perduti dagli extraterrestri
+summary: Il 15 novembre 2010 l’agenzia RIA Novosti ha pubblicato un’interessante intervista a Vadim Černobrov, capo dell’organizzazione pubblica russa Kosmopoisk, dedicata allo studio del fenomeno UFO e di altri fenomeni inspiegati, un’intervista in cui…
+---
+
+Il 15 novembre 2010 l’agenzia RIA Novosti ha pubblicato un’interessante intervista a Vadim Černobrov, capo dell’organizzazione pubblica russa *Kosmopoisk*, dedicata allo studio del fenomeno UFO e di altri fenomeni inspiegati, un’intervista in cui ha commentato il lavoro di indagine sui misteri del settore.
+
+Alla domanda del giornalista Samir Šachbaz su quale ritenesse l’evento più interessante dell’anno ormai al termine, Černobrov ha risposto che gli archivi a disposizione dei suoi colleghi contengono ormai dati sufficienti per prevedere persino alcuni eventi, come la comparsa di formazioni nei campi di grano o di UFO. Si potrebbe arrivare sul posto prima che l’evento si verifichi. «Quanto più esatte sono queste previsioni, tanto più siamo vicini a risolvere questi misteri. In questo campo siamo in una concorrenza molto seria…»
+
+«Il nostro obiettivo finale non è ottenere immagini di alta qualità… Ne ho viste centinaia di esempi. Sarebbe una novità trovare prove fisiche, qualcosa che si possa misurare e toccare, qualcosa che potremmo passare ai nostri ingegneri per farli riflettere. Vedo l’ufologia come un problema d’ingegneria, con, naturalmente, anche dimensioni psicologiche e sociologiche. Come ingegnere aerospaziale mi è sempre interessato… che aspetto avrà il volo fra 50 o 100 anni. In realtà l’ufologia è un tentativo di gettare uno sguardo sul futuro più vicino e su quello più lontano. È questo che ci motiva.»
+
+
+
+Alla domanda della giornalista se avessero trovato prove fisiche di questo tipo sugli UFO e se queste avessero contribuito al progresso tecnologico dell’umanità, Černobrov ha dichiarato: «In circa un quarto di secolo di lavoro abbiamo trovato alcune decine di oggetti misteriosi. La maggior parte l’abbiamo sottoposta a test nei nostri laboratori e per la maggior parte non siamo riusciti a stabilire con chiarezza a cosa potessero servire. Quelli che siamo riusciti a identificare erano molto semplici, per esempio un pezzo di filo o una parte metallica. Ma questi oggetti hanno migliaia di anni, molto più delle tecnologie umane avanzate. Ci sono anche oggetti che non riusciamo a identificare in alcun modo.
+Non sappiamo nemmeno come chiamarli. Siamo come un selvaggio a cui venga dato una radio a transistor e che non abbia idea di cosa farne… Gli esperti sono divisi sulle loro funzioni di base.»
+
+Alla domanda se i governi siano interessati al tema degli UFO o preferiscano nasconderlo, Černobrov ha risposto che le due situazioni non si escludono a vicenda. «I governi sono responsabili di tonnellate di spazzatura nei media e su internet. Alcune delle segnalazioni sono frodi sofisticate, destinate a ingannare… I nostri specialisti, che si occupano di ingegneria inversa, vengono continuamente portati su false piste. Parlo di contraffazioni di alta qualità realizzate da falsari professionisti.»
+
+Quanto alla possibilità che anche gli americani detengano prove tangibili, Černobrov ha dichiarato: «Se vi interessa, possiamo pubblicare la fotografia di un oggetto dell’Area 51, che presumiamo faccia parte di un UFO.
+Con un’operazione estremamente complicata siamo entrati in possesso anche di alcuni oggetti. Ci hanno aiutato partner giapponesi, a condizione che eseguissimo un’analisi dettagliata dell’oggetto e che i risultati andassero esclusivamente a loro. In realtà gli oggetti si sono rivelati capolavori di contraffazione. I nostri colleghi giapponesi erano estremamente contrariati, e così noi, finché non abbiamo capito che, se qualcuno spende tanto denaro per fabbricare simili falsi e collocarli, significa che c’è qualcosa di autentico da nascondere.»
+
+«Per quanto riguarda la Russia, abbiamo esaminato tutti gli eventi di cui eravamo a conoscenza. Nel 1990 abbiamo visitato le basi ultrasegrete, ma non abbiamo trovato nulla. A quanto pare il 99% delle segnalazioni sugli extraterrestri sono falsi. Dobbiamo accettarlo. Ma almeno l’1% di queste segnalazioni è autentico, e questo basta per farci proseguire.»
+
+Rispondendo a un’ultima domanda, Černobrov ha sottolineato che il contatto con gli extraterrestri «avverrà quando saremo pronti. Se si guarda oggettivamente alla civiltà umana, si vede quanto sia oggi aggressiva e insensata. Non ci sono possibilità di contatto finché siamo così primitivi. E di certo non ci sono possibilità di ottenere tecnologie extraterrestri. A volte diciamo che il fatto di non essere stati contattati è la prova che non esiste vita intelligente nell’Universo. Ma solo una civiltà extraterrestre folle sarebbe disposta a contattarci così come siamo.»

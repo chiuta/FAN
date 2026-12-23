@@ -1,0 +1,28 @@
+---
+title: «Engenharia inversa» de uma liga recuperada em Roswell?
+summary: O ufólogo Tony Bragalia propôs-se esclarecer as alegações de que os restos da suposta queda de um OVNI em Roswell, em 1947, foram entregues à indústria militar americana, que conseguiu reproduzir parte…
+---
+
+O ufólogo Tony Bragalia propôs-se esclarecer as alegações de que os restos da suposta queda de um OVNI em Roswell, em 1947, foram entregues à indústria militar americana, que conseguiu reproduzir parte deles através de «engenharia inversa», ganhando assim vantagem sobre os soviéticos.
+
+Alegações nesse sentido foram também incluídas em vários livros, entre eles «The Day After Roswell» (1997), de Philip Corso, e «Area 51» (2011), de Annie Jacobsen.
+
+As testemunhas de Roswell afirmaram, entre outras coisas, ter recolhido do chão fragmentos de metal extraordinariamente finos e leves que, se dobrados, voltavam sem deixar vestígios à forma anterior. Estes restos terão sido enviados para a base de Wright-Patterson (para o lendário «Hangar 18»).
+
+O ufólogo Tony Bragalia fez uma investigação minuciosa sobre isto, concentrando-se numa liga metálica de níquel e titânio chamada «nitinol», que tem as propriedades atribuídas aos objetos recuperados da queda. Perguntou se este metal com «memória» poderia ter sido recolhido em Roswell e depois «plantado» na indústria americana. Os rastos do alegado caso levaram ao Battelle Memorial Institute. Os documentos mostram que, nos meses seguintes ao incidente de Roswell, a base da Força Aérea de Wright-Patterson contactou o Instituto Battelle com vista a estudos sobre metais com memória à base de ligas de níquel e titânio. Esses estudos foram de facto realizados, pois são citados em várias outras obras. Só que, quando se quis examiná-los, disse-se que já não era possível encontrá-los.
+
+
+
+Os testemunhos de dois generais da Força Aérea apoiam também a hipótese da origem do nitinol nos restos de Roswell. Quando o ufólogo Kevin Randle perguntou ao general Arthur Exon, da base de Wright-Patterson, que metal fora encontrado nos restos recolhidos em Roswell, este referiu especificamente o titânio.
+
+É verdade que, já na década de 1930, também na Europa se fazia investigação sobre a «pseudoelasticidade», com ligas de alumínio. Os estudos iniciados com a liga de níquel e titânio no Battelle, depois de 1947, eram, porém, algo bem diferente. Oficialmente diz-se que o nitinol foi descoberto no início da década de 1960, no Naval Ordnance Laboratory, em Maryland. Só que Bragalia, ao falar com os autores reconhecidos da descoberta, soube que não sabiam precisar nem o ano nem a maneira como a tinham feito. Nos seus artigos, por outro lado, havia referências a trabalhos realizados no Battelle. Aí trabalhara, como metalurgista-chefe, o dr. Howard Cross, que apresentou, em dezembro de 1948, ao Office of Naval Research, um trabalho sobre «Ligas à base de titânio» e, em 1949, um «segundo relatório de progresso». Ambos são citados até à década de 1970 em artigos do Naval Ordnance Laboratory, incluindo em trabalhos cujos autores são os descobridores oficiais da liga. E o Office confirmou, aliás, a sua colaboração permanente com o Battelle.
+
+Documentos descobertos recentemente sublinharam também o interesse da NASA pelos materiais com «memória», que poderiam ser usados em novos tipos de motores «termoelásticos» e no aproveitamento de energias não convencionais. Nos testes realizados com a liga «nitinol», a NASA interessou-se, inesperadamente, também por saber se a liga reage a sugestões mentais, com vista a construir no futuro sistemas de comando e navegação dirigidos pela «energia da mente». Sabe-se que alguns escritos especularam que os OVNIs são controlados por tais sistemas.
+
+O relatório do Battelle de 1949, considerado perdido, foi finalmente encontrado e desclassificado em 2009, na sequência de um pedido formal ao abrigo da lei da liberdade de informação. Ao documento faltavam 30 % das páginas, outras não estavam numeradas, mas continha os métodos e as etapas de produção de ligas de titânio, essenciais para o nitinol, e dava também os nomes dos primeiros investigadores que colaboraram na obtenção da liga. Entre eles estava Elroy John Center (falecido em 1991), de quem se sabia há muito que, em 1960, declarara em privado que, na altura em que trabalhava no Battelle, examinou um fragmento de um OVNI despenhado com estranhas marcas hieroglíficas. E também membros da sua família falaram do interesse especial que tinha pelos OVNIs e pelos extraterrestres.
+
+Soube-se também que o metalurgista do Battelle Howard Cross era, por uma coincidência bizarra, colaborador infiltrado do Projeto Blue Book, dedicado ao fenómeno OVNI, e que foi ele quem depois «plantou» os estudos sobre ligas de titânio nos laboratórios do Office of Naval Research.
+
+Em abril de 2011, Bragalia contactou também o coronel Richard Weaver, autor do relatório da Força Aérea de 1994 intitulado «The Roswell Report: Case Closed», que afirma que em Roswell caiu apenas um balão do Projeto Mogul. Weaver admitiu que conhecia os testemunhos sobre destroços metálicos que recuperavam a forma depois de dobrados, mas não conhecia a investigação sobre o nitinol. Acrescentou ainda que, de facto, os materiais usados nos balões do Projeto Mogul, embora flexíveis, não tinham a propriedade de voltar à forma original. Weaver nem sequer levantou a questão de onde poderiam ter ido parar os restos recolhidos, considerando que o seu dever era apenas examinar os documentos a que tinha acesso.
+
+Bragalia cita também vários relatos de pessoas que afirmaram ter tocado num OVNI com as próprias mãos e que declararam que estes, «embora de aspeto metálico, tinham a elasticidade da borracha».

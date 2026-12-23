@@ -1,0 +1,41 @@
+---
+title: NSA e interesuar për fenomenin UFO
+summary: Më 23 prill 2011 mediat botërore raportuan se NSA zotëron mesazhe të marra nga qytetërime jashtëtokësore përmes programit SETI dhe ka zhvilluar algoritme për t'i deshifruar. U komentua se „ky dokument konfirmon…
+---
+
+Më 23 prill 2011 mediat botërore transmetuan lajmin se NSA (Agjencia Kombëtare e Sigurisë) zotëron mesazhe të marra nga qytetërime jashtëtokësore, përmes programit SETI, dhe ka zhvilluar algoritme për deshifrimin e këtyre mesazheve. U komentua se „ky dokument konfirmon jo vetëm ekzistencën e jashtëtokësorëve, por edhe faktin se qeveria amerikane ka marrë transmetime nga një qytetërim jashtë sistemit tonë diellor.
+
+NSA (Agjencia Kombëtare e Sigurisë), një organ i krijuar në 1949 dhe në varësi të Departamentit amerikan të Mbrojtjes, ka rolin e monitorimit të komunikimeve që mund të ndikojnë në sigurinë e SHBA-së, duke qenë në gjendje të dëgjojë, regjistrojë dhe deshifrojë praktikisht çdo bisedë, nga çdo cep i botës. Për këtë qëllim, agjencia ka satelitë spiunë dhe sisteme të kompjuterizuara dekodimi të mesazheve.
+Ndikimi i tanishëm mediatik u shkaktua nga fakti që një agjenci e tillë është, me sa duket, e interesuar për qytetërimet jashtëtokësore.
+
+NSA ka renditur tani në internet një numër dokumentesh të çklasifikuara. Mes tyre, 42 dosje lidheshin me fenomenin UFO. Si në rastin e FBI-së, shumica e këtyre dokumenteve nuk u çklasifikuan me këtë rast, por shumë më parë.
+
+
+
+Procesi filloi që në 1976, kur organizata CAUS – Citizens Against UFO Secrecy – i kërkoi edhe NSA-së të çklasifikonte dokumentet e UFO-ve. Në një reagim të parë, NSA kishte deklaruar se „nuk ka asnjë interes për çështjen e UFO-ve, në asnjë mënyrë". CAUS identifikoi megjithatë një numër dokumentesh të NSA-së që merreshin me UFO dhe kërkoi çklasifikimin e tyre, në bazë të ligjit për lirinë e informacionit. Pas vonesash të gjata, në 1980, agjencia pranoi se kishte gjetur 239 dokumente të tilla, por se nuk mund t'i vihen në dispozicion publikut të gjerë, sekretet e përfshira në to ishin jashtëzakonisht të ndjeshme. CAUS paraqiti rrjedhimisht një padi.
+Gjykata e Qarkut në Uashington DC, pasi shqyrtoi deklaratën me shkrim të NSA-së, vendosi, pa koment të mëtejshëm, se „Interesi i publikut për zbulim nuk peshon pothuajse aq shumë sa natyra shumë e ndjeshme e materialit dhe efektet e dukshme që botimi i tij do të kishte mbi sigurinë kombëtare… Çështja është e mbyllur". Në Gjykatën e Apelit rezultati ishte i njëjtë. Në 1982 Gjykata e Lartë, instanca më e lartë gjyqësore në SHBA, deklaroi se NSA nuk është e detyruar të botojë informacionin sekret që zotëron mbi UFO-t, duke thirrur ligjin e sigurisë kombëtare të Shteteve të Bashkuara.
+
+Kur, me vonesë, deklarata me shkrim e NSA-së, ajo që shërbeu si bazë e këtyre vendimeve, u bë publike, 11 faqe nga 21 ishin plotësisht të nxira, dhe të tjerat pjesërisht.
+
+Nga gjithsej 502 rreshta të dokumentit, 417 ishin fshirë. NSA deklaroi se po të kishte lënë më shumë, do të kishte zbuluar sekrete rreth metodave të saj të hetimit…
+
+Në 1984, NSA çklasifikoi një dokument lidhur me UFO-t (me fshirjet e zakonshme, por disi më pak) që daton nga 1968. Në të thuhet, ndër të tjera, se „fenomeni UFO është vëzhguar në mbarë globin, që nga kohët më të hershme [...] UFO-t nuk janë të gjitha mashtrime [...] jo të gjitha UFO janë halucinacione [...] Ngurtësia e dukshme dhe forma e ngjashme me mjet e objekteve ka qenë shpesh objekt konfirmimesh me radar [...] Ndonjëherë fenomeni dukej se sfidonte zbulimin me radar dhe shkaktonte ndërhyrje masive elektromagnetike [...] Të gjitha UFO-t duhet të hetohen me kujdes, për të gjurmuar projekte armiqësore [...] Nëse „ata" mund të të gjejnë, atëherë, sipas një rregulli praktik të vështirë për t'u mohuar, „ata" janë teknologjikisht superiorë ndaj teje. [...] Historia njerëzore na ka treguar shumë herë pasojat tragjike të një përballjeje mes një qytetërimi superior dhe një populli teknologjikisht inferior"…
+
+Komentuesit nxituan të vinin re megjithatë se NSA luajti më shumë „kartën SETI", në dëm të hipotezës së UFO-ve. Me fjalë të tjera, i dha më shumë rëndësi sinjaleve të marra përmes radioteleskopëve, ndoshta nga një qytetërim jashtëtokësor.
+
+Dihet se projektet SETI (Search for Extraterrestrial Intelligence) kryejnë hetime që nga 1960, në veçanti duke dëgjuar me radioteleskopë, për të zbuluar sinjale të mundshme që vijnë nga qytetërime jashtëtokësore. Ato bazohen në hipotezën e diskutueshme se qytetërimet jashtëtokësore komunikojnë me radio, për shkak të distancave të mëdha mes tyre, që nuk mund të kapërcehen ndryshe. Natyrisht, kjo hipotezë mohon çdo lidhje mes jashtëtokësorëve dhe UFO-ve.
+
+Një nga autorët e SETI-t ishte astrofizikani Carl Sagan (1934–1996). Ai perceptohej tradicionalisht si skeptik ndaj fenomenit UFO, por informacione që dolën në dritë pas vdekjes së tij tregojnë se ishte në dijeni të pranisë jashtëtokësore pranë Tokës, por e mohonte për të vazhduar të merrte financim, për të ruajtur statusin e tij akademik dhe njohjen zyrtare.
+
+Projektet SETI u mbështetën financiarisht, deri në një pikë, nga qeveria amerikane, pastaj nga fonde private, por më 22 prill 2011 komponenti më i rëndësishëm, ai i lidhur me rrjetin e radioteleskopëve ATA (Allen Telescope Array), duhej të ndalonte aktivitetin për mungesë financimi.
+
+Dihej përgjithësisht se deri në atë moment ishin marrë disa sinjale interesante, ndoshta të emetuara nga një burim inteligjent, por këto sinjale nuk u përsëritën kurrë. Më interesanti ishte ai i 15 gushtit 1977. Jerry Ehman, që e zbuloi, shkroi „Wow" në margjinën e listimit të printerit kompjuterik ku kishte dalë regjistrimi, prandaj rasti u pagëzua „sinjali Wow".
+
+Një nga dokumentet e publikuara tani nga NSA, i quajtur „Key to Extraterrestrial Messages" dhe me autor Dr. Howard H. Campaigne, bën publike për herë të parë një seri prej 29 mesazhesh, ndoshta me origjinë inteligjente, të marra nga hapësira jashtëtokësore përmes programit SETI, duke përshkruar gjithashtu se si të ndërtohet një algoritëm për deshifrimin e këtyre „mesazheve jotokësore". Për shembull, pauzat mund ta copëtojnë transmetimin në pjesë, që do të ishin ekuivalenti i shkronjave.
+
+Komentuesit deklaruan se qëllimi i çklasifikimit të dokumenteve, pikërisht në këtë moment kur financimi i SETI-t është ndalur, do të ishte „të përforcohen paradigmat dhe protokollet zyrtare, si ato të zyrës së OKB-së për hapësirën kozmike, që bazohen në protokollet SETI dhe injorojnë zyrtarisht praninë jashtëtokësore dhe UFO-t".
+
+Interesi i NSA-së për programet SETI nuk është e re. Në 1989, një nënkomitet i komitetit SETI të Akademisë Ndërkombëtare të Astronautikës hartoi një dokument të quajtur Declaration
+of Principles Concerning Activities Following the Detection of Extraterrestrial Intelligence, i quajtur edhe Protokolli SETI i pas-zbulimit, që përmban masat që duhen ndërmarrë nëse merret provë shkencore, absolutisht e sigurt, e ekzistencës së një qytetërimi jashtëtokësor. Protokolli dhe shtojcat e tij thonë se, nëse merret një mesazh i sigurt nga një qytetërim jotokësor, zbuluesi do të informojë vëzhguesit e tjerë dhe organizatat kërkimore që marrin pjesë në projekte të llojit SETI, për konfirmim të pavarur dhe monitorim. Vetëm pas një konfirmimi të përgjithshëm të provave dhe të besueshmërisë së zbulimit do të bëhet një njoftim publik, dhe një drejtuar autoriteteve. Përgjigjja ndaj inteligjencës së zbuluar do të duhet të diskutohet dhe miratohet nga Asambleja e Përgjithshme e OKB-së, pas konsultimeve globale dhe në emër të gjithë njerëzimit.
+
+Ekspertët e NSA-së nxituan ta denoncojnë këtë version të protokollit si të çmendur, duke parashtruar skenarë katastrofikë nëse propozimi pranohej, duke deklaruar, ndër të tjera, se nëse OKB do t'i përgjigjej mesazhit, raca e përparuar kozmike që emetoi sinjalin do të dinte se mund të na pushtojë. Për ta, mund të ishim një formë jete primitive, ndoshta lodra të gjalla, kavie për eksperimente, delikatesa kulinare etj. Por, mbi të gjitha, NSA e konsideroi absolutisht të papranueshme që Kombet e Bashkuara, ose një grup ndërkombëtar astronomësh, të përfaqësonin Tokën në komunikimet me botë të tjera. Sipas pikëpamjes së NSA-së, nëse përfaqësuesi i një bote tjetër do të kërkonte të çohej te udhëheqësi i planetit tonë, ai udhëheqës nuk mund të ishte askush tjetër veçse Presidenti i SHBA-së…
