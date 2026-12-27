@@ -37,19 +37,22 @@ pre{background:#02020a;padding:.7rem;border-radius:8px;white-space:pre-wrap;max-
 <script>
 const T='__TOKEN__';const $=i=>document.getElementById(i);
 const api=async(p,o={})=>{const r=await fetch(p,{...o,headers:{'x-token':T,...(o.headers||{})}});const j=await r.json();if(!r.ok)throw new Error(j.error);return j};
-const log=t=>$('log').textContent=t;let cur='';
+const log=t=>$('log').textContent=t;let cur='';let antet=[];
+/* antetul original se păstrează linie cu linie (source, dated, orice cheie nouă); suprascriem doar câmpurile din formular */
+const faAntet=(vechi,f)=>{const r=vechi.slice(),vazut={};r.forEach((l,i)=>{const k=(l.match(/^([\w-]+):/)||[])[1];if(k in f){vazut[k]=1;if(l.replace(/^[\w-]+:\s*/,'')!==String(f[k]))r[i]=`${k}: ${f[k]}`}});for(const k in f)if(!vazut[k]&&(!vechi.length||(f[k]!==''&&f[k]!==false)))r.push(`${k}: ${f[k]}`);return r.join('\n')};
 async function lista(){const l=await api('/api/posts');$('lista').innerHTML=l.map(p=>`<li data-s="${p.slug}" class="${p.slug===cur?'on':''}">${p.title||p.slug}<br><small>${p.date}${p.draft?' · ciornă':''}</small></li>`).join('');
  document.querySelectorAll('li').forEach(li=>li.onclick=()=>deschide(li.dataset.s));}
-function gol(){cur='';['titlu','slug','tags','sum','cover','corp'].forEach(i=>$(i).value='');$('data').value=new Date().toISOString().slice(0,10);$('draft').checked=true;}
+function gol(){cur='';antet=[];['titlu','slug','tags','sum','cover','corp'].forEach(i=>$(i).value='');$('data').value=new Date().toISOString().slice(0,10);$('draft').checked=true;}
 async function deschide(s){const {raw}=await api('/api/post?slug='+s);cur=s;
- const m=raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);const g=k=>((m?m[1]:'').match(new RegExp('^'+k+':\\s*(.*)$','m'))||[])[1]||'';
+ const m=raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);antet=m?m[1].split(/\r?\n/):[];const g=k=>((m?m[1]:'').match(new RegExp('^'+k+':[ \\t]*(.*)$','m'))||[])[1]||'';
  $('titlu').value=g('title');$('slug').value=s;$('data').value=g('date');$('tags').value=g('tags');$('sum').value=g('summary');$('cover').value=g('cover');$('draft').checked=g('draft')==='true';$('corp').value=m?m[2]:raw;lista();}
 const slugify=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
 $('titlu').oninput=()=>{if(!cur)$('slug').value=slugify($('titlu').value)};
 $('nou').onclick=()=>{gol();lista()};
 $('salveaza').onclick=async()=>{try{const s=$('slug').value||slugify($('titlu').value);
- const raw=`---\ntitle: ${$('titlu').value}\ndate: ${$('data').value}\ntags: ${$('tags').value}\nsummary: ${$('sum').value}\ncover: ${$('cover').value}\ndraft: ${$('draft').checked}\n---\n${$('corp').value}\n`;
- await api('/api/post',{method:'POST',body:JSON.stringify({slug:s,raw})});cur=s;$('slug').value=s;log('Salvat: '+s);lista()}catch(e){log('Eroare: '+e.message)}};
+ const h=faAntet(antet,{title:$('titlu').value,date:$('data').value,tags:$('tags').value,summary:$('sum').value,cover:$('cover').value,draft:$('draft').checked}),c=$('corp').value;
+ const raw=`---\n${h}\n---\n${c.endsWith('\n')?c:c+'\n'}`;
+ await api('/api/post',{method:'POST',body:JSON.stringify({slug:s,raw})});cur=s;antet=h.split('\n');$('slug').value=s;log('Salvat: '+s);lista()}catch(e){log('Eroare: '+e.message)}};
 $('sterge').onclick=async()=>{if(cur&&confirm('Ștergi definitiv „'+cur+'”?')){await api('/api/post?slug='+cur,{method:'DELETE'});gol();log('Șters.');lista()}};
 $('previz').onclick=async()=>{try{log((await api('/api/build',{method:'POST'})).log+'\nGata: deschide dist/index.html')}catch(e){log('Eroare: '+e.message)}};
 $('publica').onclick=async()=>{if(!confirm('Construiesc și public pe GitHub?'))return;log('Se publică…');try{log((await api('/api/publish',{method:'POST',body:JSON.stringify({message:$('msg').value||undefined})})).log)}catch(e){log('Eroare: '+e.message)}};
