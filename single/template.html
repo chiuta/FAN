@@ -747,12 +747,25 @@ function fbApply(name, slug, app) {
 }
 /* ---------- navigare ---------- */
 const SECTIONS = cfg.sections || [];
-const NAV = [['#/', _('Acasă')], ...SECTIONS.filter(([sl]) => tags.has(sl)).map(([sl, nm]) => ['#/eticheta/' + sl, nm]), ['#/pagina/curs', _('Curs')], ['#/pagina/despre', _('Despre')], ['#/pagina/conducerea', _('Conducerea')], ['#/articole', _('Articole')], ['#/pagina/contact', _('Contact')]];
+// meniu compact pe categorii: secțiunile (etichetele) sunt grupate; o categorie fără nicio legătură disponibilă nu apare
+const SEC = cfg.sec || {};
+const secL = k => { const sl = SEC[k], e = SECTIONS.find(x => x[0] === sl); return sl && e && tags.has(sl) ? ['#/eticheta/' + sl, e[1]] : null; };
+const pgL = (s, l) => { const p = pages.find(x => x.s === s); return p || l ? ['#/pagina/' + s, l || p.t] : null; };
+const MENU = [
+  ['#/', _('Acasă')],
+  [_('Cazuri'), [secL('reports'), secL('investigations'), secL('world'), secL('history'), secL('et')]],
+  [_('Noutăți'), [secL('news'), secL('events'), secL('opinions')]],
+  [_('Media'), [secL('rufor'), secL('films'), pgL('galerie-foto')]],
+  [_('Învață'), [pgL('curs', _('Curs')), secL('training')]],
+  ['ASFAN', [pgL('despre', _('Despre')), pgL('conducerea', _('Conducerea')), pgL('raporteaza-o-observatie', _('Raportează o observație')), pgL('legaturi-web'), pgL('contact', _('Contact'))]],
+  ['#/articole', _('Articole')]
+].map(m => Array.isArray(m[1]) ? [m[0], m[1].filter(Boolean)] : m).filter(m => !Array.isArray(m[1]) || m[1].length);
 // antet pe telefon: dacă etichetele din limba aleasă nu încap, ascunde întâi numele mărcii, apoi pune meniul (și, la nevoie, aspectul) ca pictograme
 function fitHdr() {
   const t = $('.top'), br = $('.top .brand'), b = $('.top .brand b'), lg = $('.top .brand .logo'), bg = $('.burger');
   if (!t || !br || !b || !lg || !bg) return;
   t.classList.remove('nobt', 'ico', 'ico2');
+  if (matchMedia('(max-width:760px)').matches) t.classList.add('ico', 'ico2'); // telefon: antet îngust, fără text pe butoane
   if (!br.offsetParent || !bg.offsetParent) return; // desktop (fără buton de meniu) sau teme cu antet propriu
   const sq = () => br.clientWidth + 1 < lg.offsetWidth;
   if (b.offsetParent && b.scrollWidth > b.clientWidth + 1) t.classList.add('nobt');
@@ -761,8 +774,22 @@ function fitHdr() {
 var fhQ = 0; // var + declarație de funcție: apelat și din applyPrefs/setTheme, înainte de această linie (fără TDZ)
 function fitHdrSoon() { cancelAnimationFrame(fhQ); fhQ = requestAnimationFrame(fitHdr); }
 addEventListener('resize', fitHdrSoon);
+/* meniu pe categorii: un singur grup deschis o dată (acordeon pe telefon, listă derulantă pe ecran lat) */
+function cmCloseAll(except) { $$('#menu .cm-g.open').forEach(g => { if (g !== except) { g.classList.remove('open'); g.firstElementChild.setAttribute('aria-expanded', 'false'); } }); }
+function cmToggle(g, on) { const o = on === undefined ? !g.classList.contains('open') : on; cmCloseAll(o ? g : null); g.classList.toggle('open', o); g.firstElementChild.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+const CMW = matchMedia('(min-width:1101px) and (hover:hover)'); // ecran lat cu mouse: categoriile se deschid și la trecerea cursorului
+(() => { const wide = CMW; let tm = 0; const m = $('#menu');
+  m.addEventListener('mouseover', e => { const g = wide.matches && e.target.closest && e.target.closest('.cm-g'); if (g) { clearTimeout(tm); if (!g.classList.contains('open')) cmToggle(g, true); } });
+  m.addEventListener('mouseout', e => { if (!wide.matches) return; const g = e.target.closest && e.target.closest('.cm-g'); if (g && !g.contains(e.relatedTarget)) { clearTimeout(tm); tm = setTimeout(() => { if (!g.matches(':hover')) cmToggle(g, false); }, 220); } });
+  m.addEventListener('focusout', e => { if (wide.matches && !m.contains(e.relatedTarget)) cmCloseAll(); });
+})();
 function chrome(cur) {
-  $('#menu').innerHTML = NAV.map(([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${l}</a>`).join('');
+  const CH = '<svg class="cm-c" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const lk = ([h, l]) => `<a href="${h}"${h === cur ? ' aria-current="page"' : ''}>${esc(l)}</a>`;
+  const menu = $('#menu'); menu.classList.add('cm');
+  menu.innerHTML = MENU.map(([a, b], i) => Array.isArray(b)
+    ? `<div class="cm-g${b.some(x => x[0] === cur) ? ' on' : ''}"><button type="button" class="cm-b" aria-expanded="false" aria-controls="cmp${i}">${esc(a)}${CH}</button><div class="cm-p" id="cmp${i}" role="group" aria-label="${esc(a)}">${b.map(lk).join('')}</div></div>`
+    : lk([a, b]).replace('<a ', '<a class="cm-l" ')).join('');
   const tb = $('#tema'); tb.setAttribute('aria-label', _('Aspect și lizibilitate: temă, culori, mărimea textului (acum: {0})', THEMES.find(x => x[0] === chosen())[1])); tb.onclick = aspect;
 }
 $('#foot').innerHTML = `<p><span class="flogo" aria-hidden="true"></span>${esc(cfg.title)} — ${esc(cfg.tagline)}.</p>
@@ -1041,6 +1068,7 @@ function qrPage() {
 document.addEventListener('change', e => { if (e.target.matches && e.target.matches('select.snd')) { sndSet(e.target.value, e.target.closest('#lb') ? 'lb' : 'ss'); return; } const s = e.target; if (!s.matches || !s.matches('select.fx')) return; document.documentElement.dataset.fx = s.value; LS('asfan-fx', s.value || null); $$('select.fx').forEach(x => x.value = s.value); });
 document.addEventListener('click', async e => {
   if ($('#menu').classList.contains('open') && !e.target.closest('#menu,.burger')) { $('#menu').classList.remove('open'); $('.burger').setAttribute('aria-expanded', 'false'); }
+  { const cb = e.target.closest && e.target.closest('.cm-b'); if (cb) { cmToggle(cb.parentElement, CMW.matches ? true : undefined); return; } if (!e.target.closest('#menu')) cmCloseAll(); }
   const pi = e.target.closest && e.target.closest('img[data-lb]');
   if (pi && !pi.closest('#lb')) { e.preventDefault(); lbFrom = pi; lbShow(pi); $('#lb').hidden = false; $('.lb-x').focus(); return; }
   const t = e.target.closest('button,a'); if (!t) return;
@@ -1063,7 +1091,7 @@ document.addEventListener('click', async e => {
   if (t.dataset.map) { $('#map').innerHTML = `<iframe title="${esc(_('Harta stației Voyager I'))}" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=26.0859%2C44.4485%2C26.0939%2C44.4532&layer=mapnik&marker=44.450867%2C26.0899579"></iframe>`; }
   const yt = e.target.closest('.video[data-yt] a');
   if (yt) { e.preventDefault(); const v = yt.parentElement; v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.yt}?autoplay=1" title="${_('Videoclip')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`; }
-  if (t.classList.contains('burger')) { document.documentElement.style.setProperty('--hh', Math.round($('.top').getBoundingClientRect().bottom) + 'px'); const o = $('#menu').classList.toggle('open'); t.setAttribute('aria-expanded', o); }
+  if (t.classList.contains('burger')) { document.documentElement.style.setProperty('--hh', Math.round($('.top').getBoundingClientRect().bottom) + 'px'); const o = $('#menu').classList.toggle('open'); t.setAttribute('aria-expanded', o); if (o) { cmCloseAll(); const on = $('#menu .cm-g.on'); if (on) cmToggle(on, true); } }
 });
 let lbFrom = null;
 let lbTimer = 0, lbIdx = -1, lbList = [];
@@ -1108,7 +1136,7 @@ let lbX = null; $('#lb').addEventListener('touchstart', e => { lbX = e.touches[0
 $('#lb').addEventListener('touchend', e => { if (lbX == null) return; const d = e.changedTouches[0].clientX - lbX; lbX = null; if (Z.s === 1 && e.changedTouches.length === 1 && e.touches.length === 0 && Math.abs(d) > 50) lbGo(d < 0 ? 1 : -1); }, { passive: true });
 function closeLb() { const lb = $('#lb'); if (lb.hidden) return; if (sndFrom === 'lb') sndSet('', ''); lbPlay(false); lb.hidden = true; if (lbFrom) lbFrom.focus(); }
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') closeLb(); });
-addEventListener('keydown', e => { if (e.key === 'Escape' && $('#menu').classList.contains('open')) { $('#menu').classList.remove('open'); const bgn = $('.burger'); bgn.setAttribute('aria-expanded', 'false'); bgn.focus(); } if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-lb]')) { e.preventDefault(); lbFrom = e.target; lbShow(e.target); $('#lb').hidden = false; $('.lb-x').focus(); return; } if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
+addEventListener('keydown', e => { if (e.key === 'Escape' && $('#menu .cm-g.open')) { const b = $('#menu .cm-g.open .cm-b'); cmCloseAll(); if (b && !$('#menu').classList.contains('open')) b.focus(); if (!$('#menu').classList.contains('open')) return; } if (e.key === 'Escape' && $('#menu').classList.contains('open')) { $('#menu').classList.remove('open'); const bgn = $('.burger'); bgn.setAttribute('aria-expanded', 'false'); bgn.focus(); } if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('img[data-lb]')) { e.preventDefault(); lbFrom = e.target; lbShow(e.target); $('#lb').hidden = false; $('.lb-x').focus(); return; } if (e.key === 'Escape') closeLb(); if (!$('#lb').hidden && Z.s === 1) { if (e.key === 'ArrowRight') lbGo(1); if (e.key === 'ArrowLeft') lbGo(-1); } if (e.key === 'Tab' && !$('#lb').hidden) { e.preventDefault(); const f = [...document.querySelectorAll('#lb button')].filter(b => b.offsetParent); const i = f.indexOf(document.activeElement); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
 addEventListener('hashchange', () => { sndSet('', ''); ttsStop(); go(); });
 
 /* ---------- hero: orbite animate ---------- */
